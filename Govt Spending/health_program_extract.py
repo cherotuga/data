@@ -4,6 +4,8 @@
 # First try rule based extraction for columns
 # Also rule based extraction for rows
 
+# region Issues
+
 # Some issues:
     # Multi-level headers
     # Noise rows ie
@@ -22,6 +24,10 @@
     # Some in millions others need to be multiplied
     # Some numbers have commas
 
+# endregion
+
+
+# region Approach
 # This is a dispatcher approach
 # So I need to identify some things before I start extraction:
 # Maybe identify if there are multi-level headers
@@ -40,6 +46,9 @@
 # Create reference health embeddings
 # Consider glove.6B.100d.txt to do this
 
+# endregion
+
+# region More Advanced
 
 # Use Vector DB
 #  Embedding models: 
@@ -68,6 +77,10 @@
 
 # Save
 
+# endregion
+
+
+# region Phases
 
 # Phases:
 ## Simple prototype:
@@ -82,3 +95,6 @@
     ## Batch process all csvs
     ## Generate standardised output
     ## Create validation/ audit reports
+
+
+# endregion
