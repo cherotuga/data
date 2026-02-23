@@ -6,26 +6,26 @@ ments
 (Kshs.)","Variance
 (Kshs.)",Absorption (%),page_number,table_index
 4610,,"Default - Non Program-
-matic",-,-,-,-,272,1
+matic",-,-,-,-,272,0
 ,0,"Default - Non-Program-
-matic",-,-,-,-,272,1
+matic",-,-,-,-,272,0
 101000000,,"Land Policy and Plan-
-ning",-,-,-,-,272,1
+ning",-,-,-,-,272,0
 ,101029999,"Land Information Man-
-agement",-,-,-,-,272,1
+agement",-,-,-,-,272,0
 102000000,,"Housing Development
-and Human Settlement",-,-,-,-,272,1
-,102019999,Housing Development,-,-,-,-,272,1
+and Human Settlement",-,-,-,-,272,0
+,102019999,Housing Development,-,-,-,-,272,0
 102004610,,"Crop Development and
-management","628,493,312","63,939,234","564,554,078",10.2,272,1
+management","628,493,312","63,939,234","564,554,078",10.2,272,0
 ,102024610,"Crop Productivity Im-
-provement","628,493,312","63,939,234","564,554,078",10.2,272,1
+provement","628,493,312","63,939,234","564,554,078",10.2,272,0
 103004610,,"Livestock Resources
 management and de-
-velopment","132,347,982",-,"132,347,982",-,272,1
+velopment","132,347,982",-,"132,347,982",-,272,0
 ,103014610,"Livestock Pests & Dis-
 ease Management &
-Control","61,596,366",-,"61,596,366",-,272,1
+Control","61,596,366",-,"61,596,366",-,272,0
 ,103074610,"Livestock Information
 Management","70,751,616",-,"70,751,616",-,273,0
 104004610,,"Fisheries development
@@ -210,3 +210,18 @@ Productivity Manage-
 ment",-,-,-,-,275,0
 ,907019999,"Human Resource Plan-
 ning & Development",-,-,-,-,275,0
+1.00E+09,,"General Administra-
+tion, Planning and Sup-
+port Services",-,-,-,-,276,0
+,1001019999,"Environmental Policy
+Management",-,-,-,-,276,0
+1002000000,,"Environment Manage-
+ment and Protection","509,060,000","180,000,000","329,060,000",35.4,276,0
+,1002014610,"Forests Conservation
+and Management","509,060,000","180,000,000","329,060,000",35.4,276,0
+1003000000,,"Natural Resourc-
+es Conservation and
+Management",-,-,-,-,276,0
+,1003039999,"Wildlife Conservation
+and Security",-,-,-,-,276,0
+Grand Total,,,"12,018,610,000","1,486,116,358","10,532,493,642",12.4,276,0

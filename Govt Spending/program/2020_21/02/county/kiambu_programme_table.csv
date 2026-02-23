@@ -5,18 +5,18 @@ Kshs)",Absorption (%),page_number,table_index,"Actual Payments
 (Kshs)","Variance
 (Kshs)"
 "Agriculture, Crop Production
-and Irrigation",,,,,,138,1,,
+and Irrigation",,,,,,138,0,,
 ,"General administration
-and support services","486,931,917","137,947,229","348,984,68",8 28.3,138,1,,
+and support services","486,931,917","137,947,229","348,984,68",8 28.3,138,0,,
 ,"Livestock resource man-
-agement and development","79,400,000","4,713,550","74,686,45",0 5.9,138,1,,
+agement and development","79,400,000","4,713,550","74,686,45",0 5.9,138,0,,
 "0101004060 Crop, Livestock
 and Fisheries development and
-Management",Fisheries Development,"17,000,000","10,150,000","6,850,00",0 59.7,138,1,,
+Management",Fisheries Development,"17,000,000","10,150,000","6,850,00",0 59.7,138,0,,
 ,"Crop production and man-
-agement","445,744,352","97,854,906","347,889,44",6 22.0,138,1,,
-,,"1,029,076,269","250,665,685","778,410,58",4 24.4,138,1,,
-,Sub Total,"1,029,076,269","250,665,685","778,410,58",4 24.4,138,1,,
+agement","445,744,352","97,854,906","347,889,44",6 22.0,138,0,,
+,,"1,029,076,269","250,665,685","778,410,58",4 24.4,138,0,,
+,Sub Total,"1,029,076,269","250,665,685","778,410,58",4 24.4,138,0,,
 "Lands, Physical Planning and
 Housing",,,,,,139,0,,
 ,"Planning & Housing Ad-
@@ -171,3 +171,17 @@ and Natural Resources",,,,,,140,0,,
 ment","50,944,735",,,-,140,0,-,"50,944,735"
 ,"Water provision and man-
 agement","176,000,000",,,22.7,140,0,"40,031,559","135,968,441"
+,"Natural resources conser-
+vation and Management","15,000,000",,,-,141,0,-,"15,000,000"
+"1001004060 Water Resources
+Management, Environment
+Protection and Conservation","Renewable Energy and Cli-
+mate Change","7,000,000",,,-,141,0,-,"7,000,000"
+,,"248,944,735",,,16.1,141,0,"40,031,559","208,913,176"
+"1002004060 General Adminis-
+tration Planning and Support
+Services","General Administration
+and Support Services","338,371,300",,,37.6,141,0,"127,270,932","211,100,368"
+,,"338,371,300",,,37.6,141,0,"127,270,932","211,100,368"
+,Sub Total,"587,316,035",,,28.5,141,0,"167,302,491","420,013,544"
+Grand Total,,"17,894,726,836",,,29.6,141,0,"5,305,716,728","12,589,010,108"

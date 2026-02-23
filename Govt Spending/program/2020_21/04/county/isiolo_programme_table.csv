@@ -2,31 +2,31 @@ Program,Sub Program,Description,"Approved Bud-
 get (Kshs.)","Actual Payments
 (Kshs.)","Variance
 (Kshs.)",Absorption (%),page_number,table_index
-3510,,,-,-,-,,118,1
-,0,Default - Non-Programmatic,-,-,-,,118,1
+3510,,,-,-,-,,118,0
+,0,Default - Non-Programmatic,-,-,-,,118,0
 101003510,,"Livestock resource management
-and development","155,081,551","141,909,238","13,172,314",91.5,118,1
-,101013510,"Extension services,",-,-,-,,118,1
-,101023510,Livestock Production,"155,081,551","141,909,238","13,172,314",91.5,118,1
-,101063510,"Capacity building,",-,-,-,,118,1
+and development","155,081,551","141,909,238","13,172,314",91.5,118,0
+,101013510,"Extension services,",-,-,-,,118,0
+,101023510,Livestock Production,"155,081,551","141,909,238","13,172,314",91.5,118,0
+,101063510,"Capacity building,",-,-,-,,118,0
 ,101073510,"promotion of value addition of live-
-stock and livestock products",-,-,-,,118,1
+stock and livestock products",-,-,-,,118,0
 ,101083510,"livestock infrastructure develop-
-ment",-,-,-,,118,1
-102003510,,Fisheries development,-,-,-,,118,1
-,102013510,infrastructure development,-,-,-,,118,1
-,102023510,extension services,-,-,-,,118,1
-,102033510,capacity building,-,-,-,,118,1
-,102043510,,-,-,-,,118,1
+ment",-,-,-,,118,0
+102003510,,Fisheries development,-,-,-,,118,0
+,102013510,infrastructure development,-,-,-,,118,0
+,102023510,extension services,-,-,-,,118,0
+,102033510,capacity building,-,-,-,,118,0
+,102043510,,-,-,-,,118,0
 103003510,,"Administrative, planning, and
-support services","51,941,138","45,409,580","6,531,558",87.4,118,1
+support services","51,941,138","45,409,580","6,531,558",87.4,118,0
 ,103013510,"Administration and Support Ser-
-vices","51,941,138","45,409,580","6,531,558",87.4,118,1
+vices","51,941,138","45,409,580","6,531,558",87.4,118,0
 ,103023510,"generation of sector policy and di-
-rection",-,-,-,,118,1
-,103063510,,-,-,-,,118,1
-,103093510,,-,-,-,,118,1
-104003510,,Crop Productivity Improvement,"568,388,571","201,667,839","366,720,732",35.5,118,1
+rection",-,-,-,,118,0
+,103063510,,-,-,-,,118,0
+,103093510,,-,-,-,,118,0
+104003510,,Crop Productivity Improvement,"568,388,571","201,667,839","366,720,732",35.5,118,0
 ,104013510,"Increase food productivity & output
 by 30%.",-,-,-,,119,0
 ,104023510,"Enhance the accessibility of afford-
@@ -285,3 +285,40 @@ Programme) Conditional Grant","59,900,000","35,558,400","24,341,600",59.4,123,0
 901003510,,,-,-,-,,123,0
 ,901013510,Planning and Support Services,-,-,-,,123,0
 ,901023510,Cultural Tourism Promotion,-,-,-,,123,0
+902003510,,,"17,000,000","4,000,000","13,000,000",23.5,124,0
+,902013510,"Youth and Women Empowerment
+support Services",-,-,-,,124,0
+,902023510,"Marginalised Group Empowerment
+support services","8,000,000",-,"8,000,000",-,124,0
+,902033510,Empowerment Support Services,"9,000,000","4,000,000","5,000,000",44.4,124,0
+1001003510,,"Provision & Management of do-
+mestic & livestock rural water sup-
+ply","85,435,400","46,478,707","38,956,693",54.4,124,0
+,1001013510,"Administration and Planning Sup-
+port Services","85,435,400","46,478,707","38,956,693",54.4,124,0
+,1001023510,Design of Water Structure,-,-,-,,124,0
+,1001033510,Drilling and equipping of boreholes,-,-,-,,124,0
+,1001043510,"Construction of Physical structures
+for water supply",-,-,-,,124,0
+1002003510,,Water Supply and Storage Services,"138,975,000","73,574,104","65,400,896",52.9,124,0
+,1002013510,"Procurement of survey equipment &
+accessories",-,-,-,,124,0
+,1002023510,Water Supply and Storage,"135,475,000","72,594,104","62,880,896",53.6,124,0
+,1002033510,"Civil Works-Rehabilitation & devel-
+opment of Irrigation projects",-,-,-,,124,0
+,1002043510,"Civil Works-Establishment of Dams
+& Pans","3,500,000","980,000","2,520,000",28.0,124,0
+,1002053510,"Riverbank protection upstream &
+downstream of irrigation intakes",-,-,-,,124,0
+,1002063510,"Capacity build Management com-
+mittees of Irrigation Schemes",-,-,-,,124,0
+1003003510,,"Conservation of Environment &
+Natural Resources","33,762,546","13,183,900","20,578,646",39.1,124,0
+,1003013510,"Administration and Support Ser-
+vices","27,262,546","13,183,900","14,078,646",48.4,124,0
+,1003023510,Environmental Conservation,"6,500,000",-,"6,500,000",-,124,0
+,,County assembly,"521,355,158","520,326,927","1,028,231",100.0,124,0
+,,Administration and support services,"241,122,308","241,112,101","10,207",100.0,124,0
+,,Legislative services,"180,232,850","180,221,748","11,102",100.0,124,0
+,,Infrastructure support,"100,000,000","98,993,078","1,006,922",99.0,124,0
+,,Grand Total,"5,761,624,765","4,308,890,543","1,414,734,222",75.3,124,0

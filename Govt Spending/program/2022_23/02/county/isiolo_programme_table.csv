@@ -4,19 +4,19 @@ gram",Sub Program,Description,"Final Budget
 (Kshs.)","Absorption
 Rate
 (%)",page_number,table_index,col_6
-Livestock resource management and development,,,"8,955,651.00","8,252,000.00",92,137,1,
-,101023510,Livestock Production,"8,955,651.00","8,252,000.00",92,137,1,
-Fisheries development,,,"-1,336,000.00",-,-,137,1,
-,102043510,,"-1,336,000.00",-,-,137,1,
-Crop Productivity Improvement,,,"772,157,098.25","293,427,927.75",38,137,1,
+Livestock resource management and development,,,"8,955,651.00","8,252,000.00",92,137,0,
+,101023510,Livestock Production,"8,955,651.00","8,252,000.00",92,137,0,
+Fisheries development,,,"-1,336,000.00",-,-,137,0,
+,102043510,,"-1,336,000.00",-,-,137,0,
+Crop Productivity Improvement,,,"772,157,098.25","293,427,927.75",38,137,0,
 ,104013510,"Increase food productivity & output
-by 30%.","101,630,743.50","28,903,580.75",28,137,1,
+by 30%.","101,630,743.50","28,903,580.75",28,137,0,
 ,104033510,"Promote sustainable land use and
-environmental conservation","-1,500,000.00",-,-,137,1,
-,104043510,Establishment of Demo Farms,"30,951,342.75",-,-,137,1,
+environmental conservation","-1,500,000.00",-,-,137,0,
+,104043510,Establishment of Demo Farms,"30,951,342.75",-,-,137,0,
 ,104053510,"Administration Climate Change
-Mitigation","642,304,834.50","264,524,347.00",41,137,1,
-,104063510,Irrigation,"-1,229,822.50",-,-,137,1,
+Mitigation","642,304,834.50","264,524,347.00",41,137,0,
+,104063510,Irrigation,"-1,229,822.50",-,-,137,0,
 Value Addition,,,"-3,062,500.00",-,-,138,0,
 ,105013510,Veterinary Support Services,"-3,062,500.00",-,-,138,0,
 "Planning and Survey of Urban Areas (Modogashe and Ol ndo-
@@ -175,3 +175,17 @@ Administration and support services,,,"7,169,461.25","3,322,000.00",46,141,0,
 Special programmes,,,"181,050,930.25","7,324,691.00",4,141,0,
 ,725013510,Administration & Planning,"17,137,333.25","7,324,691.00",43,141,0,
 ,725023510,Disaster management,"163,913,597.00",-,-,141,0,
+"Provision & Management of domestic & livestock rural water
+supply",,,-,-,-,142,0,
+,1001043510,"Construction of Physical structures
+for water supply",-,-,-,142,0,
+Water Supply and Storage Services,,,"47,182,871.50","21,122,288.00",45,142,0,
+,1002013510,"Procurement of survey equipment &
+accessories","42,341,621.50","20,997,288.00",50,142,0,
+,1002053510,"River bank protection upstream &
+downstream of irrigation intakes","4,841,250.00","125,000.00",3,142,0,
+Conservation of Environment & Natural Resources,,,"16,861,329.00","8,230,357.50",49,142,0,
+,1003013510,Administration and Support Services,"16,861,329.00","8,230,357.50",49,142,0,
+Administrative support services,,,"448,252,680.00","149,406,357",33.30,142,0,
+Legislative services,,,"219,000,000.00","21,710,500",9.90,142,0,
+,,,"5,262,719,932","1,682,308,793",32,142,0,

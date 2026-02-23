@@ -1,143 +1,187 @@
-Programme,Sub- Programme,"Approved Budget
-(Kshs)","Actual Payments
-(Kshs)","Variance
-(Kshs.)","Absorption
-(%)",page_number,table_index,"FY 2019/20 Ap-
+Programme,Sub- Programme,"FY 2019/20 Ap-
 proved Budget
 (Kshs.)","Actual Pay-
 ments in FY
-2019/20 (Kshs.)","Absorption
+2019/20 (Kshs.)","Variance
+(Kshs.)","Absorption
 rate in FY
-2019/20 (%)"
-"0707004210 P1 County As-
-sembly Administration","0707014210 SP1 Legisla-
-tive and Oversight","54,761,166","54,518,718","242,448",99.6,337,0,,,
-,"0707024210 SP2 County
-Assembly Administration","281,730,088","216,642,762","65,087,326",76.9,337,0,,,
-,"0707034210 SP3 Repre-
-sentation","218,805,780","218,771,137","34,643",99.9,337,0,,,
-,Sub total,"555,297,034","489,932,617","65,364,417",88.2,337,0,,,
-Grand Total,,"6,968,608,323","5,064,078,464","1,904,529,859",72.7,337,0,,,
-COUNTY ASSEMBLY,,,,,,342,0,,,
+2019/20 (%)",page_number,table_index
+COUNTY ASSEMBLY,,,,,,342,0
 Legislative and Representation,"Legislative and Representa-
-tion",,,"4,247,380",,342,0,"290,112,839","285,865,459",98.5
-,Sub total,,,"4,247,380",,342,0,"290,112,839","285,865,459",98.5
-Legislative Oversight,Legislative Oversight,,,"342,857",,342,0,"81,493,460","81,150,603",99.6
-,Sub total,,,"342,857",,342,0,"81,493,460","81,150,603",99.6
+tion","290,112,839","285,865,459","4,247,380",98.5,342,0
+,Sub total,"290,112,839","285,865,459","4,247,380",98.5,342,0
+Legislative Oversight,Legislative Oversight,"81,493,460","81,150,603","342,857",99.6,342,0
+,Sub total,"81,493,460","81,150,603","342,857",99.6,342,0
 "General administration and
 planning support services","General administration and
-planning support services",,,"472,415,117",,342,0,"963,343,340","490,928,223",51
-,Sub total,,,"472,415,117",,342,0,"963,343,340","490,928,223",51
+planning support services","963,343,340","490,928,223","472,415,117",51,342,0
+,Sub total,"963,343,340","490,928,223","472,415,117",51,342,0
 "GOVERNANCE AND AD-
-MINSTRATION",,,,,,342,0,,,
+MINSTRATION",,,,,,342,0
 "General administration and
 planning support services","General administration and
-planning support services",,,-,,342,0,-,-,-
-,Sub total,,,-,,342,0,-,-,-
+planning support services",-,-,-,-,342,0
+,Sub total,-,-,-,-,342,0
 "Coordination of devolved ser-
 vices","Coordination of devolved ser-
-vices",,,"832,399",,342,0,"77,955,508","77,123,109",98.9
-,Sub total,,,"832,399",,342,0,"77,955,508","77,123,109",98.9
-County Governance,County Governance,,,"9,722,100",,342,0,"154,432,034","144,709,934",93.7
-,Sub total,,,"9,722,100",,342,0,"154,432,034","144,709,934",93.7
+vices","77,955,508","77,123,109","832,399",98.9,342,0
+,Sub total,"77,955,508","77,123,109","832,399",98.9,342,0
+County Governance,County Governance,"154,432,034","144,709,934","9,722,100",93.7,342,0
+,Sub total,"154,432,034","144,709,934","9,722,100",93.7,342,0
 "County Executive Administra-
 tion","County Executive Adminis-
-tration",,,"5,298,154",,342,0,"262,652,287","257,354,133",98
-,Sub total,,,"5,298,154",,342,0,"262,652,287","257,354,133",98
-Human Capital Management,Human Capital Management,,,"1,118,889",,342,0,"39,826,447","38,707,558",97.2
-,Sub total,,,"1,118,889",,342,0,"39,826,447","38,707,558",97.2
+tration","262,652,287","257,354,133","5,298,154",98,342,0
+,Sub total,"262,652,287","257,354,133","5,298,154",98,342,0
+Human Capital Management,Human Capital Management,"39,826,447","38,707,558","1,118,889",97.2,342,0
+,Sub total,"39,826,447","38,707,558","1,118,889",97.2,342,0
 "Information Communication
 Services","Information Communication
-Services",,,"6,891,600",,342,0,"6,891,600",-,-
-,Sub total,,,"6,891,600",,342,0,"6,891,600",-,-
-Monitoring and Evaluation,Monitoring and Evaluation,,,"446,501",,342,0,"5,568,010","5,121,509",92
-,Sub total,,,"446,501",,342,0,"5,568,010","5,121,509",92
-County Attorney,County Attorney,,,"848,100",,342,0,"19,901,000","19,052,900",95.7
-,Sub total,,,"848,100",,342,0,"19,901,000","19,052,900",95.7
-County Public Service Board,County Public Service Board,,,"3,633,754",,342,0,"80,515,639","76,881,885",95.5
-,Sub total,,,"3,633,754",,342,0,"80,515,639","76,881,885",95.5
-FINANCE AND ECONOMIC PLANNING,,,,,,342,0,,,
-General Administration,General Administration,,,"30,412,690",,342,0,"419,413,023","389,000,333",92.7
-,Sub total,,,"30,412,690",,342,0,"419,413,023","389,000,333",92.7
+Services","6,891,600",-,"6,891,600",-,342,0
+,Sub total,"6,891,600",-,"6,891,600",-,342,0
+Monitoring and Evaluation,Monitoring and Evaluation,"5,568,010","5,121,509","446,501",92,342,0
+,Sub total,"5,568,010","5,121,509","446,501",92,342,0
+County Attorney,County Attorney,"19,901,000","19,052,900","848,100",95.7,342,0
+,Sub total,"19,901,000","19,052,900","848,100",95.7,342,0
+County Public Service Board,County Public Service Board,"80,515,639","76,881,885","3,633,754",95.5,342,0
+,Sub total,"80,515,639","76,881,885","3,633,754",95.5,342,0
+FINANCE AND ECONOMIC PLANNING,,,,,,342,0
+General Administration,General Administration,"419,413,023","389,000,333","30,412,690",92.7,342,0
+,Sub total,"419,413,023","389,000,333","30,412,690",92.7,342,0
 Financial Services,"Budget formulation, coordina-
-tion and management",,,"1,744,911",,342,0,"66,475,244","64,730,333",97.4
-,Accounting Services,,,"5,769,640",,342,0,"45,372,234","39,602,594",87.3
+tion and management","66,475,244","64,730,333","1,744,911",97.4,342,0
+,Accounting Services,"45,372,234","39,602,594","5,769,640",87.3,342,0
 ,"Supply chain management
-services",,,"767,872",,342,0,"6,119,844","5,351,972",87.5
-,Revenue,,,"2,488,920",,342,0,"21,676,862","19,187,942",88.5
-,Audit and assurance services,,,"757,534",,342,0,"6,361,924","5,604,390",88.1
-,Sub total,,,"11,528,877",,342,0,"146,006,108","134,477,231",92.1
-Economic Planning Services,Economic Planning Services,,,"1,852,741",,342,0,"23,488,572","21,635,831",92.1
-,Sub total,,,"1,852,741",,342,0,"23,488,572","21,635,831",92.1
-"AGRICULTURE, FOOD, LIVESTOCK AND FISHERIES",,,,,,342,0,,,
+services","6,119,844","5,351,972","767,872",87.5,342,0
+,Revenue,"21,676,862","19,187,942","2,488,920",88.5,342,0
+,Audit and assurance services,"6,361,924","5,604,390","757,534",88.1,342,0
+,Sub total,"146,006,108","134,477,231","11,528,877",92.1,342,0
+Economic Planning Services,Economic Planning Services,"23,488,572","21,635,831","1,852,741",92.1,342,0
+,Sub total,"23,488,572","21,635,831","1,852,741",92.1,342,0
+"AGRICULTURE, FOOD, LIVESTOCK AND FISHERIES",,,,,,342,0
 "General Administration and
 Planning","General Administration and
-Planning",,,"263,065,580",,343,0,"426,415,035","163,349,455",38.3
-,Sub total,,,"263,065,580",,343,0,"426,415,035","163,349,455",38.3
+Planning","426,415,035","163,349,455","263,065,580",38.3,343,0
+,Sub total,"426,415,035","163,349,455","263,065,580",38.3,343,0
 "Livestock Management and De-
 velopment","Livestock Management and
-Development",,,"4,287,058",,343,0,"38,154,338","33,867,280",88.8
-,Sub total,,,"4,287,058",,343,0,"38,154,338","33,867,280",88.8
-Crop and Land Development,Crop and Land Development,,,"7,373,666",,343,0,"95,128,679","87,755,013",92.2
-,Sub total,,,"7,373,666",,343,0,"95,128,679","87,755,013",92.2
+Development","38,154,338","33,867,280","4,287,058",88.8,343,0
+,Sub total,"38,154,338","33,867,280","4,287,058",88.8,343,0
+Crop and Land Development,Crop and Land Development,"95,128,679","87,755,013","7,373,666",92.2,343,0
+,Sub total,"95,128,679","87,755,013","7,373,666",92.2,343,0
 "Fisheries Management and De-
 velopment","Fisheries Management and
-Development",,,"1,410,186",,343,0,"25,573,217","24,163,031",94.5
-,Sub total,,,"1,410,186",,343,0,"25,573,217","24,163,031",94.5
-Veterinary Services,Veterinary Services,,,"2,361,534",,343,0,"21,685,522","19,323,988",89.1
-,Sub total,,,"2,361,534",,343,0,"21,685,522","19,323,988",89.1
-"WATER, IRRIGATION, ENVIRONMENT AND NATURAL RESOURCES",,,,,,343,0,,,
+Development","25,573,217","24,163,031","1,410,186",94.5,343,0
+,Sub total,"25,573,217","24,163,031","1,410,186",94.5,343,0
+Veterinary Services,Veterinary Services,"21,685,522","19,323,988","2,361,534",89.1,343,0
+,Sub total,"21,685,522","19,323,988","2,361,534",89.1,343,0
+"WATER, IRRIGATION, ENVIRONMENT AND NATURAL RESOURCES",,,,,,343,0
 "Water Resources Development
 and Management","Water Resources Develop-
-ment and Management",,,"312,878,225",,343,0,"532,156,185","219,277,960",41.2
-,Sub total,,,"312,878,225",,343,0,"532,156,185","219,277,960",41.2
+ment and Management","532,156,185","219,277,960","312,878,225",41.2,343,0
+,Sub total,"532,156,185","219,277,960","312,878,225",41.2,343,0
 "General Administration, Plan-
 ning and Support Services","General Administration, Plan-
-ning and Support Services",,,"4,582,518",,343,0,"37,507,180","32,924,662",87.8
-,Sub total,,,"4,582,518",,343,0,"37,507,180","32,924,662",87.8
+ning and Support Services","37,507,180","32,924,662","4,582,518",87.8,343,0
+,Sub total,"37,507,180","32,924,662","4,582,518",87.8,343,0
 "Environment and Natural Re-
 sources Conservation and Man-
 agement","Environment and Natural
 Resources Conservation and
-Management",,,"958,120",,343,0,"3,610,241","2,652,121",73.5
-,Sub total,,,"958,120",,343,0,"3,610,241","2,652,121",73.5
-"EDUCATION, YOUTH AFFAIRS, GENDER AND SOCIAL SERVICES",,,,,,343,0,,,
+Management","3,610,241","2,652,121","958,120",73.5,343,0
+,Sub total,"3,610,241","2,652,121","958,120",73.5,343,0
+"EDUCATION, YOUTH AFFAIRS, GENDER AND SOCIAL SERVICES",,,,,,343,0
 "General Administration, Plan-
 ning and Support Services","General Administration, Plan-
-ning and Support Services",,,"183,478,681",,343,0,"689,080,297","505,601,616",73.4
-,Sub total,,,"183,478,681",,343,0,"689,080,297","505,601,616",73.4
+ning and Support Services","689,080,297","505,601,616","183,478,681",73.4,343,0
+,Sub total,"689,080,297","505,601,616","183,478,681",73.4,343,0
 County Pre Primary Education,"County Pre Primary Educa-
-tion",,,"534,612",,343,0,"3,917,826","3,383,214",86.4
-,Sub total,,,"534,612",,343,0,"3,917,826","3,383,214",86.4
+tion","3,917,826","3,383,214","534,612",86.4,343,0
+,Sub total,"3,917,826","3,383,214","534,612",86.4,343,0
 "Vocational Education and Train-
 ing Development","Vocational Education and
-Training Development",,,"686,803",,343,0,"2,030,117","1,343,314",66.2
-,Sub total,,,"686,803",,343,0,"2,030,117","1,343,314",66.2
+Training Development","2,030,117","1,343,314","686,803",66.2,343,0
+,Sub total,"2,030,117","1,343,314","686,803",66.2,343,0
 "County Social Security and Ser-
 vices","County Social Security and
-Services",,,"470,938",,343,0,"1,530,631","1,059,693",69.2
-,Sub total,,,"470,938",,343,0,"1,530,631","1,059,693",69.2
-COUNTY HEALTH SERVICES,,,,,,343,0,,,
+Services","1,530,631","1,059,693","470,938",69.2,343,0
+,Sub total,"1,530,631","1,059,693","470,938",69.2,343,0
+COUNTY HEALTH SERVICES,,,,,,343,0
 "General Administration, Plan-
 ning and Support Services","General Administration, Plan-
-ning and Support Services",,,"251,391,006",,343,0,"2,030,264,149","1,778,873,143",87.6
-,Sub total,,,"251,391,006",,343,0,"2,030,264,149","1,778,873,143",87.6
+ning and Support Services","2,030,264,149","1,778,873,143","251,391,006",87.6,343,0
+,Sub total,"2,030,264,149","1,778,873,143","251,391,006",87.6,343,0
 "Curative and Rehabilitative
 Health Care Services","Curative and Rehabilitative
-Health Care Services",,,"21,713,797",,343,0,"221,765,738","200,051,941",90.2
-,Sub total,,,"21,713,797",,343,0,"221,765,738","200,051,941",90.2
+Health Care Services","221,765,738","200,051,941","21,713,797",90.2,343,0
+,Sub total,"221,765,738","200,051,941","21,713,797",90.2,343,0
 "Preventive and Promotive
 Health Services","Preventive and Promotive
-Health Services",,,-,,343,0,"111,940,000","111,940,000",100
-,Sub total,,,-,,343,0,"111,940,000","111,940,000",100
-"LANDS, PHYSICAL PLANNING, URBAN DEVELOPMENT AND HOUSING",,,,,,343,0,,,
+Health Services","111,940,000","111,940,000",-,100,343,0
+,Sub total,"111,940,000","111,940,000",-,100,343,0
+"LANDS, PHYSICAL PLANNING, URBAN DEVELOPMENT AND HOUSING",,,,,,343,0
 "General Administration, Plan-
 ning and Support Services","General Administration, Plan-
-ning and Support Services",,,"104,874,608",,343,0,"156,706,187","51,831,579",33.1
-,Sub total,,,"104,874,608",,343,0,"156,706,187","51,831,579",33.1
-Land Use Planning,Land Use Planning,,,"20,009,741",,343,0,"129,476,489","109,466,748",84.5
-,Sub total,,,"20,009,741",,343,0,"129,476,489","109,466,748",84.5
+ning and Support Services","156,706,187","51,831,579","104,874,608",33.1,343,0
+,Sub total,"156,706,187","51,831,579","104,874,608",33.1,343,0
+Land Use Planning,Land Use Planning,"129,476,489","109,466,748","20,009,741",84.5,343,0
+,Sub total,"129,476,489","109,466,748","20,009,741",84.5,343,0
 "County Land Administration
 and Surveying","County Land Administration
-and Surveying",,,"1,320,500",,343,0,"3,984,090","2,663,590",66.9
-,Sub total,,,"1,320,500",,343,0,"3,984,090","2,663,590",66.9
+and Surveying","3,984,090","2,663,590","1,320,500",66.9,343,0
+,Sub total,"3,984,090","2,663,590","1,320,500",66.9,343,0
+"Housing and Urban Develop-
+ment","Housing and Urban Develop-
+ment","3,414,795","1,321,072","2,093,723",38.7,344,0
+,Sub total,"3,414,795","1,321,072","2,093,723",38.7,344,0
+"ROADS, PUBLIC WORKS, ENERGY AND TRANSPORT",,,,,,344,0
+"Transport Infrastructure Devel-
+opment","Transport Infrastructure De-
+velopment","1,068,733,957","992,233,107","76,500,850",92.8,344,0
+,Sub total,"1,068,733,957","992,233,107","76,500,850",92.8,344,0
+"County Government Building
+Services","County Government Building
+Services","1,210,930","749,943","460,987",61.9,344,0
+,Sub total,"1,210,930","749,943","460,987",61.9,344,0
+"General Administration, Plan-
+ning and Support Services","General Administration, Plan-
+ning and Support Services","5,667,255","3,610,559","2,056,696",63.7,344,0
+,Sub total,"5,667,255","3,610,559","2,056,696",63.7,344,0
+ENTERPRISES AND INDUSTRIAL DEVELOPMENT,,,,,,344,0
+"General Administration, Plan-
+ning and Support Services","General Administration, Plan-
+ning and Support Services","297,130,698","197,925,453","99,205,245",66.6,344,0
+,Sub total,"297,130,698","197,925,453","99,205,245",66.6,344,0
+"Trade Development and Promo-
+tion","Trade Development and Pro-
+motion","20,850,000","18,260,000","2,590,000",87.6,344,0
+,Sub total,"20,850,000","18,260,000","2,590,000",87.6,344,0
+"Fair Trade Practices and Con-
+sumer Protection Services","Fair Trade Practices and Con-
+sumer Protection Services","2,540,000","2,305,612","234,388",90.8,344,0
+,Sub total,"2,540,000","2,305,612","234,388",90.8,344,0
+Alcoholic Drinks Control,Alcoholic Drinks Control,"1,575,000","1,541,035","33,965",97.8,344,0
+,Sub total,"1,575,000","1,541,035","33,965",97.8,344,0
+"Co-operatives Development and
+Management","Co-operatives Development
+and Management","6,106,000","5,547,677","558,323",90.9,344,0
+,Sub total,"6,106,000","5,547,677","558,323",90.9,344,0
+"Market Solid Waste Manage-
+ment","Market Solid Waste Manage-
+ment","5,000,000","3,453,560","1,546,440",69.1,344,0
+,Sub total,"5,000,000","3,453,560","1,546,440",69.1,344,0
+"TOURISM, CULTURE SPORTS AND ARTS",,,,,,344,0
+"General Administration, Plan-
+ning and Support Services","General Administration, Plan-
+ning and Support Services","74,158,651","55,592,022","18,566,629",75,344,0
+,Sub total,"74,158,651","55,592,022","18,566,629",75,344,0
+Sports and Arts,Sports and Arts,"283,837,400","210,743,950","73,093,450",74.2,344,0
+,Sub total,"283,837,400","210,743,950","73,093,450",74.2,344,0
+"Information, Communication
+Technology","Information, Communication
+Technology","6,553,450","3,957,876","2,595,574",60.4,344,0
+,Sub total,"6,553,450","3,957,876","2,595,574",60.4,344,0
+"Tourism development and Pro-
+motion","Tourism development and
+Promotion","7,470,000","5,160,384","2,309,616",69.1,344,0
+,Sub total,"7,470,000","5,160,384","2,309,616",69.1,344,0
+Grand Total,,"8,881,773,924","6,870,485,746","2,011,288,178",77.4,344,0

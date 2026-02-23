@@ -1,22 +1,22 @@
 Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs.),Absorption Rate (%),page_number,table_index
-Finance And Economic Planning,,,,,163,1
-"Budget formulation, coordination and management","68,737,842","13,851,607","54,886,235",20.2,163,1
-General Administration,"317,774,830","56,605,070","261,169,760",17.8,163,1
-Revenue Collection Management,"41,631,598","3,716,402","37,915,196",8.9,163,1
-Public Finance and Accounting Services,"8,720,016","1,581,100","7,138,916",18.1,163,1
-Procurement Services,"5,285,680","357,860","4,927,820",6.8,163,1
-Risk Assurance Services,"15,361,200","511,450","14,849,750",3.3,163,1
-TOTAL,"457,511,166","76,623,489","380,887,677",16.7,163,1
-"Agriculture, Livestock & Fisheries",,,,-,163,1
-General Administration and Support Services,"342,400,774","41,370,530","301,030,244",12.1,163,1
-Crop Production & Food Security,"71,951,000","238,200","71,712,800",0.3,163,1
-Dairy and Meat Production,"34,451,000","141,500","34,309,500",0.4,163,1
-Fish Production Management,"39,151,000","25,348","39,125,652",0.1,163,1
-Livestock Disease Control,"41,700,000",-,"41,700,000",-,163,1
+Finance And Economic Planning,,,,,163,0
+"Budget formulation, coordination and management","68,737,842","13,851,607","54,886,235",20.2,163,0
+General Administration,"317,774,830","56,605,070","261,169,760",17.8,163,0
+Revenue Collection Management,"41,631,598","3,716,402","37,915,196",8.9,163,0
+Public Finance and Accounting Services,"8,720,016","1,581,100","7,138,916",18.1,163,0
+Procurement Services,"5,285,680","357,860","4,927,820",6.8,163,0
+Risk Assurance Services,"15,361,200","511,450","14,849,750",3.3,163,0
+TOTAL,"457,511,166","76,623,489","380,887,677",16.7,163,0
+"Agriculture, Livestock & Fisheries",,,,-,163,0
+General Administration and Support Services,"342,400,774","41,370,530","301,030,244",12.1,163,0
+Crop Production & Food Security,"71,951,000","238,200","71,712,800",0.3,163,0
+Dairy and Meat Production,"34,451,000","141,500","34,309,500",0.4,163,0
+Fish Production Management,"39,151,000","25,348","39,125,652",0.1,163,0
+Livestock Disease Control,"41,700,000",-,"41,700,000",-,163,0
 "Farm Land Utilization, Mechanization & Crop
-Storage","43,812,436","391,072","43,421,364",0.9,163,1
+Storage","43,812,436","391,072","43,421,364",0.9,163,0
 "Agricultural Extension, Research & Training","22,480,000",-,"22,480,000",-,164,0
 TOTAL,"595,946,210","42,166,650","553,779,560",7.1,164,0
 "Land, Environment, Mining and Natural
@@ -115,3 +115,20 @@ County Public Service Board,,,,-,165,0
 Human Resource Planning,"14,019,156","603,670","13,415,486",4.3,165,0
 "Transformation Of Service Delivery In Public
 Service","1,500,000","392,700","1,107,300",26.2,165,0
+HR Management And Skill Development,-,-,-,-,166,0
+Compensation To Employees,"28,500,315","2,482,601","26,017,714",8.7,166,0
+Human Resource Planning,"1,200,000","42,000","1,158,000",3.5,166,0
+Staff Rationalization,"2,300,000",-,"2,300,000",-,166,0
+TOTAL,"47,519,471","3,520,971","43,998,500",7.4,166,0
+Public Service And Administration,,,,-,166,0
+Audit Services,"153,954,414","46,925,608","107,028,806",30.5,166,0
+General Administration,"232,586,000","102,903,256","129,682,744",44.2,166,0
+Garbage Collection,"10,921,568","56,140","10,865,428",0.5,166,0
+County Compliance and Enforcement,"12,296,000",-,"12,296,000",-,166,0
+Sub County Administration Msambweni,"8,208,000","100,290","8,107,710",1.2,166,0
+Sub County Administration Lungalunga,"9,128,000","47,745","9,080,255",0.5,166,0
+Sub County Administration Matuga,"9,852,000","48,060","9,803,940",0.5,166,0
+Sub County Administration Kinango,"11,351,866","82,822","11,269,044",0.7,166,0
+Human Resource,"14,108,000","13,000","14,095,000",0.1,166,0
+Total,"462,405,848","150,176,921","312,228,927",32.5,166,0
+Grand Total,"9,201,189,707","1,017,482,056","8,183,707,650",11.1,166,0

@@ -1,111 +1,112 @@
 Programme,Sub- Programme,"Approved Budget
-(Kshs.)","Actual Payments
-(Kshs.)",Variance (Kshs.),"Absorption
-(%)",page_number,table_index,"Approved Budget
 (Kshs)","Actual Payments
-(Kshs)"
-"Cooperative Devel-
-opment and Mar-
-keting","030101 General Administra-
-tion & Planning","19,471,788",,"19,471,788",0.00,147,0,,
-,"030405 Cooperative Advisory
-and Extension Services","295,000",-,"295,000",0.00,147,0,,
-,"030406 Cooperative Educa-
-tion and Training","542,000",-,"542,000",0.00,147,0,,
-,"030407 Cooperative Gover-
-nance and Accountability","159,000",-,"159,000",0.00,147,0,,
-"Cooperative Audit
-Services","030603 Inspections and Inves-
-tigations for Cooperatives","70,000",-,"70,000",0.00,147,0,,
-Sub Total,,"62,311,229","6,078,437","56,232,792",9.80%,147,0,,
-"Water Supply Ser-
-vices",090101 Water and Irrigation,"126,675,566",-,"126,675,566",0.00,147,0,,
-Energy Programme,090301 Energy Services,"405,000",-,"405,000",0.00,147,0,,
-"Cleaning and Waste
-Management","090502 Environment Manage-
-ment and Protection","675,800",,"675,800",0.00,147,0,,
-Nema,"090401 Waste Management
-Services","101,508,439","24,287,242.45","77,221,197",23.90,147,0,,
-Sub Total,,"229,264,805","24,287,242","204,977,563",10.60%,147,0,,
-"Land and Physical
-Planning","010601 General Administra-
-tion and Planning","26,533,028","7,173,400.10","19,359,627",27.00,147,0,,
-,"010604 County Spatial Plan-
-ning","1,510,000",-,"1,510,000",0.00,147,0,,
-,"010605 Town Zoning and
-Mapping","99,192,631",,"99,192,631",0.00,147,0,,
-,010607 Survey and Mapping,"505,000",-,"505,000",0.00,147,0,,
-"Housing Develop-
-ment","010701 Improvement and De-
-velopment of Human Settle-
-ments","420,000","94,000.00","326,000",22.40,147,0,,
-Sub Total,,"128,160,659","7,267,400","120,893,258",5.70%,147,0,,
-"Transport Manage-
-ment","020301 General Administra-
-tion and Planning","61,571,285","15,643,249.45","45,928,036",25.40,147,0,,
-"Disaster Manage-
-ment","020401 Fire Fighting and
-Emergency Services","4,507,000",-,"4,507,000",0.00,147,0,,
-"Roads Develop-
-ment Maintenance
-and Management","020601 Construction and
-Maintenance of Roads and
-Bridges","613,381,564",,"613,381,564",0.00,147,0,,
-"Infrastructure De-
-velopment, Main-
-tenance, and Man-
-agement","020801 Infrastructure Devel-
-opment Services","9,700,000",-,"9,700,000",0.00,147,0,,
-Sub Total,,"689,159,849","15,643,249","673,516,600",2.30%,147,0,,
-Grand Total,,"7,705,332,108","1,039,966,888","6,665,365,220",13.50%,147,0,,
-County Assembly,Office of the Speaker,,,"6,355,200",-,152,0,"6,355,200",-
+(Kshs)",Variance (Kshs.),"Absorption
+(%)",page_number,table_index
+County Assembly,Office of the Speaker,"6,355,200",-,"6,355,200",-,152,0
 ,"Representation, Legislative And
-Oversight Services",,,"194,349,472",13.9,152,0,"225,855,824","31,506,352"
-,County Assembly Service Board,,,"708,335,832",14.0,152,0,"823,530,584","115,194,752"
-,Sub Total,,,"909,040,504",13.9,152,0,"1,055,741,608","146,701,104"
+Oversight Services","225,855,824","31,506,352","194,349,472",13.9,152,0
+,County Assembly Service Board,"823,530,584","115,194,752","708,335,832",14.0,152,0
+,Sub Total,"1,055,741,608","146,701,104","909,040,504",13.9,152,0
 County Executive,"Administration, Planning And
-Support Services",,,"324,971,339",15.0,152,0,"382,437,952","57,466,613"
-,Office Of The County Secretary,,,"22,490,420",8.7,152,0,"24,640,000","2,149,580"
-,Legal Services,,,"13,339,300",3.5,152,0,"13,820,000","480,700"
-,Communication Services,,,"25,570,000",-,152,0,"25,570,000",-
-,Special Programmes,,,"4,899,100",39.9,152,0,"8,150,000","3,250,900"
-,Public Private Partnership,,,"6,104,690",11.5,152,0,"6,900,000","795,310"
-,Advisory Services,,,"6,155,500",8.8,152,0,"6,750,000","594,500"
-,Chief Of Staff,,,"4,205,800",10.5,152,0,"4,700,000","494,200"
-,County Public Service Board,,,"36,150,550",13.9,152,0,"42,000,000","5,849,450"
-,Sub Total,,,"443,886,699",13.8,152,0,"514,967,952","71,081,253"
+Support Services","382,437,952","57,466,613","324,971,339",15.0,152,0
+,Office Of The County Secretary,"24,640,000","2,149,580","22,490,420",8.7,152,0
+,Legal Services,"13,820,000","480,700","13,339,300",3.5,152,0
+,Communication Services,"25,570,000",-,"25,570,000",-,152,0
+,Special Programmes,"8,150,000","3,250,900","4,899,100",39.9,152,0
+,Public Private Partnership,"6,900,000","795,310","6,104,690",11.5,152,0
+,Advisory Services,"6,750,000","594,500","6,155,500",8.8,152,0
+,Chief Of Staff,"4,700,000","494,200","4,205,800",10.5,152,0
+,County Public Service Board,"42,000,000","5,849,450","36,150,550",13.9,152,0
+,Sub Total,"514,967,952","71,081,253","443,886,699",13.8,152,0
 "Administration, co-
 operate services, and
 Stakeholder manage-
 ment","Administration, Planning And
-Support Services",,,"407,713,778",14.2,152,0,"475,085,448","67,371,670"
-,Devolved Units Services,,,"58,177,694",0.3,152,0,"58,343,694","166,000"
-,Human Resource Development,,,"9,994,000",5.8,152,0,"10,610,000","616,000"
-,Enforcement Services,,,"6,767,300",23.1,152,0,"8,800,000","2,032,700"
-,Stakeholder Management,,,"45,909,602",7.8,152,0,"49,809,602","3,900,000"
+Support Services","475,085,448","67,371,670","407,713,778",14.2,152,0
+,Devolved Units Services,"58,343,694","166,000","58,177,694",0.3,152,0
+,Human Resource Development,"10,610,000","616,000","9,994,000",5.8,152,0
+,Enforcement Services,"8,800,000","2,032,700","6,767,300",23.1,152,0
+,Stakeholder Management,"49,809,602","3,900,000","45,909,602",7.8,152,0
 ,"Public Participation And Civic
-Education",,,"10,341,000",12.4,152,0,"11,800,000","1,459,000"
-,Disaster Management,,,"9,694,853",11.3,152,0,"10,926,255","1,231,402"
-,Fleet Management,,,"6,382,901",8.8,152,0,"7,000,000","617,099"
-,Sub Total,,,"554,981,128",12.2,152,0,"632,374,999","77,393,871"
+Education","11,800,000","1,459,000","10,341,000",12.4,152,0
+,Disaster Management,"10,926,255","1,231,402","9,694,853",11.3,152,0
+,Fleet Management,"7,000,000","617,099","6,382,901",8.8,152,0
+,Sub Total,"632,374,999","77,393,871","554,981,128",12.2,152,0
 "Finance & Economic
 planning","Administration, Coordination
-And Support Services",,,"873,597,388",13.3,152,0,"1,007,264,503","133,667,115"
+And Support Services","1,007,264,503","133,667,115","873,597,388",13.3,152,0
 ,"Public Financial Management
-Services",,,"70,046,444",14.6,152,0,"82,025,000","11,978,556"
-,County Planning Services,,,"221,180,843",9.1,152,0,"243,315,695","22,134,852"
-,Sub Total,,,"1,164,824,675",12.6,152,0,"1,332,605,198","167,780,523"
+Services","82,025,000","11,978,556","70,046,444",14.6,152,0
+,County Planning Services,"243,315,695","22,134,852","221,180,843",9.1,152,0
+,Sub Total,"1,332,605,198","167,780,523","1,164,824,675",12.6,152,0
 "Agriculture, Live-
 stock, Veterinary &
 Fisheries","Administrative And Support
-Services",,,"403,929,958",4.9,152,0,"424,861,335","20,931,377"
+Services","424,861,335","20,931,377","403,929,958",4.9,152,0
 ,"Crop Development and Value
-Addition",,,"341,600,320",16.8,152,0,"410,473,675","68,873,355"
-,Livestock Development,,,"48,270,685",7.5,152,0,"52,200,000","3,929,315"
-,Veterinary Services,,,"153,781,839",36.2,152,0,"240,998,980","87,217,141"
+Addition","410,473,675","68,873,355","341,600,320",16.8,152,0
+,Livestock Development,"52,200,000","3,929,315","48,270,685",7.5,152,0
+,Veterinary Services,"240,998,980","87,217,141","153,781,839",36.2,152,0
 ,"Co-operative Development and
-Management",,,"3,100,000",-,152,0,"3,100,000",-
-,Fisheries Development,,,"41,390,710",6.2,152,0,"44,133,870","2,743,160"
+Management","3,100,000",-,"3,100,000",-,152,0
+,Fisheries Development,"44,133,870","2,743,160","41,390,710",6.2,152,0
 ,"Kisii Agricultural Training Cen-
-ter",,,"25,672,220",-,152,0,"25,672,220",-
-,Sub Total,,,"1,017,745,732",15.3,152,0,"1,201,440,080","183,694,348"
+ter","25,672,220",-,"25,672,220",-,152,0
+,Sub Total,"1,201,440,080","183,694,348","1,017,745,732",15.3,152,0
+"Energy, Environment
+And Natural Resourc-
+es","Administration And Planning
+Services","60,156,331","6,716,379","53,439,952",11.2,153,0
+,Water And Sanitation Services,"327,087,867","27,536,207","299,551,660",8.4,153,0
+,Environment Management,"18,000,000","2,000,000","16,000,000",11.1,153,0
+,Energy Services,"5,841,809",-,"5,841,809",-,153,0
+,Sub Total,"411,086,007","36,252,586","374,833,421",8.8,153,0
+"Education, Youth Af-
+fairs & Social Devel-
+opment","General Administration And
+Planning Services","623,517,045","73,270,990","550,246,055",11.8,153,0
+,"Early Childhood Development
+Education","86,707,636","509,115","86,198,521",0.6,153,0
+,Vocational Training,"67,179,898","1,198,000","65,981,898",1.8,153,0
+,Sub Total,"777,404,579","74,978,105","702,426,474",9.6,153,0
+"County Health Ser-
+vices",Medical Services,"4,148,724,480","614,046,729","3,534,677,751",14.8,153,0
+,Public Health,"50,720,000","1,844,010","48,875,990",3.6,153,0
+,Sub Total,"4,199,444,480","615,890,739","3,583,553,741",14.7,153,0
+"Lands, Physical Plan-
+ning and Urban De-
+velopment","Administration, Planning And
+Support Services","182,125,000","24,154,780","157,970,220",13.3,153,0
+,Land Use Services,"37,799,078","4,536,970","33,262,108",12.0,153,0
+,Urban Development,"85,931,284","875,000","85,056,284",1.0,153,0
+,Sub Total,"305,855,362","29,566,750","276,288,612",9.7,153,0
+"Roads, public works,
+Transport and Hous-
+ing","General Administration And
+Planning Services","102,820,000","15,250,020","87,569,980",14.8,153,0
+,Roads Development,"938,984,248","63,931,762","875,052,486",6.8,153,0
+,Public Works,"202,171,474","11,122,405","191,049,069",5.5,153,0
+,Housing Services,"11,000,000",-,"11,000,000",-,153,0
+,Sub Total,"1,254,975,722","90,304,187","1,164,671,535",7.2,153,0
+"Trade, Tourism, Co-
+operatives and Enter-
+prise Development","Administration And Planning
+Services","86,266,639","11,232,563","75,034,076",13.0,153,0
+,Tourism Development,"8,520,000","950,000","7,570,000",11.2,153,0
+,Weights and Measures,"4,050,000","398,000","3,652,000",9.8,153,0
+,Liquor Licensing,"1,150,000","150,000","1,000,000",13.0,153,0
+,Markets Development,"126,735,153",-,"126,735,153",-,153,0
+,Betting and Gaming,"3,200,000","706,001","2,493,999",22.1,153,0
+,Sub Total,"229,921,792","13,436,564","216,485,228",5.8,153,0
+"Culture and Social
+Services","Administration and Planning
+Services","80,817,361","10,865,839","69,951,522",13.4,153,0
+,Sports Development,"130,137,091","13,541,422","116,595,669",10.4,153,0
+,Cultural Services,"33,048,677","2,964,903","30,083,774",9.0,153,0
+,Social Development,"3,500,000",-,"3,500,000",-,153,0
+,Sub Total,"247,503,129","27,372,164","220,130,965",11.1,153,0
+Kisii Municipality,"General Administration, Plan-
+ning and Support Services","170,937,287","11,126,590","159,810,697",6.5,153,0
+,Infrastructure Development,"261,136,783","50,707,103","210,429,680",19.4,153,0
+,Sub Total,"432,074,070","61,833,693","370,240,377",14.3,153,0
+,Grand Total,"12,595,394,978","1,596,285,887","10,999,109,091",12.7,153,0

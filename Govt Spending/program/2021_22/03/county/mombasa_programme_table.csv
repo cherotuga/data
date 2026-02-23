@@ -5,19 +5,19 @@ Programme,Sub- Programme,"Approved Budget
 (%)",page_number,table_index
 "3011 The Execu
 tive","- Governor's Affairs & Advisory
-Services","116,594,492","25,292,825","91,301,667",21.7,288,1
+Services","116,594,492","25,292,825","91,301,667",21.7,288,0
 ,"Deputy Governor's Affairs & Ex-
-ternal Relations","51,274,828","8,340,654","42,934,174",16.3,288,1
+ternal Relations","51,274,828","8,340,654","42,934,174",16.3,288,0
 ,"Cabinet Affairs, Policy Research
-and Legal Services","57,875,327","58,906,845","-1,031,518",101.8,288,1
-,MV 2035 & E-Government,"37,000,000","982,759","36,017,241",2.7,288,1
-,Strategic Delivery Unit,"17,716,961","3,934,706","13,782,255",22.2,288,1
+and Legal Services","57,875,327","58,906,845","-1,031,518",101.8,288,0
+,MV 2035 & E-Government,"37,000,000","982,759","36,017,241",2.7,288,0
+,Strategic Delivery Unit,"17,716,961","3,934,706","13,782,255",22.2,288,0
 "3013 County Pub
 lic Service Board","-
-Administration Unit","87,901,639","49,531,471","38,370,168",56.3,288,1
+Administration Unit","87,901,639","49,531,471","38,370,168",56.3,288,0
 "3014 Finance and
 Economic Plan
-ning",- Administration Unit,"1,860,879,147","962,685,388","898,193,759",51.7,288,1
+ning",- Administration Unit,"1,860,879,147","962,685,388","898,193,759",51.7,288,0
 ,Accounting Unit,"52,650,000","48,686,150","3,963,850",92.5,289,0
 ,Planning and Monitoring Unit,"58,010,653","29,601,896","28,408,757",51.0,289,0
 "3015 Energy,
@@ -73,3 +73,45 @@ Products Headquarters","33,080,000","18,190,759","14,889,241",55.0,289,0
 trial Parks","12,000,000","11,108,103","891,897",92.6,289,0
 ,"Ease of Doing Business-Head-
 quarters","23,105,082",0,"23,105,082",0.0,289,0
+"3021 Lands,
+Housing and
+Physical Plan-
+ning",Administration Unit,"219,083,825","97,337,211","121,746,614",44.4,290,0
+,Physical planning,"130,000,000","6,086,716","123,913,284",4.7,290,0
+,Land Management Unit,"63,566,175","43,782,227","19,783,948",68.9,290,0
+,Housing Development Unit,"380,501,378","8,974,661","371,526,717",2.4,290,0
+,Urban Renewal,"32,350,000","831,414","31,518,586",2.6,290,0
+"3022 Transport,
+Infrastructure &
+Public Works",Administration Unit,"741,284,162","271,411,644","469,872,518",36.6,290,0
+,Road and Transport Unit,"776,400,000","206,443,571","569,956,429",26.6,290,0
+,Works Unit,"40,780,299","100,000","40,680,299",0.2,290,0
+,"Transport Planning, Manage-
+ment and Safety","19,750,000","100,000","19,650,000",0.5,290,0
+,Mechanical Services,"69,375,000","910,579","68,464,421",1.3,290,0
+,"Safety, Risk Management and
+Rescue Services","136,200,000","100,000","136,100,000",0.1,290,0
+"3023 Agriculture,
+Fisheries, Live-
+stock and Co-op-
+eratives","Administration Unit-Headquar-
+ters","109,219,199","88,099,906","21,119,293",80.7,290,0
+,Crop Management Unit,"15,398,491","150,000","15,248,491",1.0,290,0
+,Livestock Unit,"22,556,206",,"22,556,206",0.0,290,0
+,Fisheries Unit-Headquarters,"43,599,045",0,"43,599,045",0.0,290,0
+,Veterinary Services,"19,431,413",,"19,431,413",0.0,290,0
+,Cooperatives,"16,112,093",0,"16,112,093",0.0,290,0
+"3026 Devolution
+& Public Service
+Administration",Administration,"1,330,005,214","487,606,900","842,398,314",36.7,290,0
+,"Devolution and public service
+administration","223,909,196","6,079,984","217,829,212",2.7,290,0
+,"Public Service Reforms and De-
+livery","103,911,867","6,502,586","97,409,281",6.3,290,0
+,Compliance and Enforcement,"68,600,000","474,138","68,125,862",0.7,290,0
+,"County Administration and de-
+centralized services","28,072,796","1,624,395","26,448,401",5.8,290,0
+"3012 County
+Assembly",Human Resources Management,"849,584,071","332,909,080","516,674,991",39.2,290,0
+,Legal Services,"129,670,321","105,772,326","23,897,995",81.6,290,0
+Grand Total,,"14,600,000,000","6,988,948,884","7,611,051,115",47.9,290,0

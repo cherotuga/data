@@ -4,51 +4,51 @@ Program,Sub Program,Description,"Approved Budget
 (Kshs.)","Absorption
 (%)",page_number,table_index
 101003510,,"Livestock resource manage-
-ment and development","104,240,813","79,945,143","24,295,670",76.7,102,1
-,101013510,Extension services,-,-,-,0.0,102,1
-,101023510,Livestock Production,"104,240,813","79,945,143","24,295,670",76.7,102,1
-,101063510,Capacity building,-,-,-,0.0,102,1
+ment and development","104,240,813","79,945,143","24,295,670",76.7,102,0
+,101013510,Extension services,-,-,-,0.0,102,0
+,101023510,Livestock Production,"104,240,813","79,945,143","24,295,670",76.7,102,0
+,101063510,Capacity building,-,-,-,0.0,102,0
 ,101073510,"promotion of value addition of
-livestock and livestock products",-,-,-,0.0,102,1
+livestock and livestock products",-,-,-,0.0,102,0
 ,101083510,"livestock infrastructure devel-
-opment",-,-,-,0.0,102,1
-102003510,,Fisheries development,"2,000,000",-,"2,000,000",0.0,102,1
-,102013510,infrastructure development,-,-,-,0.0,102,1
-,102023510,extension services,-,-,-,0.0,102,1
-,102033510,capacity building,"2,000,000",-,"2,000,000",0.0,102,1
+opment",-,-,-,0.0,102,0
+102003510,,Fisheries development,"2,000,000",-,"2,000,000",0.0,102,0
+,102013510,infrastructure development,-,-,-,0.0,102,0
+,102023510,extension services,-,-,-,0.0,102,0
+,102033510,capacity building,"2,000,000",-,"2,000,000",0.0,102,0
 103003510,,"Administrative, planning, and
-support services","53,641,138","29,754,234","23,886,904",55.5,102,1
+support services","53,641,138","29,754,234","23,886,904",55.5,102,0
 ,103013510,"Administration and Support
-Services","53,641,138","29,754,234","23,886,904",55.5,102,1
+Services","53,641,138","29,754,234","23,886,904",55.5,102,0
 ,103023510,"generation of sector policy and
-direction",-,-,-,0.0,102,1
+direction",-,-,-,0.0,102,0
 104003510,,"Crop Productivity Improve-
-ment","493,337,295","65,254,129","428,083,166",13.2,102,1
+ment","493,337,295","65,254,129","428,083,166",13.2,102,0
 ,104013510,"Increase food productivity &
-output by 30%.",-,-,-,0.0,102,1
+output by 30%.",-,-,-,0.0,102,0
 ,104023510,"Enhance accessibility of afford-
-able inputs and credit to farmers",-,-,-,0.0,102,1
+able inputs and credit to farmers",-,-,-,0.0,102,0
 ,104033510,"Promote sustainable land use
 and environmental conserva-
-tion",-,-,-,0.0,102,1
-,104043510,Establishment of Demo Farms,"14,193,675","6,366,100","7,827,575",44.9,102,1
+tion",-,-,-,0.0,102,0
+,104043510,Establishment of Demo Farms,"14,193,675","6,366,100","7,827,575",44.9,102,0
 ,104053510,"Administration Climate Change
-Mitigation","479,143,620","58,888,029","420,255,591",12.3,102,1
-,104063510,Irrigation,-,-,-,0.0,102,1
-,104073510,Policy Devt,-,-,-,0.0,102,1
-105003510,,Value Addition,"45,244,423","19,807,700","25,436,723",43.8,102,1
-,105013510,Veterinary Support Services,"45,244,423","19,807,700","25,436,723",43.8,102,1
+Mitigation","479,143,620","58,888,029","420,255,591",12.3,102,0
+,104063510,Irrigation,-,-,-,0.0,102,0
+,104073510,Policy Devt,-,-,-,0.0,102,0
+105003510,,Value Addition,"45,244,423","19,807,700","25,436,723",43.8,102,0
+,105013510,Veterinary Support Services,"45,244,423","19,807,700","25,436,723",43.8,102,0
 107003510,,"Planning and Survey of Urban
 Areas (Modogashe and Ol nd-
-onyiro)","25,376,220","7,995,536","17,380,684",31.5,102,1
+onyiro)","25,376,220","7,995,536","17,380,684",31.5,102,0
 ,107013510,"Administration and Planning
-Services","25,376,220","7,995,536","17,380,684",31.5,102,1
+Services","25,376,220","7,995,536","17,380,684",31.5,102,0
 109003510,,"Land Survey and land use
-planning","57,045,199","12,530,430","44,514,769",22.0,102,1
+planning","57,045,199","12,530,430","44,514,769",22.0,102,0
 ,109013510,"County land planning and spa-
-tial development","27,545,199","12,530,430","15,014,769",45.5,102,1
+tial development","27,545,199","12,530,430","15,014,769",45.5,102,0
 ,109023510,"County Land Survey and Map-
-ping","29,500,000",-,"29,500,000",0.0,102,1
+ping","29,500,000",-,"29,500,000",0.0,102,0
 ,109033510,"land management infrastruc-
 tural development",-,-,-,0.0,103,0
 203003510,,Road Upgrading,-,-,-,0.0,103,0
@@ -250,3 +250,17 @@ ment?s& accessories",-,-,-,0.0,105,0
 ,1002033510,"Civil Works-Rehabilitation &
 development of Irrigation proj-
 ects",-,-,-,0.0,105,0
+,1002043510,"Civil Works-Establishment of
+Dams & Pans","2,000,000","980,000","1,020,000",49.0,106,0
+,1002053510,"River bank protection upstream
+& downstream of irrigation in-
+takes",-,-,-,0.0,106,0
+,1002063510,"Capacity build Management
+committees of Irrigation
+Schemes",-,-,-,0.0,106,0
+1003003510,,"Conservation of Environment
+& Natural Resources","57,049,028","8,868,500","48,180,528",15.6,106,0
+,1003013510,"Administration and Support
+Services","21,049,028","8,868,500","12,180,528",42.1,106,0
+,1003023510,Environmental Conservation,"36,000,000",-,"36,000,000",0.0,106,0
+,,Grand Total,"4,694,553,035","2,301,083,297","2,393,469,738",49.0,106,0

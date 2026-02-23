@@ -7,14 +7,14 @@ Expenditure","Rec.
 Expenditure","Dev
 Expenditure","Rec. Ex-
 penditure","Dev Ex-
-penditure",338,1
-"Agriculture, Livestock and Fisheries",,,,,,,,338,1
+penditure",338,0
+"Agriculture, Livestock and Fisheries",,,,,,,,338,0
 "General Ad-
 ministration
 & Support
 Services","General Ad-
 ministration &
-Support Services","183,998,598",,"- 30,344,465",-,16.5,-,338,1
+Support Services","183,998,598",,"- 30,344,465",-,16.5,-,338,0
 "Livestock
 Resources
 Management
@@ -22,18 +22,18 @@ and Develop-
 ment","Livestock-re-
 sources Man-
 agement and
-Development","78,250,000","105,823,301","4,500,000",-,5.8,-,338,1
+Development","78,250,000","105,823,301","4,500,000",-,5.8,-,338,0
 "Food Security
 and Sustain-
 able Agricul-
 ture","Crop Manage-
 ment and Devel-
-opment","62,900,000","427,399,967","1,500,000","50,289,652",2.4,11.8,338,1
+opment","62,900,000","427,399,967","1,500,000","50,289,652",2.4,11.8,338,0
 "Irrigation De-
 velopment and
 Management","Irrigation De-
 velopment and
-Management","24,200,000","111,325,484","1,000,000",-,4.1,-,338,1
+Management","24,200,000","111,325,484","1,000,000",-,4.1,-,338,0
 ,,"Rec.
 Expenditure","Dev
 Expenditure","Rec.
@@ -285,3 +285,28 @@ Management","26,700,000","509,487,878","2,500,000",-,9.4,-,341,0
 ,Sub-Total,"113,804,960","566,687,691","13,152,538",-,11.6,-,341,0
 "Water, Energy, Environment and Climate Change",,,,,,,,341,0
 317,,,,,,,,341,0
+,,"Rec.
+Expenditure","Dev
+Expenditure","Rec.
+Expenditure","Dev
+Expenditure","Rec. Ex-
+penditure","Dev Ex-
+penditure",342,0
+"General Ad-
+ministration
+and Planning","Administration
+Planning","172,488,370",-,"39,411,087",-,22.8,-,342,0
+"Water and
+Sewerage
+Management","Water and Sewer-
+age Management","150,220,000","1,275,182,562","5,920,000","83,870,000",3.9,6.6,342,0
+"Energy and
+Natural Re-
+sources","Energy and Natu-
+ral Resources","4,700,000","30,000,000",-,-,0,-,342,0
+"Environment
+and Climate
+Change","Environment and
+Climate Change","40,300,000","575,029,682",-,-,0,-,342,0
+,Sub-Total,"367,708,370","1,880,212,244","45,331,087","83,870,000",26.78943408,6.6,342,0
+Grand Total,,"8,948,800,284","5,942,163,959","1,309,164,137","229,159,652",14.62949329,3.9,342,0

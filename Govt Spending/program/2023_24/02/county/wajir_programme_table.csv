@@ -7,33 +7,33 @@ penditure","Development
 Expenditure","Recurrent
 Expendi-
 ture","Development
-Expenditure",630,1
-Department: County Executive (Office of the Governor),,,,,,,,630,1
+Expenditure",630,0
+Department: County Executive (Office of the Governor),,,,,,,,630,0
 "Coordination
 and Supervisory
 Services","Coordination and Super-
-visory Services","586,103,162",-,"179,952,749",-,30.7,-,630,1
-,Sub Total,"586,103,162",-,"179,952,749",-,30.7,-,630,1
+visory Services","586,103,162",-,"179,952,749",-,30.7,-,630,0
+,Sub Total,"586,103,162",-,"179,952,749",-,30.7,-,630,0
 "Department: Finance and Economic
-Planning",,,,,,-,-,630,1
+Planning",,,,,,-,-,630,0
 "Public Finance
 Management","Budget management
-services","11,000,600",-,"4,303,679",-,39.1,-,630,1
+services","11,000,600",-,"4,303,679",-,39.1,-,630,0
 ,"County Accounting
-Services","538,921,438",-,"404,898,979",-,75.1,-,630,1
+Services","538,921,438",-,"404,898,979",-,75.1,-,630,0
 ,"County Revenue
 Collection and Resource
-Mobilization","21,031,600",-,"3,593,704",-,17.1,-,630,1
+Mobilization","21,031,600",-,"3,593,704",-,17.1,-,630,0
 ,"Internal Audit Manage-
-ment Services","6,950,000",-,"1,257,400",-,18.1,-,630,1
+ment Services","6,950,000",-,"1,257,400",-,18.1,-,630,0
 ,"County Supply Chain
-Management","31,362,800",-,"19,192,094",-,61.2,-,630,1
+Management","31,362,800",-,"19,192,094",-,61.2,-,630,0
 ,"Financial Reporting
-Services","4,600,000",-,"798,600",-,17.4,-,630,1
+Services","4,600,000",-,"798,600",-,17.4,-,630,0
 "Economic Plan-
 ning Services","County Integrated De-
-velopment Planning","24,243,688",-,"4,915,967",-,20.3,-,630,1
-,Sub-Total,"638,110,126",-,"438,960,424",-,68.8,-,630,1
+velopment Planning","24,243,688",-,"4,915,967",-,20.3,-,630,0
+,Sub-Total,"638,110,126",-,"438,960,424",-,68.8,-,630,0
 ,,"Recurrent Ex-
 penditure","Development
 Expenditure","Recurrent Ex-
@@ -192,3 +192,55 @@ Investment Services","3,660,000","191,000,000","1,037,900",,28.4,-,632,0
 "Co-operatives
 Services","Capacity Building
 Services","4,000,000","4,000,000","561,200",,14.0,-,632,0
+,,"Recurrent Ex-
+penditure","Development
+Expenditure","Recurrent Ex-
+penditure","Development
+Expenditure","Recurrent
+Expendi-
+ture","Development
+Expenditure",633,0
+"ICT Infrastruc-
+ture Services","ICT Infrastructure Im-
+provement & Enhance-
+ment Services","6,852,860","2,000,000","1,500,200",,21.9,-,633,0
+"Industrialization
+and Investment
+Services","Investment and Industry
+Services","3,000,000","500,000,000","321,700",,10.7,-,633,0
+"General
+administra-
+tion, Planning
+and Support
+Services","General administration,
+Planning and Support
+Services","136,954,887",-,"34,993,732",,25.6,-,633,0
+,Sub Total,"154,467,747","697,000,000","38,414,732",,24.9,-,633,0
+Lands and Spatial Planning,,,,,,,,633,0
+"Land Policy
+and Physical
+Planning","Urban Physical Plan-
+ning Services","58,778,725","262,000,000","4,673,230",,8.0,-,633,0
+"Urban Develop-
+ment Services","Urban Development
+Services","7,965,000","6,000,000","678,920",,8.5,-,633,0
+,Sub-Total,"66,743,725","268,000,000","5,352,150",,8.0,-,633,0
+WAJWASCO,,,,,,-,-,633,0
+WAJWASCO,WAJWASCO,"153,913,130","666,200,000","51,416,395",,33.4,-,633,0
+,Sub-Total,"153,913,130","666,200,000","51,416,395",-,33.4,-,633,0
+County Public Service Board,,,,,,,,633,0
+"County Public
+Service Board
+Services","Coordination and Super-
+visory","78,784,872",,"8,533,210",,10.8,-,633,0
+,Sub-Total,"78,784,872",-,"8,533,210",-,10.8,-,633,0
+Municipality,,,,,,-,-,633,0
+"Urban Develop-
+ment Services","Urban Development
+Services","207,790,329","167,554,472","66,308,429","37,799,380",31.9,22.6,633,0
+,Sub-Total,"207,790,329","167,554,472","66,308,429","37,799,380",31.9,22.6,633,0
+County Assembly,,,,,,,,633,0
+"County Assem-
+bly Services","County Assembly
+Services","992,922,326",-,"354,507,714",-,35.7,-,633,0
+Grand Total,,"8,245,809,446","4,271,171,423","3,071,657,540","751,230,771",37.3,17.6,633,0

@@ -1,51 +1,39 @@
-"County Depart-
-ment","Name of the
-Programme",Recurrent,col_3,Development,col_5,col_6,Absorption,col_8,page_number,table_index
-,,"Sub-Pro-
+col_0,col_1,"Sub-Pro-
 gramme","Approved
 Budget","Actual Pay-
 ments","Approved
-Budget","Actual
+Budget_1","Actual
 Payments","Recur-
 rent","De-
 velop-
-ment",501,1
+ment",page_number,table_index
 "Office of the
 Governor and the
 Deputy Governor","Management and
 Co-ordination of
 county affairs","Administration,
 planning and
-support services","142,775,752","56,764,200","48,000,000",-,40,-,501,1
+support services","142,775,752","56,764,200","48,000,000",-,40,-,501,0
 ,,"Management of
-county affairs","4,249,565","1,029,120",,-,24,-,501,1
+county affairs","4,249,565","1,029,120",,-,24,-,501,0
 ,,"Coordination of
-county functions","20,000,000","6,394,227",,-,32,-,501,1
-,,,"167,025,317","64,187,547","48,000,000",-,38,-,501,1
+county functions","20,000,000","6,394,227",,-,32,-,501,0
+,,,"167,025,317","64,187,547","48,000,000",-,38,-,501,0
 "Office of the
 County Secretary","Coordination of
 County Functions
 and Public Ser-
 vice Management","Administration,
 planning and
-support services","135,640,811","57,973,424","14,250,000",-,43,-,501,1
+support services","135,640,811","57,973,424","14,250,000",-,43,-,501,0
 ,,"County publicity
-campaign","2,318,220","696,010",,-,30,-,501,1
-,,,"137,959,031","58,669,434","14,250,000",-,43,-,501,1
+campaign","2,318,220","696,010",,-,30,-,501,0
+,,,"137,959,031","58,669,434","14,250,000",-,43,-,501,0
 "Finance, Eco-
 nomic Planning
 and ICT","Revenue Mobili-
 zation","Revenue Mobi-
-lization","71,068,678","27,598,977",,-,39,-,501,1
-,,"Sub-Pro-
-gramme","Approved
-Budget","Actual Pay-
-ments","Approved
-Budget","Actual
-Payments","Recur-
-rent","De-
-velop-
-ment",502,0
+lization","71,068,678","27,598,977",,-,39,-,501,0
 ,"ICT Develop-
 ment","ICT Infrastruc-
 ture Develop-
@@ -125,15 +113,6 @@ ment","Recreation
 and Sporting
 Services",-,-,"27,752,011","5,629,069",-,20,502,0
 ,,,"104,196,893","40,646,173","118,360,971","10,836,998",39,9,502,0
-,,"Sub-Pro-
-gramme","Approved
-Budget","Actual Pay-
-ments","Approved
-Budget","Actual
-Payments","Recur-
-rent","De-
-velop-
-ment",503,0
 "County Public
 Service and Solid
 Waste Manage-
@@ -213,3 +192,59 @@ and Development","Youth Training
 and Develop-
 ment",-,-,"29,913,878","1,873,629",-,6,503,0
 ,,,"503,686,187","193,114,920","108,660,914","4,273,551",38,4,503,0
+"Water, Envi-
+ronment, and
+Climate Change","Water Manage-
+ment","Administra-
+tive Support
+Services","78,744,685","24,990,466",-,-,32,-,504,0
+,"Environment and
+Climate Change","Environment
+Conservation,
+Protection and
+Management","6,914,910","1,846,100","233,092,760","788,600",27,-,504,0
+,"Water Manage-
+ment",Water Services,-,-,"115,298,008","24,880,579",-,22,504,0
+,,,"85,659,595","26,836,566","348,390,768","25,669,179",31,7,504,0
+County Assembly,"General admin-
+istration, Policy
+Development and
+implementation","Administration
+and planning
+services","805,714,253","405,549,246","50,000,000",-,50,-,504,0
+,,,"805,714,253","405,549,246","50,000,000",-,50,-,504,0
+"County Public
+Service Board","General Admin-
+istration and
+Planning services","Administration
+and personnel
+services","46,477,641","17,307,220","6,000,000",-,37,-,504,0
+,,,"46,477,641","17,307,220","6,000,000",-,37,-,504,0
+"Roads, Transport,
+Public Works,
+Infrastructure and
+Energy","General adminis-
+tration and policy
+Development and
+implementation","Administration,
+planning and
+support services","76,606,907","26,809,140",-,-,35,-,504,0
+,"Energy Sector
+Development","Street lighting
+programme","11,669,200","3,388,624",-,-,29,-,504,0
+,"Roads develop-
+ment, main-
+tenance and
+management","County access
+and feeder road
+improvement",-,-,"283,826,271","9,555,124",-,3,504,0
+,"Energy Sector
+Development",Street Lighting,-,-,"280,448,245","47,011,265",-,17,504,0
+,,,"88,276,107","30,197,764","564,274,516","56,566,389",34,10,504,0
+"Office of the
+County Attorney","General Admin-
+istration and
+Planning services","Management of
+county affairs","66,694,884","16,955,290",-,-,25,-,504,0
+,,,"66,694,884","16,955,290",-,-,25,-,504,0
+Total,,,"6,185,377,087","2,412,392,920","2,878,705,968","185,343,243",39,6,504,0

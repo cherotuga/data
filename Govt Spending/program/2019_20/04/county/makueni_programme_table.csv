@@ -9,23 +9,23 @@ tion status
 Agriculture, Irrigation,
 Livestock & Fisheries
 Development","Programme 1: General adminis-
-tration & planning",,,,,220,1
+tration & planning",,,,,220,0
 ,"SP1. 1 General administration &
-planning","385,381,271","307,573,758","77,807,513",80.0,220,1
+planning","385,381,271","307,573,758","77,807,513",80.0,220,0
 ,"Programme 2: Land, Crop devel-
-opment & productivity",,,-,,220,1
+opment & productivity",,,-,,220,0
 ,"SP2. 1Land, Crop development &
-productivity","525,251,617","306,583,350","218,668,267",58.0,220,1
+productivity","525,251,617","306,583,350","218,668,267",58.0,220,0
 ,"P3;Agribusiness and information
-management",,,-,,220,1
+management",,,-,,220,0
 ,"SP3. 1 Agribusiness and informa-
-tion management","98,807,134","76,616,248","22,190,885",78.0,220,1
+tion management","98,807,134","76,616,248","22,190,885",78.0,220,0
 ,"Programme 4: Livestock Produc-
 tion, Management and Develop-
-ment",,,-,,220,1
+ment",,,-,,220,0
 ,"SP4. 1Livestock Production, Man-
-agement and Development","86,527,888","56,249,570","30,278,319",65.0,220,1
-,Total Budget,"1,095,967,910","747,022,926","348,944,984",68.0,220,1
+agement and Development","86,527,888","56,249,570","30,278,319",65.0,220,0
+,Total Budget,"1,095,967,910","747,022,926","348,944,984",68.0,220,0
 "The Department of
 Transport and Infra-
 structure","Programme 1: General adminis-
@@ -196,3 +196,25 @@ tration and Planning",,,-,,223,0
 ,"SP1.1 : General Administration and
 Planning","56,348,175","46,439,200","9,908,975",82.0,223,0
 ,Total Budget,"56,348,175","46,439,200","9,908,975",82.0,223,0
+"The Department of Fi-
+nance and Socio Eco-
+nomic Planning","Programme 1: General adminis-
+tration & planning",,,-,,224,0
+,"SP1. 1 General administration &
+planning","799,344,245","408,494,958","390,849,286",51.0,224,0
+,"Programme 2: Public financial
+management",,,-,,224,0
+,SP2.1 Accounting services,"18,956,000","14,135,663","4,820,337",75.0,224,0
+,"SP2.2; Budget formulation, coordi-
+nation and management","67,969,691","66,659,842","1,309,848",98.0,224,0
+,SP2.3; Internal audit services,"16,706,000","11,884,192","4,821,808",71.0,224,0
+,SP2.4; Resource mobilization,"57,206,000","46,438,067","10,767,933",81.0,224,0
+,"SP2.5; Supply chain management
+services","11,706,000","10,231,678","1,474,322",87.0,224,0
+,SP2.6; Economic planning,"41,206,000","25,334,603","15,871,397",61.0,224,0
+,Total Budget,"1,013,093,935","583,179,004","429,914,932",58.0,224,0
+County Assembly,"Programme: Administration
+Sub-Programme: Oversight, Rep-
+resentation","703,984,929","703,970,779","14,050",100.0,224,0
+,Programme: Development,"121,243,084","62,326,114","58,916,969",51.4,224,0
+Total,,"11,186,278,672","8,578,296,958","2,607,981,614",76.7,224,0

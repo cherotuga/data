@@ -2,44 +2,44 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs.),"Absorption
 (%)",page_number,table_index
-County Executive,,,,,,439,1
+County Executive,,,,,,439,0
 "Coordination and Super-
-visory Services",Governor,"492,168,510","250,152,277","242,016,233",50.8,439,1
+visory Services",Governor,"492,168,510","250,152,277","242,016,233",50.8,439,0
 "Coordination and Super-
-visory Services",Deputy Governor,"20,000,000","3,000,000","17,000,000",15.0,439,1
+visory Services",Deputy Governor,"20,000,000","3,000,000","17,000,000",15.0,439,0
 "Coordination and Super-
-visory Services",County Secretary,"10,320,000","2,360,000","7,960,000",22.9,439,1
-,Total,"522,488,510","255,512,277","266,976,233",48.9,439,1
-County Assembly,,,,,,439,1
+visory Services",County Secretary,"10,320,000","2,360,000","7,960,000",22.9,439,0
+,Total,"522,488,510","255,512,277","266,976,233",48.9,439,0
+County Assembly,,,,,,439,0
 "General Administration
 and support services","General Administration
-and Support Services","893,341,593","464,212,448","429,129,145",52.0,439,1
-,Total,"893,341,593","464,212,448","429,129,145",52.0,439,1
+and Support Services","893,341,593","464,212,448","429,129,145",52.0,439,0
+,Total,"893,341,593","464,212,448","429,129,145",52.0,439,0
 "Finance and Economic
-Planning",,,,,,439,1
-Accounting Services,Treasury,"643,190,612","334,865,193","308,325,419",52.1,439,1
-County Statistics,Economic planning,"32,452,200","6,213,848","26,238,352",19.1,439,1
-Revenue Services,Revenue,"29,813,792","5,527,424","24,286,368",18.5,439,1
+Planning",,,,,,439,0
+Accounting Services,Treasury,"643,190,612","334,865,193","308,325,419",52.1,439,0
+County Statistics,Economic planning,"32,452,200","6,213,848","26,238,352",19.1,439,0
+Revenue Services,Revenue,"29,813,792","5,527,424","24,286,368",18.5,439,0
 "Budget management
-services",Budget,"14,796,700","7,239,600","7,557,100",48.9,439,1
-Internal Audit,Internal Audit,"9,520,725","2,400,000","7,120,725",25.2,439,1
+services",Budget,"14,796,700","7,239,600","7,557,100",48.9,439,0
+Internal Audit,Internal Audit,"9,520,725","2,400,000","7,120,725",25.2,439,0
 "Supply Chain Manage-
-ment",Procurement,"20,276,000","10,163,396","10,112,604",50.1,439,1
-,Total,"750,050,029","366,409,461","383,640,568",48.9,439,1
-Road and Transport,,,,,,439,1
+ment",Procurement,"20,276,000","10,163,396","10,112,604",50.1,439,0
+,Total,"750,050,029","366,409,461","383,640,568",48.9,439,0
+Road and Transport,,,,,,439,0
 "General Administration
 and support services","General Administration
-and Support Services","205,696,574","53,860,446","151,836,128",26.2,439,1
+and Support Services","205,696,574","53,860,446","151,836,128",26.2,439,0
 "County Transport
-Services",Transport,"421,429,086","28,321,281","393,107,805",6.7,439,1
-,Total,"627,125,660","82,181,727","544,943,933",13.1,439,1
-Water and Irrigation,,,,,,439,1
+Services",Transport,"421,429,086","28,321,281","393,107,805",6.7,439,0
+,Total,"627,125,660","82,181,727","544,943,933",13.1,439,0
+Water and Irrigation,,,,,,439,0
 "Water Supplies Over-
 haul and maintenance
-Services",Water Supplies Overhaul,"390,000,000","114,518,824","275,481,176",29.4,439,1
+Services",Water Supplies Overhaul,"390,000,000","114,518,824","275,481,176",29.4,439,0
 "Infrastructure develop-
 ment Services","New Infrastructure devel-
-opment Services","317,000,000",-,"317,000,000",0.0,439,1
+opment Services","317,000,000",-,"317,000,000",0.0,439,0
 "General Administration
 and support services","General Administration
 and Support Services","292,561,124","160,838,741","131,722,383",55.0,440,0
@@ -102,3 +102,41 @@ Land Policy,Lands,"69,374,621","23,009,712","46,364,909",33.2,440,0
 Physical Planning,Physical Planning,"162,398,600",-,"162,398,600",-,440,0
 Public Works,Public Works,"96,155,900",-,"96,155,900",-,440,0
 ,Total,"327,929,121","23,009,712","304,919,409",7.0,440,0
+"Public Services, Special
+Program and Decen-
+tralization Unit",,,,,,441,0
+"Service Delivery and
+Performance Manage-
+ment",Public Services,"499,448,217","272,975,768","226,472,449",54.7,441,0
+Decentralization Unit,Decentralised units,"82,050,640",,"82,050,640",-,441,0
+"Public Participation
+Service",Public Participation,"14,614,000","600,000","14,014,000",4.1,441,0
+"Conflict, Prevention,
+Management and Reso-
+lution",Conflicts Resolution,"17,191,851","14,311,628","2,880,223",83.2,441,0
+"County Executive Ser-
+vices- Intergovernmental
+Relation",Intergovernmental,"8,636,624",-,"8,636,624",-,441,0
+"Special Program and
+Disaster Management",Disaster Management,"75,519,800","52,293,749","23,226,051",69.2,441,0
+"Performance Appraisal
+Service",Performance Appraisal,"14,808,000","500,000","14,308,000",3.4,441,0
+Governance and Ethics,Governance/ ethics,"7,337,600","850,000","6,487,600",11.6,441,0
+,Total,"719,606,732","341,531,145","378,075,587",47.5,441,0
+"County Public Service
+Board",,,,,,441,0
+"General Administration
+and support services","General Administration
+and Support Services","83,595,808","33,206,917","50,388,891",39.7,441,0
+,Total,"83,595,808","33,206,917","50,388,891",39.7,441,0
+WAJWASCO,,,,,,441,0
+"General Administration
+and support services","General Administration
+and Support Services","846,109,130","147,082,484","699,026,646",17.4,441,0
+,Total,"846,109,130","147,082,484","699,026,646",17.4,441,0
+Municipality,,,,,,441,0
+"General Administration
+and support services","General Administration
+and Support Services","357,685,264","111,248,415","246,436,849",31.1,441,0
+,Total,"357,685,264","111,248,415","246,436,849",31.1,441,0
+Grand Total,,"11,585,555,785","3,766,673,690","7,818,882,095",32.5,441,0

@@ -2,12 +2,12 @@ Programme,Sub-Programme,"Revised Gross Approved Estimates
 (Kshs.)",col_3,"Actual Expenditure
 (Kshs.)",col_5,"Absorption
 Rate (%)",col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,233,1
-Devolution,,,,,,,,233,1
-,Sub-programme,"34,970,478",-,"1,564,37",0 -,5,,233,1
-,Sub-Programme,"75,000,000",-,"7,812,51",0 -,10,,233,1
-,Sub Total,"109,970,478",-,"9,376,88",0 -,9,,233,1
-Grand Total,,"109,970,478",-,"9,376,88",0 -,9,,233,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,233,0
+Devolution,,,,,,,,233,0
+,Sub-programme,"34,970,478",-,"1,564,37",0 -,5,,233,0
+,Sub-Programme,"75,000,000",-,"7,812,51",0 -,10,,233,0
+,Sub Total,"109,970,478",-,"9,376,88",0 -,9,,233,0
+Grand Total,,"109,970,478",-,"9,376,88",0 -,9,,233,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,234,0
 "Economic Plan-
 ning","Administration, Planning and
@@ -171,3 +171,14 @@ Development",,,,,,,,236,0
 Support Services","52,786,261",-,"3,656,650",-,7,,236,0
 ,Sub Total,"52,786,261",-,"3,656,650",-,7,,236,0
 ,Grand Total,"52,786,261",-,"3,656,650",-,7,,236,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,237,0
+County Attorney,"Administrative. Planning and
+support services","61,340,000","15,433,138","7,564,545",-,12,,237,0
+,Sub Total,"61,340,000","15,433,138","7,564,545",-,12,,237,0
+,"Legislative Advisory and Legis-
+lative Drafting","7,507,200",-,"851,100",,11,,237,0
+,Sub-Total,"7,507,200",-,"851,100",-,11,,237,0
+,Grand Total,"68,847,200","15,433,138","8,415,645",-,12,,237,0
+County Secretary,Administrative services,"31,500,000",,"12,169,310",-,39,,237,0
+,Sub Total,"31,500,000",-,"12,169,310",-,39,,237,0
+,Grand Total,"31,500,000",-,"12,169,310",-,39,,237,0

@@ -6,27 +6,27 @@ ments
 (Kshs.)","Absorption
 Rate
 (%)",page_number,table_index
-3510,,,,,,,99,1
-,,Default - Non-Programmatic,,,,,99,1
+3510,,,,,,,99,0
+,,Default - Non-Programmatic,,,,,99,0
 101003510,,"Livestock resource manage-
-ment and development","136,009,013","1,499,200","134,509,813",1.10,99,1
-,101013510,"Extension services,",-,-,-,-,99,1
-,101023510,Livestock Production,"136,009,013","1,499,200","134,509,813",1.1,99,1
-,101063510,"Capacity building,",-,-,-,-,99,1
+ment and development","136,009,013","1,499,200","134,509,813",1.10,99,0
+,101013510,"Extension services,",-,-,-,-,99,0
+,101023510,Livestock Production,"136,009,013","1,499,200","134,509,813",1.1,99,0
+,101063510,"Capacity building,",-,-,-,-,99,0
 ,101073510,"promotion of value addition of
 livestock and livestock prod-
-ucts",-,-,-,-,99,1
+ucts",-,-,-,-,99,0
 ,101083510,"livestock infrastructure devel-
-opment",-,-,-,-,99,1
-102003510,,Fisheries development,"10,000,000",-,"10,000,000",-,99,1
-,102013510,infrastructure development,-,-,-,-,99,1
-,102023510,extension services,-,-,-,-,99,1
-,102033510,capacity building,"10,000,000",-,"10,000,000",-,99,1
-,102043510,,-,-,-,-,99,1
+opment",-,-,-,-,99,0
+102003510,,Fisheries development,"10,000,000",-,"10,000,000",-,99,0
+,102013510,infrastructure development,-,-,-,-,99,0
+,102023510,extension services,-,-,-,-,99,0
+,102033510,capacity building,"10,000,000",-,"10,000,000",-,99,0
+,102043510,,-,-,-,-,99,0
 103003510,,"Administrative, planning,
-and support services","50,013,358",-,"50,013,358",-,99,1
+and support services","50,013,358",-,"50,013,358",-,99,0
 ,103013510,"Administration and Support
-Services","50,013,358",-,"50,013,358",-,99,1
+Services","50,013,358",-,"50,013,358",-,99,0
 ,103023510,"generation of sector policy
 and direction",-,-,-,-,100,0
 ,103063510,,-,-,-,-,100,0
@@ -330,3 +330,51 @@ tional Grant","120,374,189","- 3,750,000","124,124,189",- 3.1,104,0
 ,726013510,Kenya Devolution Support,"120,374,189","- 3,750,000","124,124,189",- 3.1,104,0
 728003510,,Fire Control Services,-,-,-,-,104,0
 ,728013510,Fire Control Services,-,-,-,-,104,0
+,728023510,Fire Engines,-,-,-,-,105,0
+901003510,,,-,-,-,-,105,0
+,901013510,Planning and Support Services,-,-,-,-,105,0
+,901023510,Cultural Tourism Promotion,-,-,-,-,105,0
+902003510,,,"14,000,000",-,"14,000,000",-,105,0
+,902013510,"Youth and Women Empower-
+ment support Services",-,-,-,-,105,0
+,902023510,"Marginalized Group Empow-
+erment support services","8,000,000",-,"8,000,000",-,105,0
+,902033510,"Empowerment Support Ser-
+vices","6,000,000",-,"6,000,000",-,105,0
+1001003510,,"Provision & Management of
+domestic & livestock rural
+water supply","64,377,162",-,"64,377,162",-,105,0
+,1001013510,"Administration and Planning
+Support Services","64,377,162",-,"64,377,162",-,105,0
+,1001023510,Design of Water Structure,-,-,-,-,105,0
+,1001033510,"Drilling and equipping of
+boreholes",-,-,-,-,105,0
+,1001043510,"Construction of Physical
+structures for water supply",-,-,-,-,105,0
+1002003510,,"Water Supply and Storage
+Services","87,791,804",-,"87,791,804",-,105,0
+,1002013510,"Procurement of survey equip-
+ment and accessories",-,-,-,-,105,0
+,1002023510,Water Supply and Storage,"85,291,804",-,"85,291,804",-,105,0
+,1002033510,"Civil Works-Rehabilitation
+& development of Irrigation
+projects",-,-,-,-,105,0
+,1002043510,"Civil Works-Establishment of
+Dams & Pans","2,500,000",-,"2,500,000",-,105,0
+,1002053510,"Riverbank protection up-
+stream & downstream of irri-
+gation intakes",-,-,-,-,105,0
+,1002063510,"Capacity build Management
+committees of Irrigation
+Schemes",-,-,-,-,105,0
+1003003510,,"Conservation of Environ-
+ment & Natural Resources","63,188,755","442,500","62,746,255",0.7,105,0
+,1003013510,"Administration and Support
+Services","23,381,772","442,500","22,939,272",1.9,105,0
+,1003023510,Environmental Conservation,"39,806,983",-,"39,806,983",-,105,0
+72200,722023510,Legislative services,"94,452,521","9,498,393","84,954,128",10.1,105,0
+,,,"94,452,521","9,498,393","84,954,128",10.1,105,0
+72400,724023510,"Administration Support Ser-
+vices","353,800,159","5,289,980","124,383,839",1.5,105,0
+,,Infrastructure support,"80,000,000",-,"80,000,000",-,105,0
+Grand Total,,,"5,509,805,971","407,888,822","4,877,790,810",7.4,105,0

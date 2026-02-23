@@ -4,43 +4,43 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs.)","Absorption
 (%)",page_number,table_index
 County Attorney,"Administration Planning And
-Support Services","102,575,000","89,699,872","12,875,128",87.4,151,1
-,Sub total,"102,575,000","89,699,872","12,875,128",87.4,151,1
+Support Services","102,575,000","89,699,872","12,875,128",87.4,151,0
+,Sub total,"102,575,000","89,699,872","12,875,128",87.4,151,0
 Agriculture,"Administration, Planning and
-Support services","629,238,583","442,624,501","186,614,082",70.3,151,1
-,Food Sufficiency Initiatives,"52,421,174","38,974,320","13,446,854",74.3,151,1
+Support services","629,238,583","442,624,501","186,614,082",70.3,151,0
+,Food Sufficiency Initiatives,"52,421,174","38,974,320","13,446,854",74.3,151,0
 ,"Agribusiness and Information
-Management","30,843,467","22,965,602","7,877,865",74.5,151,1
+Management","30,843,467","22,965,602","7,877,865",74.5,151,0
 ,"Irrigation and Drainage Infra-
-structure","114,709,604","91,345,593","23,364,011",79.6,151,1
-,Sub total,"827,212,828","595,910,016","231,302,812",72.0,151,1
+structure","114,709,604","91,345,593","23,364,011",79.6,151,0
+,Sub total,"827,212,828","595,910,016","231,302,812",72.0,151,0
 "Devolution, Public service","Disaster Management & Risk
-Management","210,555,500","201,179,178","9,376,322",95.5,151,1
-,Public participation,"8,316,700","5,759,673","2,557,027",69.3,151,1
+Management","210,555,500","201,179,178","9,376,322",95.5,151,0
+,Public participation,"8,316,700","5,759,673","2,557,027",69.3,151,0
 ,"Sub-County And Ward Ad-
-ministration Services","41,264,376","27,518,162","13,746,215",66.7,151,1
+ministration Services","41,264,376","27,518,162","13,746,215",66.7,151,0
 ,"Administration, Planning and
-Support Services","42,557,700","26,129,275","16,428,425",61.4,151,1
-Education,Sub total,"302,694,276","260,586,288","42,107,989",86.1,151,1
+Support Services","42,557,700","26,129,275","16,428,425",61.4,151,0
+Education,Sub total,"302,694,276","260,586,288","42,107,989",86.1,151,0
 ,"General administration, plan-
-ning and support services","569,709,647","529,140,561","40,569,086",92.9,151,1
+ning and support services","569,709,647","529,140,561","40,569,086",92.9,151,0
 ,"Early Childhood development
-education","371,048,571","201,299,876","169,748,695",54.3,151,1
-,Education support services,"354,560,000","324,000,500","30,559,500",91.4,151,1
+education","371,048,571","201,299,876","169,748,695",54.3,151,0
+,Education support services,"354,560,000","324,000,500","30,559,500",91.4,151,0
 ,"Vocation Education and train-
-ing","153,890,899","90,413,956","63,476,943",58.8,151,1
+ing","153,890,899","90,413,956","63,476,943",58.8,151,0
 "Environment, Forestry,
 Natural Resources &
-Wildlife",Sub total,"1,449,209,117","1,144,854,893","304,354,224",79.0,151,1
+Wildlife",Sub total,"1,449,209,117","1,144,854,893","304,354,224",79.0,151,0
 ,"Environment management and
-protection","60,290,702","53,185,259","7,105,443",88.2,151,1
-,Development,"1,800,000",-,-,-,151,1
-Economic Planning,Sub total,"62,090,702","53,185,259","8,905,443",85.7,151,1
+protection","60,290,702","53,185,259","7,105,443",88.2,151,0
+,Development,"1,800,000",-,-,-,151,0
+Economic Planning,Sub total,"62,090,702","53,185,259","8,905,443",85.7,151,0
 ,"Administration, Support and
-Planning Services","31,129,905","15,623,212","15,506,693",50.2,151,1
-,County Fiscal Planning,"35,703,250","3,160,640","32,542,610",8.9,151,1
+Planning Services","31,129,905","15,623,212","15,506,693",50.2,151,0
+,County Fiscal Planning,"35,703,250","3,160,640","32,542,610",8.9,151,0
 ,"Statistical Information ser-
-vices /Monitoring","21,623,377","13,622,526","8,000,851",63.0,151,1
+vices /Monitoring","21,623,377","13,622,526","8,000,851",63.0,151,0
 Finance,Sub total,"88,456,532","32,406,378","56,050,154",36.6,152,0
 ,"Administration, Support and
 Planning Services","549,605,912","461,802,753","87,803,159",84.0,152,0
@@ -103,3 +103,40 @@ ning and Support services","160,963,075","109,943,181","51,019,894",68.3,152,0
 motion","225,250,055","218,268,319","6,981,736",96.9,152,0
 ,"Co-operative Development
 and Promotion","27,478,850","25,509,757","1,969,093",92.8,152,0
+Disaster Management,Sub total,"413,691,980","353,721,257","59,970,723",85.5,153,0
+,County Secretary,"17,948,122","16,765,551","1,182,571",93.4,153,0
+,"Administration, Planning and
+Support Services","566,623,938","534,204,064","32,419,874",94.3,153,0
+,Human resource Management,"2,020,000","1,808,415","211,585",89.5,153,0
+,"Strategic Human Resource
+Management","2,175,500","1,885,520","289,980",86.7,153,0
+Water & Sanitation,Sub total,"588,767,560","554,663,550","34,104,010",94.2,153,0
+,"General Administration, Plan-
+ning and Support Services","227,930,095","222,111,670","5,818,425",97.4,153,0
+,Water Resource management,"1,116,098,708","595,491,834","520,606,874",53.4,153,0
+,Sub total,"1,344,028,803","817,603,505","526,425,299",60.8,153,0
+Public Health,"Health Promotion & Non
+combative prevention","638,666,596","338,161,463","300,505,133",52.9,153,0
+,Sub total,"638,666,596","338,161,463","300,505,133",52.9,153,0
+"County Public Service
+Board",General Administration,"80,545,935","60,581,750","19,964,185",75.2,153,0
+,Sub total,"80,545,935","60,581,750","19,964,185",75.2,153,0
+Physical Planning,"Urban Development and Man-
+agement","58,000,000","51,349,000","6,651,000",88.5,153,0
+,Land Use and Planning,"16,399,000","4,197,621","12,201,379",25.6,153,0
+,"Housing Development and
+Human Settlement","98,069,941","51,839,681","46,230,260",52.9,153,0
+,Government Buildings,"4,476,595","2,654,034","1,822,561",59.3,153,0
+,Sub total,"176,945,536","110,040,336","66,905,200",62.2,153,0
+Fisheries,"Fisheries Policy and Capacity
+Development","53,695,990","37,712,496","15,983,494",70.2,153,0
+,"Assurance of Fish Safety, Val-
+ue Addition and Marketing","54,744,220","22,239,046","32,505,174",40.6,153,0
+,Sub total,"108,440,210","59,951,542","48,488,668",55.3,153,0
+ICT,ICT Support services,"69,826,139","34,279,417","35,546,722",49.1,153,0
+,Sub total,"69,826,139","34,279,417","35,546,722",49.1,153,0
+Kilifi Municipality,ICT Support services,"116,193,668","11,933,898","104,259,770",10.3,153,0
+,Sub total,"116,193,668","11,933,898","104,259,771",10.3,153,0
+Malindi Municipality,ICT Support services,"252,745,048","7,432,118","245,312,930",2.9,153,0
+,Sub total,"252,745,048","7,432,118","245,312,930",2.9,153,0
+Grand Total,,"15,034,621,947","11,046,829,781","3,987,792,166",73.5,153,0

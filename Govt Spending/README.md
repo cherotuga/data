@@ -24,7 +24,9 @@ The goal is to systematically scrape financial data tables from OCOB PDF reports
 │   │   │       ├── bomet_programme_table.csv
 │   │   │       └── ... (all 47 counties)
 │   │   └── ... (02, 03, 04)
+│   ├── health_budget_analysis.xlsx  # Current production analysis
 │   └── ... (other financial years)
+├── old_analysis_files/ # Archive for experimental/temporary analysis
 ├── scraped_data/       # Other extracted data
 ├── program.py  # Main extraction script (working)
 ├── department_extract.py # Departmental data extraction (WIP)
@@ -97,6 +99,8 @@ The PDFs follow a systematic naming convention:
   - **Health Context Analysis**: Contextual understanding (e.g., "LAN installation at hospital")
   - **Excel Reporting**: Multi-sheet output with health programmes, totals, and validation
 - **Output**: Excel files with health spending analysis and validation reports
+- **Default Location**: `program/health_budget_analysis.xlsx` (production analysis)
+- **File Management**: Experimental analysis should use `old_analysis_files/` directory to avoid workspace clutter
 - **Test Results**: Successfully processed Baringo 2019_20 with 4-25 perfect subtotal matches per quarter
 
 ### 🚧 **In Progress**
@@ -148,19 +152,86 @@ python program.py --year 2020 --quarter 2 --end-year 2021 --end-quarter 3
 ### Analyze Health Spending Data
 ```bash
 # Process all available health data (primary command)
-python baringo-scraping.py
+python baringo_scraping.py
 
 # Process specific years/quarters/counties
-python baringo-scraping.py --years 2019_20 2020_21 --quarters 01 02 --counties baringo nakuru
+python baringo_scraping.py --years 2019_20 2020_21 --quarters 01 02 --counties baringo nakuru
 
 # Specify custom output file
-python baringo-scraping.py --output "custom_health_analysis.xlsx"
+python baringo_scraping.py --output "custom_health_analysis.xlsx"
+
+# For experimental analysis, use archive directory to avoid workspace clutter
+python baringo_scraping.py --counties test_county --output "old_analysis_files/experiment_2025_01_14.xlsx"
 ```
 
-### Test Sequential Processing
+## File Management Best Practices
+
+To maintain a clean workspace and avoid accumulating junk files:
+
+### Production Files
+- **Default health analysis**: `program/health_budget_analysis.xlsx` (automatically created)
+- **CSV extracts**: `program/{year}/{quarter}/county/{county}_programme_table.csv`
+
+### Experimental/Temporary Files
 ```bash
-# Test the new sequential processing on 2019_20 Q1
-python test_sequential_processing.py
+# Use the archive directory for all experimental work
+python baringo_scraping.py --output "old_analysis_files/test_maternal_keywords.xlsx"
+python baringo_scraping.py --counties baringo --output "old_analysis_files/baringo_only_2025_01_14.xlsx"
+
+# Clean up old experiments periodically
+ls old_analysis_files/  # Review what's accumulated
+rm old_analysis_files/old_test_*.xlsx  # Remove outdated experiments
+```
+
+### Run Tests
+```bash
+# Test CSV extraction from program.py
+python test_program.py
+
+# Test health analysis from baringo_scraping.py
+python test_baringo_scraping.py
+
+# Run both test suites
+pytest test_program.py test_baringo_scraping.py -v
+```
+
+## Testing Framework
+
+The project includes comprehensive regression testing to ensure code changes don't break existing functionality.
+
+### How Testing Works
+
+**(a) `test_program.py` - CSV Extraction Testing**
+- **Purpose**: Validates that `program.py` extracts the expected number of lines from each PDF
+- **Method**: Compares actual CSV line counts against verified baselines stored in `EXPECTED_LINE_COUNTS` dictionary
+- **Format**: `'year_quarter_county': expected_lines` (e.g., `'2019_20_01_baringo': 166`)
+- **What it catches**: PDF parsing regressions, county boundary detection failures, table extraction changes
+
+**(b) `test_baringo_scraping.py` - Health Analysis Testing**
+- **Purpose**: Validates that `baringo_scraping.py` identifies the expected number of health records
+- **Method**: Uses actual `HealthBudgetAnalyzer` class via direct function calls to run health classification and compares counts against baselines
+- **Format**: `'year_quarter_county': expected_health_records` (e.g., `'2019_20_01_baringo': 9`)
+- **Safe Design**: Tests avoid overwriting production files (`program/health_budget_analysis.xlsx`) during automated testing
+- **What it catches**: Health classification algorithm changes, semantic model updates, keyword classification logic changes
+
+### Managing Baselines
+
+```bash
+# Add new verified baselines using add_baseline.py
+python add_baseline.py --year 2019_20 --quarter 01 --county baringo --lines 166
+python add_baseline.py --year 2019_20 --quarter 01 --county baringo --health-records 9
+
+# Auto-discover existing baselines
+python add_baseline.py --discover
+python add_baseline.py --discover --health-records
+```
+
+### Pre-commit Integration
+
+Tests automatically run when core files change:
+```bash
+pip install pre-commit && pre-commit install
+git commit -m "Update extraction logic"  # Triggers relevant tests
 ```
 
 ## Architecture Highlights

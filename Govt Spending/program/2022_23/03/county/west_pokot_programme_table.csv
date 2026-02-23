@@ -4,36 +4,36 @@ diture as of 31st
 March 2022","Variance
 (Kshs.)","Absorption
 Rate (%)",page_number,table_index
-Programme 1-COUNTY EXECUTIVE,,,,,,595,1
+Programme 1-COUNTY EXECUTIVE,,,,,,595,0
 ,"SP 1 - (General Administration, plan-
-ning and Support Services)","515,743,710.00","285,195,729.55","230,547,980.45",55.30,595,1
-,SP 2 -(County Public service Board,"18,597,120.00","7,261,093.75","11,336,026.25",39.04,595,1
-,SP 3 -(County Executive affairs),"50,537,415.00","23,212,653.30","27,324,761.70",45.93,595,1
+ning and Support Services)","515,743,710.00","285,195,729.55","230,547,980.45",55.30,595,0
+,SP 2 -(County Public service Board,"18,597,120.00","7,261,093.75","11,336,026.25",39.04,595,0
+,SP 3 -(County Executive affairs),"50,537,415.00","23,212,653.30","27,324,761.70",45.93,595,0
 ,"SP 4-(Liasion and Intergovernmental
-service)","14,482,615.00","11,344,074.70","3,138,540.30",78.33,595,1
-TOTAL,,"599,360,860.00","327,013,551.30","272,347,308.70",54.56,595,1
-Programme 2 - FINANCE &ECONOMIC PLANNING,,,,,,595,1
+service)","14,482,615.00","11,344,074.70","3,138,540.30",78.33,595,0
+TOTAL,,"599,360,860.00","327,013,551.30","272,347,308.70",54.56,595,0
+Programme 2 - FINANCE &ECONOMIC PLANNING,,,,,,595,0
 ,"SP 1(General Administration, plan-
-ning and Support Services","445,217,574.00","186,486,459.50","258,731,114.50",41.89,595,1
-,SP 2-(Treasury Accounting Services),"6,759,823.00","5,301,400.00","1,458,423.00",78.43,595,1
+ning and Support Services","445,217,574.00","186,486,459.50","258,731,114.50",41.89,595,0
+,SP 2-(Treasury Accounting Services),"6,759,823.00","5,301,400.00","1,458,423.00",78.43,595,0
 ,"SP 3-(Supply Chain Management ser-
-vices)","8,368,000.00","3,588,800.00","4,779,200.00",42.89,595,1
-,SP 4-(Resource Mobilization),"11,860,000.00","7,816,810.00","4,043,190.00",65.91,595,1
-,SP 5-(Internal Audit services),"6,043,600.00","3,656,050.00","2,387,550.00",60.49,595,1
-,SP 6-(Budget Formulation services),"15,446,000.00","8,723,450.00","6,722,550.00",56.48,595,1
-,SP 7-(Economic Planning),"29,321,264.00","10,523,905.00","18,797,359.00",35.89,595,1
-,SP 8-(Monitoring and Evaluation),"32,609,470.00","23,782,800.00","8,826,670.00",72.93,595,1
-TOTAL,,"555,625,731.00","249,879,674.50","305,746,056.50",44.97,595,1
+vices)","8,368,000.00","3,588,800.00","4,779,200.00",42.89,595,0
+,SP 4-(Resource Mobilization),"11,860,000.00","7,816,810.00","4,043,190.00",65.91,595,0
+,SP 5-(Internal Audit services),"6,043,600.00","3,656,050.00","2,387,550.00",60.49,595,0
+,SP 6-(Budget Formulation services),"15,446,000.00","8,723,450.00","6,722,550.00",56.48,595,0
+,SP 7-(Economic Planning),"29,321,264.00","10,523,905.00","18,797,359.00",35.89,595,0
+,SP 8-(Monitoring and Evaluation),"32,609,470.00","23,782,800.00","8,826,670.00",72.93,595,0
+TOTAL,,"555,625,731.00","249,879,674.50","305,746,056.50",44.97,595,0
 "Programme 3 - ROADS, PUBLIC WORKS, TRANSPORT
-AND INFRASTRUCTURE",,,,,,595,1
+AND INFRASTRUCTURE",,,,,,595,0
 ,"SP 1(General Administration, plan-
-ning and Support Services","86,090,881.00","41,560,272.15","44,530,608.85",48.27,595,1
-,SP 2(Road Transport),"309,267,192.00","53,600,430.55","255,666,761.45",17.33,595,1
+ning and Support Services","86,090,881.00","41,560,272.15","44,530,608.85",48.27,595,0
+,SP 2(Road Transport),"309,267,192.00","53,600,430.55","255,666,761.45",17.33,595,0
 ,"SP 3(CONSTRUCTION OF BRIDG-
-ES)","73,991,030.00","1,491,700.00","72,499,330.00",2.02,595,1
-,SP 5-(Ward Specific Projects),"182,264,657.00","11,659,776.00","170,604,881.00",6.40,595,1
-TOTAL,,"651,613,760.00","108,312,178.70","543,301,581.30",16.62,595,1
-Programme 4 - HEALTH AND SANITATION,,,,,,595,1
+ES)","73,991,030.00","1,491,700.00","72,499,330.00",2.02,595,0
+,SP 5-(Ward Specific Projects),"182,264,657.00","11,659,776.00","170,604,881.00",6.40,595,0
+TOTAL,,"651,613,760.00","108,312,178.70","543,301,581.30",16.62,595,0
+Programme 4 - HEALTH AND SANITATION,,,,,,595,0
 ,"SP 1(General Administration, plan-
 ning and Support Services","1,352,117,257.00","903,104,964.40","449,012,292.60",66.79,596,0
 ,SP 2-(Preventive Health Services),"86,420,000.00","49,162,290.90","37,257,709.10",56.89,596,0
@@ -135,3 +135,22 @@ RECTORATES",,,,,,597,0
 ,"SP 1 - (General Administration, Plan-
 ning and Support Services)","14,134,126.00","8,121,599.40","6,012,526.60",57.46,597,0
 ,SP 2 -(Dairy Development),-,-,-,-,597,0
+,SP 3-(Cash crop production),-,-,-,-,598,0
+,"SP 4-(Investment and Cooperative
+development)",--,-,-,-,598,0
+,"SP 5 - (Emergency and disaster re-
+sponse)","45,050,000.00","3,456,500.00","41,593,500.00",7.67,598,0
+,"SP 6 -(Peace building and reconcilia-
+tion)","11,426,000.00","7,330,300.00","4,095,700.00",64.15,598,0
+,"SP 7- (Resource mobilisation and Co-
+ordination)","4,030,000.00","1,969,900.00","2,060,100.00",48.88,598,0
+,SP 8(Gender and special needs),"10,640,000.00","6,275,140.00","4,364,860.00",58.98,598,0
+TOTAL,,"85,280,126.00","27,153,439.40","58,126,686.60",31.84,598,0
+Programme 14 -COUNTY ASSEMBLY,,,,,,598,0
+,"SP 1 - (General Administration, plan-
+ning and Support Services)","514,324,858.00","283,241,182.00","231,083,676.00",55.07,598,0
+,"SP 2 -(Legislation and Representa-
+tion)","312,346,628.00","170,182,276.00","142,164,352.00",54.49,598,0
+,SP 3-(Staff Affairs and development),"51,015,800.00","29,900,644.00","21,115,156.00",58.61,598,0
+TOTAL,,"877,687,286.00","483,324,102.00","394,363,184.00",55.07,598,0
+GRAND TOTAL,,"7,664,537,188.00","3,971,884,714.45","3,692,652,473.55",51.82,598,0

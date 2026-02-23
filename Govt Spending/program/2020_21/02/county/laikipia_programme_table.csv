@@ -1,16 +1,16 @@
 Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance,Absorption (%),page_number,table_index
-"Education, Youth & Sports",,,,,,191,2
+"Education, Youth & Sports",,,,,,191,0
 "General Adminis-
 tration & Planning
-services",Personnel services,"1,800,000","385,600","1,414,400",21.4,191,2
-,Administration Services,"5,777,793","1,023,900","4,753,893",17.7,191,2
+services",Personnel services,"1,800,000","385,600","1,414,400",21.4,191,0
+,Administration Services,"5,777,793","1,023,900","4,753,893",17.7,191,0
 "Sports, Arts and Social
-Services",Talent Development Services,"500,000",,"500,000",-,191,2
-,Sport Development and Promotion,"7,500,000","283,100","7,216,900",3.8,191,2
-,Child care services,"2,500,000","906,810","1,593,190",36.3,191,2
-,Social and Cultural Development,"7,200,000",,"7,200,000",-,191,2
+Services",Talent Development Services,"500,000",,"500,000",-,191,0
+,Sport Development and Promotion,"7,500,000","283,100","7,216,900",3.8,191,0
+,Child care services,"2,500,000","906,810","1,593,190",36.3,191,0
+,Social and Cultural Development,"7,200,000",,"7,200,000",-,191,0
 Education and Training,Vocational Education and Training,"97,680,795","12,326,406","85,354,389",12.6,192,0
 ,"Collaboration And Partnership on Skills
 and Technology Transfer","3,500,000",,"3,500,000",-,192,0
@@ -29,6 +29,57 @@ provement services","County Assembly Infrastructure improve-
 ment","101,092,291",,"101,092,291",-,192,0
 Sub-total,,"596,786,041","264,376,725","332,409,316",44.3,192,0
 ,,,,,,192,0
+,Essential Health Institutions & Services,"132,261,404","18,228,721","114,032,683",13.8,192,0
+,"Administrative project planning
+and implementation services","65,605,000",,"65,605,000",100,192,0
+"Curative & Rehabilita-
+tive Services",Strategic Health Interventions,"6,000,000","126,200","5,873,800",2.1,192,0
+,"Emergency Referral & Rehabilitative
+Services","76,784,000","1,738,760","75,045,240",2.2,192,0
+,Use of Goods & Services,"82,768,595","44,243,589","38,525,006",53.4,192,0
+,"Community Health Strategy,
+Advocacy, and Surveillance","4,000,000",,"4,000,000",100,192,0
+,Strategic Health Interventions,"6,000,000","1,527,000","4,473,000",2.5,192,0
+,Social Health Insurance Scheme,"8,000,000",,"8,000,000",100,192,0
+,Public Health Promotion & Nutrition,"3,300,000.0",,"3,300,000",100,192,0
+,"Community Health Strategy, Advocacy, and
+Surveillance","95,929,000","6,720,298","89,208,702",6.9,192,0
+,Participatory Budgeting Support Services,"4,000,000",,"4,000,000",100,192,0
+"Nanyuki Referral
+Hospital","Emergency Referral & Rehabilitative
+Services","101,757,133","20,480,173","81,276,960",20.1,192,0
+"Nyahururu Referral
+Hospital","Emergency Referral & Rehabilitative
+Services","85,699,071","30,437,627","55,261,444",35.5,192,0
+Sub-total,,"761,084,274","123,502,368","637,581,906",,192,0
+,,,,,,192,0
+"Infrastructure, Physical Planning & Lands",,,,,,192,0
+"Administration,
+Planning and Support
+Services",Administration Services,"3,314,000","2,798,901","515,099",84.5,192,0
+,Planning & Financial Management,"2,790,000",998700,"1,791,300",35.8,192,0
+"Land & Housing Man-
+agement",Housing Policy Development,"4,000,000","20,000","3,980,000",0.5,192,0
+"Physical Planning &
+Survey",Land Management,"10,000,000",-,"10,000,000",-,192,0
+,Survey & Planning Services,"17,696,000","6,652,300","11,043,700",37.6,192,0
+"Public Works Service
+delivery Improvement",County Building Construction Standard,"4,200,000","697,400","3,502,600",16.6,192,0
+"Roads Network Im-
+provement and Urban
+Development",Roads Network Improvement and Bridges,"329,149,511",-,"329,149,511",-,192,0
+,Urban Developmeny,"40,000,000",-,"40,000,000",-,192,0
+,Road Network Maintenance,"279,392,783","65,071,040","214,321,743",23.3,192,0
+,Heavy Equipment Maintenance,"15,000,000",-,"15,000,000",-,192,0
+,Road Reserve Maintenance,"10,000,000",-,"10,000,000",-,192,0
+"Critical Infrastructure
+Rehabilitation",Interward bridge construction,"16,000,000",-,"16,000,000",-,192,0
+,Managed Specialized Equipment,"120,000,000",-,"120,000,000",-,192,0
+"Renewable Energy
+Services",County Renewable/Green Energy Services,"1,036,268",-,"1,036,268",-,192,0
+Sub-total,,"852,578,562","76,238,341","776,340,221",8.9,192,0
+,,,,,,192,0
+"Trade, Tourism & Cooperatives",,,,,,192,0
 "General Adminis-
 tration & Planning
 services",Administration Services,"9,316,496","1,559,527","7,756,969",16.7,193,0
@@ -52,3 +103,34 @@ Trade and Investment,Trade promotion Services,"2,500,000","685,730","1,814,270",
 ,,,,,,193,0
 Sub-total,,"147,055,721","37,487,178","109,568,543",25.5,193,0
 ,,,,,,193,0
+"Livestock Resources
+Management & Devel-
+opment","Animal Health and Disease Management
+and Control","414,148,713","18,210,384","395,938,329",4.40,194,0
+,"Livestock Resource Development and
+Management","4,273,872","103,350.00","4,170,522",2.42,194,0
+Fisheries Development,Fisheries Development and Management,"11,175,863",,"11,175,863",-,194,0
+Sub-total,,"620,310,149","21,681,460","598,628,689",3.50,194,0
+,,,,,,194,0
+Finance & Economic Planning,,,,,,194,0
+"General Adminis-
+tration & Planning
+Services",Headquarter administration services,"128,150,000","49,318,542","78,831,458",38.5,194,0
+"Administration,
+Planning & Support
+Services",Personnel Services,"2,450,000","1,038,800","1,411,200",42.4,194,0
+,Infrastructural Services,"29,178,340","18,560,700","10,617,640",63.6,194,0
+"Public Finance Man-
+agement Services",Internal Audit Services,"9,000,000","2,353,358","6,646,642",26.1,194,0
+,County Treasury Administrative Services,"728,759,542","246,788,025","481,971,517",33.9,194,0
+,Revenue collection services,"39,000,000","19,500,000","19,500,000",50.0,194,0
+,Fleet and Logistics,"5,800,000","2,560,000","3,240,000",44.1,194,0
+,Supply chain management services,"14,394,223","4,005,609","10,388,614",27.8,194,0
+"Development Planning
+Services",Monitoring and Evaluation Services,"9,580,000","1,890,560","7,689,440",19.7,194,0
+,Strategic Partnership & Collaboration,"13,663,022",0,"13,663,022",0.0,194,0
+,"Research, Statistics & Documentation","10,120,000","1,780,900","8,339,100",17.6,194,0
+,Participatory Budgeting,"14,033,899","1,230,000","12,803,899",8.8,194,0
+,Intergovernmental Relations,"39,016,747","56,343,428","-17,326,681",144.4,194,0
+Sub-total,,"1,043,145,773","405,369,922","637,775,851",38.9,194,0
+GRAND TOTAL,,"7,919,923,421","2,204,029,174","5,715,894,247",27.8,194,0

@@ -3,33 +3,33 @@ mates (Kshs.)","Actual Expen-
 diture (Kshs.)","Variance
 (Kshs.)","Absorption
 Rate (%",page_number,table_index
-"Agriculture, Livestock Development and Fisheries Development",,,,,,350,1
-Agriculture,Crop development and management,"20,000,000",-,"20,000,000",-,350,1
+"Agriculture, Livestock Development and Fisheries Development",,,,,,350,0
+Agriculture,Crop development and management,"20,000,000",-,"20,000,000",-,350,0
 ,"General administration, planning & sup-
-port service","700,475,709","280,169,256","420,306,453",40.0,350,1
-Fisheries,Fisheries Development,"9,775,756","2,201,000","7,574,756",22.5,350,1
+port service","700,475,709","280,169,256","420,306,453",40.0,350,0
+Fisheries,Fisheries Development,"9,775,756","2,201,000","7,574,756",22.5,350,0
 ,"General administration, planning & sup-
-port service","19,015,244","15,584,066","3,431,178",82.0,350,1
+port service","19,015,244","15,584,066","3,431,178",82.0,350,0
 Livestock,"Livestock Resources Management and
-Development","8,124,999",-,"8,124,999",-,350,1
+Development","8,124,999",-,"8,124,999",-,350,0
 ,"General administration, planning & sup-
-port service","16,884,660","2,035,000","14,849,660",12.1,350,1
+port service","16,884,660","2,035,000","14,849,660",12.1,350,0
 Veterinary,"General administration, planning & sup-
-port service","11,800,640","7,286,500","4,514,140",61.7,350,1
+port service","11,800,640","7,286,500","4,514,140",61.7,350,0
 ,"Livestock Resources Management and
-Development","1,130,000",,"1,130,000",-,350,1
-,Veterinary services,"9,894,605",,"9,894,605",-,350,1
+Development","1,130,000",,"1,130,000",-,350,0
+,Veterinary services,"9,894,605",,"9,894,605",-,350,0
 "Macalder Sheep
-& Goat Station",Cooperative development,"780,000",,"780,000",-,350,1
-Sub- total,,"797,881,613","307,275,822","490,605,791",38.5,350,1
-County Assembly,,,,,,350,1
+& Goat Station",Cooperative development,"780,000",,"780,000",-,350,0
+Sub- total,,"797,881,613","307,275,822","490,605,791",38.5,350,0
+County Assembly,,,,,,350,0
 "General adminis-
 tration and support
-services",Administrative services,"18,240,462","8,155,275","10,085,187",44.7,350,1
+services",Administrative services,"18,240,462","8,155,275","10,085,187",44.7,350,0
 "Oversight
 management
-services",Committee management services,"130,200,000","46,968,557","83,231,443",36.1,350,1
-Legislative services,Representation,"102,200,000","3,500,000","98,700,000",3.4,350,1
+services",Committee management services,"130,200,000","46,968,557","83,231,443",36.1,350,0
+Legislative services,Representation,"102,200,000","3,500,000","98,700,000",3.4,350,0
 "General
 administration
 and support
@@ -197,3 +197,34 @@ Services (ICT)","32,639,169","7,513,200","25,125,969",23.0,353,0
 "Ferries and
 Harbours",Sub County Administration Services,"19,100,000","11,705,705","7,394,295",61.3,353,0
 Sub total,,"1,062,901,955","501,628,376","561,273,579",47.2,353,0
+"Roads, Transport and Public Works",,,,,,354,0
+Roads,"General administration, planning","82,964,494","51,453,233","31,511,261",62.0,354,0
+,"Road Development, Maintenance and
+Management","734,841,240",-,"734,841,240",-,354,0
+Transport,"Road Development, Maintenance and
+Management.","260,000,000",-,"260,000,000",-,354,0
+Public Works,"General administration, planning & sup-
+port service-All Sectors","8,000,000","3,100,740","4,899,260",38.8,354,0
+,Transport Infrastructure Development,"20,000,000",,"20,000,000",-,354,0
+Sub total,,"1,105,805,734","54,553,973","1,051,251,761",4.9,354,0
+Trade Tourism and Cooperative Development,,,,,,354,0
+Trade,Trade development,"83,798,433",,"83,798,433",-,354,0
+,"General administration, planning & sup-
+port service-All Sectors","90,679,646","45,969,621","44,710,025",50.7,354,0
+,Liquor Licensing and Control Services,"2,500,000",,"2,500,000",-,354,0
+,Legal Metrology Services,"1,500,000",,"1,500,000",-,354,0
+Industrialisation,Industrial development and investment,"41,000,000",,"41,000,000",-,354,0
+Tourism,Commerce and tourism development,"4,000,000",,"4,000,000",-,354,0
+Cooperatives,Cooperative development,"2,000,000","500,000","1,500,000",25.0,354,0
+Sub total,,"225,478,079","46,469,621","179,008,458",20.6,354,0
+Water and Energy,,,,,,354,0
+"Water Supply
+and Management
+Services",Rural Water Services,"303,748,281",-,"303,748,281",-,354,0
+,General administration,"69,693,009","24,262,748","45,430,261",34.8,354,0
+,Urban Water Supply & Management,"25,247,316","17,657,092","7,590,224",69.9,354,0
+"Alternative
+Energy Services",Alternative Energy Technologies,"62,026,046",-,"62,026,046",-,354,0
+,Conventional Power Services,"2,500,000",-,"2,500,000",-,354,0
+Sub total,,"463,214,652","41,919,840","421,294,812",9.0,354,0
+Grand total,,"10,206,987,741","4,127,969,908","6,079,017,833",40.4,354,0

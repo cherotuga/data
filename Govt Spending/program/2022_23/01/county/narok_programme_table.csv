@@ -3,10 +3,10 @@ Head,Program,Description,"Approved Budget
 (Kshs.)","Variance
 (Kshs.)","Absorption
 (%)",page_number,table_index
-0,,"Default Value ( Non-
-Departmental)",0,"2,596,600.00","-2,596,600.00",0.0%,359,1
-,1002004610,"Environment Manage-
-ment and Protection",0,0,0,0.0%,359,1
+0,,"Default Value ( Non
+Departmental)",-,"0 2,596,600.00","-2,596,600.00",0.0%,359,0
+,1002004610,"Environment Manage
+ment and Protection",-,0 0,0,0.0%,359,0
 ,703004610,"Economic Policy and
 County Planning",0,0,0,0.0%,360,0
 ,701004610,"General Administra-
@@ -277,3 +277,10 @@ vices","179,253,822.00",0,"179,253,822.00",0.0%,364,0
 tion and Support Ser-
 vices","23,486,530.00",0,"23,486,530.00",0.0%,364,0
 4624000300,,,"7,189,648.00",0,"7,189,648.00",0.0%,364,0
+,301004610,"General Administra-
+tion and Support Ser-
+vices","7,189,648.00",0,"7,189,648.00",0.0%,365,0
+4919000100,,County Assembly,0,0,0,0.0%,365,0
+,401004610,"Preventive &Promotive
+Health Services",0,0,0,0.0%,365,0
+,,Grand Total,"12,109,240,000.00","1,963,852,645.75","10,145,387,354.25",16.2%,365,0

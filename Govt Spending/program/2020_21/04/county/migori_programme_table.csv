@@ -2,19 +2,19 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs.),"Absorption
 (%)",page_number,table_index
-"Agriculture, Livestock and Fisheries Development",,,,,,277,1
+"Agriculture, Livestock and Fisheries Development",,,,,,277,0
 "Policy, Planning, Gen-
 eral Administration
-and Support Services",General administration (Agriculture),"158,761,939","154,269,774","4,492,165",97.2,277,1
+and Support Services",General administration (Agriculture),"158,761,939","154,269,774","4,492,165",97.2,277,0
 ,"Field Extension Services and Support Pro-
-gramme (agriculture","6,170,000","5,796,209","373,791",93.9,277,1
-,General administration (Livestock),"6,109,760","4,805,500","1,304,260",78.7,277,1
-,General administration (Veterinary),"7,689,850","6,839,080","850,770",88.9,277,1
-,General administration (Fisheries),"6,798,140","5,418,000","1,380,140",79.7,277,1
+gramme (agriculture","6,170,000","5,796,209","373,791",93.9,277,0
+,General administration (Livestock),"6,109,760","4,805,500","1,304,260",78.7,277,0
+,General administration (Veterinary),"7,689,850","6,839,080","850,770",88.9,277,0
+,General administration (Fisheries),"6,798,140","5,418,000","1,380,140",79.7,277,0
 ,"Field Extension Services and Support Pro-
-gramme (Fisheries)","3,610,500","123,868","3,486,632",3.4,277,1
+gramme (Fisheries)","3,610,500","123,868","3,486,632",3.4,277,0
 ,"Field Extension Services and Support Pro-
-gramme (Veterinary))","382,000",-,"382,000",-,277,1
+gramme (Veterinary))","382,000",-,"382,000",-,277,0
 ,Donor Fund,"293,075,239","128,696,978","164,378,261",43.9,278,0
 ,Sub-total,"482,597,428","305,949,410","176,648,018",63.4,278,0
 "Livestock production
@@ -214,3 +214,52 @@ ment services",Cooperative Development Services,"376,000","376,001",(1),100,280,
 Administrative Sup-
 port Services","Policy, Planning and Monitoring Services","55,439,019","55,437,482","1,538",100,280,0
 ,Sub total,"55,439,019","55,437,482","1,538",100,280,0
+"Investment promotion,
+trade and enterprise
+development services",Trade Development and Promotion SME,"450,000","450,000",-,100,281,0
+,Trade Development and Promotion SME,"69,011,061","18,426,315","50,584,746",26.7,281,0
+,"Trade Infrastructure Development Ser-
+vices","59,521,214","31,068,013","28,453,201",52.2,281,0
+,Sub total,"128,982,275","49,944,328","79,037,947",38.7,281,0
+"Legal Metrology Ser-
+vices",Verification,"100,000","100,000",-,100,281,0
+,Inspection,"100,000","100,000",-,100,281,0
+,Calibration of Standards,"140,000","140,000",-,100,281,0
+,"Standards and Instrumentation Equip-
+ment","492,268","492,000",268,99.9,281,0
+,Sub total,"832,268","832,000",268,100,281,0
+"Alcoholic drinks and
+drug abuse control",Enforcement Services,"1,300,000","1,299,567",433,100,281,0
+,Sub total,"1,300,000","1,299,567",433,100,281,0
+,Grand Total,"188,829,562","109,788,718","79,040,844",58.1,281,0
+Water and Energy,,,,,,281,0
+"General Administra-
+tion, Planning & sup-
+port Service",,"53,581,692","57,680,214","(4,098,522)",107.6,281,0
+,Sub total,"53,581,692","57,680,214","(4,098,522)",107.6,281,0
+"Water supply and man-
+agement services",Rural Water Services,"279,290,157","164,755,005","114,535,152",59.0,281,0
+,Urban Water Services,"25,945,000","22,933,672","3,011,328",88.4,281,0
+,Sub total,"305,235,157","187,688,677","117,546,480",61.5,281,0
+"Alternative Energy Ser-
+vices",Alternative Energy Technologies,"5,000,000","4,837,043","162,958",96.7,281,0
+,Sub total,"5,000,000","4,837,043","162,958",96.7,281,0
+General administration,General administration(PSM),"855,000",-,"855,000",-,281,0
+,Sub total,"855,000",-,"855,000",-,281,0
+,Grand Total,"364,671,849","250,205,934","114,465,916",68.6,281,0
+County Assembly,,,,,,281,0
+"Oversight Management
+services",Committees Management Services,"179,562,000","198,839,762","(19,277,762)",110.7,281,0
+,sub-total,"179,562,000","198,839,762","(19,277,762)",110.7,281,0
+"General administra-
+tion and supportive
+service(Clerk Depart-
+ment)",Administrative Services,"617,272,225","581,483,611","35,788,614",94.2,281,0
+,Car Grant (Non-ceiling item),"120,000,000","118,000,000","2,000,000",98.3,281,0
+,sub-total,"737,272,225","699,483,611","37,788,614",94.9,281,0
+"General administration
+and supportive service",Administrative Services,"40,000,000","56,494,634","(16,494,634)",141.2,281,0
+,Development,"50,000,000","42,374,670","7,625,330",84.7,281,0
+,sub-total,"90,000,000","98,869,304","(8,869,304)",109.9,281,0
+,Grand Total,"1,006,834,225","997,192,677","9,641,548",99.,281,0
+Grand Total,,"9,156,789,688.97","7,334,564,159.25","1,822,225,530",80.1,281,0

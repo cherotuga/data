@@ -2,23 +2,23 @@ col_0,Programme,"Approved Bud-
 get (Kshs)","Actual Pay-
 ments (Kshs)",Variance (Kshs.),"Absorption
 Rate (%)",page_number,table_index
-Department of the County Assembly,,,,,,429,1
-Sub total,,"833, 070, 587","198, 362, 934","634, 707, 653",23.8,429,1
-010100,"Policy planning, general administration","333, 926, 193","95, 650, 732","238, 275, 461",28.6,429,1
-070800,Committee management services,"23, 959, 000","10, 466, 500","13, 492, 500",43.7,429,1
-070900,Legislation and representation services,"475, 185, 394","92, 245, 702","382, 939, 691",19.4,429,1
-Department of County Executive,,,,,,429,1
-070100,General administration and support services,"401, 490, 445","118, 525, 262","282, 965, 183",29.5,429,1
-subtotal,,"401, 490, 445","118, 525, 262","282, 965, 183",29.5,429,1
-070100,General administration and support services,"20, 000, 000","204, 000","19, 796, 000",1.0,429,1
-070600,Governance and coordination services,"47, 671, 880","6, 391, 400","41, 280, 480",13.4,429,1
-subtotal,,"67, 671, 880","6, 595, 400","61, 076, 480",9.7,429,1
-Department of Finance and economic planning,,,,,,429,1
-050400,ICT Services,"13, 100, 000","797, 500","12, 302, 500",6.1,429,1
-070100,General administration and support services,"343, 600, 913","190, 145, 623","153, 455, 290",55.3,429,1
-070200,Budget management,"360, 000, 000","161, 140, 228","198, 859, 772",44.8,429,1
-070500,Resource mobilisation,"25, 285, 542","1, 845, 450","23, 440, 092",7.3,429,1
-Sub total,,"741, 986, 455","353, 928, 802","388, 057, 653",47.7,429,1
+Department of the County Assembly,,,,,,429,0
+Sub total,,"833, 070, 587","198, 362, 934","634, 707, 653",23.8,429,0
+010100,"Policy planning, general administration","333, 926, 193","95, 650, 732","238, 275, 461",28.6,429,0
+070800,Committee management services,"23, 959, 000","10, 466, 500","13, 492, 500",43.7,429,0
+070900,Legislation and representation services,"475, 185, 394","92, 245, 702","382, 939, 691",19.4,429,0
+Department of County Executive,,,,,,429,0
+070100,General administration and support services,"401, 490, 445","118, 525, 262","282, 965, 183",29.5,429,0
+subtotal,,"401, 490, 445","118, 525, 262","282, 965, 183",29.5,429,0
+070100,General administration and support services,"20, 000, 000","204, 000","19, 796, 000",1.0,429,0
+070600,Governance and coordination services,"47, 671, 880","6, 391, 400","41, 280, 480",13.4,429,0
+subtotal,,"67, 671, 880","6, 595, 400","61, 076, 480",9.7,429,0
+Department of Finance and economic planning,,,,,,429,0
+050400,ICT Services,"13, 100, 000","797, 500","12, 302, 500",6.1,429,0
+070100,General administration and support services,"343, 600, 913","190, 145, 623","153, 455, 290",55.3,429,0
+070200,Budget management,"360, 000, 000","161, 140, 228","198, 859, 772",44.8,429,0
+070500,Resource mobilisation,"25, 285, 542","1, 845, 450","23, 440, 092",7.3,429,0
+Sub total,,"741, 986, 455","353, 928, 802","388, 057, 653",47.7,429,0
 070200,Budget formulation and management,"114, 521, 474","30, 655, 150","83, 866, 324",26.7,430,0
 Sub total,,"114, 521, 474","30, 655, 150","83, 866, 324",26.7,430,0
 070400,County financial management & control,"3, 323, 155","512, 200","2, 809, 955",15.4,430,0

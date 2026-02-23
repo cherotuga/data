@@ -2,8 +2,8 @@ Programme,Sub- Programme,"Approved Bud-
 get (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs),"Absorption
 (%)",page_number,table_index
-Legislation and Oversight,Legislation and Oversight,"690,254,050","434,943,432","255,310,618",63.0,142,2
-Sub Total,,"690,254,050","434,943,432","255,310,618",63.0,142,2
+Legislation and Oversight,Legislation and Oversight,"690,254,050","434,943,432","255,310,618",63.0,142,0
+Sub Total,,"690,254,050","434,943,432","255,310,618",63.0,142,0
 "Office of the Governor and
 Deputy Governor",070601 County Executive Services,"307,762,053","186,310,984","121,451,069",60.5,143,0
 "County Executive Adminis-
@@ -69,3 +69,58 @@ Sports,"090801 Development of Sports and Sports Fa-
 cilities","12,500,000",-,"12,500,000",-,143,0
 ,"091401 Management & Development of Sports
 and Sports Facilities","16,288,000","10,350,000","5,938,000",63.5,143,0
+Social Services,090702 Social Services,"5,054,000","4,404,966","649,034",87.2,144,0
+,"091601Control & Campaign Against Drug &
+Substance Abuse","3,084,000","3,084,000",-,100.0,144,0
+,"091701 Preservation & Promotion of Heritage
+and Culture","334,000","334,000",-,100.0,144,0
+Children Services,091101 Child Community Support Services,"5,797,000","5,797,000",-,100.0,144,0
+Sub Total,,"43,057,000","23,969,966","19,087,034",55.7,144,0
+"Trade Development and In-
+vestment",030401 General Administration and Planning,"37,063,666","18,855,471","18,208,195",50.9,144,0
+,"030103 Capacity Building for Traders and
+SME's","357,000","54,600","302,400",15.3,144,0
+,"030104 promotion, Development & Growth of
+Trade","37,670,653","5,424,411","32,246,243",14.4,144,0
+,"030105 Fair Trade Practices and Consumer
+Protection","350,000","186,500","163,500",53.3,144,0
+"Tourism Development and
+Marketing",030302 Tourism promotion and Marketing,"2,257,000","140,199","2,116,801",6.2,144,0
+,"030304 International Tourism Promotion and
+Marketing","410,000","184,800","225,200",45.1,144,0
+,030305 Promotion of Industrial Development,"1,905,000","548,100","1,356,900",28.8,144,0
+,030306 Provision of Industrial Training,"1,230,000","80,399","1,149,602",6.5,144,0
+"Cooperative Development
+and Marketing",030101 General Administration & Planning,"34,096,438","4,816,820","29,279,618",14.1,144,0
+,"030405 Cooperative Advisory and Extension
+Services","3,960,000","333,299","3,626,701",8.4,144,0
+,030406 Cooperative Education and Training,"2,450,000","340,399","2,109,601",13.9,144,0
+,"030407 Cooperative Governance and Account-
+ability","283,300","155,800","127,500",55.0,144,0
+Cooperative Audit Services,"030603 Inspections and Investigations for Co-
+operatives","174,200","108,999.9","65,200",62.6,144,0
+Sub Total,,"122,207,257","31,229,796","90,977,461",25.6,144,0
+Water Supply Services,090101 Water and Irrigation,"48,934,000","24,624,382","24,309,618",50.3,144,0
+Energy Programme,090301 Energy Services,"580,000","250,800","329,200",43.2,144,0
+NEMA,"090502 Environment Management and Protec-
+tion","50,341,600","31,234,588","19,107,012",62.0,144,0
+Water,090701 General Administration & Planning,"65,715,308","27,543,585","38,171,723",41.9,144,0
+Sub Total,,"165,570,908","83,653,355","81,917,553",50.5,144,0
+Land and Physical Planning,010601 General Administration and Planning,"35,638,028","10,938,326","24,699,702",30.7,144,0
+,010604 County Spatial Planning,"655,000","353,370","301,630",53.9,144,0
+,010605 Town Zoning and Mapping,"71,302,200",-,"71,302,200",-,144,0
+,010607 Survey and Mapping,"695,000","434,350","260,650",62.5,144,0
+Estate Management,011100 Estate Management,"500,000","312,480","187,520",62.5,144,0
+Sub Total,,"108,790,228","12,038,526","96,751,702",11.1,144,0
+Transport Management,020301 General Administration and Planning,"62,148,285","29,199,815","32,948,470",47.0,144,0
+Disaster Management,020401 Fire Fighting and Emergency Services,"1,658,000","1,306,739","351,261",78.8,144,0
+"Roads Development Mainte-
+nance and Management","020601 Construction and Maintenance of
+Roads and Bridges","228,131,775","142,592,438","85,539,337",62.5,144,0
+"Government Building Ser-
+vices",020701 Government Building Services,"3,260,000","908,840","2,351,160",27.9,144,0
+"Infrastructure Development,
+Maintenance and Manage-
+ment",020801 Infrastructure Development Services,"9,700,000","6,456,371","3,243,629",66.6,144,0
+Sub Total,,"304,898,060","180,464,203","124,433,857",59.2,144,0
+Grand Total,,"6,131,617,883","3,045,777,990","3,085,839,893",49.7,144,0

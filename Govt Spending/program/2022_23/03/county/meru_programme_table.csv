@@ -3,16 +3,16 @@ mentary 1 Budget
 Estimates","Actual Expendi-
 ture (Kshs.)",Variance (Kshs.),"Absorption Rate
 (%)",page_number,table_index
-,,A1,B,C=A-B,D=B/A*100,340,1
+,,A1,B,C=A-B,D=B/A*100,340,0
 Assembly,"Legislation and Repre-
-sentation","426,971,753","260,571,805","166,399,948",61.0,340,1
-,Legislative Oversight,"255,545,918","124,462,929","131,082,989",48.7,340,1
+sentation","426,971,753","260,571,805","166,399,948",61.0,340,0
+,Legislative Oversight,"255,545,918","124,462,929","131,082,989",48.7,340,0
 ,"General Admin, Plan-
-ning & Support","706,134,004","359,837,535","346,296,469",51.0,340,1
-Total,,"1,388,651,675","744,872,268","643,779,407",53.6,340,1
-Department: Office of The Governor,,,,,,340,1
+ning & Support","706,134,004","359,837,535","346,296,469",51.0,340,0
+Total,,"1,388,651,675","744,872,268","643,779,407",53.6,340,0
+Department: Office of The Governor,,,,,,340,0
 General Administration,"General Administra-
-tion","90,870,258","44,370,020","46,500,238",48.8,340,1
+tion","90,870,258","44,370,020","46,500,238",48.8,340,0
 ,,A1,B,C=A-B,D=B/A*100,341,0
 "Governor Press/
 Communication
@@ -136,3 +136,40 @@ Total,,"5,867,629,075","3,939,253,694","1,928,375,381",67.1,342,0
 "General Administra-
 tion-Roads","General Administra-
 tion-Roads","708,901,976","47,139,620","661,762,356",6.7,342,0
+,,A1,B,C=A-B,D=B/A*100,343,0
+Total,,"746,141,876","51,785,220","694,356,656",6.9,343,0
+"Department: 'Trade, Tourism & Cooperatives
+Development",,,,,,343,0
+Headquarters,Headquarters,,-,-,,343,0
+"Co-operatives Develop-
+ment","Co-operatives Devel-
+opment","35,855,307","2,761,600","33,093,707",7.7,343,0
+Tourism Development,Tourism Development,"40,102,650","6,545,507","33,557,143",16.3,343,0
+Trade Development,Trade Development,"93,773,413","5,400,431","88,372,982",5.8,343,0
+Total,,"169,731,370","14,707,538","155,023,832",8.7,343,0
+Department: 'Youth Affairs & Sports,,,,,,343,0
+General Administration,"General
+Administration",,,,,343,0
+Youth Affairs,Youth Affairs,"114,389,613","46,354,996","68,034,616",40.5,343,0
+Sports Development,Sports Development,"44,804,386","7,483,100","37,321,286",16.7,343,0
+"Arts and Culture
+Development","Arts and Culture
+Development","25,152,000","3,326,500","21,825,500",13.2,343,0
+Total,,"184,345,999","57,164,596","127,181,403",31.0,343,0
+Department: County Public Service Board,,,,,,343,0
+"Human Resource Manage-
+ment","Human Resource
+Management","28,750,369","17,864,098","10,886,271",62.1,343,0
+Total,,"28,750,369","17,864,098","10,886,271",62.1,343,0
+"Department: Environment, Natural Resources &
+Climate Change",,,,,,343,0
+General Administration,"General
+Administration","64,303,345","6,218,540","58,084,805",9.7,343,0
+"Environmental Manage-
+mental and climate change
+mitigation plans","Environmental Man-
+agemental and climate
+change mitigation
+plans","22,000,000",-,"45,500,592",-,343,0
+Total,,"86,303,345","6,218,540","25,381,460",7.2,343,0
+Grand Total,,"12,649,025,164","5,935,204,505","6,713,820,659",46.9,343,0

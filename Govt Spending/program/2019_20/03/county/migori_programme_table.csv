@@ -1,7 +1,7 @@
 Programme,Sub- Programme,"Approved Budget
 (Kshs.)","Actual Payments
 (Kshs.)",Variance (Kshs.),Absorption (%),page_number,table_index
-HEALTH,,,,,,228,2
+HEALTH,,,,,,228,0
 "Planning and administra-
 tive support services","Health Management Informative
 System","1,500,000","1,210,910","289,090",81,229,0
@@ -355,3 +355,8 @@ and legal framework","76,736,446","33,866,293","42,870,154",44,233,0
 "Alternative Energy
 Services",Green Energy Development,"76,311,281","14,468,388","61,842,893",19,233,0
 ,Sub total,"76,311,281","14,468,388","61,842,893",19,233,0
+"Operation And mainte-
+nance Of Rural Water Ser-
+vices",Water supplies and sewerage,"19,611,766",-,"19,611,766",-,234,0
+,Sub total,"19,611,766",-,"19,611,766",-,234,0
+Grand Total,,"9,541,861,428","4,014,312,923","5,527,548,505",42,234,0

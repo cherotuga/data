@@ -2,7 +2,7 @@ Programme,Sub- Programme,"Approved Bud-
 get (Ksh)","Actual Pay-
 ments (Ksh)",Variance,"Absorption
 (%)",page_number,table_index
-Legislation and Oversight,Legislation and Oversight,"1,006,961,558","508,503,778","498,457,78",0 50.5,172,1
+Legislation and Oversight,Legislation and Oversight,"1,006,961,558","508,503,778","498,457,78",0 50.5,172,0
 Sub Total,,"1,006,961,558","508,503,778","498,457,780",50.5,173,0
 "Office of the Governor and
 Deputy Governor",070601 County Executive Services,"303,048,284","125,168,100.58","177,880,183",41.3,173,0
@@ -121,3 +121,27 @@ Energy Programme,090301 Energy Services,"405,000","5,000.00","400,000",1.2,174,0
 "Cleaning and Waste Man-
 agement","090502 Environment Management and
 Protection","675,800","409,800.00","266,000",60.6,174,0
+Nema,090401 Waste Management Services,"101,508,439","56,499,441.75","45,008,997",55.7,175,0
+Sub Total,,"229,264,805","56,914,242","172,350,563",24.8,175,0
+"Land and Physical Plan-
+ning","010601 General Administration and
+Planning","26,533,028","14,410,131.75","12,122,896",54.3,175,0
+,010604 County Spatial Planning,"1,510,000","136,560.00","1,373,440",9.0,175,0
+,010605 Town Zoning and Mapping,"99,192,631",,"99,192,631",0.0,175,0
+,010607 Survey and Mapping,"505,000","126,500.00","378,500",25.0,175,0
+Housing Development,"010701 Improvement and Development
+of Human Settlements","420,000","144,000.00","276,000",34.3,175,0
+Sub Total,,"128,160,659","14,817,192","113,343,467",11.6,175,0
+Transport Management,"020301 General Administration and
+Planning","61,571,285","33,264,803.75","28,306,481",54.0,175,0
+Disaster Management,"020401 Fire Fighting and Emergency
+Services","4,507,000","2,235,165.00","2,271,835",49.6,175,0
+"Roads Development Main-
+tenance and Management","020601 Construction and Maintenance
+of Roads and Bridges","613,381,564","22,322,187.00","591,059,377",3.6,175,0
+"Infrastructure Develop-
+ment, Maintenance and
+Management","020801 Infrastructure Development
+Services","9,700,000","5,465,301.00","4,234,699",56.3,175,0
+Sub Total,,"689,159,849","63,287,457","625,872,392",9.2,175,0
+Grand Total,,"7,705,332,108","2,586,592,995","5,118,739,112",33.6,175,0

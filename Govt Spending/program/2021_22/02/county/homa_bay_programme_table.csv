@@ -2,32 +2,32 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)","Variance
 (Kshs.)",Absorption (%),page_number,table_index
-"Department of Agriculture, Livestock, Fisheries and Food Security",,,,,,110,1
+"Department of Agriculture, Livestock, Fisheries and Food Security",,,,,,110,0
 "Policy Planning, General
 Administration and Support
 Services","Policy and Planning Ser-
-vices","4,000,000",-,"4,000,000",-,110,1
+vices","4,000,000",-,"4,000,000",-,110,0
 ,"General Administration
-and Support Services","151,127,711","75,747,699","75,380,012",50.1,110,1
-,Sub total,"155,127,711","75,747,699","79,380,012",48.8,110,1
+and Support Services","151,127,711","75,747,699","75,380,012",50.1,110,0
+,Sub total,"155,127,711","75,747,699","79,380,012",48.8,110,0
 "Crop, Land and Agribusi-
-ness Development Services",Crop Development Services,"7,272,161","2,986,652","4,285,509",41.1,110,1
+ness Development Services",Crop Development Services,"7,272,161","2,986,652","4,285,509",41.1,110,0
 ,"Agribusiness Development
-Services","14,000,000",-,"14,000,000",-,110,1
+Services","14,000,000",-,"14,000,000",-,110,0
 ,"National Agriculture Rural
-Inclusive Growth","279,115,289",-,"279,115,289",-,110,1
+Inclusive Growth","279,115,289",-,"279,115,289",-,110,0
 ,"Agriculture Sector Develop-
-ment Support Programme","31,096,673",-,"31,096,673",-,110,1
-,Sub total,"331,484,123","2,986,652","328,497,471",0.9,110,1
+ment Support Programme","31,096,673",-,"31,096,673",-,110,0
+,Sub total,"331,484,123","2,986,652","328,497,471",0.9,110,0
 "Food Security Enhancement
-Services",Farm Input Access Services,"20,000,000",-,"20,000,000",-,110,1
+Services",Farm Input Access Services,"20,000,000",-,"20,000,000",-,110,0
 ,"Sub Sector Infrastructure
-Development Services","10,815,877",,"10,815,877",-,110,1
-,Subtotal,"30,815,877",-,"30,815,877",-,110,1
+Development Services","10,815,877",,"10,815,877",-,110,0
+,Subtotal,"30,815,877",-,"30,815,877",-,110,0
 "Fisheries Resources Develop-
-ment Services",Capture Fisheries,"12,000,000",-,"12,000,000",-,110,1
-,Farmed Fish Production,"8,000,000",-,"8,000,000",-,110,1
-,Sub total,"20,000,000",-,"20,000,000",-,110,1
+ment Services",Capture Fisheries,"12,000,000",-,"12,000,000",-,110,0
+,Farmed Fish Production,"8,000,000",-,"8,000,000",-,110,0
+,Sub total,"20,000,000",-,"20,000,000",-,110,0
 "Livestock Development
 Programme","Livestock Improvement and
 Development","2,939,000",-,"2,939,000",-,111,0
@@ -331,3 +331,4 @@ Services","56,784,000",-,"56,784,000",-,115,0
 ,"Environmental Manage-
 ment Services","26,135,430",-,"26,135,430",-,115,0
 ,Subtotal,"126,135,430",-,"126,135,430",-,115,0
+Grand Total,,"8,683,608,185","3,408,501,441","5,275,106,744",39.3%,116,0

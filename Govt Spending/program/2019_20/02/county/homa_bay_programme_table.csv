@@ -1,51 +1,51 @@
 Programme,Sub- Programme,Approved Budget (Kshs),"Actual Payments
 (Kshs)",Variance (Kshs.),"Absorption
 (%)",page_number,table_index
-"Department of Agriculture, Livestock, Fisheries and Food Security",,,,,,79,1
+"Department of Agriculture, Livestock, Fisheries and Food Security",,,,,,79,0
 "Policy Planning, General Ad-
 ministration and Support Ser-
-vices",Policy and Planning Services,"4,000,000",-,"4,000,000",-,79,1
+vices",Policy and Planning Services,"4,000,000",-,"4,000,000",-,79,0
 ,"General Administration and Sup-
-port Services","194,973,123","76,270,612","118,702,511",39.1,79,1
-,Sub total,"198,973,123","76,270,612","122,702,511",38.3,79,1
+port Services","194,973,123","76,270,612","118,702,511",39.1,79,0
+,Sub total,"198,973,123","76,270,612","122,702,511",38.3,79,0
 "Crop, Land and Agribusiness
-Development Services",Crop Development Services,"17,906,014",-,"17,906,014",-,79,1
-,Agribusiness Development Services,"25,687,000",-,"25,687,000",-,79,1
-,Land Development Services,"20,500,000",-,"20,500,000",-,79,1
+Development Services",Crop Development Services,"17,906,014",-,"17,906,014",-,79,0
+,Agribusiness Development Services,"25,687,000",-,"25,687,000",-,79,0
+,Land Development Services,"20,500,000",-,"20,500,000",-,79,0
 ,"National Agriculture Rural Inclusive
-Growth","350,000,000","10,021,200","339,978,800",2.9,79,1
+Growth","350,000,000","10,021,200","339,978,800",2.9,79,0
 ,"Agriculture Sector Development
-Support Programme","22,845,232",-,"22,845,232",-,79,1
-,Sub total,"436,938,246","10,021,200","426,917,046",2.3,79,1
+Support Programme","22,845,232",-,"22,845,232",-,79,0
+,Sub total,"436,938,246","10,021,200","426,917,046",2.3,79,0
 "Food Security Enhancement
-Services",Farm Input Access Services,"19,497,000",-,"19,497,000",-,79,1
+Services",Farm Input Access Services,"19,497,000",-,"19,497,000",-,79,0
 ,"Sub Sector Infrastructure Develop-
-ment Services","15,000,000",-,"15,000,000",-,79,1
-,Sub total,"34,497,000",-,"34,497,000",-,79,1
+ment Services","15,000,000",-,"15,000,000",-,79,0
+,Sub total,"34,497,000",-,"34,497,000",-,79,0
 "Fisheries Resources Develop-
-ment Services",Capture Fisheries,"12,442,238",-,"12,442,238",-,79,1
-,Farmed Fish Production,"54,581,800",-,"54,581,800",-,79,1
-,Sub total,"67,024,038",-,"67,024,038",-,79,1
+ment Services",Capture Fisheries,"12,442,238",-,"12,442,238",-,79,0
+,Farmed Fish Production,"54,581,800",-,"54,581,800",-,79,0
+,Sub total,"67,024,038",-,"67,024,038",-,79,0
 "Livestock Development Pro-
 gramme","Livestock Improvement and Devel-
-opment","36,352,000",-,"36,352,000",-,79,1
+opment","36,352,000",-,"36,352,000",-,79,0
 ,"Livestock Products Value Addition
-and Marketing","36,110,000",-,"36,110,000",-,79,1
+and Marketing","36,110,000",-,"36,110,000",-,79,0
 ,"Livestock Health and Disease Man-
-agement","5,613,000",-,"5,613,000",-,79,1
-,Sub total,"78,075,000",-,"78,075,000",-,79,1
-"Department of Tourism, Sports, Youth Gender, Culture and Social Services",,,,,,79,1
+agement","5,613,000",-,"5,613,000",-,79,0
+,Sub total,"78,075,000",-,"78,075,000",-,79,0
+"Department of Tourism, Sports, Youth Gender, Culture and Social Services",,,,,,79,0
 "Policy, Planning and General
 Administration services","General Administration and Sup-
-port Services","38,486,669","24,551,400","13,935,269",63.8,79,1
-,Policy and Planning Services,"2,000,000",-,"2,000,000",-,79,1
-,Sub total,"40,486,669","24,551,400","15,935,269",60.6,79,1
+port Services","38,486,669","24,551,400","13,935,269",63.8,79,0
+,Policy and Planning Services,"2,000,000",-,"2,000,000",-,79,0
+,Sub total,"40,486,669","24,551,400","15,935,269",60.6,79,0
 "Tourism and Culture Develop-
 ment Promotion Services","Tourism Development and Promo-
-tion Services","12,615,425",-,"12,615,425",-,79,1
+tion Services","12,615,425",-,"12,615,425",-,79,0
 ,"Cultural Development and Promo-
-tion Services","14,000,000",-,"14,000,000",-,79,1
-,Sub total,"26,615,425",-,"26,615,425",-,79,1
+tion Services","14,000,000",-,"14,000,000",-,79,0
+,Sub total,"26,615,425",-,"26,615,425",-,79,0
 "Social Development and Em-
 powerment Services",Gender and Women Empowerment,"1,895,000",-,"1,895,000",-,80,0
 ,"Social Development and Support
@@ -258,3 +258,28 @@ Legislative Services,Members welfare Support services,"323,630,788","170,661,122
 ,"Legislative development and ap-
 proval services","53,176,569","19,176,310","34,000,259",36.1,82,0
 ,Sub total,"376,807,357","189,837,432","186,969,925",50.4,82,0
+"Oversight and Control Ser-
+vices",Capacity building services,"8,000,000","3,993,600","4,006,400",49.9,83,0
+,Report writing services,"19,500,000","9,741,840","9,758,160",50.0,83,0
+,"Public participation and education
+services","12,081,120","5,908,402","6,172,718",48.9,83,0
+,Sub total,"39,581,120","19,643,842","19,937,278",49.6,83,0
+Ward Representation Services,Staff welfare support services,"51,619,464","19,849,995","31,769,469",38.5,83,0
+,Ward operations and maintenance,"84,000,000","47,283,300","36,716,700",56.3,83,0
+,Sub total,"135,619,464","67,133,295","68,486,169",49.5,83,0
+"Policy, Planning and Adminis-
+trative Support Services",Administrative support services,"234,525,916","91,074,532","143,451,384",38.8,83,0
+,Financial management Services,"145,698,720","44,065,662","101,633,058",30.2,83,0
+,"Assembly infrastructure develop-
+ment Services","122,283,799",-,"122,283,799",-,83,0
+,Sub total,"502,508,435","135,140,194","367,368,241",26.9,83,0
+Homa Bay Municipal Board,,,,,,83,0
+"Policy, Planning, General Ad-
+ministration and Support Ser-
+vices",Policy and Planning Services,"5,000,000","2,500,000","2,500,000",50.0,83,0
+,"Administration and Support Servic-
+es","13,150,000","1,500,000","11,650,000",11.4,83,0
+,Sub total,"18,150,000","4,000,000","14,150,000",22.0,83,0
+Urban development services,Project coordination services,"4,250,000",-,"4,250,000",-,83,0
+,Sub total,"4,250,000",-,"4,250,000",-,83,0
+Grand Total,,"8,337,742,696","2,878,467,180","5,459,275,516",34.5,83,0

@@ -18,7 +18,7 @@ The codebase follows a two-stage pipeline:
 - **Cross-Quarter Compatibility**: Handles different PDF formats (Q2 2023_24 patterns, etc.)
 - **Outputs**: Structured CSV files at `program/{year}/{quarter}/county/{county}_programme_table.csv`
 
-### Stage 2: Health Data Analysis (`baringo-scraping.py`)
+### Stage 2: Health Data Analysis (`baringo_scraping.py`)
 - Main driver for health spending analysis using hybrid classification approach
 - Combines keyword screening, semantic similarity (sentence-transformers), and contextual analysis
 - Validates subtotals against calculated values to ensure data integrity
@@ -27,14 +27,14 @@ The codebase follows a two-stage pipeline:
 ## Key Data Flow
 
 ```
-PDF Reports → program.py → CSV Files → baringo-scraping.py → Health Budget Excel Report
+PDF Reports → program.py → CSV Files → baringo_scraping.py → Health Budget Excel Report
 ```
 
 ### Data Processing Pipeline
 
 ```
 ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
-│   PDF Reports   │───►│   program.py    │───►│   CSV Files     │───►│ baringo-scraping│
+│   PDF Reports   │───►│   program.py    │───►│   CSV Files     │───►│ baringo_scraping│
 │    (Source)     │    │  (Extraction)   │    │   (Interim)     │    │    (Analysis)   │
 │ 47 Counties x   │    │                 │    │ 47 Counties x   │    │ Health Budget   │
 │ 4 Quarters x    │    │ • TOC Parsing   │    │ 4 Quarters x    │    │ Classification  │
@@ -55,15 +55,15 @@ Each PDF contains:
 #### Sequential Processing Flow
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────┐
-│ SEQUENTIAL ELEMENT PROCESSING (by Y-position, top to bottom)                   │
+│ SEQUENTIAL ELEMENT PROCESSING (by Y-position, top to bottom)                    │
 ├─────────────────────────────────────────────────────────────────────────────────┤
-│ 1. Extract & Sort Elements: text_lines + tables → sorted by Y-position         │
-│ 2. Process in Document Order:                                                  │
-│    • County Title (font_size >= 10) → START new county section                 │
-│    • Programme Tables → Assign to current_county                               │
-│    • "Recommendations" section → END county section                            │
-│ 3. Multi-page Continuity: headers_match() preserves table spans               │
-│ 4. Buffer Management: finalize_buffer() merges tables per county              │
+│ 1. Extract & Sort Elements: text_lines + tables → sorted by Y-position          │
+│ 2. Process in Document Order:                                                   │
+│    • County Title (font_size >= 10) → START new county section                  │
+│    • Programme Tables → Assign to current_county                                │
+│    • "Recommendations" section → END county section                             │
+│ 3. Multi-page Continuity: headers_match() preserves table spans                 │
+│ 4. Buffer Management: finalize_buffer() merges tables per county                │
 └─────────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -101,13 +101,25 @@ python program.py --year 2020 --quarter 2 --end-year 2021 --end-quarter 3
 ### Analyze Health Spending Data
 ```bash
 # Process all available health data (primary command)
-python baringo-scraping.py
+python baringo_scraping.py
 
 # Process specific years/quarters/counties
-python baringo-scraping.py --years 2019_20 2020_21 --quarters 01 02 --counties baringo nakuru
+python baringo_scraping.py --years 2019_20 2020_21 --quarters 01 02 --counties baringo nakuru
 
 # Specify output file
-python baringo-scraping.py --output "custom_health_analysis.xlsx"
+python baringo_scraping.py --output "custom_health_analysis.xlsx"
+```
+
+### File Management Best Practices
+```bash
+# Avoid creating junk files - use organized output locations
+python baringo_scraping.py --output "old_analysis_files/experiment_2025_01_14.xlsx"
+
+# For temporary testing, create in the archive directory
+python baringo_scraping.py --counties test_county --output "old_analysis_files/test_run.xlsx"
+
+# Production analysis should use the default location
+python baringo_scraping.py  # Creates program/health_budget_analysis.xlsx
 ```
 
 ## Directory Structure
@@ -118,13 +130,15 @@ python baringo-scraping.py --output "custom_health_analysis.xlsx"
 │   │   ├── baringo_programme_table.csv
 │   │   ├── bomet_programme_table.csv
 │   │   └── ... (47 counties)
+│   ├── health_budget_analysis.xlsx  # Current production analysis
 │   └── .../                   # Other years/quarters
+├── old_analysis_files/        # Archive directory for experimental/temporary analysis
 ├── 2019_20/                   # Source PDF files by financial year
 │   ├── 01/county/             # Quarter folders
 │   └── .../
 ├── jan2025/                   # Latest quarterly extracts
 ├── sep2024/                   # Previous quarterly extracts
-└── baringo-scraping.py        # Main health analysis driver
+└── baringo_scraping.py        # Main health analysis driver
 ```
 
 ## PDF Structure and Data Organization
@@ -137,6 +151,7 @@ The source PDFs follow this structure:
 
 The extracted CSVs maintain this hierarchy:
 - **Standard columns**: Programme, Sub-Programme, Approved Budget, Actual Payments
+- **Format Evolution**: 2019-2022 uses simple 2-column budgets; 2023_24+ uses Recurrent/Development split (6 columns)
 - **One file per county per quarter**: Enables granular analysis
 - **Preserved metadata**: Year, quarter, and county information maintained
 
@@ -160,24 +175,36 @@ The HealthBudgetAnalyzer uses a multi-step approach:
 
 ## Data Schema
 
-Standard CSV schema from PDF extraction:
+### CSV Schema Evolution
+
+**Simple Format (2019_20 - 2022_23):**
 - `programme` - Main programme/department name
-- `sub_programme` - Sub-programme or line item description  
+- `sub_programme` - Sub-programme or line item description
 - `approved_budget` - Approved budget amount (Kshs)
 - `actual_payments` - Actual expenditure (Kshs)
 
-Enhanced schema in health analysis:
+**Recurrent/Development Format (2023_24+):**
+- `programme` - Main programme/department name
+- `sub_programme` - Sub-programme or line item description
+- `approved_estimates_rec` - Approved recurrent budget (Kshs)
+- `approved_estimates_dev` - Approved development budget (Kshs)
+- `actual_expenditure_rec` - Actual recurrent expenditure (Kshs)
+- `actual_expenditure_dev` - Actual development expenditure (Kshs)
+- **Combined totals**: System automatically sums Rec + Dev for analysis
+
+### Enhanced Schema in Health Analysis:
 - Adds metadata: `county`, `year`, `quarter`
 - Classification details: `method`, `confidence`, `validation_status`
 - Data quality flags: completeness indicators and validation results
+- **Format-agnostic processing**: Works with both simple and Rec/Dev formats
 
 ## Testing Framework
 
-Regression testing ensures code changes don't break existing functionality.
+Comprehensive regression testing ensures code changes don't break existing functionality.
 
 ### Test program.py CSV Extraction
 ```bash
-# Run tests
+# Run CSV extraction tests
 python test_program.py
 
 # Add verified baseline line counts
@@ -187,19 +214,40 @@ python add_baseline.py --year 2019_20 --quarter 01 --county baringo --lines 134
 python add_baseline.py --discover
 ```
 
+### Test baringo_scraping.py Health Analysis
+```bash
+# Run health analysis regression tests
+python test_baringo_scraping.py
+
+# Add verified health records baselines
+python add_baseline.py --year 2019_20 --quarter 01 --county baringo --health-records 9
+
+# Discover all health records counts (runs analysis on each file)
+python add_baseline.py --discover --health-records
+```
+
 ### Pre-commit Hooks
 ```bash
 # Install pre-commit (optional)
 pip install pre-commit
 pre-commit install
 
-# Tests run automatically on git commit when program.py changes
+# Tests run automatically on git commit when program.py or baringo_scraping.py changes
 ```
 
 ### Test Structure
 - **`test_program.py`**: Validates CSV line counts match expected baselines
-- **`add_baseline.py`**: Helper to add verified line counts after manual PDF verification  
-- **`.pre-commit-config.yaml`**: Runs tests automatically on code changes
+- **`test_baringo_scraping.py`**: Validates health records counts and Excel export structure
+- **`add_baseline.py`**: Helper to add verified baselines for both CSV lines and health records  
+- **`.pre-commit-config.yaml`**: Runs both test suites automatically on code changes
+
+### Health Analysis Testing Features
+- **Health records count validation**: Per county/year/quarter combinations using direct function calls
+- **Excel export structure testing**: Validates 6-sheet output with proper columns (uses temporary files)
+- **Multi-file aggregation testing**: Ensures additive data across quarters/counties works
+- **Core functionality testing**: Verifies classification pipeline produces valid results
+- **Classification logic protection**: Catches changes in semantic model or keyword classification without overwriting production files
+- **Pre-commit safety**: Tests avoid modifying `program/health_budget_analysis.xlsx` during automated testing
 
 ## Testing/Debugging
 
@@ -211,7 +259,7 @@ header_debug = True            # Table header matching
 match_line_debug = True        # County name matching
 ```
 
-Enable detailed logging in `baringo-scraping.py`:
+Enable detailed logging in `baringo_scraping.py`:
 ```python
 # In HealthBudgetAnalyzer.__init__()
 self.debug_semantic = True
@@ -256,102 +304,97 @@ self.debug_check_health_context_ahead = True
 
 ---
 
-# ISSUE 1: HEALTH CLASSIFICATION FIXES - COMPLETED ✅
-**Problem**: HEALTH_DEPARTMENT_CONTEXT method causing false positives (e.g., Agricultural Development admin classified as health)
-**Solution**: Removed 6 contextual analysis functions, added simple 3-row adjacency check, applied text normalization for line breaks
-**Result**: Eliminates false positives while preserving legitimate health admin detection
+## Historical Issues (See GitHub Issues for Details)
 
-# ISSUE 2: SUBTOTAL VALIDATION - COMPLETED ✅
-**Problem**: After normalization, subtotal validation shows `no_explicit_subtotal` and blank `calculated_approved` values
-**Solution**: Fixed case-sensitive subtotal detection, updated position detection logic, added health-only validation filtering
-**Result**: Baringo 2019_20 Q1: 4 perfect matches (vs 0 before), Q4: 25 perfect matches with cross-quarter compatibility
-
-# ISSUE 3: Q2 2023_24 TABLE EXTRACTION FAILURE - RESOLVED ✅
-**Problem**: Empty 1-byte CSV files for all counties in 2023_24 Q2 due to county detection failure
-**Solution**: Added Q2-specific patterns for "County Government [County]" and "County Government of [County]" formats
-**Result**: Q2 extraction now works for all counties with proper headers and budget data
-
-# ISSUE 4: SPATIAL COUNTY BOUNDARY DETECTION - RESOLVED ✅
-**Problem**: Kakamega 2019_20 Q1 showing Kajiado's programme data due to incorrect table assignment above county heading
-**Solution**: Added Y-coordinate tracking and spatial validation to assign tables only when spatially below county headings
-**Result**: Eliminates cross-county data contamination, Kakamega empty (correct), Kajiado retains 104+ rows
-
-# ISSUE 5: SEQUENTIAL PROCESSING ARCHITECTURE - COMPLETED ✅
-**Problem**: Spatial validation approach was complex and relied on Y-coordinate geometry instead of document structure
-**Solution**: Implemented document-order element processing with title-bounded sections using county headings and "Recommendations"
-**Result**: Cleaner code, better performance, eliminates spatial validation complexity while preserving all functionality
-
-# ISSUE 6: ISIOLO TABLE POSITION ESTIMATION - RESOLVED ✅
-**Problem**: Isiolo 2019_20 Q1 extracting revenue table instead of programme table, missing 1.2B Kshs health spending on page 101
-**Solution**: Enhanced programme detection with negative filtering and flexible header combinations (Programme/Program/Sector + Approved/Actual)
-**Result**: Health data recovered (1.2B Kshs), correct programme table with 159 rows, cross-county compatible positioning
-
-# ISSUE 7: 4-CATEGORY HEADER MATCHING BROKE ALL COUNTIES - RESOLVED ✅
-**Problem**: Strict 4-category requirement (programme + sub-programme + budget + payment) broke 42 counties due to header variations like "Sub- Programme" vs "sub-programme"
-**Solution**: Added header normalization to handle spacing around hyphens: "Sub- Programme" → "sub-programme", "Sub -Programme" → "sub-programme"
-**Result**: All 47 counties now extract successfully with robust 4-category programme table detection
-
-# ISSUE 8: ELGEYO MARAKWET SPACE-SEPARATED SUB PROGRAMME HEADER - RESOLVED ✅
-**Problem**: Elgeyo Marakwet 2019_20 Q1 extraction failing with blank CSV despite having correct 4-category table structure on pages 67-69
-**Root Cause**: Table headers used "Sub Programme" (with space) instead of "Sub-Programme" (with hyphen), causing sub-programme keyword matching to fail
-**Solution**: Added "sub programme" to sub_programme_keywords list to handle both space and hyphen formats: `["sub-programme", "sub-program", "sub programme", "description"]`
-**Result**: ✅ Elgeyo Marakwet now extracts 129 rows of programme data including health spending ✅ Compatible with other counties using space format
-
-# ISSUE 9: KERICHO HYPHENATED LINE BREAK HEADERS - RESOLVED ✅
-**Problem**: Kericho 2019_20 Q1 failing extraction due to "Actual Pay-\nments" header (hyphenated line break)
-**Root Cause**: Header normalized to "actual pay-ments" but payment_keywords looked for "payments" without hyphen
-**Solution**: Enhanced header normalization to handle hyphenated line breaks with regex: `header_no_hyphens = re.sub(r'(\w)-\s*(\w)', r'\1\2', header_normalized)`
-**Result**: ✅ "Actual Pay-\nments" → "actual payments" matches keywords ✅ Handles all hyphenated word breaks systematically
-
-# ISSUE 10: HEADERLESS TABLE CONTINUATION - RESOLVED ✅
-**Problem**: Programme tables spanning multiple pages with headerless continuations (e.g., Kericho pages 117-120) were missed, only capturing ~27 rows from page 116
-**Root Cause**: `is_program_table()` required headers with keywords, failing on continuation tables that only contained data rows
-**Solution**: Added headerless continuation detection layer:
-- `is_programme_table_continuation()` - detects content patterns (programme codes, budget amounts, service descriptions)
-- `looks_like_revenue_table()` & `looks_like_department_table()` - negative filters to prevent false positives
-- `validate_programme_content_patterns()` - content-based validation using regex patterns
-- Zero disruption: `elif` branch only triggers when header-based detection fails
-**Result**: ✅ Kericho 2019_20 Q1: 27 → 112 rows (4x improvement) ✅ Captures pages 116-120 programme data ✅ Maintains 100% backward compatibility
-
-# ISSUE 11: FALSE COUNTY DETECTION POSITIVES - RESOLVED ✅
-**Problem**: Baringo 2019_20 Q4 showing wrong data from page 128 instead of pages 36-38
-**Root Cause**: Fuzzy county matching caused false positives - text fragments like `'opment'`, `'ing'`, `'Farming'` matched county names (`bomet`, `baringo`), creating spurious county sections that overwrote correct data
-**Solution**: Implemented exact county name matching:
-- Added `exact_match_county()` function for strict name matching
-- Enhanced `fuzzy_match_county()` with `require_exact=True` parameter
-- Applied exact matching to all county detection patterns while preserving flexible document structure matching
-**Result**: ✅ False positives eliminated ✅ Baringo Q4 shows correct pages 36-38 data ✅ All legitimate county headings preserved ✅ Backwards compatible
-
-# ISSUE 12: MISSING PAGE 38 PROGRAMME TABLE - RESOLVED ✅
-**Problem**: Baringo 2021_22 Q1 missing final programme table on page 38 with Grand Total (9.9B Kshs)
-**Root Cause**: Table Y-position estimation placed table after "Key Observations and Recommendations" section end marker due to faulty header matching finding wrong text line
-**Solution**: Fixed table positioning with 3-tier approach:
-- Added `str_squish()` function for proper header whitespace normalization
-- Implemented pdfplumber bounding box coordinates (Method 1)
-- Enhanced header matching with actual table content + Y > 700 filter (Method 2)
-- Improved fallback heuristic to place tables near page top (Method 3)
-**Result**: ✅ Page 38 table captured (34 additional rows) ✅ Grand Total included ✅ Correct processing order ✅ No regressions
-
-# ISSUE 13: BARINGO 2019_20 Q2 PAGE 35 TABLE POSITIONING - RESOLVED ✅
-**Problem**: Baringo 2019_20 Q2 missing final 8 lines from page 35 programme table (test expecting 174 lines, got 166)
-**Root Cause**: pdfplumber bounding box detection placed table at Y=190.6 (wrong position) while actual table content was at Y=787-653 (correct position). Method 1 (bbox) overrode Method 2 (header matching) which had low confidence score due to single-line scoring
-**Solution**: Enhanced table position detection with multi-line header scoring:
-- Centralized header keywords to module-level constants to eliminate duplication
-- Implemented multi-line scoring that accumulates scores across nearby header lines (within 20 pixels)
-- Method 2 override when high confidence (score ≥ 4) and large position difference (> 200 pixels)
-- Uses existing proven keyword lists from `is_programme_table()` function
-**Result**: ✅ Page 35 table captured (8 additional rows) ✅ Grand Total with 8.7B Kshs included ✅ Test passes ✅ Maintains centralized keyword management
+- **Issue #1**: Health classification fixes - eliminated false positives from contextual analysis
+- **Issue #2**: Subtotal validation - fixed case-sensitive detection and position logic
+- **Issue #3**: Q2 2023_24 table extraction failure - added county government format patterns
+- **Issue #4**: Spatial county boundary detection - prevented cross-county data contamination
+- **Issue #5**: Sequential processing architecture - simplified to document-order processing
+- **Issue #6**: Isiolo table position estimation - recovered 1.2B Kshs missing health data
+- **Issue #7**: 4-category header matching - normalized hyphen spacing variations
+- **Issue #8**: Elgeyo Marakwet sub-programme header - added space-separated format support
+- **Issue #9**: Kericho hyphenated line breaks - enhanced header normalization with regex
+- **Issue #10**: Headerless table continuation - added content-based detection for multi-page tables
+- **Issue #11**: False county detection positives - implemented exact name matching
+- **Issue #12**: Missing page 38 programme table - fixed 3-tier table positioning
+- **Issue #13**: Baringo Q2 page 35 positioning - added multi-line header scoring
 
 ---
 
 # SYSTEM STATUS ✅ PRODUCTION READY
 
-**Current Status**: All major implementation phases completed (2025-09-02)  
-**Latest Enhancement**: Exact county name matching - eliminates false positive county detections
-**Key Feature**: Strict county name matching while preserving flexible document structure patterns
-**Baringo 2019_20 Results**: Q4 extraction fixed - now shows correct pages 36-38 data (not page 128)
-**Implementation**: `exact_match_county()` + `require_exact=True` parameter prevents fuzzy fragment matches
-**Major Issues Resolved**: ✅ Cross-county data contamination ✅ Q2 2023_24 extraction ✅ Isiolo health data recovery (1.2B Kshs) ✅ Universal header compatibility ✅ Space-separated header formats ✅ Headerless continuation tables ✅ False county detection positives
-**Ready for**: Complete multi-county health spending analysis with robust programme table detection and accurate county boundary detection
+**Current Status**: All major implementation phases completed (2025-09-24)
+**Latest Enhancement**: 2024_25 Rec/Dev format detection fix with comprehensive debug logging
+**Key Features**: 
+- Sequential PDF processing with title-bounded county sections
+- Hybrid health classification (keyword + semantic + contextual)
+- Subtotal validation with reported vs calculated logic
+- Multi-file aggregation with Excel export
+- **Regression testing for both PDF extraction and health analysis**
+
+**Testing Framework**:
+- `test_program.py` validates CSV line counts per county/year/quarter
+- `test_baringo_scraping.py` validates health records counts and Excel structure (safe design avoids overwriting production files)
+- `add_baseline.py` supports both CSV lines and health records baselines
+- Precommit hooks automatically test both `program.py` and `baringo_scraping.py` changes
+
+**Major Issues Resolved**: ✅ Cross-county data contamination ✅ Q2 2023_24 extraction ✅ Isiolo health data recovery (1.2B Kshs) ✅ Universal header compatibility ✅ Space-separated header formats ✅ Headerless continuation tables ✅ False county detection positives ✅ Comprehensive regression testing framework ✅ **Rec/Dev budget format support (2023_24+)** ✅ **add_baseline.py year normalization fix** ✅ **Environment warnings suppression** ✅ **2024_25 Rec/Dev format detection**
+
+**Ready for**: Production use with full regression protection for both PDF extraction and health spending analysis across all 47 counties and multiple years, including new recurrent/development budget formats
+
+---
+
+# PLANNED ENHANCEMENTS 📋
+
+## Department Table Extraction Enhancement
+
+**Objective**: Extract department-level budget tables to preserve original departmental attribution in health spending analysis
+
+**Background**: Current system classifies health-related spending but loses original departmental context. For example, ICT department spending on hospital LAN installation gets classified as "Health Department" spending, obscuring the fact that it originates from the ICT budget.
+
+**Table Types Available** (from TOC analysis):
+- **Department Tables**: "Budget Allocation and Absorption Rate by Department" - shows department-level totals
+- **Programme Tables**: "Budget Execution by Programmes and Sub-Programmes" - shows programme-level details (currently extracted)
+
+**Proposed Implementation**:
+
+### Phase 1: Department Table Extraction
+- Extend `program.py` to extract department tables alongside programme tables
+- Add department table detection using TOC patterns: `Table X.Y: [County] County, Budget Allocation and Absorption Rate by Department`
+- Output department CSVs: `department/{year}/{quarter}/county/{county}_department_table.csv`
+
+### Phase 2: Department-Programme Mapping
+- Create mapping between departments and their programmes using document order/positioning
+- Track which programmes belong to which departments within each county section
+- Preserve this mapping metadata in programme CSV files
+
+### Phase 3: Enhanced Health Analysis
+- Modify `baringo_scraping.py` to include `original_department` field during classification
+- Department summary grouped by actual departments instead of hardcoded "Health"
+- Enable analysis like: "ICT Department: 50M health-related spending (hospital IT infrastructure)"
+
+**Expected Output**:
+```
+Department Summary:
+- Health Department: 1.9B (direct health services)
+- ICT Department: 50M (hospital LAN, CIMES system)
+- Finance Department: 200M (health administration)
+- Public Services: 30M (health facility support)
+```
+
+**Benefits**:
+- Preserves original government departmental structure
+- Enables cross-departmental health spending analysis
+- Maintains health classification while showing budget origins
+- Supports better understanding of health ecosystem spending
+
+**Status**: Planned - requires TOC analysis integration and department table extraction logic
+
+---
+
+# DATA QUALITY ISSUES
+
+**Known Issue**: 2024_25 source PDFs contain misaligned health sub-programmes under non-health parent programmes (e.g., "Primary Health Care" under "Agricultural Services"). This may cause underreporting due to non-health keyword veto. Requires manual review and correction.
 
 ---

@@ -4,33 +4,33 @@ ture (Kshs)",Variance (Kshs),"Implementation
 status (%)",page_number,table_index
 "Agriculture, Live-
 stock & Fisheries","Programme 1: General administration &
-planning",,,,,213,1
-,SP1. 1 General administration & planning,"613,328,912","205,129,621","408,199,291",33,213,1
+planning",,,,,213,0
+,SP1. 1 General administration & planning,"613,328,912","205,129,621","408,199,291",33,213,0
 ,"Programme 2: Land, Crop development &
-productivity",,,-,,213,1
+productivity",,,-,,213,0
 ,"SP2. 1 Land, Crop development & produc-
-tivity","35,462,343","562,870","34,899,473",2,213,1
+tivity","35,462,343","562,870","34,899,473",2,213,0
 ,"P3; Agribusiness and information manage-
-ment",,,-,-,213,1
+ment",,,-,-,213,0
 ,"SP3. 1 Agribusiness and information man-
-agement","168,298,835","12,828,649","155,470,186",8,213,1
+agement","168,298,835","12,828,649","155,470,186",8,213,0
 ,"Programme 4: Livestock Production, Man-
-agement and Development",,,-,-,213,1
+agement and Development",,,-,-,213,0
 ,"SP4. 1 Livestock Production, Management
-and Development","86,946,324","4,142,386","82,803,938",5,213,1
-,Total Budget,"904,036,414","222,663,526","681,372,887",25,213,1
+and Development","86,946,324","4,142,386","82,803,938",5,213,0
+,Total Budget,"904,036,414","222,663,526","681,372,887",25,213,0
 "Transport & Infra-
 structure","Programme 1: General administration &
-planning",,,-,-,213,1
-,SP1. 1 General administration & planning,"182,082,672","75,727,713","106,354,959",42,213,1
-,Programme 2: Road transport,,,-,,213,1
-,SP2. 1 Road transport,"926,897,647","77,875,548","849,022,100",8,213,1
-,P3; Infrastructure development,,,-,,213,1
-,SP3. 1 Infrastructure development,"34,735,276",-,"34,735,276",-,213,1
+planning",,,-,-,213,0
+,SP1. 1 General administration & planning,"182,082,672","75,727,713","106,354,959",42,213,0
+,Programme 2: Road transport,,,-,,213,0
+,SP2. 1 Road transport,"926,897,647","77,875,548","849,022,100",8,213,0
+,P3; Infrastructure development,,,-,,213,0
+,SP3. 1 Infrastructure development,"34,735,276",-,"34,735,276",-,213,0
 ,"Programme 2: Energy Infrastructure & de-
-velopment",,,-,-,213,1
-,SP4. 1 Energy Infrastructure & development,"69,741,288","1,478,600","68,262,688",2,213,1
-,Total Budget,"1,213,456,884","155,081,861","1,058,375,023",13,213,1
+velopment",,,-,-,213,0
+,SP4. 1 Energy Infrastructure & development,"69,741,288","1,478,600","68,262,688",2,213,0
+,Total Budget,"1,213,456,884","155,081,861","1,058,375,023",13,213,0
 "Trade, Industry &
 Cooperatives","Programme 1: General administration &
 planning",,,-,-,214,0
@@ -159,3 +159,32 @@ cation",,,-,-,215,0
 ,SP3. 1 Information and communication,"12,570,000","366,500","12,203,500",3,215,0
 ,"Programme 4:Enforcement and compli-
 ance",,,-,-,215,0
+,SP4. 1 Enforcement and compliance,"41,950,000","8,232,191","33,717,809",20,216,0
+,Programme 5:Volunteerism & mentorship,,,-,-,216,0
+,SP5. 1 Volunteerism & mentorship,-,-,-,-,216,0
+,"Programme 6; Youth Development sup-
+port & Empowerment",,,-,-,216,0
+,SP6. 1 Youth Development,"44,166,555","6,280,527","37,886,028",14,216,0
+,Total Budget,"373,028,362","107,207,387","265,820,976",29,216,0
+"County Public
+Service Board","Programme 1: General Administration
+and Planning",,,-,-,216,0
+,SP1.1: General Administration and Planning,"69,424,545","14,129,749","55,294,796",20,216,0
+,Total Budget,"69,424,545","14,129,749","55,294,796",20,216,0
+"Finance & So-
+cio-Economic
+Planning","Programme 1: General administration &
+planning",,,-,-,216,0
+,SP1. 1 General administration & planning,"954,130,967","301,255,846","652,875,121",32,216,0
+,"Programme 2: Public financial manage-
+ment",,,-,-,216,0
+,SP2.1 Accounting services,"11,075,000","2,299,833","8,775,167",21,216,0
+,"SP2.2; Budget formulation, coordination and
+management","29,139,550","10,359,980","18,779,569",36,216,0
+,SP2.3; Internal audit services,"13,739,203","2,161,124","11,578,079",16,216,0
+,SP2.4; Resource mobilisation,"58,905,000","1,756,484","57,148,516",3,216,0
+,SP2.5; Supply chain management services,"6,065,465","1,735,943","4,329,522",29,216,0
+,SP2.6; Economic planning,"47,110,194","2,661,333","44,448,861",6,216,0
+,Total Budget,"1,120,165,378","322,230,545","797,934,834",29,216,0
+County Assembly,Legislation & Oversight,"824,393,224","282,762,609","541,630,615",34,216,0
+Grand Total,,"11,672,939,708","3,152,470,655","8,520,469,054",27,216,0

@@ -5,14 +5,14 @@ get (Ksh)","Actual Payments
 (%)",page_number,table_index
 "General administration,
 planning and support ser-
-vices",Service Delivery Unit,"26,600,00","0 26,600,000",-,100.0,381,1
+vices",Service Delivery Unit,"26,600,00","0 26,600,000",-,100.0,381,0
 ,"Governor's Office & Investment
-Promotion","73,920,00","0 73,920,000",-,100.0,381,1
-,Liaison and Intergovernmental Relations,"16,186,00","0 16,186,000",-,100.0,381,1
+Promotion","73,920,00","0 73,920,000",-,100.0,381,0
+,Liaison and Intergovernmental Relations,"16,186,00","0 16,186,000",-,100.0,381,0
 ,"Civic Education and Public Participa-
-tion","12,979,31","7 10,872,532","2,106,785",83.8,381,1
-Sub Total,,"129,685,31","7 127,578,532","2,106,785",98.4,381,1
-County Secretary,County Secretary-Administration,"55,660,10","5 52,965,840","2,694,265",95.2,381,1
+tion","12,979,31","7 10,872,532","2,106,785",83.8,381,0
+Sub Total,,"129,685,31","7 127,578,532","2,106,785",98.4,381,0
+County Secretary,County Secretary-Administration,"55,660,10","5 52,965,840","2,694,265",95.2,381,0
 "Human Resource Man-
 agement","Payroll (Including Compensation to
 employees)","2,068,900,000","2,048,495,902","20,404,098",99.0,382,0
@@ -132,3 +132,8 @@ vices",Institution Support (ATCs),"13,135,000","8,412,962","4,722,038",64.0,383,
 ,"General administration and Extension
 Services","12,550,324","12,247,172","303,152",97.6,383,0
 ,Subsidised Artificial Insemination,"10,230,000","9,223,901","1,006,099",90.2,383,0
+Sub Total,,"620,317,231","268,874,204","351,443,027",43.3,384,0
+County Assembly,"legislative, oversight and representa-
+tion","809,643,697","776,885,248.16","32,758,449",96.0,384,0
+Sub Total,,"809,643,697","776,885,248","32,758,449",96.0,384,0
+Grand Total,,"8,032,514,327","5,883,135,523","2,149,378,804",73.2,384,0

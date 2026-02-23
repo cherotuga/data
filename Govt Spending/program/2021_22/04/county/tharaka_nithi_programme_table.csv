@@ -1,64 +1,98 @@
 Programme,Sub- Programme,Approved Budget (Kshs.),col_3,"Actual Payments
 (Kshs.)",Variance (Kshs.),"Absorption
-Rate (%)",page_number,table_index
-,Subtotal,"96,471,630",,"82,567,128","13,904,502",86,441,0
-Department Finance and Economic Planning,,,,,,,441,0
+Rate (%)",page_number,table_index,col_4
+,Subtotal,"96,471,630",,"82,567,128","13,904,502",86,441,0,
+Department Finance and Economic Planning,,,,,,,441,0,
 "Economic Policy and
 County Planning","County Statistics Ser-
-vices","5,300,000",,"2,893,120","2,406,880",55,441,0
+vices","5,300,000",,"2,893,120","2,406,880",55,441,0,
 ,"Economic Development,
 Planning and Co-ordina-
-tion Services","15,100,000",,"8,506,980","6,593,020",56,441,0
+tion Services","15,100,000",,"8,506,980","6,593,020",56,441,0,
 ,"Monitoring and Evalua-
-tion services","4,800,000",,"836,250","3,963,750",17,441,0
+tion services","4,800,000",,"836,250","3,963,750",17,441,0,
 "Financial Management
-Services",Accounting Services,"7,250,000",,"2,033,935","5,216,065",28,441,0
-,Audit Services,"8,043,400",,"3,271,080","4,772,320",41,441,0
-,Budget Formulation,"7,450,000",,"4,080,988","3,3690,12",55,441,0
+Services",Accounting Services,"7,250,000",,"2,033,935","5,216,065",28,441,0,
+,Audit Services,"8,043,400",,"3,271,080","4,772,320",41,441,0,
+,Budget Formulation,"7,450,000",,"4,080,988","3,3690,12",55,441,0,
 ,"Supply chain manage-
-ment","3,070,000",,"1,050,900","2.019,100",34,441,0
+ment","3,070,000",,"1,050,900","2.019,100",34,441,0,
 "General Administra-
 tion, planning and
 support Services","Human Resource Man-
-agement Services","335,812,265",,"231,631,118","104,181,147",69,441,0
+agement Services","335,812,265",,"231,631,118","104,181,147",69,441,0,
 "Kenya Devolution
 Support Programme","Tharaka Nithi KDSP
-Capacity Building","172,242,250",,"118,352,383","53,889,867",69,441,0
-Resource Mobilisation,Revenue Administration,"21,109,300",,"8,919,695","12,189,605",42,441,0
-,Subtotal,"580,177,215",,"381,576,449","198,600,766",66,441,0
-Department: Water Services and Irrigation,,,,,,,441,0
-Water supply services,Domestic water services,"143,820,800",,"39,079,239","104,741,561",27,441,0
+Capacity Building","172,242,250",,"118,352,383","53,889,867",69,441,0,
+Resource Mobilisation,Revenue Administration,"21,109,300",,"8,919,695","12,189,605",42,441,0,
+,Subtotal,"580,177,215",,"381,576,449","198,600,766",66,441,0,
+Department: Water Services and Irrigation,,,,,,,441,0,
+Water supply services,Domestic water services,"143,820,800",,"39,079,239","104,741,561",27,441,0,
 ,"Irrigation and Drainage
-Services","5,387.350",,"2,883,720","2,503,630",54,441,0
-,Water Storage services,"1,239,506",,"203,200","1,036,306",16,441,0
-,Subtotal,"150,447,656",,"42,166,159","108,281,497",28,441,0
-Department County Public Service Board,,,,,,,441,0
+Services","5,387.350",,"2,883,720","2,503,630",54,441,0,
+,Water Storage services,"1,239,506",,"203,200","1,036,306",16,441,0,
+,Subtotal,"150,447,656",,"42,166,159","108,281,497",28,441,0,
+Department County Public Service Board,,,,,,,441,0,
 "Financial Management
 Services","Monitoring and Evalua-
-tion Services","1,300,000",,"705,200","594,800",54,441,0
+tion Services","1,300,000",,"705,200","594,800",54,441,0,
 "General Adminis-
 tration, planning and
 Support services","General Administration
-and support services","20,058,364",,"12,008,057","8,050,307",60,441,0
+and support services","20,058,364",,"12,008,057","8,050,307",60,441,0,
 "Human Resource
 Management and
 Development","County Public Service
-Board services","2,575,000",,"2,575,000","2,151,700",16,441,0
-,Subtotal,"23,933,364",,"13,136,557","10,796,807",55,441,0
-Department: Energy and Housing,,,,,,,441,0
+Board services","2,575,000",,"2,575,000","2,151,700",16,441,0,
+,Subtotal,"23,933,364",,"13,136,557","10,796,807",55,441,0,
+Department: Energy and Housing,,,,,,,441,0,
 "Energy Resource
 Development and
 Development","Energy resource Devel-
 opment and Manage-
-ment","45,400,796",,"3,319,396","2,081,400",61,441,0
+ment","45,400,796",,"3,319,396","2,081,400",61,441,0,
 "General Adminis-
 tration, planning and
 support services","General Administration
-services","35,099,095",,"28,569,438","6,529,657",81,441,0
-,Subtotal,"40,499,891",,"31,88,834","8,611,057",,441,0
-Department of Public Health and Sanitation,,,,,,,441,0
+services","35,099,095",,"28,569,438","6,529,657",81,441,0,
+,Subtotal,"40,499,891",,"31,88,834","8,611,057",,441,0,
+Department of Public Health and Sanitation,,,,,,,441,0,
 "Preventive and promo-
-tive Health Services",Disease Surveillance,,"1,281,115",-,"1,281,115",0,441,0
-,Environmental Health Services,,"18,061,825","8,783,285","9,278,540",49,441,0
-,Health promotion and Disease Control,,"392,883,287","228,295,138","164,588,149",58,441,0
-,HIV and AIDS support services,,"2,700,000","240,000","2,460,000",9,441,0
+tive Health Services",Disease Surveillance,,"1,281,115",-,"1,281,115",0,441,0,
+,Environmental Health Services,,"18,061,825","8,783,285","9,278,540",49,441,0,
+,Health promotion and Disease Control,,"392,883,287","228,295,138","164,588,149",58,441,0,
+,HIV and AIDS support services,,"2,700,000","240,000","2,460,000",9,441,0,
+,Reproductive Maternal and Childcare,,,--,"1,500,000",0,442,0,"1,500,000"
+,Subtotal,,,"237,318,423","179,107,804",57,442,0,"416,426,227"
+"Department Youth, Sports, Culture and Social Services",,,,,,,442,0,
+"Culture, Arts, and
+Social Services",Culture and Arts Promotion,,"13,639,500","10,481,565","3,157,935",57,442,0,
+,"Gender, PWDs and Social
+Services",,"14,257,200","3,458,552","10,798,648",24,442,0,
+"General Adminis-
+tration, planning and
+support services","Administration, policy, strategy
+and Culture",,"3,200,000","2,979,233","220,767",93,442,0,
+"Sports Development
+and Promotion","Athletics champions and other
+games",,"5,012,050","183,010","4,829,040",4,442,0,
+,"County food ball League and
+clubs Development",,"2,433,000","140,400","2,292,600",6,442,0,
+,Talent Search and Promotion,,"29,529,303","20,311,233","9,218,070",69,442,0,
+"Tourism Development
+and Promotion",Miss Tourism Tharaka Nithi,,"10,277,000","2,768,617","7,508,383",27,442,0,
+,"Tourism, Branding and Mar-
+keting",,"553,775",-,"553,775",0,442,0,
+,Subtotal,,"78,901,828","40,322,610","38,579,218",51,442,0,
+"Department: Livestock, Veterinary and Fisheries Resource Management",,,,,,,442,0,
+"Livestock and Fisheries
+Resource Management","Fisheries Development and
+promotion",,"13,938,915",-,"13,938,915",0,442,0,
+,"Livestock policy development
+and Capacity Building",,"77,452,649","65,087,854","12,364,795",84,442,0,
+,"Veterinary Services and Disease
+Prevention",,"22,274,797","6,250,260","16,024,537",28,442,0,
+,Subtotal,,"113,666,361","71,338,114","42,328,247",63,442,0,
+Department: County Assembly,,,,,,,442,0,
+County Assembly,Legislative Services,,"449,413,000","400,032,532","49,380,468",89,442,0,
+Grand Total,,,"5,911,260,701","4,303,631,887","1,627,628,814",73,442,0,

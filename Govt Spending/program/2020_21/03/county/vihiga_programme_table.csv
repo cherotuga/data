@@ -3,12 +3,12 @@ Programme,Sub- Programme,Approved Budget (Kshs),Actual Payments (Kshs),"Variance
 (%)",page_number,table_index
 "Administration,
 Planning and Support
-Service",,"508,182,969","76,313,339","431,869,630",15.0,375,2
-,Administrative Service,"508,182,969","411,632,838","431,869,630",81.0,375,2
+Service",,"508,182,969","76,313,339","431,869,630",15.0,375,0
+,Administrative Service,"508,182,969","411,632,838","431,869,630",81.0,375,0
 "Rural Planning and
 Community Develop-
-ment",,"3,400,000","1,699,500","1,700,500",50.0,375,2
-,Ward Development Projects,"3,400,000","1,699,500","1,700,500",50.0,375,2
+ment",,"3,400,000","1,699,500","1,700,500",50.0,375,0
+,Ward Development Projects,"3,400,000","1,699,500","1,700,500",50.0,375,0
 "Livestock Development
 and Management",,"18,720,357","9,733,098","8,987,259",52.0,376,0
 ,"Veterinary Services and Ex-
@@ -89,3 +89,65 @@ lescent Health","40,000",-,"40,000",-,376,0
 Planning and Support
 Service",,"391,908,139","104,193,060","287,715,079",26.6,376,0
 ,Administrative Service,"391,908,139","104,193,060","287,715,079",26.6,376,0
+"Vocational Education
+and Training",,"53,046,000","14,902,040","38,143,960",28.1,377,0
+,"Youth Polytechnic Develop-
+ment","53,046,000","14,902,040","38,143,960",28.1,377,0
+"Early Childhood Devel-
+opment",,"153,566,806","32,053,820","121,512,986",20.9,377,0
+,ECD Development,"153,566,806","32,053,820","121,512,986",20.9,377,0
+"Administration,
+Planning and Support
+Service",,"1,886,320,033","916,944,514","419,375,519",48.6,377,0
+,Administrative Service,"1,849,280,033","909,379,680","389,900,353",49.2,377,0
+,County Administration,"13,190,000","5,941,159","7,248,841",45.0,377,0
+,"County Radio Information
+Services","23,850,000","1,623,675","22,226,325",6.8,377,0
+"Public Finance Man-
+agement",,"66,120,000","34,808,170","31,311,830",52.6,377,0
+,Public Finance Management,"12,200,000","6,394,300","5,805,700",52.4,377,0
+,Accounting Services,"7,200,000","2,769,400","4,430,600",38.5,377,0
+,Audit Services,"11,750,000","5,264,950","6,485,050",44.8,377,0
+,"Budget Formulation Coordi-
+nation","13,000,000","9,480,100","3,519,900",72.9,377,0
+,Resource Mobilization,"10,760,000","5,387,800","5,372,200",50.1,377,0
+,"Budget Expenditure Manage-
+ment","11,210,000","5,511,620","5,698,380",49.2,377,0
+"County Planning
+Services",,"87,850,000","19,074,800","68,775,200",21.7,377,0
+,Monitoring and Evaluation,"81,150,000","14,499,020","66,650,980",17.9,377,0
+,"Coordination of Policy For-
+mulation and Plans","6,700,000","4,575,780","2,124,220",68.3,377,0
+"Management and Ad-
+ministration of County
+Services",,"136,965,167","12,730,576","124,234,591",9.3,377,0
+,County Secretary,"122,665,167","9,048,126","113,617,041",7.4,377,0
+,Legal Services,"14,300,000","3,682,450","10,617,550",25.8,377,0
+"Administration,
+Planning and Support
+Service",,"85,863,704","24,587,766","61,275,938",28.6,377,0
+,Administrative Service,"85,413,704","24,468,766","60,944,938",28.6,377,0
+,Technical Conferences,"250,000","119,000","131,000",47.6,377,0
+,Elderly Fund,"200,000",-,"200,000",-,377,0
+Sports Management,,"52,400,000","2,510,200","49,889,800",4.8,377,0
+,Promotion of Sports,"47,550,000","1,344,600","46,205,400",2.8,377,0
+,"Promotion of Culture and
+Heritage","4,850,000","1,165,600","3,684,400",24.0,377,0
+Social Services,,"10,250,000","1,686,720","8,563,280",16.5,377,0
+,Social Protection,"150,000",-,"150,000",-,377,0
+,"Gender, Children, Youth and
+People with Disability","10,100,000","1,686,720","8,413,280",16.7,377,0
+"Administration,
+Planning and Support
+Service",,"217,483,898","76,515,428","140,968,470",35.2,377,0
+,Administrative Service,"217,483,898","76,515,428","140,968,470",35.2,377,0
+"Water Supply Manage-
+ment",,"33,200,000",-,"33,200,000",-,377,0
+,Water Supply Management,"33,200,000",-,"33,200,000",-,377,0
+"Environmental Man-
+agement",,"19,200,039",-,"19,200,039",-,377,0
+,"Environmental Protection
+and Conservation","19,200,039",-,"19,200,039",-,377,0
+Forest Management,,"7,000,000",-,"7,000,000",-,377,0
+,Farm Forest Management,"7,000,000",-,"7,000,000",-,377,0
+,Grand Total,"6,552,830,818","2,960,168,959","3,592,661,859",45.2,377,0

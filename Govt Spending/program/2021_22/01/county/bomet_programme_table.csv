@@ -4,57 +4,57 @@ diture (Kshs.)",Variance (Kshs.),"Absorption
 Rate (%)",page_number,table_index
 County Executive,"Operations & Main-
 tenance","Use of Goods & Ser-
-vices","185,000,000","19,019,460","165,980,540",10.3,43,1
-Total,,,"185,000,000","19,019,460","165,980,540",10.3,43,1
+vices","185,000,000","19,019,460","165,980,540",10.3,43,0
+Total,,,"185,000,000","19,019,460","165,980,540",10.3,43,0
 Public Service Board,"Operations & Main-
 tenance","Use of Goods & Ser-
-vices","34,406,540","3,312,040","31,094,500",9.6,43,1
-,Development,Development,"6,000,000",-,"6,000,000",-,43,1
-Total,,,"40,406,540","3,312,040","37,094,500",8.2,43,1
-Administration,Development,Development,"24,000,000",-,"24,000,000",-,43,1
+vices","34,406,540","3,312,040","31,094,500",9.6,43,0
+,Development,Development,"6,000,000",-,"6,000,000",-,43,0
+Total,,,"40,406,540","3,312,040","37,094,500",8.2,43,0
+Administration,Development,Development,"24,000,000",-,"24,000,000",-,43,0
 ,"Centre for Devolved
 Governance","Other Recurrent Ex-
-penditure","200,000",-,"200,000",-,43,1
+penditure","200,000",-,"200,000",-,43,0
 ,"Operations & Main-
 tenance","Use of Goods & Ser-
-vices","31,835,461","4,000,000","27,835,461",12.6,43,1
-Total,,,"56,035,461","4,000,000","52,035,461",7.1,43,1
+vices","31,835,461","4,000,000","27,835,461",12.6,43,0
+Total,,,"56,035,461","4,000,000","52,035,461",7.1,43,0
 Public Service,"Operations & Main-
 tenance","Use of Goods & Ser-
-vices","205,000,000",-,"205,000,000",-,43,1
+vices","205,000,000",-,"205,000,000",-,43,0
 ,Salaries & Wages,"Compensation to Em-
-ployees","1,851,933,665","388,071,744","1,463,861,920",21.0,43,1
-Total,,,"2,056,933,665","388,071,744","1,668,861,920",18.9,43,1
+ployees","1,851,933,665","388,071,744","1,463,861,920",21.0,43,0
+Total,,,"2,056,933,665","388,071,744","1,668,861,920",18.9,43,0
 Finance,"Financial Manage-
-ment Services",Development,"123,963,859","146,779,763","-22,815,904",118.4,43,1
+ment Services",Development,"123,963,859","146,779,763","-22,815,904",118.4,43,0
 ,"Operations & Main-
 tenance","Other Recurrent Ex-
-penditure","15,750,000","4,800,000","10,950,000",30.5,43,1
+penditure","15,750,000","4,800,000","10,950,000",30.5,43,0
 ,,"Use of Goods & Ser-
-vices","93,255,430","23,114,100","70,141,330",24.8,43,1
-Total,,,"232,969,289","174,693,863","58,275,427",75.0,43,1
+vices","93,255,430","23,114,100","70,141,330",24.8,43,0
+Total,,,"232,969,289","174,693,863","58,275,427",75.0,43,0
 "Information, Com-
 munication, and
 Technology","Information Com-
 munication Tech-
 nology (ICT) Ser-
 vices","Development of ICT
-infrastructure","4,000,000",-,"4,000,000",-,43,1
+infrastructure","4,000,000",-,"4,000,000",-,43,0
 ,,"E-government ser-
-vices","6,000,000",-,"6,000,000",-,43,1
+vices","6,000,000",-,"6,000,000",-,43,0
 ,,"ICT Connectivity en-
-hancement","2,000,000",-,"2,000,000",-,43,1
+hancement","2,000,000",-,"2,000,000",-,43,0
 ,"Operations & Main-
 tenance","Use of Goods & Ser-
-vices","23,205,000",-,"23,205,000",-,43,1
-Total,,,"35,205,000",-,"35,205,000",-,43,1
+vices","23,205,000",-,"23,205,000",-,43,0
+Total,,,"35,205,000",-,"35,205,000",-,43,0
 Economic Planning,"Budget Preparation
 & Management","Preparation of Budget
-Documents","6,000,000",-,"6,000,000",-,43,1
-,,Training,"1,000,000",-,"1,000,000",-,43,1
+Documents","6,000,000",-,"6,000,000",-,43,0
+,,Training,"1,000,000",-,"1,000,000",-,43,0
 ,KDSP Level 1 Grant,"Other Recurrent Ex-
-penditure","48,000,000",-,"48,000,000",-,43,1
-,KDSP Level 2 Grant,KDSP (Level 2 Grant),"167,353,974",-,"167,353,974",-,43,1
+penditure","48,000,000",-,"48,000,000",-,43,0
+,KDSP Level 2 Grant,KDSP (Level 2 Grant),"167,353,974",-,"167,353,974",-,43,0
 ,"Monitoring & Eval-
 uation Services",Monitoring services,"2,000,000",-,"2,000,000",-,44,0
 ,,Policy Development,"2,000,000",-,"2,000,000",-,44,0
@@ -275,3 +275,33 @@ exhibition","490,000",-,"490,000",-,46,0
 er Protection Practices","700,000",-,"700,000",-,46,0
 ,,Market Development,"14,300,000",-,"14,300,000",-,46,0
 Total,,,"50,153,901",-,"50,153,901",-,46,0
+"Co-operatives and
+Enterprise Develop-
+ment","Agribusiness De-
+velopment & Mar-
+keting","Cooperative develop-
+ment","38,500,000",-,"38,500,000",-,47,0
+,,Market Development,"1,100,000",-,"1,100,000",-,47,0
+,,Value addition,"6,000,000",-,"6,000,000",-,47,0
+,"Enterprise Develop-
+ment Fund",Revolving Fund,"40,500,000",-,"40,500,000",-,47,0
+,"Operations & Main-
+tenance","Other Recurrent Ex-
+penditure","1,800,000",-,"1,800,000",-,47,0
+,,"Use of Goods & Ser-
+vices","19,690,030",-,"19,690,030",-,47,0
+,"Policy Formulation,
+Review & Adminis-
+tration",Development,"253,200",-,"253,200",-,47,0
+Total,,,"107,843,230",-,"107,843,230",-,47,0
+"County Assembly of
+Bomet","County Assembly of
+Bomet","Acquisition of Non-
+Financial Assets","50,828,046",-,"50,828,046",-,47,0
+,,"Compensation to Em-
+ployees","308,200,000","54,906,243","253,293,757",17.8,47,0
+,,Development,"287,655,077",,"287,655,077",-,47,0
+,,"Use of Goods & Ser-
+vices","289,038,403","46,336,172","242,702,231",16.0,47,0
+Total,,,"935,721,526","101,242,415","834,479,111",10.8,47,0
+Grand Total,,,"8,346,766,332","857,268,300","7,489,498,032",10.3,47,0

@@ -5,14 +5,14 @@ Expenditure FY
 2022/23 (Kshs.)","Variance
 (Kshs.)","Absorption
 Rate (%)",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,669,1
-Office of the Governor,,,,,,669,1
+,,A,B,C=A-B,D=B/A*100,669,0
+Office of the Governor,,,,,,669,0
 "General Administration,
 Planning and
 Support Service","General Administration
-and Support services","245,071,924","147,432,589","97,639,335",60.2,669,1
+and Support services","245,071,924","147,432,589","97,639,335",60.2,669,0
 ,"Construction of the
-Governor's residence","1,616,437","1,308,208","308,229",80.9,669,1
+Governor's residence","1,616,437","1,308,208","308,229",80.9,669,0
 ,,A,B,C=A-B,D=B/A*100,670,0
 ,"Documentation,
 communication
@@ -661,3 +661,5 @@ and Support Services","55,366,997","46,369,036","8,997,961",83.7,691,0
 ,Municipal Planning,"9,722,565","5,113,307","4,609,258",52.6,691,0
 ,Municipal Services,"135,583,145","66,996,920","68,586,225",49.4,691,0
 ,Sub Total,"280,716,932","195,923,471","84,793,461",69.8,691,0
+,,A,B,C=A-B,D=B/A*100,692,0
+Grand Total,,"18,409,129,261","14,509,119,100","4,095,026,914",78.8,692,0

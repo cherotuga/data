@@ -2,24 +2,24 @@ Programme,Sub- Programme,"Approved Budget
 (Ksh)","Actual Payments
 (Ksh)",Variance (Kshs.),"Absorption
 (%)",page_number,table_index
-RECURRENT EXPENDITURE,,,,,,185,1
-,General Administration & Planning,"201,811,120","91,248,678","110,562,442",45.2,185,1
-County Assembly,Legislation. Representation & Oversight,"203,188,880","110,686,026","92,502,854",54.5,185,1
-,Sub total,"405,000,000","201,934,704","203,065,296",49.9,185,1
-County Executive,Headquarters,"209,997,394","162,220,179","47,777,215",77.2,185,1
-,Office of the Governor & Deputy Governor,"195,474,344","59,098,716","136,375,628",30.2,185,1
-,Public Service Management,"4,175,000","2,604,824","1,570,176",62.4,185,1
-,County Public Service,"18,044,856","3,348,181","14,696,675",18.6,185,1
-,Sub total,"427,691,594","227,271,900","200,419,694",53.1,185,1
-Finance,Headquarters,"101,367,686","52,040,999","49,326,687",51.3,185,1
-,Sub total,"101,367,686","52,040,999","49,326,687",51.3,185,1
+RECURRENT EXPENDITURE,,,,,,185,0
+,General Administration & Planning,"201,811,120","91,248,678","110,562,442",45.2,185,0
+County Assembly,Legislation. Representation & Oversight,"203,188,880","110,686,026","92,502,854",54.5,185,0
+,Sub total,"405,000,000","201,934,704","203,065,296",49.9,185,0
+County Executive,Headquarters,"209,997,394","162,220,179","47,777,215",77.2,185,0
+,Office of the Governor & Deputy Governor,"195,474,344","59,098,716","136,375,628",30.2,185,0
+,Public Service Management,"4,175,000","2,604,824","1,570,176",62.4,185,0
+,County Public Service,"18,044,856","3,348,181","14,696,675",18.6,185,0
+,Sub total,"427,691,594","227,271,900","200,419,694",53.1,185,0
+Finance,Headquarters,"101,367,686","52,040,999","49,326,687",51.3,185,0
+,Sub total,"101,367,686","52,040,999","49,326,687",51.3,185,0
 Agriculture & Irrigation,"Directorate of Agriculture and Extension
-Services","68,009,607","36,121,794","31,887,813",53.1,185,1
-,Crop Management,"7,476,915",-,-,-,185,1
-,Crop Husbandry,"1,967,844",-,"1,967,844",0.0,185,1
-,Agriculture Training Centers (ATC),,,,,185,1
-,Plant Disease Control,"39,701,490","4,072,108","35,629,382",10.3,185,1
-,Sub total,"117,155,856","40,193,902","76,961,954",34.3,185,1
+Services","68,009,607","36,121,794","31,887,813",53.1,185,0
+,Crop Management,"7,476,915",-,-,-,185,0
+,Crop Husbandry,"1,967,844",-,"1,967,844",0.0,185,0
+,Agriculture Training Centers (ATC),,,,,185,0
+,Plant Disease Control,"39,701,490","4,072,108","35,629,382",10.3,185,0
+,Sub total,"117,155,856","40,193,902","76,961,954",34.3,185,0
 "Land, Physical Planning",Headquarters,"24,151,163","15,944,836","8,206,327",66.0,186,0
 ,"Housing, Urban Dev and Infrastructure","250,000",-,"250,000",0.0,186,0
 ,Survey & Planning,"10,100,000","9,900,000","200,000",98.0,186,0
@@ -121,3 +121,18 @@ ment",Headquarters,,,-,-,187,0
 Conservation",Headquarter,"182,672,073","35,735,126","146,936,947",19.6,187,0
 ,Headquarter,,,-,-,187,0
 ,Sub total,"182,672,073","35,735,126","146,936,947",19.6,187,0
+"Gender, Youth, Culture,
+Sports & Social Services",Headquarters,"76,540,000","17,034,120","59,505,880",22.3,188,0
+,Headquarters,-,-,-,-,188,0
+,Social Services,"48,256,840",-,"48,256,840",0.0,188,0
+,Sub total,"124,796,840","17,034,120","107,762,720",13.6,188,0
+"Public Health Sanitation
+& Environment",Headquarter,"31,581,390","3,947,381","27,634,009",12.5,188,0
+,Sub Total,"31,581,390","3,947,381","27,634,009",12.5,188,0
+Fisheries Development,Headquarter,"37,098,203","76,560","37,021,643",0.2,188,0
+,Sub Total,"37,098,203","76,560","37,021,643",0.2,188,0
+Infrastructure & Energy,Headquarter,"262,876,289","21,850,209","241,026,080",8.3,188,0
+,Sub total,"262,876,289","21,850,209","241,026,080",8.3,188,0
+Lamu Municipality,Headquarter,"98,247,400","7,334,562","90,912,838",7.5,188,0
+,Sub total,"98,247,400","7,334,562","90,912,838",7.5,188,0
+Grand Total,,"2,080,377,010","211,611,877","1,868,765,133",10.2,188,0

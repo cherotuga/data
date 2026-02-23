@@ -2,24 +2,24 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs.)","Actual Payments
 (Kshs.)",Variance (Kshs.),"Absorption
 Rate (%)",page_number,table_index
-County Assembly,,,,,,166,1
+County Assembly,,,,,,166,0
 "Legislation and Oversight
-services",,"785,986,944","752,592,130","33,394,814",95.75,166,1
+services",,"785,986,944","752,592,130","33,394,814",95.75,166,0
 ,"Legislation and Oversight
-services","785,986,944","752,592,130","33,394,814",95.75,166,1
-Representation services,,"153,630,023","142,586,872","11,043,151",92.81,166,1
-,Representation services,"153,630,023","142,586,872","11,043,151",92.81,166,1
+services","785,986,944","752,592,130","33,394,814",95.75,166,0
+Representation services,,"153,630,023","142,586,872","11,043,151",92.81,166,0
+,Representation services,"153,630,023","142,586,872","11,043,151",92.81,166,0
 "General Administration
-and support services",,"558,405,027","352,205,422","206,199,605",63.07,166,1
+and support services",,"558,405,027","352,205,422","206,199,605",63.07,166,0
 ,"General Administration
-and support services","558,405,027","352,205,422","206,199,605",63.07,166,1
-,Sub-Total,"1,498,021,994","1,247,384,424","250,637,570",83.27,166,1
-County Executive,,,,,,166,1
+and support services","558,405,027","352,205,422","206,199,605",63.07,166,0
+,Sub-Total,"1,498,021,994","1,247,384,424","250,637,570",83.27,166,0
+County Executive,,,,,,166,0
 "General Administration
-and Support Services",,"326,967,488","241,167,338","85,800,150",73.76,166,1
+and Support Services",,"326,967,488","241,167,338","85,800,150",73.76,166,0
 ,"General Administration
 Planning and Support Ser-
-vices","326,967,488","241,167,338","85,800,150",73.76,166,1
+vices","326,967,488","241,167,338","85,800,150",73.76,166,0
 ,Representation services,"58,613,503","16,967,708","41,645,795",28.95,167,0
 ,Sub-Total,"385,580,991","258,135,046","127,445,945",66.95,167,0
 County Public Service Board,,,,,,167,0
@@ -124,3 +124,44 @@ ties",,"185,538,853","184,806,297","732,556",99.61,168,0
 ment of Sports Facilities","185,538,853","184,806,297","732,556",99.61,168,0
 Youth Empowerment,,"142,000,000","50,000,000","92,000,000",35.21,168,0
 ,Youth Empowerment,"142,000,000","50,000,000","92,000,000",35.21,168,0
+,"Promotion and develop-
+ment of sports","148,445,280","99,704,320","48,740,960",67.17,169,0
+,Sub-Total,"475,984,133","334,510,617","141,473,516",70.28,169,0
+"Lands, Physical Planning & Housing",,,,,,169,0
+"Land Management and
+Physical Planning; &
+Housing Development",,"476,752,477","143,660,718","333,091,759",30.13,169,0
+,"Land Management and
+Physical Planning","362,470,216","121,063,422","241,406,794",33.40,169,0
+,Housing Development,"114,282,261","22,597,296","91,684,965",19.77,169,0
+"Municipal Administration
+& Urban Development",,"22,189,438","8,765,530","13,423,908",39.50,169,0
+,"Municipal Administration
+and Urban Development","22,189,438","8,765,530","13,423,908",39.50,169,0
+,Sub-Total,"498,941,915","152,426,248","346,515,667",30.55,169,0
+"Trade, Tourism, Industry & Co-operative",,,,,,169,0
+"Industrial, Investments,
+Tourism, Trade and Coop-
+erative Development",,"528,100,912","423,794,183","104,306,729",80.25,169,0
+,"General Administration,
+Planning and Support Ser-
+vices","142,002,334","84,274,044","57,728,290",59.35,169,0
+,"Trade Administration, De-
+velopment and Promotion","298,500,000","277,950,334","20,549,666",93.12,169,0
+,"Tourism promotion and
+marketing","16,500,000",-,"16,500,000",-,169,0
+,"Co-operative Development
+and Management","41,000,000","40,584,616","415,384",98.99,169,0
+,Industrialisation,"5,098,578",-,"5,098,578",-,169,0
+,Enterprise development,"25,000,000","20,985,189","4,014,811",83.94,169,0
+,Sub-Total,"528,100,912","423,794,183","104,306,729",80.25,169,0
+"Roads, Transport & Public Works",,,,,,169,0
+"Administration, planning
+& support Services",,"456,755,348","330,969,649","125,785,699",72.46,169,0
+,"General Administration
+and Support services","456,755,348","330,969,649","125,785,699",72.46,169,0
+Road Transport,,"1,435,155,033","1,210,708,348","224,446,695",84.36,169,0
+,"Construction of Roads and
+Bridges","1,435,155,033","1,210,708,348","224,446,695",84.36,169,0
+,Sub-Total,"1,891,910,381","1,541,677,997","350,232,394",81.49,169,0
+,Grand-Total,"17,506,867,082","12,809,928,699","4,696,938,393",73.17,169,0

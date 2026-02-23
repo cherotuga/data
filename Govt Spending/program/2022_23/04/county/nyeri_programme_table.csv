@@ -1,46 +1,32 @@
-col_0,col_1,"Recurrent
-(Kshs.)",col_3,"Development
-(Kshs.)",col_5,"Total Budget
-(Kshs.)",col_7,"Implementation
-Status (%)",page_number,table_index
 "Name of the
 Programme","Sub-
 Programme","Approved
 Budget","Actual
 Payments","Approved
-Budget","Actual
-Payments","Approved
-Budget","Actual
-Payments",,543,1
+Budget_1","Actual
+Payments_1","Approved
+Budget_2","Actual
+Payments_2",col_8,page_number,table_index
 "Agricultural
 Management","Administration
 and Planning
-services","226,819,334","225,417,966","334,120,139","303,583,724","560,939,473","529,001,690",94.31,543,1
+services","226,819,334","225,417,966","334,120,139","303,583,724","560,939,473","529,001,690",94.31,543,0
 "Livestock
 Production
 Management","Provision of
 Extension
 Services to
 Livestock
-farmers","2,009,500","1,706,402","6,500,000","6,885,194","8,509,500","8,591,596",100.96,543,1
+farmers","2,009,500","1,706,402","6,500,000","6,885,194","8,509,500","8,591,596",100.96,543,0
 Crop Management,"Administrative
-Support Services","2,014,500","1,562,614",-,-,"2,014,500","1,562,614",77.57,543,1
+Support Services","2,014,500","1,562,614",-,-,"2,014,500","1,562,614",77.57,543,0
 "Fisheries
 development","Administrative
-Support Services","1,535,000","1,386,450",-,-,"1,535,000","1,386,450",90.32,543,1
+Support Services","1,535,000","1,386,450",-,-,"1,535,000","1,386,450",90.32,543,0
 Veterinary services,"Administrative
-Support Services","2,962,509","2,517,709","9,000,000","8,824,995","11,962,509","11,342,704",94.82,543,1
+Support Services","2,962,509","2,517,709","9,000,000","8,824,995","11,962,509","11,342,704",94.82,543,0
 Wambugu ATC,"Farm
-Development","4,551,500","4,551,250","2,969,782","2,181,438","7,521,282","6,732,688",89.52,543,1
-"Name of the
-Programme","Sub-
-Programme","Approved
-Budget","Actual
-Payments","Approved
-Budget","Actual
-Payments","Approved
-Budget","Actual
-Payments",,544,0
+Development","4,551,500","4,551,250","2,969,782","2,181,438","7,521,282","6,732,688",89.52,543,0
 AMS Naromoru,"Development
 Of Agricultural
 LandFor Crop
@@ -93,15 +79,6 @@ Support Services","Administration,
 Planning
 andGeneral
 Support Services","2,151,384,824","2,150,999,338","379,098,499","316,119,142","2,530,483,323","2,467,118,480",97.50,544,0
-"Name of the
-Programme","Sub-
-Programme","Approved
-Budget","Actual
-Payments","Approved
-Budget","Actual
-Payments","Approved
-Budget","Actual
-Payments",,545,0
 Rural Health,"Administration,
 Planning
 andGeneral
@@ -149,15 +126,6 @@ Development","1,370,000","1,131,707",,,"1,370,000","1,131,707",82.61,545,0
 Executive services,"Administration
 andpersonnel
 services","698,708,827","576,861,977","250,229,574","110,866,278","948,938,401","687,728,255",72.47,545,0
-"Name of the
-Programme","Sub-
-Programme","Approved
-Budget","Actual
-Payments","Approved
-Budget","Actual
-Payments","Approved
-Budget","Actual
-Payments",,546,0
 "Economic
 Planning andPolicy
 Formulation","Economic
@@ -211,3 +179,21 @@ services","65,463,061","63,987,246",-,-,"65,463,061","63,987,246",97.75,546,0
 Social development,"Administration
 and Planning
 services",-,-,"56,845,500","49,735,818","56,845,500","49,735,818",87.49,546,0
+"Disaster
+Management","Administration
+and Planning
+services","1,950,000","1,949,995",-,-,"1,950,000","1,949,995",100.00,547,0
+,,"67,413,061","65,937,242","56,845,500","49,735,818","124,258,561","115,673,060",93.09,547,0
+Water Management,"Administrative
+Support Services","71,549,777","70,606,887","106,769,171","75,858,519","178,318,948","146,465,406",82.14,547,0
+"Environment
+andClimate Change","Administrative
+Support Services","2,365,000","2,090,970","75,216,129","37,350,067","77,581,129","39,441,037",50.84,547,0
+,,"73,914,777","72,697,857","181,985,300","113,208,586","255,900,077","185,906,443",72.65,547,0
+"General
+Administration and
+Planning services","Administration
+andpersonnel
+services","65,734,471","65,406,278",-,-,"65,734,471","65,406,278",99.50,547,0
+,,"65,734,471","65,406,278",-,-,"65,734,471","65,406,278",99.50,547,0
+,Grand Total,"5,316,930,474","5,113,962,831","2,291,541,632","1,718,404,708","7,608,472,106","6,832,367,539",89.80,547,0

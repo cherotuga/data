@@ -2,40 +2,40 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs.)","Actual Payments
 (Kshs.)",Variance (Kshs.),"Absorption
 Rate (%)",page_number,table_index
-County Assembly,,"578,000,000.00","346,426,694.20","231,573,305.80",59.9,246,1
+County Assembly,,"578,000,000.00","346,426,694.20","231,573,305.80",59.9,246,0
 "P.1 Administration, plan-
 ning and support services.","SP.1.1: Administration,
 planning and support ser-
-vices.","388,207,120.00","186,096,532.70","202,110,587.30",47.94,246,1
+vices.","388,207,120.00","186,096,532.70","202,110,587.30",47.94,246,0
 "P.2 Legislation and Over-
-sight",SP2.1,"189,792,880.00","160,330,161.50","29,462,718.50",84.48,246,1
-County Assembly Total,,"578,000,000.00","346,426,694.20","231,573,305.80",59.94,246,1
-County Executive,,"540,502,971.00","484,559,253.85","55,943,717.15",89.65,246,1
-P1. Administration Services,SP1.1 Headquarters,"463,820,364.00","450,201,669.10","13,618,694.90",97.06,246,1
+sight",SP2.1,"189,792,880.00","160,330,161.50","29,462,718.50",84.48,246,0
+County Assembly Total,,"578,000,000.00","346,426,694.20","231,573,305.80",59.94,246,0
+County Executive,,"540,502,971.00","484,559,253.85","55,943,717.15",89.65,246,0
+P1. Administration Services,SP1.1 Headquarters,"463,820,364.00","450,201,669.10","13,618,694.90",97.06,246,0
 ,"SP2.1: Office of the Gover-
-nor & Deputy Governor","37,682,607.00","34,357,584.75","3,325,022.25",91.18,246,1
+nor & Deputy Governor","37,682,607.00","34,357,584.75","3,325,022.25",91.18,246,0
 ,"Disaster Management
-Headquarters","1,000,000.00",-,"1,000,000.00",-,246,1
-,Fire Fighting Headquarters,"38,000,000.00",-,"38,000,000.00",-,246,1
+Headquarters","1,000,000.00",-,"1,000,000.00",-,246,0
+,Fire Fighting Headquarters,"38,000,000.00",-,"38,000,000.00",-,246,0
 "Programme 1. Administra-
-tion Services Total",,"540,502,971.00","484,559,253.85","55,943,717.15",89.65,246,1
-"Finance, Economy and Strategic Planning",,"192,405,262.00","113,305,692.75","79,099,569.25",58.89,246,1
+tion Services Total",,"540,502,971.00","484,559,253.85","55,943,717.15",89.65,246,0
+"Finance, Economy and Strategic Planning",,"192,405,262.00","113,305,692.75","79,099,569.25",58.89,246,0
 "P2: Public Finance & Ac-
 counting","SP2.2: Accounting, Stan-
-dards & Reporting","6,940,015.00","6,096,697.45","843,317.55",87.85,246,1
+dards & Reporting","6,940,015.00","6,096,697.45","843,317.55",87.85,246,0
 ,"SP2.3: Procurement & Sup-
-ply Chain management","4,074,209.00","3,218,568.45","855,640.55",79.00,246,1
+ply Chain management","4,074,209.00","3,218,568.45","855,640.55",79.00,246,0
 ,"SP2.4: Resource mobilisa-
-tion","4,244,409.00","3,811,332.10","433,076.90",89.80,246,1
-,SP2.5:Internal Audit,"3,558,909.00","2,959,124.90","599,784.10",83.15,246,1
+tion","4,244,409.00","3,811,332.10","433,076.90",89.80,246,0
+,SP2.5:Internal Audit,"3,558,909.00","2,959,124.90","599,784.10",83.15,246,0
 ,"SP2.6:Internal Audit-KDSP
-Headquarters","76,534,906.00","3,474,600.00","73,060,306.00",4.54,246,1
+Headquarters","76,534,906.00","3,474,600.00","73,060,306.00",4.54,246,0
 "P2: Public Finance & Ac-
-counting Total",,"93,352,448.00","19,560,322.90","73,792,125.10",20.95,246,1
-P.1. Administration Services,SP1.1 Headquarters,"99,052,814.00","93,745,369.85","5,307,444.15",94.64,246,1
+counting Total",,"93,352,448.00","19,560,322.90","73,792,125.10",20.95,246,0
+P.1. Administration Services,SP1.1 Headquarters,"99,052,814.00","93,745,369.85","5,307,444.15",94.64,246,0
 "Programme 1. Administra-
-tion Services Total",,"99,052,814.00","93,745,369.85","5,307,444.15",94.64,246,1
-Agriculture and Irrigation,,"500,518,785.00","364,106,325.55","136,412,459.45",72.75,246,1
+tion Services Total",,"99,052,814.00","93,745,369.85","5,307,444.15",94.64,246,0
+Agriculture and Irrigation,,"500,518,785.00","364,106,325.55","136,412,459.45",72.75,246,0
 "P2: Promotion of Agro-Pro-
 cessing & Value addition
 Technologies","Agricultural Technology
@@ -206,3 +206,17 @@ ment",Infrastructure,"210,621,993.00","181,950,504.20","28,671,488.80",86.39,249
 "P4 Infrastructure Develop-
 ment Total",,"215,621,993.00","181,950,504.20","33,671,488.80",84.38,249,0
 P1: General Administration,SP1.1 Headquarters,"40,816,607.00","36,022,285.45","4,794,321.55",88.25,249,0
+"P1: General Administration
+Total",,"40,816,607.00","36,022,285.45","4,794,321.55",88.25,250,0
+Lamu -Municipality,,"176,397,739.00","123,251,932.55","53,145,806.45",69.87,250,0
+P1: General Administration,SP1.1 Headquarters,"51,114,290.00","35,114,052.60","16,000,237.40",68.70,250,0
+,"SP1.2: Kenya Urban Sup-
+port Programme","41,779,689.00","28,760,864.80","13,018,824.20",68.84,250,0
+"P1: General Administration
+Total",,"92,893,979.00","63,874,917.40","29,019,061.60",68.76,250,0
+"P2: Infrastructure Devel-
+opment","Kenya Urban Support Pro-
+gramme","83,503,760.00","59,377,015.15","24,126,744.85",71.11,250,0
+"Infrastructure Development
+Total",,"83,503,760.00","59,377,015.15","24,126,744.85",71.11,250,0
+Grand Total,,"4,997,126,337.00","3,738,352,125.75","1,258,774,211.25",74.81,250,0

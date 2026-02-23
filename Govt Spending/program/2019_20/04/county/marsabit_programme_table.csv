@@ -5,16 +5,16 @@ Programme,Sub- Programme,"Approved Budget
 (%)",page_number,table_index
 "County Assembly Of
 Marsabit Operational &
-Oversight",Operations & Oversight,"816,944,722","611,091,631","205,853,091",74.8,234,1
+Oversight",Operations & Oversight,"816,944,722","611,091,631","205,853,091",74.8,234,0
 "Physical Planning And
 Development","Urban Development Ser-
-vices","227,493,823","192,882,598","34,611,225",84.8,234,1
+vices","227,493,823","192,882,598","34,611,225",84.8,234,0
 ,"Lands and Physical Plan-
-ning Services","60,000,000","53,887,150","53,887,150",89.8,234,1
+ning Services","60,000,000","53,887,150","53,887,150",89.8,234,0
 ,"General administration
 planning & Support Ser-
-vices","136,797,500","95,705,404","95,705,404",70.0,234,1
-,Sub total,"424,291,323","342,475,152","81,816,171",80.7,234,1
+vices","136,797,500","95,705,404","95,705,404",70.0,234,0
+,Sub total,"424,291,323","342,475,152","81,816,171",80.7,234,0
 Education,"General Administration,
 Planning and Support Ser-
 vices","300,793,916","293,496,216","7,297,700",97.6,235,0
@@ -75,3 +75,37 @@ vices",Youth Development,"10,000,000","9,540,700","459,300",95.4,235,0
 planning and support ser-
 vices","115,067,500","103,473,703","11,593,797",89.9,235,0
 ,Sub total,"149,884,519","131,141,353","18,743,166",87.5,235,0
+"Finance And Economic
+Planning","General administration
+planning and Support Ser-
+vices","1,016,395,170","961,271,946","55,123,224",94.6,236,0
+,"Public Finance Manage-
+ment","45,300,000","38,100,155","7,199,845",84.1,236,0
+,"Economic and financial pol-
+icy Formulation","10,000,000","10,000,000",-,100.0,236,0
+,Sub total,"1,071,695,170","1,009,372,101","62,323,069",94.2,236,0
+"Roads, Housing And
+Public Works","Road Transport Infrastruc-
+ture Development","427,251,369","418,288,329","8,963,040",97.9,236,0
+,Housing Development,"40,240,768","35,908,862","4,331,906",89.2,236,0
+,"General administration
+planning and Support Ser-
+vices","48,230,401","46,520,168","1,710,233",96.5,236,0
+,Sub total,"515,722,538","500,717,359","15,005,179",97.1,236,0
+"Trade, Industry & Enter-
+price Development","General administration
+planning and Support Ser-
+vices","78,119,796","63,059,236","15,060,560",80.7,236,0
+,"Trade and Industrial Devel-
+opment","10,200,000","4,999,860","5,200,140",49.0,236,0
+,Enterprise Development,"50,000,000","50,000,000",-,100.0,236,0
+,Sub total,"138,319,796","118,059,096","20,260,700",85.4,236,0
+Water,"Water Resources Manage-
+ment","206,869,329","178,002,081","54,624,099",86.0,236,0
+,"General administration
+planning and Support Ser-
+vices","87,983,660","83,667,536","209,600",95.1,236,0
+,"Natural Resources Conser-
+vation and Management","38,360,315","32,422,331","475,900",84.5,236,0
+,Sub total,"333,213,304","294,091,948","55,309,599",88.3,236,0
+Grand Totals,,"8,313,525,001","7,165,347,659","1,172,641,325",86.2,236,0

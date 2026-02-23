@@ -1,4 +1,3 @@
-col_0,Approved Estimates,col_2,Actual Expenditure,col_4,Absorption Rate,col_6,page_number,table_index
 Name of the Programme,"Recurrent Esti-
 mates (Kshs.)","Development
 Estimates
@@ -6,16 +5,8 @@ Estimates
 Expenditure
 (Kshs.)","Development
 Expenditure
-(Kshs.)",Recurrent,Development,295,1
-3061,,,,,,,295,1
-Name of the Programme,"Recurrent Esti-
-mates (Kshs.)","Development
-Estimates
-(Kshs.)","Recurrent
-Expenditure
-(Kshs.)","Development
-Expenditure
-(Kshs.)",Recurrent,Development,296,0
+(Kshs.)",Recurrent,Development,page_number,table_index
+3061,,,,,,,295,0
 "Budget formulation, coor-
 dination And Management
 (0703023060)","155,177,006",,"155,152,657",,100,-,296,0
@@ -59,14 +50,6 @@ and Support services
 (0102063060)","26,941,639",-,"26,932,708",-,100,-,296,0
 "Urban development support
 services (102073060)","11,426,233",-,"9,179,784",-,80,-,296,0
-Name of the Programme,"Recurrent Esti-
-mates (Kshs.)","Development
-Estimates
-(Kshs.)","Recurrent
-Expenditure
-(Kshs.)","Development
-Expenditure
-(Kshs.)",Recurrent,Development,297,0
 "Physical development plans
 (0104013060)","5,820,000","29,500,000","5,599,525","4,489,200",96,15.22,297,0
 "Establishment of squat-
@@ -110,14 +93,6 @@ Centre","2,115,000",-,"1,281,893",-,61,-,297,0
 Total,"2,402,288,035","777,746,373","2,347,728,073","460,342,457",98,59.19,297,0
 3065,,,,-,-,-,297,0
 Audit Services (0704013060),"253,729,890",-,"241,652,210",-,95,-,297,0
-Name of the Programme,"Recurrent Esti-
-mates (Kshs.)","Development
-Estimates
-(Kshs.)","Recurrent
-Expenditure
-(Kshs.)","Development
-Expenditure
-(Kshs.)",Recurrent,Development,298,0
 "General Administration
 and Support Services
 (0704043060)","205,177,501","278,280,662","173,498,984","255,970,676",85,91.98,298,0
@@ -160,14 +135,6 @@ Total,"64,004,833","163,335,423","51,541,749","108,899,812",81,66.67,298,0
 ,"21,276,035",-,"17,008,385",-,80,-,298,0
 "Sports and Youth Develop-
 ment (0905003067)","11,233,199",-,"10,107,114",-,90,-,298,0
-Name of the Programme,"Recurrent Esti-
-mates (Kshs.)","Development
-Estimates
-(Kshs.)","Recurrent
-Expenditure
-(Kshs.)","Development
-Expenditure
-(Kshs.)",Recurrent,Development,299,0
 "Sports and Youth Develop-
 ment (0905003067)","12,500,000",-,"10,500,544",-,84,-,299,0
 "Sports and Youth Develop-
@@ -208,14 +175,6 @@ Total,"1,067,613,941","645,342,381","1,034,139,828","433,027,692",97,67.10,299,0
 "Construction and Main-
 tenance of water pipeline
 supply systems",-,"85,136,442",-,"61,805,814",-,72.60,299,0
-Name of the Programme,"Recurrent Esti-
-mates (Kshs.)","Development
-Estimates
-(Kshs.)","Recurrent
-Expenditure
-(Kshs.)","Development
-Expenditure
-(Kshs.)",Recurrent,Development,300,0
 "1001033060-Development
 of Borehole water supply
 system",-,"96,825,844",-,"49,797,656",-,51.43,300,0
@@ -256,3 +215,33 @@ TOTALS,"55,708,995","51,790,053","51,660,806","20,909,221",93,40.37,300,0
 (706013060)","52,691,541",-,"45,122,149",-,86,-,300,0
 TOTAL,"52,691,541",-,"45,122,149",-,86,-,300,0
 3074,,,,,,,300,0
+"704043060 General Admin-
+istration","34,249,357","20,841,760","33,328,765","12,781,367",97,61.33,301,0
+704013060 Audit Services,"198,229,195",-,"196,149,238",-,99,-,301,0
+"708033060 County compli-
+ance andenforcement","13,451,200",-,"6,439,123",-,48,-,301,0
+"712013060 Sub County
+Admin Msambweni","6,296,000",-,"9,844,716",-,156,-,301,0
+"712023060 Sub County
+Admin Lunga Lunga","5,932,112",-,"9,916,926",-,167,-,301,0
+"712033060 Sub County
+Admin Matuga","12,325,113",-,"15,071,410",-,122,-,301,0
+"712043060 Sub County
+Admin Kinango","9,599,953",-,"7,521,348",-,78,-,301,0
+"713013060 County Garbage
+andCleaning Services","8,240,445",-,"10,138,217",-,123,-,301,0
+"714013060 General Admin-
+istration Livestock Devel-
+opment","5,820,000",-,"4,011,478",,69,-,301,0
+,"294,143,375","20,841,760","292,421,222","12,781,367",99,61.33,301,0
+3075,,,,,,,301,0
+(Personnel)0102063060,-,-,-,-,-,-,301,0
+"(Kwale municipali-
+ty)0111013060","8,099,209","71,600,219","4,759,157","22,996,596",59,32.12,301,0
+Total,"8,099,209","71,600,219","4,759,157","22,996,596",59,32.12,301,0
+3076,,,,,,,301,0
+(Personnel)0102063060,-,-,-,-,-,-,301,0
+"(Diani municipali-
+ty)0112013060","14,836,125","25,819,903","2,859,630",-,19,-,301,0
+,"14,836,125","25,819,903","2,859,630",-,19,-,301,0
+Grand Total,"7,061,200,490","4,868,209,416","6,756,630,037","2,950,191,667",96,60.60,301,0

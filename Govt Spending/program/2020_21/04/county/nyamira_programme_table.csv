@@ -3,35 +3,35 @@ get (Kshs)","Actual Payments
 (Kshs)","Variance
 (Kshs.)","Absorption
 Rate (%)",page_number,table_index
-"Policy Planning, General Administration and Support Services",,,,,,343,1
-,General administration & support services,"985, 246, 194","694, 146, 202","291, 099, 992",70.5,343,1
-,Policy planning,"80, 707, 032","102, 956, 726","(22, 249, 693)",127.6,343,1
-,Subtotal,"1, 065, 953, 226","797, 102, 927","268, 850, 299",74.8,343,1
-"Crop, agribusiness, and land management service",,,,,,343,1
-,Crop development services,"273, 229, 881","272, 862, 376","367, 505",99.9,343,1
-,Subtotal,"273, 229, 811","272, 862, 376","367, 505",99.9,343,1
-Fisheries development and promotion services,,,,,,343,1
-,Aquaculture promotion services,"24, 908, 549","24, 901, 613","6, 936",100.0,343,1
-,Subtotal,"24, 908, 549","24, 901, 613","6, 936",100.0,343,1
-Livestock promotion and development,,,,,,343,1
+"Policy Planning, General Administration and Support Services",,,,,,343,0
+,General administration & support services,"985, 246, 194","694, 146, 202","291, 099, 992",70.5,343,0
+,Policy planning,"80, 707, 032","102, 956, 726","(22, 249, 693)",127.6,343,0
+,Subtotal,"1, 065, 953, 226","797, 102, 927","268, 850, 299",74.8,343,0
+"Crop, agribusiness, and land management service",,,,,,343,0
+,Crop development services,"273, 229, 881","272, 862, 376","367, 505",99.9,343,0
+,Subtotal,"273, 229, 811","272, 862, 376","367, 505",99.9,343,0
+Fisheries development and promotion services,,,,,,343,0
+,Aquaculture promotion services,"24, 908, 549","24, 901, 613","6, 936",100.0,343,0
+,Subtotal,"24, 908, 549","24, 901, 613","6, 936",100.0,343,0
+Livestock promotion and development,,,,,,343,0
 ,"Livestock products value addition and market-
-ing","67, 363, 416","71, 609, 420","(4, 246, 003)",106.3,343,1
-,Animal health disease and management,"34, 872, 384","34, 872, 378",6.0,100.0,343,1
-,Subtotal,"102, 235, 800","106, 481, 798","(4, 245, 997)",104.2,343,1
-Physical planning and survey services,,,,,,343,1
-,Physical planning,"4, 610, 898","4, 610, 897",1,100.0,343,1
-,Surveying services,"5, 000, 000","2, 596, 600","2, 403, 400",51.9,343,1
-,Subtotal,"9, 610, 898","7, 207, 497","2, 403, 401",75.0,343,1
-Housing improvement development,,,,,,343,1
-,Housing improvement services,"20, 627, 378","17, 527, 020","3, 100, 358",85.0,343,1
-,Subtotal,"20, 627, 378","17, 527, 020","3, 100, 358",85.0,343,1
-Management and development of towns,,,,,,343,1
-,Town management and coordination,"38, 558, 161","29, 312, 714","9, 245, 447",76..0,343,1
-,Subtotal,"38, 558, 161","29, 312, 714","9, 245, 447",76.0,343,1
-"General administration, planning and support services",,,,,,343,1
-,Administration and support services,"86, 987, 002","74, 032, 974","12, 954, 028",85.1,343,1
-,Policy planning,"5, 763, 653","3, 747, 890","2, 015, 763",65.0,343,1
-,Sub-total,"92, 750, 655","77, 780, 864","14, 969, 791",83.9,343,1
+ing","67, 363, 416","71, 609, 420","(4, 246, 003)",106.3,343,0
+,Animal health disease and management,"34, 872, 384","34, 872, 378",6.0,100.0,343,0
+,Subtotal,"102, 235, 800","106, 481, 798","(4, 245, 997)",104.2,343,0
+Physical planning and survey services,,,,,,343,0
+,Physical planning,"4, 610, 898","4, 610, 897",1,100.0,343,0
+,Surveying services,"5, 000, 000","2, 596, 600","2, 403, 400",51.9,343,0
+,Subtotal,"9, 610, 898","7, 207, 497","2, 403, 401",75.0,343,0
+Housing improvement development,,,,,,343,0
+,Housing improvement services,"20, 627, 378","17, 527, 020","3, 100, 358",85.0,343,0
+,Subtotal,"20, 627, 378","17, 527, 020","3, 100, 358",85.0,343,0
+Management and development of towns,,,,,,343,0
+,Town management and coordination,"38, 558, 161","29, 312, 714","9, 245, 447",76..0,343,0
+,Subtotal,"38, 558, 161","29, 312, 714","9, 245, 447",76.0,343,0
+"General administration, planning and support services",,,,,,343,0
+,Administration and support services,"86, 987, 002","74, 032, 974","12, 954, 028",85.1,343,0
+,Policy planning,"5, 763, 653","3, 747, 890","2, 015, 763",65.0,343,0
+,Sub-total,"92, 750, 655","77, 780, 864","14, 969, 791",83.9,343,0
 Roads development and management,,,,,,344,0
 ,Construction 0f roads and bridges,"220, 994, 082","176, 268, 813","44, 725, 269",79.8,344,0
 ,Rehabilitation and maintenance of roads,"281, 538, 958","214, 241, 180","67, 297, 778",76.1,344,0
@@ -81,3 +81,43 @@ Information and communication technology services,,,,,,344,0
 ,Economic planning and communication,"49, 469, 552","44, 437, 801","5, 031, 751",89.8,344,0
 ,Budget formulation and management,"14, 293, 755","13, 224, 100","1, 069, 645",92.5,344,0
 ,Subtotal,"63, 763, 307","57, 661, 911","6, 101, 396",90.4,344,0
+,,,,,,345,0
+,Accounting and financial services,"72, 323, 155","71, 725, 720","597, 435",99.2,345,0
+,Audit services,"15, 335, 487","13, 963, 700","1, 371, 787",91.1,345,0
+,Subtotal,"87, 658, 642","85, 689, 420","1, 969, 222",97.8,345,0
+,,,,,,345,0
+,External resource mobilisation,"75, 000, 000","573, 200","74, 426, 800",0.8,345,0
+,Internal resource mobilisation,"145, 622, 975","151, 116, 598","(5, 493, 623)",103.8,345,0
+,Subtotal,"220, 622, 975","151, 689, 798","68, 933, 177",68.8,345,0
+,,,,,,345,0
+,Executive management and liaison services,"20, 850, 000","16, 839, 801","4, 010, 199",80.8,345,0
+,Subtotal,"20, 850, 000","16, 839, 801","4, 010, 199",80.8,345,0
+,,,,,,345,0
+,Committees management services,"41, 504, 000","53, 719, 810","(12, 215, 810)",129.4,345,0
+,Subtotal,"41, 504, 000","53, 719, 810","(12, 215, 810)",129.4,345,0
+,,,,,,345,0
+,Legislation,"270, 296, 269","296, 730, 783","(26, 434, 513)",109.8,345,0
+,"Representation and infrastructural develop-
+ment","126, 678, 206","46, 512, 603","80, 165, 603",36.7,345,0
+,Subtotal,"396, 974, 475","343, 243, 386","53, 731, 089",86.5,345,0
+,,,,,,345,0
+,Field coordination and administration,"28, 419, 718","25, 517, 958","2, 901, 760",89.8,345,0
+,,"8, 555, 000","3, 803, 884","4, 751, 116",44.5,345,0
+,Human resource management,"30, 729, 628","30, 607, 982","121, 646",99.6,345,0
+,Human resource development,"166, 000","156, 000","10, 000",94.0,345,0
+,Subtotal,"67, 870, 346","60, 085, 824","7, 784, 522",88.5,345,0
+,,,,,,345,0
+,Community development,"35, 384, 710","48, 116, 099","(12, 731, 389)",136.0,345,0
+,Cultural promotion heritage,"19, 442, 037","9, 130, 575","10, 311, 462",47.0,345,0
+,subtotal,"54, 826, 747","57, 246, 674","(2, 419, 926)",104.4,345,0
+,,,,,,345,0
+,General administration and support services,"128, 175, 336","120, 311, 773","7, 863, 563",93.9,345,0
+,Policy and planning,"19, 197, 290","13, 651, 308","5, 545, 982",71.1,345,0
+,Subtotal,"147, 372, 626","133, 963, 081","13, 409, 545",90.9,345,0
+,Other energy sources promotion,"13, 275, 460","2, 948, 660","10, 326, 800",22.0,345,0
+,Subtotal,"13, 275, 460","2, 948, 660","10, 326, 800",22.0,345,0
+,Rural water services,"218, 552, 993","150, 520, 160","68, 032, 833",68.7,345,0
+,subtotal,"201, 423, 520","150, 520, 160","68, 032, 833",68.7,345,0
+,Agroforestry promotion,"16, 520, 089","16, 520, 087",1,100.0,345,0
+,subtotal,"16, 520, 089","16, 520, 087",1,100.0,345,0
+Grand Total,,"6,800,247,602","5, 746, 038, 006","1, 054, 209, 596",84.5,345,0

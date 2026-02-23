@@ -6,21 +6,21 @@ diture Q1 FY
 2022/23 (Kshs.)","Variance
 (Kshs.)","Absorption
 Rate (%)",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,391,1
-"Agriculture, Livestock & Fisheries",,,,,,391,1
+,,A,B,C=A-B,D=B/A*100,391,0
+"Agriculture, Livestock & Fisheries",,,,,,391,0
 Agricultural Management,"Administration
 and planning ser-
-vices","626,625,241","59,302,144","567,323,097",9.5,391,1
+vices","626,625,241","59,302,144","567,323,097",9.5,391,0
 Livestock Production Management,"Provision of Ex-
 tension Services
 to Livestock
-farmers","13,689,500","52,375","13,637,125",0.4,391,1
+farmers","13,689,500","52,375","13,637,125",0.4,391,0
 Crop Management,"Administrative
-Support Services","2,759,500","12,845","2,746,655",0.5,391,1
+Support Services","2,759,500","12,845","2,746,655",0.5,391,0
 Fisheries development,"Administrative
-Support Services","3,809,500","11,200","3,798,300",0.3,391,1
+Support Services","3,809,500","11,200","3,798,300",0.3,391,0
 Veterinary services,"Administrative
-Support Services","12,409,663","133,114","12,276,549",1.1,391,1
+Support Services","12,409,663","133,114","12,276,549",1.1,391,0
 ,,A,B,C=A-B,D=B/A*100,392,0
 Wambugu ATC,"Farm Develop-
 ment","8,521,282",-,"8,521,282",-,392,0
@@ -129,3 +129,43 @@ and planning ser-
 vices","111,000,000",-,"111,000,000",-,393,0
 ,,"812,693,761","80,812,774","731,880,987",9.9,393,0
 County Public Service & Solid Waste Management,,,,,,393,0
+,,A,B,C=A-B,D=B/A*100,394,0
+Human resources Management,"Administration
+Planning and
+Support Services","103,400,693","22,446,098","80,954,595",21.7,394,0
+Sanitation management,"Administrative
+Support Services","63,734,414","3,240","63,731,174",0.01,394,0
+,,"167,135,107","22,449,338","144,685,769",13.4,394,0
+County Public Service Board,,,,,,394,0
+"General Administration and Planning
+services","Administration
+and Personnel
+Services","46,048,187","7,967,403","38,080,784",17.3,394,0
+,,"46,048,187","7,967,403","38,080,784",17.3,394,0
+"Gender, Youth & Social Services",,,,,,394,0
+"General Administration and Planning
+services","Administration
+and personnel
+services","53,002,024","10,018,980","42,983,044",18.9,394,0
+Social development,"Administration
+and planning ser-
+vices","56,512,000","146,509","56,365,491",0.3,394,0
+Disaster Management,"Administration
+and planning ser-
+vices","3,150,000",-,"3,150,000",-,394,0
+,,"112,664,024","10,165,489","102,498,535",9.0,394,0
+Water & Irrigation Services,,,,,,394,0
+Water Management,"Administrative
+Support Services","163,918,948","12,130,443","151,788,505",7.4,394,0
+Environment Services,"Administrative
+Support Services","12,800,000",-,"12,800,000",-,394,0
+Climate Change,"Administrative
+Support Services","175,574,324",-,"175,574,324",-,394,0
+,,"352,293,272","12,130,443","340,162,829",3.4,394,0
+Office of the County Attorney,,,,,,394,0
+"General Administration and Planning
+services","Administration
+and personnel
+services","40,734,471",-,"40,734,471",-,394,0
+,,"40,734,471",-,"40,734,471",-,394,0
+,Grand Total,"7,588,808,553","973,273,524","6,615,535,029",12.8,394,0

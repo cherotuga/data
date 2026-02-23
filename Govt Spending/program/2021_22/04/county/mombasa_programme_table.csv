@@ -1,86 +1,105 @@
 Programme,Sub- Programme,"Approved Budget
-(Kshs)","Actual Pay-
-ments (Kshs)","Variance
-(Kshs.)",col_5,"Absorption
-(%)",page_number,table_index,"Actual Payments
-(Kshs)"
-"Water Supply and Man-
-agement Services",Rural Water Services,"245,730,488","97,365,134",,"148,365,355",40,305,0,
-,Urban Water Services,"125,611,327","61,727,290",,"63,884,037",49,305,0,
-"Alternative Energy
-Technologies",Alternative Energy Technologies,"133,410,472","88,517,132",,"44,893,340",66,305,0,
-,Sub Total,"504,752,287","247,609,555",,"257,142,732",49,305,0,
-Grand Total,,"10,444,016,812","8,738,656,608",,"1,705,360,204",84,305,0,
+(Kshs)","Actual Payments
+(Kshs)","Variance
+(Kshs.)","Absorption
+(%)",page_number,table_index
 3011 The Executive,"Governor's Affairs & Advisory Ser-
-vices","116,594,492",,"77,527,103",,33.5,311,1,"39,067,389"
+vices","116,594,492","39,067,389","77,527,103",33.5,311,0
 ,"Deputy Governor's Affairs & External
-Relations","51,274,828",,"37,655,574",,26.6,311,1,"13,619,254"
+Relations","51,274,828","13,619,254","37,655,574",26.6,311,0
 ,"Cabinet Affairs, Policy Research and
-Legal Services","57,875,327",,"(3,741,182)",,106.5,311,1,"61,616,509"
-,MV 2035 & E-Government,"37,000,000",,"35,019,289",,5.4,311,1,"1,980,711"
-,Strategic Delivery Unit,"17,716,961",,"9,132,464",,48.5,311,1,"8,584,497"
+Legal Services","57,875,327","61,616,509","(3,741,182)",106.5,311,0
+,MV 2035 & E-Government,"37,000,000","1,980,711","35,019,289",5.4,311,0
+,Strategic Delivery Unit,"17,716,961","8,584,497","9,132,464",48.5,311,0
 "3013 County Public
-Service Board",Administration Unit,"87,901,639",,"12,954,093",,85.3,311,1,"74,947,546"
+Service Board",Administration Unit,"87,901,639","74,947,546","12,954,093",85.3,311,0
 "3014 Finance and
-Economic Planning",Administration Unit,"1,860,879,147",,"(328,287,026)",,117.6,311,1,"2,189,166,173"
-,Accounting Unit,"52,650,000",,"(1,653,626)",,103.1,311,1,"54,303,626"
-,Planning and Monitoring Unit,"58,010,653",,"14,274,235",,75.4,311,1,"43,736,418"
+Economic Planning",Administration Unit,"1,860,879,147","2,189,166,173","(328,287,026)",117.6,311,0
+,Accounting Unit,"52,650,000","54,303,626","(1,653,626)",103.1,311,0
+,Planning and Monitoring Unit,"58,010,653","43,736,418","14,274,235",75.4,311,0
 "3015 Energy, Envi-
 ronment & Waste
 Management","Administration, Planning and Sup-
-port Services","533,352,194",,"94,214,954",,82.3,311,1,"439,137,240"
-,Waste Management,"93,327,252",,"59,468,253",,36.3,311,1,"33,858,999"
+port Services","533,352,194","439,137,240","94,214,954",82.3,311,0
+,Waste Management,"93,327,252","33,858,999","59,468,253",36.3,311,0
 ,"Environmental Compliance and
-Monitoring","126,960,000",,"64,433,564",,49.2,311,1,"62,526,436"
-,Climate Change,"55,239,000",,"52,945,000",,4.2,311,1,"2,294,000"
-,Energy,"75,239,000",,"75,239,000",,0.0,311,1,0
+Monitoring","126,960,000","62,526,436","64,433,564",49.2,311,0
+,Climate Change,"55,239,000","2,294,000","52,945,000",4.2,311,0
+,Energy,"75,239,000",0,"75,239,000",0.0,311,0
 "3016 Education, In-
 formation Technolo-
 gy & MV 2035","General Administration, Planning
-and Support Services","234,218,416",,"-55,767,983",,123.8,312,0,"289,986,399"
-,Education headquarters,"59,211,170",,"59,211,170",,0.0,312,0,0
-,Childcare,"8,500,000",,"8,500,000",,0.0,312,0,0
-,Elimu Fund,"161,890,000",,"161,890,000",,0.0,312,0,0
+and Support Services","234,218,416","289,986,399","-55,767,983",123.8,312,0
+,Education headquarters,"59,211,170",0,"59,211,170",0.0,312,0
+,Childcare,"8,500,000",0,"8,500,000",0.0,312,0
+,Elimu Fund,"161,890,000",0,"161,890,000",0.0,312,0
 ,"Information Technology Headquar-
-ters","48,659,356",,"43,888,063",,9.8,312,0,"4,771,293"
-3017 Health Services,Administration Unit,"2,900,061,316",,"(615,041,241)",,121.2,312,0,"3,515,102,557"
-,Curative/Clinical Health Services,"58,249,239",,"58,249,239",,0.0,312,0,0
+ters","48,659,356","4,771,293","43,888,063",9.8,312,0
+3017 Health Services,Administration Unit,"2,900,061,316","3,515,102,557","(615,041,241)",121.2,312,0
+,Curative/Clinical Health Services,"58,249,239",0,"58,249,239",0.0,312,0
 ,"Preventive and Promotive Services
-Unit","222,031,161",,"69,393,114",,68.7,312,0,"152,638,047"
-,Special Programs,"48,123,140",,"47,907,562",,0.4,312,0,"215,578"
+Unit","222,031,161","152,638,047","69,393,114",68.7,312,0
+,Special Programs,"48,123,140","215,578","47,907,562",0.4,312,0
 "3018 Water, Sanita-
 tion & Natural Re-
-sources",Administration unit,"852,059,919",,"817,947,651",,4.0,312,0,"34,112,268"
+sources",Administration unit,"852,059,919","34,112,268","817,947,651",4.0,312,0
 ,"Sanitation/Sewerage Services Head-
-quarters","37,750,000",,"37,750,000",,0.0,312,0,0
-,Water Supply Headquarters,"30,450,000",,"(222,296,881)",,830.0,312,0,"252,746,881"
-,Natural Resources,"50,230,000",,"50,230,000",,0.0,312,0,0
+quarters","37,750,000",0,"37,750,000",0.0,312,0
+,Water Supply Headquarters,"30,450,000","252,746,881","(222,296,881)",830.0,312,0
+,Natural Resources,"50,230,000",0,"50,230,000",0.0,312,0
 "3019 Youth, Gender,
 Sports and Cultural
-Affairs",Administration Unit,"322,701,716",,"43,952,665",,86.4,312,0,"278,749,051"
-,Youth Empowerment,"95,480,000",,"83,898,356",,12.1,312,0,"11,581,644"
+Affairs",Administration Unit,"322,701,716","278,749,051","43,952,665",86.4,312,0
+,Youth Empowerment,"95,480,000","11,581,644","83,898,356",12.1,312,0
 ,"Gender Affairs and Disability Main-
-streaming","35,000,000",,"21,843,644",,37.6,312,0,"13,156,356"
-,Sports development,-,,-,,-,312,0,-
-,Cultural Affairs,"110,000,000",,"84,904,521",,22.8,312,0,"25,095,479"
-,Public Recreation and Entertainment,"30,900,000",,"19,823,426",,35.8,312,0,"11,076,574"
+streaming","35,000,000","13,156,356","21,843,644",37.6,312,0
+,Sports development,-,-,-,-,312,0
+,Cultural Affairs,"110,000,000","25,095,479","84,904,521",22.8,312,0
+,Public Recreation and Entertainment,"30,900,000","11,076,574","19,823,426",35.8,312,0
 "3020 Trade, Tourism
-& Investment",Administration Unit,"321,970,982",,"70,794,078",,78.0,312,0,"251,176,905"
-,Trade Development,"100,787,810",,"81,112,595",,19.5,312,0,"19,675,215"
-,Development of Tourism,"10,159,449",,"3,378,963",,66.7,312,0,"6,780,486"
+& Investment",Administration Unit,"321,970,982","251,176,905","70,794,078",78.0,312,0
+,Trade Development,"100,787,810","19,675,215","81,112,595",19.5,312,0
+,Development of Tourism,"10,159,449","6,780,486","3,378,963",66.7,312,0
 ,"Investment Promotion and Products
-Headquarters","33,080,000",,"12,401,365",,62.5,312,0,"20,678,635"
+Headquarters","33,080,000","20,678,635","12,401,365",62.5,312,0
 ,"Development of County Industrial
-Parks","12,000,000",,"891,897",,92.6,312,0,"11,108,103"
-,Ease of Doing Business-Headquarters,"23,105,082",,"23,105,082",,0.0,312,0,
+Parks","12,000,000","11,108,103","891,897",92.6,312,0
+,Ease of Doing Business-Headquarters,"23,105,082",,"23,105,082",0.0,312,0
 "3021 Lands, Housing
 and Physical Plan-
-ning",Administration Unit,"219,083,825",,"111,746,614",,49.0,312,0,"107,337,211"
-,Physical planning,"130,000,000",,"106,664,026",,18.0,312,0,"23,335,974"
-,Land Management Unit,"63,566,175",,"19,783,948",,68.9,312,0,"43,782,227"
-,Housing Development Unit,"380,501,378",,"371,526,717",,2.4,312,0,"8,974,661"
-,Urban Renewal,"32,350,000",,"31,518,586",,2.6,312,0,"831,414"
+ning",Administration Unit,"219,083,825","107,337,211","111,746,614",49.0,312,0
+,Physical planning,"130,000,000","23,335,974","106,664,026",18.0,312,0
+,Land Management Unit,"63,566,175","43,782,227","19,783,948",68.9,312,0
+,Housing Development Unit,"380,501,378","8,974,661","371,526,717",2.4,312,0
+,Urban Renewal,"32,350,000","831,414","31,518,586",2.6,312,0
 "3022 Transport, In-
 frastructure & Public
-Works",Administration Unit,"741,284,162",,"314,038,363",,57.6,312,0,"427,245,800"
-,Road and Transport Unit,"776,400,000",,"184,832,271",,76.2,312,0,"591,567,728"
+Works",Administration Unit,"741,284,162","427,245,800","314,038,363",57.6,312,0
+,Road and Transport Unit,"776,400,000","591,567,728","184,832,271",76.2,312,0
+,Works Unit,"40,780,299","663,969","40,116,330",1.6,313,0
+,"Transport Planning, Management
+and Safety","19,750,000","100,000","19,650,000",0.5,313,0
+,Mechanical Services,"69,375,000","910,579","68,464,421",1.3,313,0
+,"Safety, Risk Management and Rescue
+Services","136,200,000","100,000","136,100,000",0.1,313,0
+"3023 Agriculture,
+Fisheries, Livestock
+and Co-operatives",Administration Unit-Headquarters,"109,219,199","161,032,481","(51,813,282)",147.4,313,0
+,Crop Management Unit,"15,398,491","6,359,327","9,039,164",41.3,313,0
+,Livestock Unit,"22,556,206",0,"22,556,206",0.0,313,0
+,Fisheries Unit-Headquarters,"43,599,045","398,071","43,200,974",0.9,313,0
+,Veterinary Services,"19,431,413",0,"19,431,413",0.0,313,0
+,Cooperatives,"16,112,093",0,"16,112,093",0.0,313,0
+"3026 Devolution &
+Public Service Ad-
+ministration",Administration,"1,330,005,214","489,503,503","840,501,711",36.8,313,0
+,"Devolution and public service admin-
+istration","223,909,196","86,501,785","137,407,411",38.6,313,0
+,Public Service Reforms and Delivery,"103,911,867","6,502,586","97,409,281",6.3,313,0
+,Compliance and Enforcement,"68,600,000","1,668,555","66,931,445",2.4,313,0
+,"County Administration and decen-
+tralised services","28,072,796","7,287,336","20,785,460",26.0,313,0
+"3012 County Assem-
+bly",Human Resources Management,"849,584,071","492,100,398","357,483,673",57.9,313,0
+,Legal Services,"129,670,321","129,642,613","27,708",100.0,313,0
+Grand Total,,"14,600,000,000","10,509,336,488","4,090,663,512",72.0,313,0

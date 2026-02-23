@@ -3,20 +3,20 @@ Programme,Sub-Programme,"Approved Estimates (FY
 September 2024",col_5,Absorption Rate (%),col_7,page_number,table_index
 ,,Recurrent,Development,Recurrent,Development,Recurren,"Develop-
 t
-ment",108,1
-OFFICE OF GOVERNOR,,,,,,,,108,1
+ment",108,0
+OFFICE OF GOVERNOR,,,,,,,,108,0
 "General Administration
 Planning and Support
 Services","Management of County
 Affairs (Office of Gov-
-ernor)","162,564,381","8,045,209","17,574,293",0,1,1 0,108,1
+ernor)","162,564,381","8,045,209","17,574,293",0,1,1 0,108,0
 "County Leadership and
 Coordination","Sub-County Administra-
-tion and Field Services","50,059,135","2,477,395","5,411,726",0,1,1 0,108,1
+tion and Field Services","50,059,135","2,477,395","5,411,726",0,1,1 0,108,0
 "County Government
 Advisory Services","Public Sector Advisory
 Services (Legal, Political,
-and Economic Advisors)","50,059,135","2,477,395","5,411,726",0,1,1 0,108,1
+and Economic Advisors)","50,059,135","2,477,395","5,411,726",0,1,1 0,108,0
 ,,Recurrent,Development,Recurrent,Development,Recurrent,"Develop-
 ment",109,0
 Sub Total,,"262,682,650","13,000,000","28,397,746",0,11,0,109,0
@@ -237,3 +237,41 @@ records and operations",Automation,"24,554,831","43,861,316","819,886",0,3,0,111
 Valuation and Rating,Valuation,"2,728,314","4,873,479","91,098",0,3,0,111,0
 Mining,Mining,"15,278,561","27,291,485","510,152",0,3,0,111,0
 Sub Total,,"60,022,920","107,216,549","2,004,167",0,3,0,111,0
+,,Recurrent,Development,Recurrent,Development,Recurrent,"Develop-
+ment",112,0
+EMBU COUNTY REVENUE AUTHORITY,,,,,,,,112,0
+"General Administration
+Planning and Support
+Services","General Administration
+Planning and Support
+Services","15,674,703","20,677,268",0,0,0,0,112,0
+"General Administration
+Planning and Support
+Services","Revenue Management
+Services","7,825,297","10,322,732",0,0,0,0,112,0
+Sub Total,,"23,500,000","31,000,000",0,0,0,0,112,0
+EMBU MUNICIPAL BOARD,,,,,,,,112,0
+"General Administra-
+tion, Planning and
+Support Services","1) General Administra-
+tion Services","3,394,940","4,252,315",0,0,0,0,112,0
+Road Transport,"1) Rural Roads Improve-
+ment and Maintenance
+Services","50,571,641","63,343,247",0,0,0,0,112,0
+Sub Total,,"53,966,581","67,595,562",0,0,0,0,112,0
+EMBU - FINANCING LOCALLY LED CLIMATE ACTION PROGRAM,,,,,,,,112,0
+"General Administra-
+tion, Planning and
+Support Services","General Administration
+Services",0,"101,323,371",0,"6,050,000",,6,112,0
+"Locally Led Climate
+Action Program","Environment and Natural
+Resource Management",0,"18,422,431",0,"1,100,000",,6,112,0
+"Locally Led Climate
+Action Program","Urban and Rural Devel-
+opment",0,"46,056,077",0,"2,750,000",,6,112,0
+"Locally Led Climate
+Action Program","Social Development and
+Protection",0,"18,422,431",0,"1,100,000",,6,112,0
+Sub Total,,0,"184,224,310",0,"11,000,000",,6,112,0
+Grand Total,,"4,618,602,957","2,255,884,922","360,600,588","73,631,579",8,3,112,0

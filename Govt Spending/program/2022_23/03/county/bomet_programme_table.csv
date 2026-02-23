@@ -6,41 +6,41 @@ Expenditure","Recurrent
 Expenditure","Development
 Expenditure","Recurrent
 Expenditure","Development
-Expenditure",52,1
-Administration and Public Service,,,,,,,,52,1
+Expenditure",52,0
+Administration and Public Service,,,,,,,,52,0
 "Adminis-
 tration and
-Public Service",County Executive,"216,673,227",-,"166,244,395",-,76.7,-,52,1
-,County PSB,"44,645,188",-,"23,522,081",-,52.7,-,52,1
+Public Service",County Executive,"216,673,227",-,"166,244,395",-,76.7,-,52,0
+,County PSB,"44,645,188",-,"23,522,081",-,52.7,-,52,0
 ,"Administration/Gover-
-nance","121,015,962","34,000,000","29,228,173",-,24.2,-,52,1
-,Public Service,"1,790,419,357",-,"1,258,772,520",-,70.3,-,52,1
-,Sub total,"2,172,753,734","34,000,000","1,477,767,169",-,68.0,-,52,1
-,,,,,,,,52,1
-"Finance, Economic Planning and ICT",,,,,,,,52,1
+nance","121,015,962","34,000,000","29,228,173",-,24.2,-,52,0
+,Public Service,"1,790,419,357",-,"1,258,772,520",-,70.3,-,52,0
+,Sub total,"2,172,753,734","34,000,000","1,477,767,169",-,68.0,-,52,0
+,,,,,,,,52,0
+"Finance, Economic Planning and ICT",,,,,,,,52,0
 Finance,"Financial Management
-Services","249,066,000","59,934,000","122,349,412","11,896,551",49.1,19.8,52,1
-,Sub total,"249,066,000","59,934,000","122,349,412","11,896,551",49.1,19.8,52,1
+Services","249,066,000","59,934,000","122,349,412","11,896,551",49.1,19.8,52,0
+,Sub total,"249,066,000","59,934,000","122,349,412","11,896,551",49.1,19.8,52,0
 "Economic
-Planning",Administration,"68,903,419","158,263,103","44,368,012","49,180,886",64.4,31.1,52,1
+Planning",Administration,"68,903,419","158,263,103","44,368,012","49,180,886",64.4,31.1,52,0
 ,"Budget Preparation &
-Management","11,400,528",-,"6,153,400",-,54.0,-,52,1
-,M & E Services,"21,345,766",-,"2,493,300",-,11.7,-,52,1
-,Planning & Statistics,"29,290,555",-,"22,285,219",-,76.1,-,52,1
-,Sub total,"130,940,268","158,263,103","75,299,931","49,180,886",57.5,31.1,52,1
-ICT,Administration,"22,478,654","15,000,000","3,024,450",-,13.5,-,52,1
-,Sub total,"22,478,654","15,000,000","3,024,450",-,13.5,-,52,1
-,,,,,,,,52,1
-"Lands, Housing and Urban Planning",,,,,,,,52,1
+Management","11,400,528",-,"6,153,400",-,54.0,-,52,0
+,M & E Services,"21,345,766",-,"2,493,300",-,11.7,-,52,0
+,Planning & Statistics,"29,290,555",-,"22,285,219",-,76.1,-,52,0
+,Sub total,"130,940,268","158,263,103","75,299,931","49,180,886",57.5,31.1,52,0
+ICT,Administration,"22,478,654","15,000,000","3,024,450",-,13.5,-,52,0
+,Sub total,"22,478,654","15,000,000","3,024,450",-,13.5,-,52,0
+,,,,,,,,52,0
+"Lands, Housing and Urban Planning",,,,,,,,52,0
 "Lands, Hous-
 ing and Urban
-Planning",Lands,"12,065,000","140,000,000","842,210",-,7.0,-,52,1
-,Urban Management,"32,365,218","20,000,000","2,978,700",-,9.2,-,52,1
-,Housing Development,"5,823,810",-,"317,200",-,5.4,-,52,1
-,Municipality,"51,087,808","60,576,266","2,000,000",-,3.9,-,52,1
-,Sub total,"101,341,836","220,576,266","6,138,110",-,6.1,-,52,1
-,,,,,,,,52,1
-"Youth, Sports, Gender and Culture",,,,,,,,52,1
+Planning",Lands,"12,065,000","140,000,000","842,210",-,7.0,-,52,0
+,Urban Management,"32,365,218","20,000,000","2,978,700",-,9.2,-,52,0
+,Housing Development,"5,823,810",-,"317,200",-,5.4,-,52,0
+,Municipality,"51,087,808","60,576,266","2,000,000",-,3.9,-,52,0
+,Sub total,"101,341,836","220,576,266","6,138,110",-,6.1,-,52,0
+,,,,,,,,52,0
+"Youth, Sports, Gender and Culture",,,,,,,,52,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -167,3 +167,20 @@ Industry",Administration,"16,239,882",,"4,504,560",-,27.7,-,54,0
 ,Sub total,"16,239,882","55,500,000","4,504,560",-,27.7,-,54,0
 ,,,,,,,,54,0
 The County Assembly,,,,,,,,54,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure",55,0
+"County As-
+sembly","General Administration,
+Human Resource and
+Administrative Services","385,267,897","250,000,000","266,636,235","118,407,801",69.2,47.4,55,0
+,Legislative Services,"413,654,793",-,"213,143,217",-,51.5,-,55,0
+,"Oversight and Represen-
+tation","46,277,158",-,"14,461,578",-,31.2,-,55,0
+,Sub total,"845,199,848","250,000,000","494,241,030","118,407,801",58.5,47.4,55,0
+,,,,,,,,55,0
+Grand Total,,"5,848,155,018","2,439,183,482","3,500,900,687","428,444,774",59.9,17.6,55,0

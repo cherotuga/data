@@ -2,39 +2,39 @@ Sub- Programme,col_1,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs.),"Implementation
 Status (%)",page_number,table_index
-Department County Executive,,,,,,416,1
+Department County Executive,,,,,,416,0
 ,"SP 1 - (General Administration ,planning and
-Support Services)","415,505,293","411,925,589","3,579,704",99.1,416,1
-,SP 2 -(County Executive affairs),"31,941,399","31,773,173","168,226",99.5,416,1
-,SP 3 -(County Public service Board,"5,591,520","4,802,454","789,066",85.9,416,1
-,SP 4 -(Field Administration service),"12,237,682","12,198,330","39,352",99.7,416,1
-,SP 5-(Liaison and Intergovernmental service),"11,933,852","11,842,028","91,824",99.2,416,1
-,Sub total,"477,209,746","472,541,574","4,668,172",99.0,416,1
-Department Finance and Economic Planning,,,,,,416,1
+Support Services)","415,505,293","411,925,589","3,579,704",99.1,416,0
+,SP 2 -(County Executive affairs),"31,941,399","31,773,173","168,226",99.5,416,0
+,SP 3 -(County Public service Board,"5,591,520","4,802,454","789,066",85.9,416,0
+,SP 4 -(Field Administration service),"12,237,682","12,198,330","39,352",99.7,416,0
+,SP 5-(Liaison and Intergovernmental service),"11,933,852","11,842,028","91,824",99.2,416,0
+,Sub total,"477,209,746","472,541,574","4,668,172",99.0,416,0
+Department Finance and Economic Planning,,,,,,416,0
 ,"SP 1(General Administration ,planning and
-Support Services","205,842,706","201,382,599","4,460,107",97.8,416,1
-,SP 2-(Treasury Accounting Services),"2,773,440","2,771,287","2,153",99.9,416,1
-,SP 3-(Supply Chain Management services),"3,097,816","3,095,517","2,299",99.9,416,1
-,SP 4-(Resource Mobilization),"7,967,000","7,838,171","128,829",98.4,416,1
-,SP 5-(Internal Audit services),"4,033,600","4,031,034","2,566",99.9,416,1
-,SP 6-(Budget Formulation services),"15,932,480","15,930,352","2,128",100.0,416,1
-,SP 7-(Economic Planning),"64,001,728","34,504,862","29,496,866",53.9,416,1
-,SP 8-(Project Management,-,-,-,-,416,1
-,SP 9-(Monitoring and Evaluation ),"2,798,000","2,795,727","2,273",99.9,416,1
-,Sub total,"306,446,770","272,349,549","34,097,221",88.9,416,1
-"Department Public Works , Transport and Infrastructure",,,,,,416,1
+Support Services","205,842,706","201,382,599","4,460,107",97.8,416,0
+,SP 2-(Treasury Accounting Services),"2,773,440","2,771,287","2,153",99.9,416,0
+,SP 3-(Supply Chain Management services),"3,097,816","3,095,517","2,299",99.9,416,0
+,SP 4-(Resource Mobilization),"7,967,000","7,838,171","128,829",98.4,416,0
+,SP 5-(Internal Audit services),"4,033,600","4,031,034","2,566",99.9,416,0
+,SP 6-(Budget Formulation services),"15,932,480","15,930,352","2,128",100.0,416,0
+,SP 7-(Economic Planning),"64,001,728","34,504,862","29,496,866",53.9,416,0
+,SP 8-(Project Management,-,-,-,-,416,0
+,SP 9-(Monitoring and Evaluation ),"2,798,000","2,795,727","2,273",99.9,416,0
+,Sub total,"306,446,770","272,349,549","34,097,221",88.9,416,0
+"Department Public Works , Transport and Infrastructure",,,,,,416,0
 ,"SP 1(General Administration ,planning and
-Support Services","68,664,580","67,017,457","1,647,123",97.6,416,1
-,SP 2(Road Transport),"190,034,388","135,322,219","54,712,169",71.2,416,1
-,SP 3(Public Works),"15,906,546","13,695,351","2,211,195",86.1,416,1
-,SP 4(Vehicle Maintenance Unit),-,-,-,-,416,1
-,SP 5-(Ward Specific Projects),"143,323,537","101,023,590","42,299,947",70.5,416,1
-,Sub total,"417,929,051","317,058,617","100,870,434",75.9,416,1
-"Department Health, Sanitation and Emergencies",,,,,,416,1
+Support Services","68,664,580","67,017,457","1,647,123",97.6,416,0
+,SP 2(Road Transport),"190,034,388","135,322,219","54,712,169",71.2,416,0
+,SP 3(Public Works),"15,906,546","13,695,351","2,211,195",86.1,416,0
+,SP 4(Vehicle Maintenance Unit),-,-,-,-,416,0
+,SP 5-(Ward Specific Projects),"143,323,537","101,023,590","42,299,947",70.5,416,0
+,Sub total,"417,929,051","317,058,617","100,870,434",75.9,416,0
+"Department Health, Sanitation and Emergencies",,,,,,416,0
 ,"SP 1(General Administration ,planning and
-Support Services","1,278,761,133","1,264,893,236","13,867,897",98.9,416,1
-,SP 2-(Preventive Health Services),"102,668,287","96,652,941","6,015,346",94.1,416,1
-,SP 3-(Kapenguria Referral Hospital),"171,762,694","138,634,476","33,128,218",80.7,416,1
+Support Services","1,278,761,133","1,264,893,236","13,867,897",98.9,416,0
+,SP 2-(Preventive Health Services),"102,668,287","96,652,941","6,015,346",94.1,416,0
+,SP 3-(Kapenguria Referral Hospital),"171,762,694","138,634,476","33,128,218",80.7,416,0
 ,SP 4-(Kacheliba Sub county hospital),"16,584,561","15,617,041","967,520",94.2,417,0
 ,SP 5-(Sigor Sub county hospital),"16,204,696","14,803,478","1,401,218",91.4,417,0
 ,SP 6-(Chepareria Sub county hospital),"20,188,527","19,494,530","693,997",96.6,417,0
@@ -90,3 +90,44 @@ Support Services)","57,994,670","57,246,797","747,873",98.7,417,0
 ,"SP 1-(General Administration, Planning and
 Support Services)","52,035,428","50,329,564","1,705,864",96.7,417,0
 ,SP 2 -(Water Supply Services),"122,262,800","50,735,090","71,527,710",41.5,417,0
+,"SP 3 -(Environment & Natural Resource Devel-
+opment)","132,204,800","3,934,639","128,270,161",3.0,418,0
+,SP 4 -(Ward Specific),"115,213,808","44,282,743","70,931,065",38.4,418,0
+,Sub total,"421,716,836","149,282,036","272,434,800",35.4,418,0
+"Department Youths, Sports, Tourism, Gender and Social services",,,,,,418,0
+,"SP 1-(General Administration, Planning and
+Support Services)","37,935,855","32,240,488","5,695,367",85.0,418,0
+,SP 2-(Tourism Development),"4,743,213","4,234,955","508,258",89.3,418,0
+,"SP 3-(Gender, Youths and sports Development)","65,892,090","25,274,222","40,617,868",38.4,418,0
+,SP 4(Culture and Social Development),"4,929,719","3,441,760","1,487,959",69.8,418,0
+,SP 5-(Ward Specific),"9,274,200","1,800,000","7,474,200",19.4,418,0
+,Sub total,"122,775,077","66,991,425","55,783,652",54.6,418,0
+"Department Public Service ,ICT and Decentralized Units",,,,,,418,0
+,"SP 1-(General Administration, Planning and
+Support Services)","209,147,008","202,009,076","7,137,932",96.6,418,0
+,SP 2-(Human Resource),"1,208,000","1,206,319","1,681",99.9,418,0
+,SP 3-(Legal Services),"2,036,000","2,035,425",575,100.0,418,0
+,SP 4 - (Records Management),"384,000","380,323","3,677",99.0,418,0
+,SP 5- (Communication Services),"720,000","717,794","2,206",99.7,418,0
+,SP 6 - (ICT Infrastructure Connectivity),"1,616,422","1,474,288","142,134",91.2,418,0
+,Sub total,"215,111,430","207,823,225","7,288,205",96.6,418,0
+Department Special programmes and Directorates,,,,,,418,0
+,"SP 1-(General Administration, Planning and
+Support Services)","19,041,867","19,041,865",2,100.0,418,0
+,SP 2 -(Dairy Development),-,-,-,-,418,0
+,SP 3-(Cash crop production),-,-,-,-,418,0
+,"SP 4-(Investment and Cooperative develop-
+ment)","575,900","545,900","30,000",94.8,418,0
+,SP 5 - (Emergency and disaster response),"6,391,000","6,389,500","1,500",100.0,418,0
+,SP 6 -(Peace building and reconciliation),"5,818,000","5,154,946","663,054",88.6,418,0
+,"SP 7- ( Resource mobilization and Coordina-
+tion)","1,350,000","1,350,000",-,100.0,418,0
+,SP 8(Gender and special needs),"8,640,000","5,633,515","3,006,485",65.2,418,0
+,Sub total,"41,816,767","38,115,726","3,701,041",91.1,418,0
+Department County Assembly,,,,,,418,0
+,"SP 1-(General Administration, Planning and
+Support Services)","505,357,612","437,366,095","67,991,517",86.5,418,0
+,SP 2 -(Legislation and Representation),"160,890,796","159,306,523","1,584,273",99.0,418,0
+,SP 3-(Staff Affairs and development),"38,234,000","37,014,000","1,220,000",96.8,418,0
+,Sub total,"704,482,408","633,686,618","70,795,790",90.0,418,0
+Grand Total,,"6,421,802,099","5,351,181,450","1,070,620,649",83.3,418,0

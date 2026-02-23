@@ -8,19 +8,19 @@ Expenditure","Recurrent
 m
 Expenditure","Develop-
 ent Expen-
-diture",186,1
-County Assembly,,,,,,,,186,1
+diture",186,0
+County Assembly,,,,,,,,186,0
 "Legislation and Oversight
 services","Legislation and Oversight
-services","780,400,000",,"- 209,391,517",-,26.8,-,186,1
-Representation services,Representation services,"53,500,000","100,000,00","0 57,544,148",-,107.6,-,186,1
+services","780,400,000",,"- 209,391,517",-,26.8,-,186,0
+Representation services,Representation services,"53,500,000","100,000,00","0 57,544,148",-,107.6,-,186,0
 "General Administration
 and support services","General Administration and
-support services","567,798,533",,"- 185,466,699",-,32.7,-,186,1
-,Sub-Total,"1,401,698,533","100,000,00","0 452,402,364",-,32.3,-,186,1
-Executive Services,,,,,,,,186,1
+support services","567,798,533",,"- 185,466,699",-,32.7,-,186,0
+,Sub-Total,"1,401,698,533","100,000,00","0 452,402,364",-,32.3,-,186,0
+Executive Services,,,,,,,,186,0
 "General Administration
-and support services",,,,,,,-,186,1
+and support services",,,,,,,-,186,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -146,3 +146,33 @@ and Urban Development","11,952,608",-,"416,230",-,3.5,-,188,0
 ,Sub-Total,"214,659,654","280,000,000","81,337,479","5,236,085",37.9,1.9,188,0
 "Trade, Tourism, Industry
 and Co-operative",,,,,,,,188,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Develop-
+ment Expen-
+diture",189,0
+"Trade, Industrialization, Tourism, Investment and
+Co-operative Development",,,,,,,,189,0
+,"Tourism Development and
+Promotion",-,"25,000,000",-,-,-,-,189,0
+,"Cooperative Development
+and promotion",-,"41,000,000",-,-,-,-,189,0
+,"General administration and
+support services","145,502,334",-,"45,285,879",-,31.1,-,189,0
+,Industrialisation,-,"5,098,576",-,-,-,-,189,0
+,"Trade, Industrial Develop-
+ment and Investments",-,"280,000,002",-,"1,812,160",-,0.6,189,0
+,Enterprise Development,-,"35,000,000",-,-,-,-,189,0
+,Sub-Total,"145,502,334","386,098,578","45,285,879","1,812,160",31.1,0.5,189,0
+"Roads, Transport and Public Works",,,,,,,,189,0
+"Maintenance of Roads,
+Bridges, Construction and
+Maintenance","Construction of road and
+civil works",-,"1,439,374,561",-,"13,760,241",-,1.0,189,0
+,"General Administration and
+Support services","394,755,347",-,"173,582,646",-,44.0,,189,0
+,Sub-Total,"394,755,347","1,439,374,561","173,582,646","13,760,241",44.0,1.0,189,0
+,Grand Total,"11,586,109,368","4,883,877,113","4,395,483,743","206,535,541",37.9,4.2,189,0

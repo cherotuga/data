@@ -2,31 +2,31 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs.),"Absorption
 (%)",page_number,table_index
-Education,,,,,,211,1
+Education,,,,,,211,0
 "General Administration &
-Planning services",Personnel services,"71,265,456","24,812,678","46,452,778",34.8,211,1
-,Administration Services,"12,269,490","4,734,690","7,534,800",38.6,211,1
+Planning services",Personnel services,"71,265,456","24,812,678","46,452,778",34.8,211,0
+,Administration Services,"12,269,490","4,734,690","7,534,800",38.6,211,0
 "Vocational Training Insti-
 tutes.","Vocational Training Insti-
-tutes.","48,213,048","17,536,594","30,676,454",36.4,211,1
+tutes.","48,213,048","17,536,594","30,676,454",36.4,211,0
 "Collaboration with Stake-
 holders","Collaboration with Stake-
-holders.","4,000,000","817,487","3,182,513",20.4,211,1
+holders.","4,000,000","817,487","3,182,513",20.4,211,0
 "Gender Culture and Social
 Services.","Gender Culture and Social
-Services.","23,959,755","3,617,141","20,342,614",15.1,211,1
-Youth and Sports.,Youth & Sports,"8,204,700","1,522,550","6,682,150",18.6,211,1
+Services.","23,959,755","3,617,141","20,342,614",15.1,211,0
+Youth and Sports.,Youth & Sports,"8,204,700","1,522,550","6,682,150",18.6,211,0
 "Education & Library
 Services","Education and Library
-Services.","43,184,875","30,909,740","12,275,135",71.6,211,1
+Services.","43,184,875","30,909,740","12,275,135",71.6,211,0
 "Talent Development
-Services",Talent Development,"5,484,112","2,141,795","3,342,317",39.1,211,1
-,,,,-,,211,1
-Sub-total,,"216,581,436","86,092,675","130,488,761",39.8,211,1
-,,,,,,211,1
-County Assembly,,,,,,211,1
+Services",Talent Development,"5,484,112","2,141,795","3,342,317",39.1,211,0
+,,,,-,,211,0
+Sub-total,,"216,581,436","86,092,675","130,488,761",39.8,211,0
+,,,,,,211,0
+County Assembly,,,,,,211,0
 "General Administration &
-Planning Services",Administration services,"292,121,447","147,014,872","145,106,575",50.3,211,1
+Planning Services",Administration services,"292,121,447","147,014,872","145,106,575",50.3,211,0
 Legislative & Oversight,"Legislation & Oversight
 Services","194,747,631","98,009,914","96,737,717",50.3,212,0
 "Infrastructure improvement
@@ -215,3 +215,33 @@ Support Services",Personnel Services,"1,000,000","1,009,531","-9,531",101.0,214,
 ,"General Administration
 Support","112,419,000","31,304,483","81,114,517",27.8,214,0
 ,Infrastructural Services,"94,328,375","18,562,140","75,766,235",19.7,214,0
+"Public Finance Manage-
+ment Services",Internal Audit Services,"8,400,000","5,805,350","2,594,650",69.1,215,0
+,"County Treasury Administra-
+tive Services","13,450,270","9,046,277","4,403,993",67.3,215,0
+,Revenue collection services,"139,705,897","39,183,255","100,522,642",28.0,215,0
+,"Laikipia County Develop-
+ment Authority","20,500,000","5,470,087","15,029,913",26.7,215,0
+,"Supply chain management
+services","7,000,000","2,300,560","4,699,440",32.9,215,0
+"Development Planning
+Services","Monitoring and Evaluation
+Services","5,500,000","4,993,800","506,200",90.8,215,0
+,"Strategic Partnership & Col-
+laboration","6,800,000","6,546,629","253,371",96.3,215,0
+,"Research, Statistics & Docu-
+mentation","6,900,000","6,128,495","771,505",88.8,215,0
+"Innovation & Enterprise
+Services","Innovation & Enterprise
+Development","13,159,108","13,159,108",0,100.0,215,0
+,Participatory Budgeting,"11,000,000","3,450,692","7,549,308",31.4,215,0
+Sub-total,,"499,238,092","166,543,871","332,694,221",33.4,215,0
+,,,,,,215,0
+Rumuruti Municipality,,,,,,215,0
+"General Administration
+and Planning Services",Administration Services,"5,000,000","5,000,000",-,100,215,0
+"Roads Network Improve-
+ment Housing and Urban
+Development",Road Network improvement,"43,955,676","27,955,676","16,000,000",63.6,215,0
+Sub-Total,,"48,955,676","32,955,676","16,000,000",67.3,215,0
+Grand Total,,"8,583,906,508","2,644,172,890","5,826,041,588",32.1,215,0

@@ -3,32 +3,32 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Variance
 (Kshs.)","Absorp-
 tion (%)",page_number,table_index
-Agriculture,,,,,,63,1
+Agriculture,,,,,,63,0
 "CP 1: General Adminis-
 tration and support ser-
-vices",Administrative Support Service,"271,214,274","677,820","270,536,454",0.2,63,1
+vices",Administrative Support Service,"271,214,274","677,820","270,536,454",0.2,63,0
 "CP 2: Crop Production
-and management",CSP 2.1 Input support services,"4,000,000",-,"4,000,000",-,63,1
-,CSP 2.2: Crop development,"4,000,000",-,"4,000,000",-,63,1
-,CSP 2.3: Crop protection,"2,000,000",-,"2,000,000",-,63,1
+and management",CSP 2.1 Input support services,"4,000,000",-,"4,000,000",-,63,0
+,CSP 2.2: Crop development,"4,000,000",-,"4,000,000",-,63,0
+,CSP 2.3: Crop protection,"2,000,000",-,"2,000,000",-,63,0
 "CP 3:Land Use and Man-
 agement","CSP 3.1: Agricultural mechaniza-
-tion","6,000,000",-,"6,000,000",-,63,1
+tion","6,000,000",-,"6,000,000",-,63,0
 "CP 4: Agricultural Train-
 ing and Extension ser-
 vices","CSP 4.1: Agriculture extension ser-
-vices","2,000,000",-,"2,000,000",-,63,1
+vices","2,000,000",-,"2,000,000",-,63,0
 ,"CSP 4.2: Agricultural Training ser-
-vices","20,000,000",-,"20,000,000",-,63,1
+vices","20,000,000",-,"20,000,000",-,63,0
 "CP 5: Agribusiness and
 agricultural value chain
-Development",CSP 5.1: Value addition,"6,000,000",-,"6,000,000",-,63,1
+Development",CSP 5.1: Value addition,"6,000,000",-,"6,000,000",-,63,0
 "CP 6: Agricultural finan-
 cial support services","CSP 6.1: Agricultural credit sup-
-port services","3,000,000",-,"3,000,000",-,63,1
+port services","3,000,000",-,"3,000,000",-,63,0
 "CP 7: Kenya Climate
 Smart Agriculture Pro-
-gramme",CSP 7.1: Kenya Climate SMART,"295,795,506",-,"295,795,506",-,63,1
+gramme",CSP 7.1: Kenya Climate SMART,"295,795,506",-,"295,795,506",-,63,0
 "CP 8: Fisheries and Aqua-
 culture Resources Devel-
 opment",CSP 8.1: Aquaculture development,"15,500,000",-,"15,500,000",-,64,0
@@ -265,3 +265,9 @@ The County Assembly,,,,,-,66,0
 "CP 63: Administrative
 support service","CSP 63.1:Administrative support
 service","801,409,679","106,195,048","695,214,631",13.3,66,0
+"CP 64: County Assembly
+Infrastructural Develop-
+ment","ICSP 64.1: Infrastructural Develop-
+ment","105,000,000",-,"105,000,000",-,67,0
+Sub-totals,,"906,409,679","106,195,048","800,214,631",11.7,67,0
+Grand Total,,"8,427,092,275","1,078,773,717","7,348,318,558",12.8,67,0

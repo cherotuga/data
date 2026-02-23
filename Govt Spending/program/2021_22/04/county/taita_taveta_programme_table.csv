@@ -1,21 +1,57 @@
 Programme,Sub Programme,Approved Budget,Expenditure,Variance,"Absorption
 (%)",page_number,table_index
-,,KShs.,KShs.,KShs.,,421,1
-101003260,Administration Planning and Support Services,"80,868,589","24,268,357","56,600,233",30.0,421,1
-,Administration Planning and Support Services,"80,868,589","24,268,357","56,600,233",30.0,421,1
-102003260,Development programme,"374,943,825","191,080,735","183,863,090",51.0,421,1
-,Development programme,"374,943,825","191,080,735","183,863,090",51.0,421,1
-104003260,Agricultural Development Programme,"515,608,014","442,978,724","72,629,290",85.9,421,1
-,Agricultural Development Programme,"515,608,014","442,978,724","72,629,290",85.9,421,1
-105003260,Livestock and Fisheries Development,"26,114,201","20,965,655","5,148,546",80.3,421,1
-,Livestock and Fisheries Development,"26,114,201","20,965,655","5,148,546",80.3,421,1
+,,KShs.,KShs.,KShs.,,421,0
+101003260,Administration Planning and Support Services,"80,868,589","24,268,357","56,600,233",30.0,421,0
+,Administration Planning and Support Services,"80,868,589","24,268,357","56,600,233",30.0,421,0
+102003260,Development programme,"374,943,825","191,080,735","183,863,090",51.0,421,0
+,Development programme,"374,943,825","191,080,735","183,863,090",51.0,421,0
+104003260,Agricultural Development Programme,"515,608,014","442,978,724","72,629,290",85.9,421,0
+,Agricultural Development Programme,"515,608,014","442,978,724","72,629,290",85.9,421,0
+105003260,Livestock and Fisheries Development,"26,114,201","20,965,655","5,148,546",80.3,421,0
+,Livestock and Fisheries Development,"26,114,201","20,965,655","5,148,546",80.3,421,0
 301003260,"General Administration and support services
-programme","3,936,897","3,468,540","468,357",88.1,421,1
+programme","3,936,897","3,468,540","468,357",88.1,421,0
 ,"General Administration and support services
-programme","3,936,897","3,468,540","468,357",88.1,421,1
-302003260,Trade Development programme.,"33,885,468","32,382,481","1,502,987",95.6,421,1
-,Trade Development programme.,"33,885,468","32,382,481","1,502,987",95.6,421,1
-401003260,Administration and Support Services,"308,024,626","184,542,103","123,482,524",59.9,421,1
-,Administration and Support Services,"308,024,626","184,542,103","123,482,524",59.9,421,1
-402003260,Health Development Programme,"271,191,087","231,425,782","39,765,305",85.3,421,1
-,Health Development Programme,"271,191,087","231,425,782","39,765,305",85.3,421,1
+programme","3,936,897","3,468,540","468,357",88.1,421,0
+302003260,Trade Development programme.,"33,885,468","32,382,481","1,502,987",95.6,421,0
+,Trade Development programme.,"33,885,468","32,382,481","1,502,987",95.6,421,0
+401003260,Administration and Support Services,"308,024,626","184,542,103","123,482,524",59.9,421,0
+,Administration and Support Services,"308,024,626","184,542,103","123,482,524",59.9,421,0
+402003260,Health Development Programme,"271,191,087","231,425,782","39,765,305",85.3,421,0
+,Health Development Programme,"271,191,087","231,425,782","39,765,305",85.3,421,0
+,,KShs.,KShs.,KShs.,,422,0
+,"General Administration, Planning and Sup-
+port services","74,166,375","27,538,690","46,627,685",37.1,422,0
+502003260,"Early childhood Education and Youth Training
+Development Programme","87,412,000","57,800,000","29,612,000",66.1,422,0
+,"Early childhood Education & Youth Training
+Development Programme","87,412,000","57,800,000","29,612,000",66.1,422,0
+701003260,General Administration support services,"2,486,659,159","2,337,200,935","149,458,224",94.0,422,0
+,General Administration support services,"2,486,659,159","2,337,200,935","149,458,224",94.0,422,0
+702003260,County Assembly Infrastructure improvement,"796,508,537","640,870,977","155,637,561",80.5,422,0
+,County Assembly Infrastructure improvement,"796,508,537","640,870,977","155,637,561",80.5,422,0
+703003260,"Decentralised Infrastructure development
+programme","6,469,047",-,"6,469,047",-,422,0
+,"Decentralised Infrastructure development
+programme","6,469,047",-,"6,469,047",-,422,0
+704003260,"General Administration and Management of
+County Affairs","154,571,291","153,850,000","721,291",99.5,422,0
+,"General Administration and Management of
+County Affairs","154,571,291","153,850,000","721,291",99.5,422,0
+705003260,Leadership Development Programme,"2,138,094",-,"2,138,094",-,422,0
+,Leadership Development Programme,"2,138,094",-,"2,138,094",-,422,0
+706003260,"General Administration Planning, Internal
+Audit & Support Services","438,357,914","399,166,000","39,191,914",91.1,422,0
+,"General Administration, Planning, Internal
+Audit & Support Services","438,357,914","399,166,000","39,191,914",91.1,422,0
+707003260,Treasury Development Programme,"211,569,047","153,850,000","57,719,047",72.7,422,0
+,Treasury Development Programme,"211,569,047","153,850,000","57,719,047",72.7,422,0
+1001003260,Water and irrigation Development Programme,"1,016,331,034","338,251,407","678,079,627",33.3,422,0
+,Water and irrigation Development Programme,"1,016,331,034","338,251,407","678,079,627",33.3,422,0
+1002003260,"General Administration, Support and Support
+Services","10,144,129","5,110,175","5,033,954",50.4,422,0
+,"General administration, Support and Support
+Services","10,144,129","5,110,175","5,033,954",50.4,422,0
+1003003260,Natural Resources Support Programme,"256,708,659","69,759,168","186,949,491",27.2,422,0
+,Natural Resources Support Programme,"256,708,659","69,759,168","186,949,491",27.2,422,0
+,Grand Total,"7,155,607,993","5,314,509,728","1,841,098,265",74.3,422,0

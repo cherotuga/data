@@ -3,19 +3,19 @@ Programme,Sub-Programme,"Gross Approved Estimates FY
 Rec Dev",col_3,"Actual Expenditure as at 31
 March 2025 (Kshs.)",col_5,Absorption Rate (% ),col_7,page_number,table_index,"Gross Approved Estimates FY
 2024/25 (Kshs.)"
-,,,Dev,Rec,Dev,Rec,Dev,221,1,
-County Assembly of Kiambu,,,,,,,,221,1,
+,,,Dev,Rec,Dev,Rec,Dev,221,0,
+County Assembly of Kiambu,,,,,,,,221,0,
 "Legislation and over-
 sight","Legislation and over-
-sight","726,291,445",-,"373,970,337",-,51,-,221,1,
+sight","726,291,445",-,"373,970,337",-,51,-,221,0,
 "General Administration
 Planning and Support
 Services","General Administration
 Planning and Support
-Services","544,276,541","110,000,000","241,500,593",-,44,-,221,1,
-Representation services,Representation services,"148,047,672",-,"76,713,745",-,52,-,221,1,
-Grand Total,,"1,418,615,658","110,000,000","692,184,675",-,49,-,221,1,
-COUNTY EXECUTIVE,,,,,,,,221,1,
+Services","544,276,541","110,000,000","241,500,593",-,44,-,221,0,
+Representation services,Representation services,"148,047,672",-,"76,713,745",-,52,-,221,0,
+Grand Total,,"1,418,615,658","110,000,000","692,184,675",-,49,-,221,0,
+COUNTY EXECUTIVE,,,,,,,,221,0,
 "Leadership & Coordina-
 tion of County Admin
 & Departments","General Administration
@@ -23,29 +23,29 @@ and Support Services
 Public Awareness and
 Institutional Strength-
 ening
-Legal services","402,912,683",-,"251,032,784",-,62,0,221,1,
-,,"24,070,000",-,"9,274,736",-,39,,221,1,
-,,"49,500,000",-,"17,862,463",-,36,0,221,1,
-TOTAL,,"476,482,683",-,"278,169,983",-,58,0,221,1,
-DEPARTMENT: COUNTY PUBLIC SERVICE BOARD,,,,,,,,221,1,
+Legal services","402,912,683",-,"251,032,784",-,62,0,221,0,
+,,"24,070,000",-,"9,274,736",-,39,,221,0,
+,,"49,500,000",-,"17,862,463",-,36,0,221,0,
+TOTAL,,"476,482,683",-,"278,169,983",-,58,0,221,0,
+DEPARTMENT: COUNTY PUBLIC SERVICE BOARD,,,,,,,,221,0,
 "Leadership and Ad-
 ministration of Human
 Resource and Develop-
 ment in County Public
 Service","Human Resource devel-
 opment and manage-
-ment services","92,888,220",0,"40,946,725",0,44,0,221,1,
-TOTAL,,"92,888,220",-,"40,946,725",0,44,0,221,1,
-"DEPARTMENT: FINANCE, ICT& ECONOMIC PLANNING.",,,,,,,,221,1,
+ment services","92,888,220",0,"40,946,725",0,44,0,221,0,
+TOTAL,,"92,888,220",-,"40,946,725",0,44,0,221,0,
+"DEPARTMENT: FINANCE, ICT& ECONOMIC PLANNING.",,,,,,,,221,0,
 "Public Finance Man-
 agement and Economic
 Policy & Strategy","Budget
 Revenue
 Accounting
-Internal Audit","14,955,200",0,"4,052,868",0,27,0,221,1,
-,,"397,198,931","15,780,000","105,673,806",0,27,0,221,1,
-,,"62,500,000",0,"40,237,115",0,64,0,221,1,
-,,"10,387,800",0,"2,729,895",0,26,0,221,1,
+Internal Audit","14,955,200",0,"4,052,868",0,27,0,221,0,
+,,"397,198,931","15,780,000","105,673,806",0,27,0,221,0,
+,,"62,500,000",0,"40,237,115",0,64,0,221,0,
+,,"10,387,800",0,"2,729,895",0,26,0,221,0,
 ,,,Dev,Rec,Dev,Rec,Dev,222,0,Rec
 ,Economic Planning,,,"5,542,885",,50,,222,0,"11,157,000"
 "General Adminis-
@@ -173,3 +173,16 @@ Services",,"27,928,865","5,000,000",-,17,0,223,0,"30,000,000"
 "Housing and Commu-
 nity Development",Housing Development,,"536,043,092",-,"2,175,000",0,0,223,0,-
 GRAND TOTAL,,,"2,307,608,577","167,126,468","2,175,000",40,0,223,0,"416,252,393"
+,,,Dev,Rec,Dev,Rec,Dev,224,0,Rec
+"DEPARTMENT: TRADE, INDUSTRIALISATION, TOURISM & INVESTMENT",,,,,,,,224,0,
+Department TITI,,,,,,,,224,0,
+Programme 1,"General Administra-
+tion, Planning and
+Support Services",,0,"67,310,082",0,38,0,224,0,"179,256,689"
+,Trade and Markets,,"465,066,921",,"109,249,117",0,23,224,0,
+,"Tourism promotion and
+marketing",,"9,176,300",,-,0,0,224,0,
+,Industrialisation,,"246,703,353",,"30,603,352",0,12,224,0,
+,Investment,,-,,-,0,0,224,0,
+,Sub Total,,"720,946,574","67,310,082","139,852,469",38,19,224,0,"179,256,689"
+Grand Total,,,"8,644,864,021","9,628,941,601","1,817,384,303",61,21,224,0,"15,897,940,475"

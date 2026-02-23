@@ -2,22 +2,22 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs.),"Absorption
 Rate (%)",page_number,table_index
-"Agriculture, Livestock & Fisheries",,,,,,245,1
+"Agriculture, Livestock & Fisheries",,,,,,245,0
 "Programme 1: General ad-
 ministration & planning","SP1. 1 General administra-
-tion & planning","639,910,018","216,152,230","423,757,788",34,245,1
+tion & planning","639,910,018","216,152,230","423,757,788",34,245,0
 "Programme 2: Land, Crop
 development & productivity","SP2. 1 Land, Crop develop-
-ment & productivity","80,840,433","6,638,491","74,201,942",8,245,1
+ment & productivity","80,840,433","6,638,491","74,201,942",8,245,0
 "Programme 3: Agribusiness
 and information manage-
 ment","SP3. 1 Agribusiness and in-
-formation management","213,499,782","27,880,980","185,618,802",13,245,1
+formation management","213,499,782","27,880,980","185,618,802",13,245,0
 "Programme 4: Livestock Pro-
 duction, Management and
 Development","SP4. 1 Livestock Produc-
 tion, Management and De-
-velopment","72,877,930","5,943,464","66,934,466",8,245,1
+velopment","72,877,930","5,943,464","66,934,466",8,245,0
 Total Budget,,"1,007,128,162","256,615,164","750,512,998",25,246,0
 Transport & Infrastructure,,,,,,246,0
 "Programme 1: General ad-
@@ -161,3 +161,23 @@ County Public Service Board,,,,,,247,0
 ministration and Planning","SP1.1: General Administra-
 tion and Planning","75,722,843","29,945,397","45,777,446",40,247,0
 Total Budget,,"75,722,843","29,945,397","45,777,446",40,247,0
+Finance & Socio-Economic Planning,,,,,,248,0
+"Programme 1: General ad-
+ministration & planning","SP1.1: General administra-
+tion & planning","713,376,268","247,513,906","465,862,362",35,248,0
+"Programme 2: Public finan-
+cial management",SP2.1: Accounting services,"12,540,000","5,606,485","6,933,515",45,248,0
+,"SP2.2: Budget formulation,
+coordination and manage-
+ment","48,090,000","35,152,012","12,937,988",73,248,0
+,"SP2.3: Internal audit ser-
+vices","8,040,000","6,366,118","1,673,882",79,248,0
+,"SP2.4: Resource mobiliza-
+tion","45,840,000","20,780,399","25,059,601",45,248,0
+,"SP2.5: Supply chain man-
+agement services","7,040,000","5,157,640","1,882,360",73,248,0
+,SP2.6: Economic planning,"47,040,000","21,227,447","25,812,553",45,248,0
+Total Budget,,"881,966,268","341,804,007","540,162,261",39,248,0
+County Assembly,,,,,,248,0
+Legislation & Oversight,Legislation & Oversight,"777,111,681","506,842,311","270,269,370",65,248,0
+TOTAL COUNTY BUDGET,,"11,251,039,704","5,216,043,457","6,034,996,247",46,248,0

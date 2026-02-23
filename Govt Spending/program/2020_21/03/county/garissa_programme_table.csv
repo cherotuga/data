@@ -1,39 +1,39 @@
 Programme,Sub- Programme,Approved Budget (Kshs),"Actual Payments
 (Kshs)",Variance (Kshs.),Absorption (%),page_number,table_index
-"Agriculture, Livestock &, Coop",,,,,,87,1
+"Agriculture, Livestock &, Coop",,,,,,87,0
 Agriculture,"General Administration and
-Support Service","575,522,644","188,235,855","387,286,789",32.7%,87,1
+Support Service","575,522,644","188,235,855","387,286,789",32.7%,87,0
 ,"Extension Support Service and
-Exhibition","1,200,000","400,000","800,000",33.3%,87,1
+Exhibition","1,200,000","400,000","800,000",33.3%,87,0
 ,"Agricultural Farm inputs & ma-
-chinery",-,,-,,87,1
+chinery",-,,-,,87,0
 Livestock,"Livestock Administration and
-Support Service","55,745,730","41,604,000","14,141,730",74.6%,87,1
-,Livestock Production,"5,550,000","3,600,000","1,950,000",64.9%,87,1
-,Veterinary Service,"18,350,000",-,"18,350,000",0.0%,87,1
-Fisheries Production,Fisheries Service,"200,000","200,000",-,100.0%,87,1
-Cooperative,Cooperative Development,"600,000","250,000","350,000",41.7%,87,1
-,Total,"657,168,374","234,289,855","422,878,519",35.7%,87,1
-"Environment, Energy, Natural Resource and Wildlife Management",,,,,,87,1
+Support Service","55,745,730","41,604,000","14,141,730",74.6%,87,0
+,Livestock Production,"5,550,000","3,600,000","1,950,000",64.9%,87,0
+,Veterinary Service,"18,350,000",-,"18,350,000",0.0%,87,0
+Fisheries Production,Fisheries Service,"200,000","200,000",-,100.0%,87,0
+Cooperative,Cooperative Development,"600,000","250,000","350,000",41.7%,87,0
+,Total,"657,168,374","234,289,855","422,878,519",35.7%,87,0
+"Environment, Energy, Natural Resource and Wildlife Management",,,,,,87,0
 "Administration & sup-
-port service",Administration & support service,"59,243,025","52,138,000","7,105,025",88.0%,87,1
+port service",Administration & support service,"59,243,025","52,138,000","7,105,025",88.0%,87,0
 "Environment manage-
 ment & Natural","Environment management &
-Natural","1,100,000",,"1,100,000",0.0%,87,1
+Natural","1,100,000",,"1,100,000",0.0%,87,0
 "Natural Resource man-
-agement",Natural Resource management,"1,600,000","900,000","700,000",56.3%,87,1
-Energy Development,Energy Development,"1,205,000",-,"1,205,000",0.0%,87,1
-,Total,"63,148,025","53,038,000","10,110,025",84.0%,87,1
-Roads and Transport,,,,-,,87,1
-Roads and Transport,Administration & support service,"37,906,400","30,671,000","7,235,400",80.9%,87,1
-,Road & Transport,"511,281,885","200,146,188","311,135,697",39.1%,87,1
-,Total,"549,188,285","230,817,188","318,371,097",42.0%,87,1
-"Trade, Tourism and Enterprise",,,,,,87,1
+agement",Natural Resource management,"1,600,000","900,000","700,000",56.3%,87,0
+Energy Development,Energy Development,"1,205,000",-,"1,205,000",0.0%,87,0
+,Total,"63,148,025","53,038,000","10,110,025",84.0%,87,0
+Roads and Transport,,,,-,,87,0
+Roads and Transport,Administration & support service,"37,906,400","30,671,000","7,235,400",80.9%,87,0
+,Road & Transport,"511,281,885","200,146,188","311,135,697",39.1%,87,0
+,Total,"549,188,285","230,817,188","318,371,097",42.0%,87,0
+"Trade, Tourism and Enterprise",,,,,,87,0
 "Administration & sup-
-port service",Administration & support service,"85,447,996","50,591,000","34,856,996",59.2%,87,1
+port service",Administration & support service,"85,447,996","50,591,000","34,856,996",59.2%,87,0
 "Trade and Investment
 Development","Trade and Investment Develop-
-ment","102,400,000","800,000","101,600,000",0.8%,87,1
+ment","102,400,000","800,000","101,600,000",0.8%,87,0
 Tourism Development,Tourism Development,"802,259",,"802,259",0.0%,88,0
 ,Total,"190,000,255","51,391,000","138,609,255",27.0%,88,0
 Health and Sanitation-,,,,,,88,0
@@ -103,3 +103,25 @@ port Service","234,556,361","124,788,000","109,768,361",53.2%,88,0
 ment","825,000,000","161,533,119","663,466,881",19.6%,88,0
 Irrigation Service,Irrigation Development,"45,000,000","4,900,000","40,100,000",10.9%,88,0
 ,Total,"1,104,556,361","291,221,119","813,335,242",26.4%,88,0
+"Lands, Housing and Urban Planning",,,,,,89,0
+"Administration & Sup-
+port Service","Urban Administration and Sup-
+port Service","268,500,000","158,847,000","109,653,000",59.2%,89,0
+Land and Housing,Lands,"8,000,000","7,300,000","700,000",91.3%,89,0
+,Housing & public Works,"22,574,997","18,750,000","3,824,997",83.1%,89,0
+Urban Development,"Urban Planning and Disaster
+Management","1,614,626","400,000","1,214,626",24.8%,89,0
+,"Urban sanitation and Develop-
+ment","900,000","700,000","200,000",77.8%,89,0
+,Total,"301,589,623","185,997,000","115,592,623",61.7%,89,0
+County Public Service Board,,,,,,89,0
+"General Administration
+and support Service","General Administration and sup-
+port Service","37,072,000","25,465,000","11,607,000",68.7%,89,0
+,Total,"37,072,000","25,465,000","11,607,000",68.7%,89,0
+Garissa Municipality,,,,,,89,0
+"General Administration
+and support Service","General Administration and sup-
+port Service","314,306,000","125,880,000","188,426,000",40.1%,89,0
+Total,,"314,306,000","125,880,000","188,426,000",40.1%,89,0
+Grand Total,,"10,165,759,490","5,468,926,925","4,696,832,565",53.8%,89,0

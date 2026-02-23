@@ -2,37 +2,37 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance,"Absorption
 (%)",page_number,table_index,col_6
-County Executive,,,,,,460,1,
+County Executive,,,,,,460,0,
 "Office of the Deputy Gover-
 nor","Office of the Deputy
-Governor","26,000,000","25,300,000","700,000",97.3,460,1,
-Office of the Governor,Office of the Governor,"394,925,059","340,659,927","54,265,132",86.3,460,1,
-,Total,"420,925,059","365,959,927","54,965,132",86.9,460,1,
-County Assembly,,,,,,460,1,
+Governor","26,000,000","25,300,000","700,000",97.3,460,0,
+Office of the Governor,Office of the Governor,"394,925,059","340,659,927","54,265,132",86.3,460,0,
+,Total,"420,925,059","365,959,927","54,965,132",86.9,460,0,
+County Assembly,,,,,,460,0,
 "General Administration and
 Support Service","General Administration
-and Support Service","972,194,403","932,065,822","40,128,581",95.9,460,1,
-,Total,"972,194,403","932,065,822","40,128,581",95.9,460,1,
+and Support Service","972,194,403","932,065,822","40,128,581",95.9,460,0,
+,Total,"972,194,403","932,065,822","40,128,581",95.9,460,0,
 "Finance and Economic
-Planning",,,-,,,460,1,
-County Service,County Service,"62,049,793","58,430,000","3,619,793",94.2,460,1,
-Supply Chain Service,Supply Chain Service,"71,576,720","51,452,131","20,124,589",71.9,460,1,
-Asset Management,Asset Management,"8,684,936","5,000,000","3,684,936",57.6,460,1,
-Revenue,Revenue,"64,735,450","61,345,230","3,390,220",94.8,460,1,
-Internal,Internal,"14,722,161","12,950,000","1,772,161",88.0,460,1,
-Budget,Budget,"12,052,544","12,180,300","-127,756",101.1,460,1,
-County Intergrated,County Intergrated,"115,419,234","72,750,000","42,669,234",63.0,460,1,
+Planning",,,-,,,460,0,
+County Service,County Service,"62,049,793","58,430,000","3,619,793",94.2,460,0,
+Supply Chain Service,Supply Chain Service,"71,576,720","51,452,131","20,124,589",71.9,460,0,
+Asset Management,Asset Management,"8,684,936","5,000,000","3,684,936",57.6,460,0,
+Revenue,Revenue,"64,735,450","61,345,230","3,390,220",94.8,460,0,
+Internal,Internal,"14,722,161","12,950,000","1,772,161",88.0,460,0,
+Budget,Budget,"12,052,544","12,180,300","-127,756",101.1,460,0,
+County Intergrated,County Intergrated,"115,419,234","72,750,000","42,669,234",63.0,460,0,
 "County Statistical Informa-
 tion Service","County Statistical Infor-
-mation Service","3,007,000","2,650,930","356,070",88.2,460,1,
+mation Service","3,007,000","2,650,930","356,070",88.2,460,0,
 "County Monitoring & Evalu-
 ation Service","County Monitoring &
-Evaluation Service","2,059,000","824,262","1,234,738",40.0,460,1,
+Evaluation Service","2,059,000","824,262","1,234,738",40.0,460,0,
 "General Administration and
 Support Service","General Administration
-and Support Service","273,013,803","262,634,811","10,378,992",96.2,460,1,
-,Total,"627,320,641","540,217,664","87,102,977",86.1,460,1,
-"Public Health, Medical Service and Sanitation",,,,,-,460,1,
+and Support Service","273,013,803","262,634,811","10,378,992",96.2,460,0,
+,Total,"627,320,641","540,217,664","87,102,977",86.1,460,0,
+"Public Health, Medical Service and Sanitation",,,,,-,460,0,
 Curative,Curative,"856,385,636","751,122,000","105,263,636",87.7,461,0,
 General Administration,General Administration,"1,799,829,088","1,425,639,311","374,189,777",79.2,461,0,
 Preventive,Preventive,"145,303,140","108,650,000","36,653,140",74.8,461,0,
@@ -166,3 +166,10 @@ WAJWASCO,,,,,,462,0,
 Support Service","General Administration
 and Support Service","579,199,768","534,936,743","44,263,025",92.4,462,0,
 ,,,,,,462,0,441
+,Total,"579,199,768","534,936,743","44,263,025",92.4,463,0,
+Wajir Municipality,,,,,,463,0,
+"General Administration and
+Support Service","General Administration
+and Support Service","392,993,763","365,630,121","27,363,642",93.0,463,0,
+Total,,"392,993,763","365,630,121","27,363,642",93.0,463,0,
+Grand Total,,"10,944,104,687","9,245,952,757","1,698,151,930",84.5,463,0,

@@ -2,32 +2,32 @@ Programme,Sub-Programme,"Revised Gross Approved Estimates
 (Kshs.)",col_3,"Actual Expenditure
 (Kshs.)",col_5,"Absorption Rate
 (%)",col_7,page_number,table_index
-,SP 2 -(County Public service Board,"23,217,120.00",-,"1,811,425.00",-,8,-,730,1
-,SP 3 -(County Executive affairs),"38,368,871.00",-,"2,656,013.00",-,7,-,730,1
+,SP 2 -(County Public service Board,"23,217,120.00",-,"1,811,425.00",-,8,-,730,0
+,SP 3 -(County Executive affairs),"38,368,871.00",-,"2,656,013.00",-,7,-,730,0
 ,"SP 4-(Liasion and Intergovernmental
-service)","11,842,615.00",-,-,-,-,-,730,1
-,Sub Total,"447,721,850.00","36,664,500.00","112,139,707.70",-,25,-,730,1
-FINANCE &ECONOMIC PLANNING,,,,,,,,730,1
+service)","11,842,615.00",-,-,-,-,-,730,0
+,Sub Total,"447,721,850.00","36,664,500.00","112,139,707.70",-,25,-,730,0
+FINANCE &ECONOMIC PLANNING,,,,,,,,730,0
 "Programme
 2 -","SP 1(General Administration, planning
-and Support Services","214,024,383.00","21,072,917.40","77,870,298.95",-,36,-,730,1
-,SP 2-(Treasury Accounting Services),"12,959,823.00",-,"1,480,600.00",-,11,-,730,1
+and Support Services","214,024,383.00","21,072,917.40","77,870,298.95",-,36,-,730,0
+,SP 2-(Treasury Accounting Services),"12,959,823.00",-,"1,480,600.00",-,11,-,730,0
 ,"SP 3-(Supply Chain Management
-services)","7,988,000.00",-,"1,965,100.00",-,25,-,730,1
-,SP 4-(Resource Mobilization),"14,270,000.00",-,"5,615,400.00",-,39,-,730,1
-,SP 5-(Internal Audit services),"7,743,600.00",-,"185,600.00",-,2,-,730,1
-,SP 6-(Budget Formulation services),"12,274,000.00",-,"2,051,500.00",-,17,-,730,1
-,SP 7-(Economic Planning),"10,879,832.00",-,-,-,-,-,730,1
-,SP 8-(Monitoring and Evaluation ),"12,959,823.00",-,"342,300.00",-,3,-,730,1
-,Sub-Total,"293,099,461.00","21,072,917.40","89,510,798.95",-,31,-,730,1
-"ROADS, PUBLIC WORKS, TRANSPORT AND INFRASTRUCTURE",,,,,,,,730,1
+services)","7,988,000.00",-,"1,965,100.00",-,25,-,730,0
+,SP 4-(Resource Mobilization),"14,270,000.00",-,"5,615,400.00",-,39,-,730,0
+,SP 5-(Internal Audit services),"7,743,600.00",-,"185,600.00",-,2,-,730,0
+,SP 6-(Budget Formulation services),"12,274,000.00",-,"2,051,500.00",-,17,-,730,0
+,SP 7-(Economic Planning),"10,879,832.00",-,-,-,-,-,730,0
+,SP 8-(Monitoring and Evaluation ),"12,959,823.00",-,"342,300.00",-,3,-,730,0
+,Sub-Total,"293,099,461.00","21,072,917.40","89,510,798.95",-,31,-,730,0
+"ROADS, PUBLIC WORKS, TRANSPORT AND INFRASTRUCTURE",,,,,,,,730,0
 "Programme
 3 -","SP 1(General Administration, planning
-and Support Services","92,512,656.00",-,"44,846,023.70",-,48,-,730,1
-,SP 2(Road Transport),"15,784,320.0","65,685,517.0",-,"3,181,200.00",-,-,730,1
-,SP 3(Public Works),"2,908,000.00",-,-,-,-,-,730,1
-,SP 5-(Ward Specific Projects),0.00,"217,301,338.0",,"70,716,512.40",-,32,730,1
-,Sub-Total,"111,204,976.03","282,986,854.97","44,846,023.70","73,897,712.40",40,26,730,1
+and Support Services","92,512,656.00",-,"44,846,023.70",-,48,-,730,0
+,SP 2(Road Transport),"15,784,320.0","65,685,517.0",-,"3,181,200.00",-,-,730,0
+,SP 3(Public Works),"2,908,000.00",-,-,-,-,-,730,0
+,SP 5-(Ward Specific Projects),0.00,"217,301,338.0",,"70,716,512.40",-,32,730,0
+,Sub-Total,"111,204,976.03","282,986,854.97","44,846,023.70","73,897,712.40",40,26,730,0
 HEALTH AND SANITATION,,,,,,,,731,0
 "Programme
 4 -","SP 1(General Administration, planning
@@ -125,3 +125,28 @@ ning and Support Services)","371,572,693.00",-,"100,094,280.05",-,27,-,732,0
 ,SP 7 - (Field Administration),"15,480,000.00",-,-,-,-,-,732,0
 ,Sub-Total,"425,378,841.90","3,549,400.00","108,420,289.05",-,25,-,732,0
 SPECIAL PROGRAMMES AND DIRECTORATES,,,,,,,,732,0
+"Programme
+13 -","Programme 1: Sub Programme 1.1:
+General Administration Planning And
+Support Services","49,263,000.00",-,"13,415,761.70",-,27,-,733,0
+,"Programme 5: Sub Programme 5.1
+Emergency And Disaster Response","18,756,785.00",-,"5,875,926.00",-,31,-,733,0
+,"Programme 4: Sub Programme 6.1
+Peace Building And Reconciliation","19,506,000.00",-,-,-,-,-,733,0
+,"Programme 4: Sub Programme 7.1
+Resource","2,730,000.00",-,-,-,-,-,733,0
+,"Gender And Special Needs Develop-
+ment (Office Of The First Lady)","8,090,000.00",-,-,-,-,-,733,0
+,"Emergency Relief And Refugee
+Assistance",-,0.00,-,-,--,-,733,0
+,Sub-Total,"98,345,785.00",-,"19,291,687.70",-,2,-,733,0
+COUNTY ASSEMBLY OF WEST POKOT,,,,,,,,733,0
+"PRO-
+GRAMME 14:","Program 1:General Administration
+Planning And Support Services","491,319,359","65,423,039","182,909,401",-,37,-,733,0
+,"Legislation, Oversight And Represen-
+tation","166,515,198",-,"63,673,659",-,38,-,733,0
+,Staff Affairs And Development,"14,282,000",-,"6,199,844",-,43,-,733,0
+,County Assembly Service Board Affairs,"21,000,000",-,"11,721,400",-,56,-,733,0
+,Sub-Total,"693,116,557","65,423,039","264,504,304",-,38,-,733,0
+Grand Total,,"5,562,090,087","2,358,453,795","1,977,677,528","241,443,320",5,1,733,0

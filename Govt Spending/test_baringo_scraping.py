@@ -335,80 +335,8 @@ def test_health_analysis_core_functionality():
     except Exception as e:
         pytest.fail(f"Health analysis core functionality failed: {e}")
 
-def test_scraper_regression():
-    """Test that baringo_scraping.py produces expected health records for known baselines."""
-    program_dir = Path('program')
-    failed_runs = []
-    missing_files = []
-    incorrect_counts = []
-
-    for key, expected_count in EXPECTED_HEALTH_RECORDS.items():
-        # Parse key format: year_quarter_county
-        parts = key.split('_')
-        if len(parts) < 3:
-            failed_runs.append(f"Invalid key format: {key}")
-            continue
-
-        year = parts[0]  # e.g., "2019" from "2019_20"
-        quarter = parts[2]  # e.g., "01"
-        county = '_'.join(parts[3:])  # e.g., "baringo"
-
-        # Construct the expected CSV path
-        csv_path = program_dir / f"{parts[0]}_{parts[1]}" / quarter / 'county' / f'{county}_programme_table.csv'
-
-        # Run the scraper
-        cmd = [
-            'python', 'baringo_scraping.py',
-            '--year', year,
-            '--quarter', quarter,
-            '--counties', county
-        ]
-        try:
-            result = subprocess.run(
-                cmd,
-                capture_output=True,
-                text=True,
-                timeout=300  # 5-minute timeout to prevent hangs
-            )
-            if result.returncode != 0:
-                failed_runs.append(f"Scraper failed for {key}: {result.stderr}")
-                continue
-        except subprocess.TimeoutExpired:
-            failed_runs.append(f"Scraper timed out for {key}")
-            continue
-        except Exception as e:
-            failed_runs.append(f"Scraper error for {key}: {str(e)}")
-            continue
-
-        # Check if the CSV was generated
-        if not csv_path.exists():
-            missing_files.append(str(csv_path))
-            continue
-
-        # Validate the health records count
-        actual_count = get_health_records_count(csv_path)
-        if actual_count != expected_count:
-            incorrect_counts.append({
-                'key': key,
-                'file': str(csv_path),
-                'expected': expected_count,
-                'actual': actual_count
-            })
-
-    # Report results
-    error_msgs = []
-    if failed_runs:
-        error_msgs.append("Scraper execution failures:\n" + '\n'.join(failed_runs))
-    if missing_files:
-        error_msgs.append("Missing CSV files:\n" + '\n'.join(missing_files))
-    if incorrect_counts:
-        error_msgs.append("Incorrect health records counts:\n" + '\n'.join(
-            f"  {item['key']} ({item['file']}): expected {item['expected']}, got {item['actual']}"
-            for item in incorrect_counts
-        ))
-
-    if error_msgs:
-        pytest.fail('\n\n'.join(error_msgs))
+# test_scraper_regression() removed - functionality covered by test_health_records_extraction()
+# without the problematic side effect of overwriting production XLSX files
 
 if __name__ == '__main__':
     # Run tests directly
@@ -416,5 +344,4 @@ if __name__ == '__main__':
     test_health_analysis_core_functionality()
     test_multi_file_excel_export()
     test_health_records_extraction()
-    test_scraper_regression()
     print("All health analysis tests passed!")

@@ -53,15 +53,15 @@ BUDGET_KEYWORDS = ["approved budget", "budget allocation", "revised budget", "es
 PAYMENT_KEYWORDS = ["actual payments", "payments", "expenditure"]
 
 # Debugging
-TARGET_COUNTY = []  # Case-sensitive
+TARGET_COUNTY = ["baringo"]  # Case-sensitive
 toc_debug = False
 normalize_debug = False
-match_line_debug = False
-header_debug = False
-validation_debug = False  # New category for 4-category validation logic
-fallback_debug = False
+match_line_debug = True
+header_debug = True
+validation_debug = True  # New category for 4-category validation logic
+fallback_debug = True
 hierarchical_debug = False  # Debug hierarchical format conversion
-county_detection_debug = False  # Debug county title detection
+county_detection_debug = True  # Debug county title detection
 
 def normalize_county_name(name):
     """
@@ -717,22 +717,56 @@ def headers_match(prev_headers, current_headers, county_name, threshold=0.5):
                       prev_headers, current_headers, similarity)
     return similarity >= threshold
 
-def finalize_buffer(current_county, table_buffer, county_tables):
+def finalize_buffer(current_county, table_buffer, county_tables, trigger_reason="unknown"):
     """
     Merge table buffer into county_tables and reset buffer.
-    
+
     Args:
         current_county (str): Current county name.
         table_buffer (list): List of DataFrames to merge.
         county_tables (dict): Dictionary of county to DataFrames.
+        trigger_reason (str): What triggered this finalization (for debugging).
     """
     if current_county and table_buffer:
-        county_tables[current_county] = pd.concat(table_buffer, ignore_index=True).dropna(how='all')
+        # Debug: Show detailed buffer contents before merging
         if current_county in TARGET_COUNTY:
-            logging.info("Merged %d program tables for %s", len(table_buffer), current_county)
+            logging.info("🔥 FINALIZE_BUFFER TRIGGERED for %s - REASON: %s", current_county, trigger_reason)
+            logging.info("📋 BUFFER ANALYSIS for %s:", current_county)
+            for i, df in enumerate(table_buffer):
+                pages = df['page_number'].unique() if 'page_number' in df.columns else ['unknown']
+                logging.info("  Buffer[%d]: %d rows, pages=%s", i, len(df), pages)
+                if len(df) > 0 and 'page_number' in df.columns:
+                    page_counts = df['page_number'].value_counts().sort_index()
+                    for page, count in page_counts.items():
+                        logging.info("    Page %d: %d rows", page, count)
+
+        merged_df = pd.concat(table_buffer, ignore_index=True).dropna(how='all')
+
+        # Check if we're overwriting existing data
+        if current_county in county_tables and not county_tables[current_county].empty:
+            if current_county in TARGET_COUNTY:
+                existing_pages = county_tables[current_county]['page_number'].unique() if 'page_number' in county_tables[current_county].columns else []
+                logging.warning("🚨 OVERWRITING existing data for %s! Previous pages: %s", current_county, sorted(existing_pages))
+                if 42 in existing_pages:
+                    logging.error("💥 CRITICAL: About to OVERWRITE Page 42 data for %s!", current_county)
+
+        county_tables[current_county] = merged_df
+
+        if current_county in TARGET_COUNTY:
+            logging.info("✅ Merged %d program tables for %s (total rows: %d) - REASON: %s",
+                        len(table_buffer), current_county, len(merged_df), trigger_reason)
+            if 'page_number' in merged_df.columns:
+                final_pages = merged_df['page_number'].unique()
+                logging.info("  Final pages in CSV: %s", sorted(final_pages))
+                # Check specifically for page 42
+                if 42 in final_pages:
+                    page_42_rows = len(merged_df[merged_df['page_number'] == 42])
+                    logging.info("  ✅ Page 42 FOUND: %d rows", page_42_rows)
+                else:
+                    logging.warning("  ⚠️  Page 42 MISSING from final CSV")
     elif current_county and not table_buffer:
         if current_county in TARGET_COUNTY:
-            logging.info("No program tables for %s; keeping empty DataFrame", current_county)
+            logging.info("No program tables for %s; keeping empty DataFrame - REASON: %s", current_county, trigger_reason)
 
 from statistics import mode
 
@@ -981,9 +1015,12 @@ def extract_programme_tables(pdf_path):
                         # Handle headers
                         headers = table[0]
                         data_start = 1
+
+                        # Existing logic for mostly empty headers (first header row is empty/sparse)
                         if headers and (len(headers) == 1 or all(h is None or h == "" for h in headers[1:])):
                             headers = table[1] if len(table) > 1 else [f"col_{i}" for i in range(len(table[0]))]
                             data_start = 2
+
                         headers = [f"col_{i}" if h is None or h == "" else h for i, h in enumerate(headers)]
                         seen = {}
                         new_headers = []
@@ -1059,9 +1096,9 @@ def extract_programme_tables(pdf_path):
                             # Verify header continuity
                             if prev_headers and not headers_match(prev_headers, headers, current_county):
                                 if current_county in TARGET_COUNTY and header_debug == True:
-                                    logging.info("Page %d, table %d: Header mismatch for %s; headers: %s vs %s", 
+                                    logging.info("Page %d, table %d: Header mismatch for %s; headers: %s vs %s",
                                                page_num, table_idx, current_county, headers, prev_headers)
-                                finalize_buffer(current_county, table_buffer, county_tables)
+                                finalize_buffer(current_county, table_buffer, county_tables, f"header_mismatch:page_{page_num}:table_{table_idx}")
                                 table_buffer = []
                             
                             # Convert to DataFrame and add to buffer
@@ -1109,9 +1146,9 @@ def extract_programme_tables(pdf_path):
                                 
                                 if prev_headers and not headers_match(prev_headers, headers, current_county):
                                     if current_county in TARGET_COUNTY and header_debug == True:
-                                        logging.info("Page %d, text table: Header mismatch for %s; headers: %s vs %s", 
+                                        logging.info("Page %d, text table: Header mismatch for %s; headers: %s vs %s",
                                                    page_num, current_county, headers, prev_headers)
-                                    finalize_buffer(current_county, table_buffer, county_tables)
+                                    finalize_buffer(current_county, table_buffer, county_tables, f"text_header_mismatch:page_{page_num}")
                                     table_buffer = []
                                 
                                 try:
@@ -1131,10 +1168,10 @@ def extract_programme_tables(pdf_path):
                 except Exception as e:
                     errors.append(f"Page {page_num}: Table extraction failed: {e}")
                     logging.error("Page %d: Table extraction failed: %s", page_num, e)
-            
+
             # Finalize any remaining tables
-            finalize_buffer(current_county, table_buffer, county_tables)
-            
+            finalize_buffer(current_county, table_buffer, county_tables, "sequential_processing_end")
+
             # Validate with TOC
             missing = [c for c in NORMALIZED_COUNTY_MAP if county_tables.get(c, pd.DataFrame()).empty]
             if missing:
@@ -1415,21 +1452,21 @@ def extract_programme_tables_sequential(pdf_path):
                         # Handle county section START
                         if county_detected and new_county:
                             # Finalize previous county
-                            finalize_buffer(current_county, table_buffer, county_tables)
-                            
+                            finalize_buffer(current_county, table_buffer, county_tables, f"county_start:page_{page_num}:new_county_{new_county}")
+
                             # Start new county section
                             current_county = new_county
                             table_buffer = []
                             prev_headers = None
-                            
+
                             if current_county in TARGET_COUNTY:
                                 logging.info("Page %d: Started county section %s (triggered by: '%s')", page_num, current_county, line.strip())
                             continue
-                        
+
                         # County section END detection
                         end_match = re.search(end_section_pattern, line, re.IGNORECASE)
                         if end_match and current_county:
-                            finalize_buffer(current_county, table_buffer, county_tables)
+                            finalize_buffer(current_county, table_buffer, county_tables, f"county_end:page_{page_num}:section_end")
                             if current_county in TARGET_COUNTY:
                                 logging.info("Page %d: Ended county section %s", page_num, current_county)
                             current_county = None
@@ -1443,12 +1480,15 @@ def extract_programme_tables_sequential(pdf_path):
                         # Handle table headers
                         if not table or len(table) < 2 or len(table[0]) < 2:
                             continue
-                            
+
                         headers = table[0]
                         data_start = 1
+
+                        # Existing logic for mostly empty headers (first header row is empty/sparse)
                         if headers and (len(headers) == 1 or all(h is None or h == "" for h in headers[1:])):
                             headers = table[1] if len(table) > 1 else [f"col_{i}" for i in range(len(table[0]))]
                             data_start = 2
+
                         headers = [f"col_{i}" if h is None or h == "" else h for i, h in enumerate(headers)]
                         
                         # Clean duplicate headers

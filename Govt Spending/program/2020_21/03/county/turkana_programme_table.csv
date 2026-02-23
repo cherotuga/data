@@ -3,29 +3,29 @@ mates (Kshs.)","Expenditure
 (Kshs.)","Variance
 (Kshs.)","Absorption
 Rate (%)",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,353,1
-"Adjudication, registry and settlement",,"30,655,100","4,194,723","26,460,377",13.7,353,1
+,,A,B,C=A-B,D=B/A*100,353,0
+"Adjudication, registry and settlement",,"30,655,100","4,194,723","26,460,377",13.7,353,0
 102014110,"Delineation & adjudication of community
-land","30,655,100","4,194,723","26,460,377",13.7,353,1
-,Spatial Planning,"44,804,913","2,784,682","42,020,231",6.2,353,1
-103044110,Spatial Planning,"44,804,913","2,784,682","42,020,231",6.2,353,1
-Formulation of community land policy and regulations,,"62,415,161","118,760","62,296,401",0.2,353,1
-104024110,Municipality Upgrade,"14,500,000",-,"14,500,000",0.0,353,1
-104064110,Transport Parks,"22,405,000",-,"22,405,000",0.0,353,1
-104074110,Urban Centre Mgt,"25,510,161","118,760","25,391,401",0.5,353,1
+land","30,655,100","4,194,723","26,460,377",13.7,353,0
+,Spatial Planning,"44,804,913","2,784,682","42,020,231",6.2,353,0
+103044110,Spatial Planning,"44,804,913","2,784,682","42,020,231",6.2,353,0
+Formulation of community land policy and regulations,,"62,415,161","118,760","62,296,401",0.2,353,0
+104024110,Municipality Upgrade,"14,500,000",-,"14,500,000",0.0,353,0
+104064110,Transport Parks,"22,405,000",-,"22,405,000",0.0,353,0
+104074110,Urban Centre Mgt,"25,510,161","118,760","25,391,401",0.5,353,0
 ,"Compulsory land acquisition for public
-utilities","4,185,867","680,654","3,505,213",16.3,353,1
-105014110,Land acquisition for public utilities,"4,185,867","680,654","3,505,213",16.3,353,1
+utilities","4,185,867","680,654","3,505,213",16.3,353,0
+105014110,Land acquisition for public utilities,"4,185,867","680,654","3,505,213",16.3,353,0
 ,"Establishment and rehabilitation of public
-utilities in Lodwar","98,283,302","2,232,370","96,050,932",2.3,353,1
-109014110,Improvement of Moi Garden Stadia,"52,783,302","2,232,370","50,550,932",4.2,353,1
-109024110,completion of recreational park,"37,500,000",-,"37,500,000",0.0,353,1
-109034110,setting up of dumping site in Lodwar,"8,000,000",-,"8,000,000",0.0,353,1
-Revival of Turkana Fishermen Co-op. society,,"440,697,982","5,241,762","435,456,220",1.2,353,1
-110044110,Spate Irrigation Technology,"158,875,747","5,241,762","153,633,985",3.3,353,1
-110054110,Rehabilitation,"112,357,235",-,"112,357,235",0.0,353,1
-110064110,Soil & Water Conservation,"77,000,000",-,"77,000,000",0.0,353,1
-110074110,Spate Irrigation Technology,"61,350,000",-,"61,350,000",0.0,353,1
+utilities in Lodwar","98,283,302","2,232,370","96,050,932",2.3,353,0
+109014110,Improvement of Moi Garden Stadia,"52,783,302","2,232,370","50,550,932",4.2,353,0
+109024110,completion of recreational park,"37,500,000",-,"37,500,000",0.0,353,0
+109034110,setting up of dumping site in Lodwar,"8,000,000",-,"8,000,000",0.0,353,0
+Revival of Turkana Fishermen Co-op. society,,"440,697,982","5,241,762","435,456,220",1.2,353,0
+110044110,Spate Irrigation Technology,"158,875,747","5,241,762","153,633,985",3.3,353,0
+110054110,Rehabilitation,"112,357,235",-,"112,357,235",0.0,353,0
+110064110,Soil & Water Conservation,"77,000,000",-,"77,000,000",0.0,353,0
+110074110,Spate Irrigation Technology,"61,350,000",-,"61,350,000",0.0,353,0
 ,,A,B,C=A-B,D=B/A*100,354,0
 110084110,Rehabilitation,"8,170,000",-,"8,170,000",0.0,354,0
 110094110,Soil & Water Conservation,"22,945,000",-,"22,945,000",0.0,354,0
@@ -463,3 +463,23 @@ velopment","10,440,000","2,384,258","8,055,742",22.8,361,0
 ,"TURKANA AGRICULTURE PRO-
 GRAMME","20,708,000","3,744,065","16,963,935",18.1,361,0
 1004014110,Farmers training,"5,850,000","3,744,065","2,105,935",64.0,361,0
+,,A,B,C=A-B,D=B/A*100,362,0
+1004024110,"Establishment of farm demonstrations and
+trials","3,168,000",-,"3,168,000",0.0,362,0
+1004034110,Organizing field days show and exhibitions,"8,000,000",-,"8,000,000",0.0,362,0
+1004124110,Climate Change & Adaptation,"3,690,000",-,"3,690,000",0.0,362,0
+,"TURKANA REHABILITATION PRO-
+GRAMME","17,800,007","250,125","17,549,882",1.4,362,0
+1005014110,"Construction of trapezoidal bunds, con-
+tours & micro catchment","2,718,000",-,"2,718,000",0.0,362,0
+1005024110,"Construction of rock catchments and sand
+dams","1,728,000",-,"1,728,000",0.0,362,0
+1005034110,Sinking of shallow wells,"7,056,007","250,125","6,805,882",3.5,362,0
+1005064110,Artisanal Mining Equipment,"2,500,000",-,"2,500,000",0.0,362,0
+1005074110,Extractive Bills & Policies,"3,798,000",-,"3,798,000",0.0,362,0
+,General Administration and Support,"549,824,189","237,846,914","311,977,275",43.3,362,0
+1012014110,General Administration and Support,"549,824,189","237,846,914","311,977,275",43.3,362,0
+,General Administration and Support,"11,520,000","4,314,814","7,205,186",37.5,362,0
+1013014110,Oil & gas,"7,740,000","2,629,344","5,110,656",34.0,362,0
+1013024110,Extractive Regulations & Strategies,"3,780,000","1,685,470","2,094,530",44.6,362,0
+,Grand Total,"15,032,757,284","5,584,671,723","9,448,085,561",37.2,362,0

@@ -2,22 +2,22 @@ Programme,Sub-Programme,"Approved Estimates
 FY 2022/23 (Kshs.)","Actual Expen-
 diture Q2 FY
 2022/23 (Kshs.)",Variance (Kshs.),Absortion Rate (%),page_number,table_index
-,,A,B,C=A-B,D=B/A*100,294,1
-OFFICE OF THE GOVERNOR,,,,,,294,1
+,,A,B,C=A-B,D=B/A*100,294,0
+OFFICE OF THE GOVERNOR,,,,,,294,0
 Sub-programme 1,"Co-ordination and Super-
-visory Services","302,627,946","78,396,331","224,231,615",25.91,294,1
-Sub-programme 2,Transport Services,"22,651,209","12,331,938","10,319,271",54.44,294,1
+visory Services","302,627,946","78,396,331","224,231,615",25.91,294,0
+Sub-programme 2,Transport Services,"22,651,209","12,331,938","10,319,271",54.44,294,0
 Sub-programme 3,"Human Resource and
-Administration Section","67,903,820","2,846,104","65,057,716",4.19,294,1
-Sub-programme 4,ICT Section,"16,995,994","3,677,125","13,318,869",21.64,294,1
+Administration Section","67,903,820","2,846,104","65,057,716",4.19,294,0
+Sub-programme 4,ICT Section,"16,995,994","3,677,125","13,318,869",21.64,294,0
 Sub-programme 5,"Hospitality Services
-Section","15,973,355","6,546,400","9,426,955",40.98,294,1
-Sub-programme 6,Cabinet Office,"6,493,175","644,000","5,849,175",9.92,294,1
+Section","15,973,355","6,546,400","9,426,955",40.98,294,0
+Sub-programme 6,Cabinet Office,"6,493,175","644,000","5,849,175",9.92,294,0
 Sub-programme 7,"Office of the Deputy
-Governor","68,988,765","3,919,975","65,068,790",5.68,294,1
+Governor","68,988,765","3,919,975","65,068,790",5.68,294,0
 Sub-programme 8,"Directorate of Projects
 Delivery, Monitoring and
-Evaluation","21,078,510","14,500","21,064,010",0.07,294,1
+Evaluation","21,078,510","14,500","21,064,010",0.07,294,0
 ,,A,B,C=A-B,D=B/A*100,295,0
 Sub-programme 9,"Office of the County
 Secretary","31,786,195","150,000","31,636,195",0.47,295,0
@@ -161,3 +161,27 @@ Sub-programme 4,"Gender and Social Ser-
 vices","10,000,000",-,"10,000,000",0.00,297,0
 TOTAL,,"582,432,445","51,562,405","530,870,040",8.85,297,0
 "ENERGY, LANDS,HOUSING AND URBAN DEVELOPMENT",,,,,,297,0
+,,A,B,C=A-B,D=B/A*100,298,0
+Sub-programme 1,"Head quarter Administra-
+tive services","58,132,293","20,593,012","37,539,281",35.42,298,0
+Sub-programme 2,County Electrification,"113,139,526","17,827,752","95,311,773",15.76,298,0
+Sub-programme 3,"Housing and Urban De-
+velopment","242,905,495","14,410,564","228,494,931",5.93,298,0
+Sub-programme 4,Machakos Municipality,"2,400,000","1,559,482","840,518",64.98,298,0
+Sub-programme 5,Mavoko Municipality,"2,400,000","1,037,068","1,362,932",43.21,298,0
+Sub-programme 6,"Kangundo Tala Munici-
+pality","2,400,000","1,067,070","1,332,930",44.46,298,0
+TOTAL,,"421,377,314","56,494,949","364,882,365",13.41,298,0
+COUNTY ADMINISTRATION AND DECENTRALIZED UNITS,,,,,,298,0
+Sub-programme 1,"General Administration
+and support services","485,516,683","226,743,664","258,773,019",46.70,298,0
+Sub-programme 2,Civic Engagement,"900,000","80,000","820,000",8.89,298,0
+Sub-programme 3,"Administration and
+Co-ordination Services","1,628,214","250,000","1,378,214",15.35,298,0
+Sub-programme 4,Solid Waste Management,"3,100,000","500,000","2,600,000",16.13,298,0
+Sub-programme 5,"Inspectorate Services and
+Management","3,845,839","300,000","3,545,839",7.80,298,0
+TOTAL,,"494,990,736","227,873,664","267,117,072",46.04,298,0
+COUNTY ASSEMBLY,,,,,,298,0
+,County Assembly,"1,325,626,181","395,758,464","929,867,717",29.85,298,0
+Grand Total,,"11,596,315,959","3,478,852,655","8,117,463,303",30.00,298,0

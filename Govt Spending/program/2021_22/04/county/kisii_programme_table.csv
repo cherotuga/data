@@ -5,18 +5,18 @@ Kshs)","Variance
 (%)",page_number,table_index,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)"
-County Assembly,Office of the speaker,"6,355,200","1,317,568","5,037,632",20.7,195,1,,
+County Assembly,Office of the speaker,"6,355,200","1,317,568","5,037,632",20.7,195,0,,
 ,"Representation, legislative and
-oversight services","232,407,914","192,180,784","40,227,130",82.7,195,1,,
-,county assembly service board,"862,822,468","767,464,428","95,358,040",88.9,195,1,,
-,Sub total,"1,101,585,582","960,962,780","140,622,802",87.2,195,1,,
+oversight services","232,407,914","192,180,784","40,227,130",82.7,195,0,,
+,county assembly service board,"862,822,468","767,464,428","95,358,040",88.9,195,0,,
+,Sub total,"1,101,585,582","960,962,780","140,622,802",87.2,195,0,,
 County Executive,"Administration, planning and
-support services","376,287,952","314,744,450","61,543,502",83.6,195,1,,
-,office of the county secretary,"21,890,000","14,854,343","7,035,657",67.9,195,1,,
-,legal services,"7,320,000","4,126,722","3,193,278",56.4,195,1,,
-,communication services,"24,570,000","16,523,757","8,046,243",67.3,195,1,,
-,special programmes,"7,950,000","7,101,805","848,195",89.3,195,1,,
-,public-private partnership,"6,900,000","3,852,310","3,047,690",55.8,195,1,,
+support services","376,287,952","314,744,450","61,543,502",83.6,195,0,,
+,office of the county secretary,"21,890,000","14,854,343","7,035,657",67.9,195,0,,
+,legal services,"7,320,000","4,126,722","3,193,278",56.4,195,0,,
+,communication services,"24,570,000","16,523,757","8,046,243",67.3,195,0,,
+,special programmes,"7,950,000","7,101,805","848,195",89.3,195,0,,
+,public-private partnership,"6,900,000","3,852,310","3,047,690",55.8,195,0,,
 ,Advisory services,,,"2,290,758",66.1,196,0,"6,750,000","4,459,242"
 ,Chief of staff,,,"870,100",81.5,196,0,"4,700,000","3,829,900"
 ,County public service Board,,,"19,633,491",50.9,196,0,"39,970,000","20,336,509"
@@ -76,3 +76,41 @@ education",,,"83,312,123",3.9,196,0,"86,707,636","3,395,513"
 Services",medical services,,,"602,313,033",84.6,196,0,"3,920,271,432","3,317,958,399"
 ,public health,,,"26,128,740",42.0,196,0,"45,060,000","18,931,260"
 ,Sub total,,,"628,441,773",84.2,196,0,"3,965,331,432","3,336,889,659"
+"Lands, Physical
+Planning and Ur-
+ban Development","Administration, planning and
+support services",,,"21,955,931",87.0,197,0,"168,375,000","146,419,069"
+,land use services,,,"11,426,288",68.9,197,0,"36,799,078","25,372,790"
+,urban development,,,"72,522,533",25.2,197,0,"96,931,284","24,408,751"
+,Sub total,,,"105,904,752",64.9,197,0,"302,105,362","196,200,610"
+"Roads, public
+works, Transport
+and Housing","general administration and
+planning services",,,"17,317,009",83.4,197,0,"104,470,000","87,152,991"
+,roads development,,,"533,289,423",54.5,197,0,"1,172,884,248","639,594,825"
+,public works,,,"98,617,621",54.6,197,0,"217,146,474","118,528,853"
+,housing services,,,"9,242,050",38.4,197,0,"15,000,000","5,757,950"
+,Sub total,,,"658,466,103",56.4,197,0,"1,509,500,722","851,034,619"
+"Trade, Tourism,
+Co-operatives
+and Enterprise
+Development","administration and planning
+services",,,"9,713,698",88.9,197,0,"87,261,639","77,547,941"
+,tourism development,,,"6,036,350",26.4,197,0,"8,200,000","2,163,650"
+,weights and measures,,,"2,215,000",31.8,197,0,"3,250,000","1,035,000"
+,liquor licensing,,,"195,000",75.6,197,0,"800,000","605,000"
+,Markets development,,,"94,076,465",23.3,197,0,"122,701,153","28,624,688"
+,betting and gaming,,,"506,200",81.3,197,0,"2,700,000","2,193,800"
+,Sub total,,,"112,742,713",49.9,197,0,"224,912,792","112,170,079"
+"Culture and So-
+cial Services","administration and planning
+services",,,"7,551,302",89.8,197,0,"74,097,361","66,546,059"
+,sports development,,,"57,396,465",60.4,197,0,"144,837,091","87,440,626"
+,cultural services,,,"19,575,000",25.1,197,0,"26,148,677","6,573,677"
+,social development,,,"654,890",81.3,197,0,"3,500,000","2,845,110"
+,Sub total,,,"85,177,657",65.7,197,0,"248,583,129","163,405,472"
+Kisii Municipality,"General administration, plan-
+ning and support services",,,"63,457,445",60.8,197,0,"161,937,287","98,479,842"
+,infrastructure development,,,"128,688,403",46.7,197,0,"241,536,783","112,848,380"
+,Sub total,,,"192,145,848",52.4,197,0,"403,474,070","211,328,222"
+Grand Total,,,,"2,999,188,214",76.2,197,0,"12,590,694,978","9,591,506,764"

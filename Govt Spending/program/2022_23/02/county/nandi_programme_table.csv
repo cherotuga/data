@@ -2,23 +2,56 @@ Program,Sub Program,Description,"Approved Estimates
 (Kshs)",Expenditure (Kshs),"Absorption
 Rate (%)",page_number,table_index
 101004410,,"Administration and general
-support services","279,877,543","158,103,256",56.5,408,1
+support services","279,877,543","158,103,256",56.5,408,0
 ,101014410,"Administration and support
-services","279,877,543","158,103,256",56.5,408,1
+services","279,877,543","158,103,256",56.5,408,0
 103004410,,"Livestock Resources Manage-
-ment and Development","521,573,337","131,724,942",25.3,408,1
+ment and Development","521,573,337","131,724,942",25.3,408,0
 ,103024410,"Livestock Production and
-Management","521,573,337","131,724,942",25.3,408,1
-107004410,,Physical Planning,"434,204,501","78,774,815",18.1,408,1
+Management","521,573,337","131,724,942",25.3,408,0
+107004410,,Physical Planning,"434,204,501","78,774,815",18.1,408,0
 ,107014410,"Preparation of Regional &
-Local Physical Development","434,204,501","78,774,815",18.1,408,1
-110004410,,Water Supply,"435,454,526","70,321,334",16.1,408,1
+Local Physical Development","434,204,501","78,774,815",18.1,408,0
+110004410,,Water Supply,"435,454,526","70,321,334",16.1,408,0
 ,110014410,"Development of water catch-
 ment areas & distribution of
-water","435,454,526","70,321,334",16.1,408,1
+water","435,454,526","70,321,334",16.1,408,0
 201004410,,"General Administration and
-Support Services","251,324,518","43,207,971",17.2,408,1
+Support Services","251,324,518","43,207,971",17.2,408,0
 ,201014410,"General Administration and
-support services","251,324,518","43,207,971",17.2,408,1
-202004410,,Road Transport,"362,033,464","90,998,789",25.1,408,1
-,202024410,Road-works,"362,033,464","90,998,789",25.1,408,1
+support services","251,324,518","43,207,971",17.2,408,0
+202004410,,Road Transport,"362,033,464","90,998,789",25.1,408,0
+,202024410,Road-works,"362,033,464","90,998,789",25.1,408,0
+,301014410,"General Administration & Sup-
+port Services","253,810,623","61,506,694",24.2,409,0
+302004410,,Trade development,"85,470,383","3,952,390",4.6,409,0
+,302014410,"Trade development &Promo-
+tion","85,470,383","3,952,390",4.6,409,0
+306004410,,Culture,"9,272,000","2,395,400",25.8,409,0
+,306024410,"Development and Promotion
+of Culture","9,272,000","2,395,400",25.8,409,0
+401004410,,"Health Service Delivery Ad-
+ministration Services","2,899,637,295","1,807,645,557",62.3,409,0
+,401014410,"Health Service Delivery Ad-
+ministration Services","2,899,637,295","1,807,645,557",62.3,409,0
+501004410,,"General administration &
+support services","463,373,616","282,165,567",60.9,409,0
+,501014410,"General Administration & Sup-
+port Services","463,373,616","282,165,567",60.9,409,0
+502004410,,Education,"197,693,002","41,381,420",20.9,409,0
+,502014410,"Early Child Development and
+Education.","197,693,002","41,381,420",20.9,409,0
+701004410,,"General Administration and
+Support Services","1,128,339,610","529,259,692",46.9,409,0
+,701024410,"General Administration and
+Support Services","1,128,339,610","529,259,692",46.9,409,0
+707004410,,Physical Infrastructure,"60,300,000","2,037,400",3.4,409,0
+,707024410,"Construction of Governor’s
+Offices","60,300,000","2,037,400",3.4,409,0
+721004410,,"Administration & Support of
+Human Resources","271,225,082","102,621,287",37.8,409,0
+,721014410,"Administrative Support Ser-
+vices","271,225,082","102,621,287",37.8,409,0
+902004410,,Sports Development,"77,539,430","16,555,400",21.4,409,0
+,902024410,Sports Activities and Programs,"77,539,430","16,555,400",21.4,409,0
+Grand Total,,,"7,731,128,930","3,422,651,914",44.3,409,0

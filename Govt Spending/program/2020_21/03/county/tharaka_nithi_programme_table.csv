@@ -3,16 +3,16 @@ Estimates (Kshs.)","Sum of Total Ex-
 penditure (Kshs.)","Sum of Balance
 (Kshs.)","Absorption
 (%)",page_number,table_index
-Administration and Devolution Affairs,"254,129,734","185,985,508","68,144,226",73.2%,338,1
-P: County Government Advisory Services,"3,600,000","725,420","2,874,580",20.2%,338,1
-SP: Disaster Management and Coordination,"3,600,000","725,420","2,874,580",20.2%,338,1
-"P: General Administration, Planning and Support Services","250,529,734","185,260,088","65,269,646",73.9%,338,1
-SP: General Administration and Support Services,"244,529,734","183,169,978","61,359,756",74.9%,338,1
-SP: Human Resource Management Services,"1,100,000","384,200","715,800",34.9%,338,1
-SP: Sub-County Administration and Field Services,"4,900,000","1,705,910","3,194,090",34.8%,338,1
-"Agriculture, Industry and Cooperatives","599,380,937","231,518,468","367,862,469",38.6%,338,1
-P: Cooperative Development and Management,"3,168,903","2,126,200","1,042,703",67.1%,338,1
-SP: Cooperative Development,"3,168,903","2,126,200","1,042,703",67.1%,338,1
+Administration and Devolution Affairs,"254,129,734","185,985,508","68,144,226",73.2%,338,0
+P: County Government Advisory Services,"3,600,000","725,420","2,874,580",20.2%,338,0
+SP: Disaster Management and Coordination,"3,600,000","725,420","2,874,580",20.2%,338,0
+"P: General Administration, Planning and Support Services","250,529,734","185,260,088","65,269,646",73.9%,338,0
+SP: General Administration and Support Services,"244,529,734","183,169,978","61,359,756",74.9%,338,0
+SP: Human Resource Management Services,"1,100,000","384,200","715,800",34.9%,338,0
+SP: Sub-County Administration and Field Services,"4,900,000","1,705,910","3,194,090",34.8%,338,0
+"Agriculture, Industry and Cooperatives","599,380,937","231,518,468","367,862,469",38.6%,338,0
+P: Cooperative Development and Management,"3,168,903","2,126,200","1,042,703",67.1%,338,0
+SP: Cooperative Development,"3,168,903","2,126,200","1,042,703",67.1%,338,0
 P: Crop Development and Management,"8,343,351","3,646,000","4,697,351",43.7%,339,0
 "SP: Crops Development, Agribusiness and Market Development","8,343,351","3,646,000","4,697,351",43.7%,339,0
 P: General Administration Planning and Support Services,"587,868,683","225,746,268","362,122,415",38.4%,339,0
@@ -111,3 +111,21 @@ SP: Promotion of Industrial Products,"5,473,000","1,537,400","3,935,600",28.1%,3
 P: Resource Mobilization,"12,441,000","2,902,430","9,538,570",23.3%,340,0
 SP: Revenue Administration,"12,441,000","2,902,430","9,538,570",23.3%,340,0
 Water and Irrigation,"226,805,109","85,308,622","141,496,487",37.6%,340,0
+P: Water Supply Services,"226,805,109","85,308,622","141,496,487",37.6%,341,0
+SP: Domestic Water Services,"211,657,159","79,048,992","132,608,167",37.3%,341,0
+SP: Irrigation and Drainage Services,"13,554,950","6,138,330","7,416,620",45.3%,341,0
+SP: Water Storage Services,"1,593,000","121,300","1,471,700",7.6%,341,0
+"Youth, Sports, Culture and Tourism","108,538,961","22,184,804","86,354,157",20.4%,341,0
+"P: Culture, Arts and Social Services","6,581,100","2,764,164","3,816,936",42.0%,341,0
+SP: Culture and Arts Promotion,"4,945,975","2,521,984","2,423,991",51.0%,341,0
+"SP: Gender,PWDs and Social Services","1,635,125","242,180","1,392,945",14.8%,341,0
+P: Sports Development and Promotion,"98,151,861","18,791,640","79,360,221",19.1%,341,0
+SP: Athletics Championships and Other Games,"2,976,375","52,900","2,923,475",1.8%,341,0
+SP: County Footbal League and Clubs Development,"5,752,000","138,800","5,613,200",2.4%,341,0
+SP: Talent Search and Promotion,"89,423,486","18,599,940","70,823,546",20.8%,341,0
+P: Tourism Development and Promotion,"3,806,000","629,000","3,177,000",16.5%,341,0
+SP: Miss Tourism Tharaka Nithi,"2,730,500","569,000","2,161,500",20.8%,341,0
+SP: Tourism Branding and Marketing,"1,075,500","60,000","1,015,500",5.6%,341,0
+P: County assembly,"463,000,000","268,266,509","194,733,491",57.9%,341,0
+SP: County Assembly Services,"463,000,000","268,266,509","194,733,491",57.9%,341,0
+Grand Total,"5,857,834,974","3,168,315,676","2,689,519,298",54.1%,341,0

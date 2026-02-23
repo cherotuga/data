@@ -9,24 +9,24 @@ ment Expen-
 diture","Recurrent
 Expenditure","Develop-
 ment Expen-
-diture",436,1
-OFFICE OF THE GOVERNOR,,,,,,,,436,1
+diture",436,0
+OFFICE OF THE GOVERNOR,,,,,,,,436,0
 "General admin-
 istration, plan-
 ning and support
 services","Service Delivery
-Unit","20,200,000",-,"10,344,795",,51.21,-,436,1
+Unit","20,200,000",-,"10,344,795",,51.21,-,436,0
 ,"Governor's Office
 & Investment Pro-
-motion","81,000,000",-,"46,555,356",,57.48,-,436,1
+motion","81,000,000",-,"46,555,356",,57.48,-,436,0
 ,"Liaison and In-
 tergovernmental
-Relations","20,900,000",-,"8,952,366",,42.83,-,436,1
+Relations","20,900,000",-,"8,952,366",,42.83,-,436,0
 ,"Civic Education and
-Public Participation","9,548,320",-,"4,648,054",,48.68,-,436,1
-Sub Total,,"131,648,320",-,"70,500,571",-,53.55,-,436,1
+Public Participation","9,548,320",-,"4,648,054",,48.68,-,436,0
+Sub Total,,"131,648,320",-,"70,500,571",-,53.55,-,436,0
 "OFFICE OF THE COUNTY SECRETARY
--",,,,,,,,436,1
+-",,,,,,,,436,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent Ex-
@@ -272,3 +272,30 @@ Development and
 management","fisheries policy,
 strategy and capacity
 building","2,150,000","500,000","830,230",,38.62,-,440,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent Ex-
+penditure","Develop-
+ment Expen-
+diture","Recurrent
+Expenditure","Develop-
+ment Expen-
+diture",441,0
+"General
+administration,
+planning and
+support services","Institution Support
+(ATCs)","6,240,000",,"3,226,884",,51.71,-,441,0
+,"Agriculture Mecha-
+nization Services","3,210,000",,"1,807,880",,56.32,-,441,0
+,"General Administra-
+tion and Extension
+Services","10,312,303",,"4,265,388",,41.36,-,441,0
+,"Subsidised Artificial
+Insemination","9,464,000",,"1,233,864",,13.04,-,441,0
+Sub Total,,"152,555,601","396,876,078","64,634,452","124,491,821",42.37,31.37,441,0
+COUNTY ASSEMBLY,,,,,,,,441,0
+County Assembly,"Legislative, oversight
+and representation","809,747,686","112,000,000","495,706,584","21,723,413",61.22,19.40,441,0
+Sub Total,,"809,747,686","112,000,000","495,706,584","21,723,413",61.22,19.40,441,0
+Grand Total,,"5,191,049,937","2,648,790,374","3,139,151,611","507,902,015",60.5,19.2,441,0

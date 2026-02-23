@@ -3,22 +3,22 @@ Programme,Sub-Programme,"Approved Estimates
 September 2022
 (Kshs.)",col_5,"Absorption Rate
 (%)",col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,243,1
-1 County Assembly,Sub Total,"444,000,000","144,000,000","25,400,787",,5.7,0.0,243,1
+,,Re,c Dev,Rec,Dev,Rec,Dev,243,0
+1 County Assembly,Sub Total,"444,000,00","0 144,000,000","25,400,787",,5.7,0.0,243,0
 "P1. Administrative
-Services",,"232,959,120","40,000,000","14,810,494",,6.4,0.0,243,1
+Services",,"232,959,12","0 40,000,000","14,810,494",,6.4,0.0,243,0
 "P2. Legislation
-and Oversight",,"211,040,880","104,000,000","10,590,293",,5.0,0.0,243,1
-2 Executive,Sub Total,,"72,500,000","47,138,560",,16.0,,243,1
+and Oversight",,"211,040,88","0 104,000,000","10,590,293",,5.0,0.0,243,0
+2 Executive,Sub Total,,"72,500,000","47,138,560",,16.0,,243,0
 "P3 Administration
-services",,"294,562,437","72,500,000","47,138,560",,16.0,,243,1
-,Headquarters,"252,292,737","72,500,000","46,077,660",,18.3,,243,1
+services",,"294,562,43","7 72,500,000","47,138,560",,16.0,,243,0
+,Headquarters,"252,292,73","7 72,500,000","46,077,660",,18.3,,243,0
 ,"Office of the Gover-
 nor & Deputy Gov-
-ernor","42,269,700",,"1,060,900.",,2.5,,243,1
-3 Finance,Sub Total,"101,256,122",,"21,281,692",,21.0,,243,1
+ernor","42,269,70",0,"1,060,900",.,2.5,,243,0
+3 Finance,Sub Total,"101,256,12",2,"21,281,692",,21.0,,243,0
 "P11 Administration
-services",Headquarters,"92,028,002",,"21,031,991",,22.9,,243,1
+services",Headquarters,"92,028,00",2,"21,031,991",,22.9,,243,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,244,0
 "P12 Control & man-
 agement of Public
@@ -138,3 +138,17 @@ Services",Headquarters,"30,306,450",,"4,517,428",,14.9,,245,0
 Development",,,"158,300,000",,,,,245,0
 ,Access Roads,,"135,300,000",,,,,245,0
 ,Bridges,,"18,000,000",,,,,245,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,246,0
+,"Other Infrastructure
+and Civil Works",,"5,000,000",,,,,246,0
+16 Municipality,Sub Total,"40,341,868","39,338,897","7,596,971",,18.8,,246,0
+Administration,Headquarters,"40,341,868",,"7,596,971",,18.8,,246,0
+"P4 Infrastructure
+Development",,,"39,338,897",,,,,246,0
+,"Other Infrastructure
+and Civil Works",,"32,138,897",,,,,246,0
+,"Purchase of Bicycles
+and Motorcycles",,"2,000,000",,,,,246,0
+,"Purchase of Trucks
+and Trailers",,"5,200,000",,,,,246,0
+Grand Total,,"2,537,271,402","1,160,312,158","443,488,531","5,992,514",17.5,,246,0

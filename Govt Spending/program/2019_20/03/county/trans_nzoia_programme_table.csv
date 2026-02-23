@@ -2,16 +2,16 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs.)","Actual Payments
 (Kshs.)",Variance (Kshs.),"Absorption
 (%)",page_number,table_index
-"Agriculture ,Livestock, Fisheries and Co-operative Development",,,,,,347,1
-Administrative and support services,Land Policy and Planning,"508,987,657","309,117,205","199,870,453",60.7,347,1
-Irrigation and Drainage Infrastructure,Irrigation and Drainage Infrastructure,"21,000,000","987,500","20,012,500",4.7,347,1
+"Agriculture ,Livestock, Fisheries and Co-operative Development",,,,,,347,0
+Administrative and support services,Land Policy and Planning,"508,987,657","309,117,205","199,870,453",60.7,347,0
+Irrigation and Drainage Infrastructure,Irrigation and Drainage Infrastructure,"21,000,000","987,500","20,012,500",4.7,347,0
 "Agribusiness and Information Man-
-agement",,"165,083,178","43,394,583","121,688,595",26.3,347,1
+agement",,"165,083,178","43,394,583","121,688,595",26.3,347,0
 Livestock,"Housing Development and Human
-Settlement","6,795,170","6,572,016","223,154",96.7,347,1
-Livestock,Land Policy and Planning,"167,357,525","8,234,250","159,123,275",4.9,347,1
+Settlement","6,795,170","6,572,016","223,154",96.7,347,0
+Livestock,Land Policy and Planning,"167,357,525","8,234,250","159,123,275",4.9,347,0
 Veterinaries,"Housing Development and Human
-Settlement","21,900,000","17,968,398","3,931,602",82,347,1
+Settlement","21,900,000","17,968,398","3,931,602",82,347,0
 Veterinaries,,"2,623,950",-,"2,623,950",-,348,0
 ,"Housing Development and Human
 Settlement","14,300,000","9,750,100","4,549,900",68.2,348,0
@@ -68,3 +68,38 @@ Administrative and support services,"General Administration Planning and
 Support Services","117,950,661","26,978,134","90,972,527",22.9,348,0
 Sub total,,"278,946,541","89,301,514","189,645,027",32,348,0
 Governance and Public Service Management,,,,,,348,0
+Sub total,,"428,219,125","224,870,001","203,349,124",52.5,349,0
+Education and ICT,,,,,,349,0
+Administrative and support services,Primary Education,"534,567,813","320,119,942","214,447,871",59.9,349,0
+Vocational training,Secondary Education,"77,588,298","49,019,398","28,568,900",63.2,349,0
+Special programmes,"General Administration, Planning &
+Support Services","1,117,332",-,"1,117,332",-,349,0
+Sub total,,"613,273,443","369,139,340","244,134,103",60.2,349,0
+Finance and Economic Planning,,,,,,349,0
+Administrative and support services,"General Administration Planning and
+Support Services","688,332,093","394,523,444","293,808,649",57.3,349,0
+Revenue enhancement,"General Administration Planning and
+Support Services","100,495,477","21,697,528","78,797,949",21.6,349,0
+Sub total,,"788,827,570","416,220,972","372,606,598",52.8,349,0
+Economic Planning,,,,,,349,0
+"General Administration Planning and
+Support Services","General Administration Planning and
+Support Services","59,478,620","4,784,286","54,694,334",8,349,0
+"National Statistical Information Ser-
+vices","National Statistical Information Ser-
+vices","16,043,391","5,870,000","10,173,391",36.6,349,0
+Sub total,,"75,522,011","10,654,286","64,867,725",14.1,349,0
+County Public Service Board,,,,,,349,0
+"General Administration Planning and
+Support Services","General Administration Planning and
+Support Services","56,369,828","4,649,542","51,720,286",8.2,349,0
+Sub total,,"56,369,828","4,649,542","51,720,286",8.2,349,0
+County Assembly,,,,,,349,0
+Legislative and Oversight Arm,"General Administration Planning and
+Support Services","175,195,006","124,088,342","51,106,664",70.8,349,0
+"General Administrative and Support
+Services",Public Service Transformation,"533,917,240","331,921,691","201,995,549",62.2,349,0
+Security Services,"Economic Policy and National Plan-
+ning","8,026,864","6,553,200","1,473,664",81.6,349,0
+Sub total,,"717,139,110","462,563,233","254,575,877",64.5,349,0
+Grand Total,,"7,974,386,342","4,274,945,795","3,699,440,548",53.6,349,0

@@ -5,19 +5,19 @@ iture Q1 FY
 2022/23 (Kshs.)","Variance
 (Kshs.)","Absorption Rate
 (%)",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,71,1
-"Department of Agriculture, Livestock and Fisheries",,,,,,71,1
+,,A,B,C=A-B,D=B/A*100,71,0
+"Department of Agriculture, Livestock and Fisheries",,,,,,71,0
 "CP 1: General Admin-
 istration and support
 services","CSP 1.1: Administrative sup-
-port service","258,214,274","58,689,033","199,525,241",22.7,71,1
+port service","258,214,274","58,689,033","199,525,241",22.7,71,0
 "CP 2: Land use and
 Management","CSP 2.1: Agricultural mecha-
-nization","10,100,000",0,"10,100,000",-,71,1
+nization","10,100,000",0,"10,100,000",-,71,0
 "CP 3: Crop production
-and Management",CSP 3.1 Input support services,"5,400,000",0,"5,400,000",-,71,1
-,CSP 3.2: Crop development,"5,400,000",0,"5,400,000",-,71,1
-,CSP 3.3: Crop protection,"5,200,000",0,"5,200,000",-,71,1
+and Management",CSP 3.1 Input support services,"5,400,000",0,"5,400,000",-,71,0
+,CSP 3.2: Crop development,"5,400,000",0,"5,400,000",-,71,0
+,CSP 3.3: Crop protection,"5,200,000",0,"5,200,000",-,71,0
 ,,A,B,C=A-B,D=B/A*100,72,0
 "CP 4: Agricultural
 Training and Extension
@@ -274,3 +274,5 @@ service","851,195,833","55,934,438","795,261,395",6.6,75,0
 "CP 64: Infrastructure
 Development",CSP 64.1: Infrastructure,"60,000,000",-,"60,000,000",-,75,0
 Sub Total,,"911,195,833","55,934,438","855,261,395",6.1,75,0
+,,A,B,C=A-B,D=B/A*100,76,0
+Grand Total,,"8,118,458,146","951,200,449","7,167,257,697",11.7,76,0

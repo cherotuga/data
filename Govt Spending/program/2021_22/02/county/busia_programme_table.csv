@@ -3,11 +3,13 @@ Programme,Sub0 Programme,"Approved Budget
 (Kshs)","Variance
 (Kshs.)","Absorption
 (%)",page_number,table_index
-Agriculture,,,,,,74,2
+Agriculture,,,,,,74,0
 "CP 1: General Administra-
 tion and support services","Administrative suppor
 service","t
-238,051,956","34,050,628","204,001,328",14.3,74,2
+238,051,956","34,050,628","204,001,328",14.3,74,0
+10,"Routine Maintenance and Spot Improvement of B12 Junction
+Apostolic Church - PEFA Church",Hqs,"4,813,050","4,813,050",100,74,0
 "CP 2: Crop Production and
 management","CSP 2.1 Input support ser-
 vices","2,000,000",-,"2,000,000",-,75,0
@@ -290,3 +292,5 @@ support service","801,409,679","338,511,911","462,897,768",42.2,78,0
 Infrastructural Develop-
 ment","ICSP 64.1: Infrastructural
 Development","105,000,000",-,"105,000,000",-,78,0
+Sub0totals,,"906,409,679","338,511,911","567,897,768",37.3,79,0
+Grand Total,,"10,230,377,635","2,839,609,212","7,390,768,423",27.8,79,0

@@ -1,38 +1,38 @@
 Programme,Approved Budget (Kshs),"Actual Payments
 (Kshs)",Variance,Absorption (%),page_number,table_index
-Finance and Economic Planning,,,,,184,1
+Finance and Economic Planning,,,,,184,0
 "Budget Formulation, Co-ordination and Management
-(0703023060)","50,363,427","40,037,702","10,325,725",79.5,184,1
-General Administration (0704043060),"302,513,457","229,592,243","72,921,214",75.9,184,1
-Revenue Collection Management (0710013060),"26,998,098","16,519,167","10,478,931",61.2,184,1
-Public Finance and Accounting Services (0711013060),"11,289,109","8,834,038","2,455,071",78.3,184,1
-Procurement Services (0711023060),"5,517,065","1,146,470","4,370,595",20.8,184,1
-Risk Assurance Services (0711033060),"5,447,030","3,160,221","2,286,809",58.0,184,1
-Personal Services(0704013060),"133,083,391","115,229,973","17,853,418",86.6,184,1
-TOTAL,"535,211,577","414,519,814","120,691,763",77.4,184,1
-"Agriculture, Livestock and Fisheries",,,,,184,1
+(0703023060)","50,363,427","40,037,702","10,325,725",79.5,184,0
+General Administration (0704043060),"302,513,457","229,592,243","72,921,214",75.9,184,0
+Revenue Collection Management (0710013060),"26,998,098","16,519,167","10,478,931",61.2,184,0
+Public Finance and Accounting Services (0711013060),"11,289,109","8,834,038","2,455,071",78.3,184,0
+Procurement Services (0711023060),"5,517,065","1,146,470","4,370,595",20.8,184,0
+Risk Assurance Services (0711033060),"5,447,030","3,160,221","2,286,809",58.0,184,0
+Personal Services(0704013060),"133,083,391","115,229,973","17,853,418",86.6,184,0
+TOTAL,"535,211,577","414,519,814","120,691,763",77.4,184,0
+"Agriculture, Livestock and Fisheries",,,,,184,0
 "General Administration And Support Services
-{0102053060}","371,120,740","190,794,277","180,326,463",51.4,184,1
-Crop Production & Food Security {0107013060},"268,738,968","565,078","268,173,890",0.2,184,1
-Dairy And Meat Production {0108013060},"58,575,000","2,411,465","56,163,535",4.1,184,1
-Fish Production Management {0109013060},"21,237,294","571,596","20,665,698",2.7,184,1
-Livestock Disease Control {0108033060},"71,694,000","4,368,661","67,325,339",6.1,184,1
+{0102053060}","371,120,740","190,794,277","180,326,463",51.4,184,0
+Crop Production & Food Security {0107013060},"268,738,968","565,078","268,173,890",0.2,184,0
+Dairy And Meat Production {0108013060},"58,575,000","2,411,465","56,163,535",4.1,184,0
+Fish Production Management {0109013060},"21,237,294","571,596","20,665,698",2.7,184,0
+Livestock Disease Control {0108033060},"71,694,000","4,368,661","67,325,339",6.1,184,0
 "Farm Land Utilization, Mechanization & Crop Storage
-{0107033060}","44,135,000","17,840,622","26,294,378",40.4,184,1
+{0107033060}","44,135,000","17,840,622","26,294,378",40.4,184,0
 "Agricultural Extension, Research & Training.
-{0107023060}","3,665,000","381,825","3,283,175",10.4,184,1
-TOTALS,"839,166,002","216,933,524","622,232,478",25.85,184,1
-"Land, Environment, Mining and natural resources",,,,,184,1
+{0107023060}","3,665,000","381,825","3,283,175",10.4,184,0
+TOTALS,"839,166,002","216,933,524","622,232,478",25.85,184,0
+"Land, Environment, Mining and natural resources",,,,,184,0
 "0102053060 (General administration and Support ser-
-vices","149,802,776","25,010,787","124,791,989",16.7,184,1
-0102063060 (Personnel Services),"21,735,980","13,665,173","8,070,808",62.9,184,1
-0104013060 (Physical development plans),"21,480,000","3,777,800","17,702,200",17.6,184,1
+vices","149,802,776","25,010,787","124,791,989",16.7,184,0
+0102063060 (Personnel Services),"21,735,980","13,665,173","8,070,808",62.9,184,0
+0104013060 (Physical development plans),"21,480,000","3,777,800","17,702,200",17.6,184,0
 "0105013060 (Establishment of squatter settlement
-schemes","45,281,207","29,738,682","15,542,525",65.7,184,1
+schemes","45,281,207","29,738,682","15,542,525",65.7,184,0
 "'0105033060 (identification and acquisition of land for
-development)","12,900,000","2,000,000","10,900,000",15.5,184,1
+development)","12,900,000","2,000,000","10,900,000",15.5,184,0
 "0106023060 (County Environmental Awareness Initia-
-tive)","50,600,000","776,300","49,823,700",1.5,184,1
+tive)","50,600,000","776,300","49,823,700",1.5,184,0
 TOTAL,"302,819,963","75,794,342","227,025,621",25.0,185,0
 Medical and Public Health Services,,,,,185,0
 General Administration(0403013060),"763,164,425","134,524,493","628,639,932",17.6,185,0

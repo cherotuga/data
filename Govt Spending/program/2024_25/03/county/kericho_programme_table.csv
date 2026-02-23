@@ -1,25 +1,25 @@
 Programme,Sub-Programme,Budget Estimates (Kshs),col_3,Actual Expenditure (Kshs),col_5,Absorption Rate (%),col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,209,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,209,0
 "County Coordination
 Services","County Coordination
-Services","161,256,392",-,"106,394,81",2 -,66,0,209,1
-,,"161,256,392",-,"106,394,81",2 -,66,0,209,1
-DEPARTMENT: FINANCE AND ECONOMIC PLANNING,,,,,,,,209,1
+Services","161,256,392",-,"106,394,81",2 -,66,0,209,0
+,,"161,256,392",-,"106,394,81",2 -,66,0,209,0
+DEPARTMENT: FINANCE AND ECONOMIC PLANNING,,,,,,,,209,0
 "Administration,
 Planning and Support
 Services.","Administration
-Services.","288,833,239",-,"212,862,54",6 -,74,0,209,1
+Services.","288,833,239",-,"212,862,54",6 -,74,0,209,0
 "Administration,
 Planning and Support
 Services.","Monitoring Budget
 Implementation and
-Reporting","29,200,000","36,984,012","17,519,44","8 11,026,888",60,30,209,1
+Reporting","29,200,000","36,984,012","17,519,44","8 11,026,888",60,30,209,0
 "Public Finance Man-
 agement","Budget Formulation
 Coordination and
-Management","25,750,000","234,000,000","17,606,14","8 49,982,334",68,21,209,1
-Audit Services,County Audit,"6,350,000",-,"4,682,45",2 -,74,0,209,1
-,,"350,133,239","270,984,012","252,670,59","4 61,009,222",72,23,209,1
+Management","25,750,000","234,000,000","17,606,14","8 49,982,334",68,21,209,0
+Audit Services,County Audit,"6,350,000",-,"4,682,45",2 -,74,0,209,0
+,,"350,133,239","270,984,012","252,670,59","4 61,009,222",72,23,209,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,210,0
 "DEPARTMENT: AGRICULTURE, LIVESTOCK AND FISHERIES",,,,,,,,210,0
 "Policy, Strategy and
@@ -98,3 +98,62 @@ Reforms","27,145,730","21,001,700","14,504,912","4,974,800",53,24,210,0
 "Land policy and
 planning",Land Use Planning,"5,652,443","39,855,800","2,967,011","2,987,603",52,7,210,0
 ,,"165,962,467","217,013,999","80,270,113","59,205,503",48,27,210,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,211,0
+"DEPARTMENT: PUBLIC WORKS, ROADS AND TRANSPORT",,,,,,,,211,0
+"Transport Manage-
+ment and Safety","General Adminis-
+tration Planning and
+Support Services","93,862,784",-,"68,276,315",-,73,0,211,0
+"Infrastructure, Roads
+and Transport",Rehabilitation of Road,"3,400,000","939,665,412","2,194,900","370,415,662",65,39,211,0
+"Infrastructure, Roads
+and Transport","Maintenance of Roads
+and Bridges/Periodic
+Maintenance","8,045,958","29,600,000","1,539,176","999,998",19,3,211,0
+,,"105,308,742","969,265,412","72,010,391","371,415,660",68,38,211,0
+"DEPARTMENT: TRADE, INDUSTRIALISATION, TOURISM, WILDLIFE AND COOPERATIVE MANAGEMENT",,,,,,,,211,0
+"Trade development
+and investment","Fair Trade Practic-
+es and Consumer
+Protection (Weights &
+measures)","19,160,892","346,431,761","12,178,855","54,091,490",64,16,211,0
+"Trade development
+and investment","Administrative and
+Support Services.","40,833,526","2,000,000","23,671,447",-,58,0,211,0
+"Tourism development
+and marketing","Local Tourism Devel-
+opment.","6,772,961","6,632,506","3,223,451",-,48%,,211,0
+,,"66,767,379","355,064,267","39,073,753","54,091,490",59,15,211,0
+DEPARTMENT: ICT AND E-GOVERNMENT,,,,,,,,211,0
+"Information & Com-
+munication Service","News and Informa-
+tion Services","73,731,262",-,"46,730,804",-,63,0,211,0
+"Information & Com-
+munication Service","ICT and BPO devel-
+opment services",-,"41,000,000",-,"8,860,543",0,22,211,0
+"Youth development
+and empowerment
+services","Youth Development
+(YP) Training",-,-,-,-,0,0,211,0
+,,"73,731,262","41,000,000","46,730,804","8,860,543",63,22,211,0
+DEPARTMENT: COUNTY PUBLIC SERVICE BOARD,,,,,,,,211,0
+"Administration of
+Human Resources
+and Public Service","Establishment, Ap-
+pointment, Discipline
+and Board Manage-
+ment.","82,743,700",-,"50,841,455",-,61,0,211,0
+,,"82,743,700",-,"50,841,455",-,61,0,211,0
+DEPARTMENT: PUBLIC SERVICE MANAGEMENT,,,,,,,,211,0
+"Administration of
+Human Resources
+and Public Service","General Administra-
+tion, Planning and
+Support Services","309,845,855","20,950,340","187,059,268","4,586,143",60,22,211,0
+"Administration of
+Human Resources
+and Public Service","Human Resource
+Development","114,513,853",-,"33,863,865",-,30,0,211,0
+,,"424,359,708","20,950,340","220,923,133","4,586,143",52,22,211,0
+"County Executive
+Grand Total",,"5,315,320,057","3,454,551,662","2,916,390,594","1,143,631,009",55,33,211,0

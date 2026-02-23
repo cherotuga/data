@@ -6,39 +6,39 @@ Expenditure","Recurrent
 Expenditure","Development
 Expenditure","Recurrent
 Expenditure","Development
-Expenditure",114,1
-"Department of Agriculture, Livestock and Cooperative",,,,,,,,114,1
+Expenditure",114,0
+"Department of Agriculture, Livestock and Cooperative",,,,,,,,114,0
 Agriculture,"Administration
 and Support
-Service","104,551,581","134,506,739","44,200,000",-,42.3,-,114,1
+Service","104,551,581","134,506,739","44,200,000",-,42.3,-,114,0
 ,"Extension Service
-and Exhibition","1,200,000","10,000,000",-,-,-,-,114,1
+and Exhibition","1,200,000","10,000,000",-,-,-,-,114,0
 "Livestock
 Production","Livestock Adminis-
-tration","56,545,802","80,912,850","16,591,000",-,29.3,-,114,1
+tration","56,545,802","80,912,850","16,591,000",-,29.3,-,114,0
 ,"Livestock Produc-
-tion","5,550,000",-,-,-,-,-,114,1
-,Veterinary Service,"3,350,000","20,000,000",-,-,-,-,114,1
-Fish Production,Fisheries Service,"200,000",-,-,-,-,-,114,1
+tion","5,550,000",-,-,-,-,-,114,0
+,Veterinary Service,"3,350,000","20,000,000",-,-,-,-,114,0
+Fish Production,Fisheries Service,"200,000",-,-,-,-,-,114,0
 Cooperative,"Cooperative Devel-
-opment","600,000",-,,,,-,114,1
-,Sub Total,"171,997,383","245,419,589","60,791,000",-,35.3,-,114,1
-"Department of Environment, Energy, Natural Resource and Wildlife Management",,,,,,,,114,1
+opment","600,000",-,,,,-,114,0
+,Sub Total,"171,997,383","245,419,589","60,791,000",-,35.3,-,114,0
+"Department of Environment, Energy, Natural Resource and Wildlife Management",,,,,,,,114,0
 "Environment
 Service","Administration and
-Support Service","70,243,025","95,000,000","12,509,497",-,17.8,-,114,1
+Support Service","70,243,025","95,000,000","12,509,497",-,17.8,-,114,0
 ,"Environment Man-
-agement","1,100,000",-,-,-,-,-,114,1
-,Natural Resource,"1,600,000",-,-,-,-,-,114,1
+agement","1,100,000",-,-,-,-,-,114,0
+,Natural Resource,"1,600,000",-,-,-,-,-,114,0
 "Energy
 Development
 Program","Energy Develop-
-ment","1,205,000",-,-,-,-,-,114,1
-,Sub-Total,"74,148,025","95,000,000","12,509,497",-,16.9,-,114,1
-Department of Road and Transport,,,,,,,,114,1
+ment","1,205,000",-,-,-,-,-,114,0
+,Sub-Total,"74,148,025","95,000,000","12,509,497",-,16.9,-,114,0
+Department of Road and Transport,,,,,,,,114,0
 Road,"Administration and
-Support Service","37,906,400",-,"8,775,000",-,23.2,-,114,1
-,Road,"2,417,200","125,000,000","1,000,000",-,41.3,-,114,1
+Support Service","37,906,400",-,"8,775,000",-,23.2,-,114,0
+,Road,"2,417,200","125,000,000","1,000,000",-,41.3,-,114,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -175,3 +175,11 @@ and Support
 Service","Administration and
 Support Service","72,000,000",-,"25,500,000",-,35.4,-,116,0
 ,Sub Total,"72,000,000",-,"25,500,000",,35.4,-,116,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure",117,0
+Grand Total,,"6,515,208,269","3,870,275,858","2,931,683,522","111,679,467",44.9%,2.9,117,0

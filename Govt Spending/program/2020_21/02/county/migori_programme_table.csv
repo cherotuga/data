@@ -2,46 +2,46 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs.)","Actual Payments
 (Kshs.)",Variance (Kshs),"Absorption
 (%)",page_number,table_index
-"Agriculture, Livestock and Fisheries Development",,,,,,240,1
+"Agriculture, Livestock and Fisheries Development",,,,,,240,0
 "Policy, Planning, General Ad-
 ministration and Support Ser-
-vices (Agriculture)",General administration,"156,658,939","72,852,210","83,806,728",46.5,240,1
+vices (Agriculture)",General administration,"156,658,939","72,852,210","83,806,728",46.5,240,0
 ,"Field Extension Services and
-support programme","6,370,000","87,300","6,282,700",1.3,240,1
-,Sub-total,"163,028,939","72,939,510","90,089,428.89",44.7,240,1
-Pending bills,Pending bills,"4,103,000",-,"4,103,000",-,240,1
-,Sub-total,"4,103,000",-,"4,103,000",-,240,1
+support programme","6,370,000","87,300","6,282,700",1.3,240,0
+,Sub-total,"163,028,939","72,939,510","90,089,428.89",44.7,240,0
+Pending bills,Pending bills,"4,103,000",-,"4,103,000",-,240,0
+,Sub-total,"4,103,000",-,"4,103,000",-,240,0
 "Policy, Planning, General Ad-
 ministration and Support Ser-
-vices (Livestock Development)",General administration,"4,806,000",-,"4,806,000",-,240,1
-,Sub-total,"4,806,000",-,"4,806,000",-,240,1
+vices (Livestock Development)",General administration,"4,806,000",-,"4,806,000",-,240,0
+,Sub-total,"4,806,000",-,"4,806,000",-,240,0
 "Livestock production and man-
 agement","Enterprise Development And
-Value Addition","3,687,640","460,920","3,226,720",12.5,240,1
-,Sub-total,"3,687,640","460,920","3,226,720",12.5,240,1
-Pending Bills,Pending Bills,"1,303,760",-,"1,303,760",-,240,1
-,Sub-total,"1,303,760",-,"1,303,760",-,240,1
+Value Addition","3,687,640","460,920","3,226,720",12.5,240,0
+,Sub-total,"3,687,640","460,920","3,226,720",12.5,240,0
+Pending Bills,Pending Bills,"1,303,760",-,"1,303,760",-,240,0
+,Sub-total,"1,303,760",-,"1,303,760",-,240,0
 "Policy, Planning, General Ad-
 ministration and Support Ser-
-vices (Fisheries Development)",General administration,"5,502,140","130,000","5,372,140",2.3,240,1
+vices (Fisheries Development)",General administration,"5,502,140","130,000","5,372,140",2.3,240,0
 ,"Field Extension Services and
-support programme","3,610,500","575,400","3,035,100",15.9,240,1
-,Sub-total,"9,112,640","705,400","8,407,240",7.7,240,1
-Pending Bills,Pending Bills,"1,296,000",-,"1,296,000",-,240,1
-,Sub-total,"1,296,000",-,"1,296,000",-,240,1
+support programme","3,610,500","575,400","3,035,100",15.9,240,0
+,Sub-total,"9,112,640","705,400","8,407,240",7.7,240,0
+Pending Bills,Pending Bills,"1,296,000",-,"1,296,000",-,240,0
+,Sub-total,"1,296,000",-,"1,296,000",-,240,0
 "Policy, Planning, General Ad-
 ministration and Support Ser-
 vices (Veterinary Services De-
-partment)",General administration,"6,884,000",-,"6,884,000",-,240,1
+partment)",General administration,"6,884,000",-,"6,884,000",-,240,0
 ,"Field Extension Services and
-support programme","700,000",-,"700,000",-,240,1
-,Sub-total,"7,584,000",-,"7,584,000",-,240,1
+support programme","700,000",-,"700,000",-,240,0
+,Sub-total,"7,584,000",-,"7,584,000",-,240,0
 Veterinary services,"Livestock disease control &
-management","1,750,000",-,"1,750,000",-,240,1
+management","1,750,000",-,"1,750,000",-,240,0
 ,"Veterinary public health man-
-agement","986,000",-,"986,000",-,240,1
-,Livestock breeding services,"1,030,000","219,000","811,000",21.3,240,1
-,Sub-total,"3,766,000","219,000","3,547,000",-,240,1
+agement","986,000",-,"986,000",-,240,0
+,Livestock breeding services,"1,030,000","219,000","811,000",21.3,240,0
+,Sub-total,"3,766,000","219,000","3,547,000",-,240,0
 Pending Bills,Pending Bills,"887,850",-,"887,850",-,241,0
 ,Sub-total,"887,850",-,"887,850",-,241,0
 Pending Bills,Pending bills,"2,697,269.60",-,"2,697,270",-,241,0
@@ -473,3 +473,48 @@ vices","376,000",-,"376,000",-,247,0
 Tourism Development,"Tourism Promotion and Mar-
 keting","1,900,000","947,160","952,840",49.8,247,0
 ,Sub-total,"1,900,000","947,160","952,840",49.8,247,0
+Legal Metrology Services,Verification,"100,000",-,"100,000",-,248,0
+,Inspection,"100,000",-,"100,000",-,248,0
+,Calibration of Standards,"140,000",-,"140,000",-,248,0
+,"Standards and Instrumenta-
+tion Equipment","492,268",-,"492,268",-,248,0
+,Sub-total,"832,268","525,600","306,668",63.1,248,0
+"Alcoholic drinks and drug abuse
+control",Liquor licensing,"800,000","510,000","290,000",63.7,248,0
+,Sub-total,"800,000","510,000","290,000",63.7,248,0
+Pending bills,Pending bills,"500,000",-,"500,000",-,248,0
+,Sub-total,"500,000",-,"500,000",-,248,0
+Trade and Market Development,"Trade development and pro-
+motion of SMEs services","77,251,061","2,944,076","74,306,985",3.8,248,0
+,"Trade Infrastructure Develop-
+ment Services","23,000,000","2,380,200","20,619,800",10.3,248,0
+,Sub-total,"100,251,061","5,324,276","94,926,785",5.3,248,0
+Pending Bill(development),Pending Bill,"38,521,213",,"38,521,214",-,248,0
+,Sub-total,"38,521,213","10,043,546","28,477,668",26,248,0
+,TOTAL,"201,069,562","47,203,285","153,866,277",23.5,248,0
+Water and Energy,,,,,,248,0
+"Water supply and management
+services","Urban water Supply and Man-
+agement Services","23,100,000","12,420,063","10,679,937",53.7,248,0
+,Rural Water Services,"800,000","800,000",-,100,248,0
+,Sub-total,"23,900,000","13,220,063","10,679,937",55.3,248,0
+"General administration, plan-
+ning & support Service","General Administration, Poli-
+cies and Legal Framework","51,307,088","13,347,199","37,959,889",26,248,0
+,Sub-total,"51,307,088","13,347,199","37,959,889",26,248,0
+Alternative Energy Services,Green Energy Development,"5,000,000","4,096,393","903,608",81.9,248,0
+,Sub-total,"5,000,000","4,096,393","903,608",81.9,248,0
+Pending Bills,Pending Bills,"11,874,604","469,000","11,405,604",3.9,248,0
+,Sub-total,"11,874,604","469,000","11,405,604",3.9,248,0
+"Water supply and management
+services",Rural water Services,"27,076,000",-,"27,076,000",-,248,0
+,Sub-total,"27,076,000",-,"27,076,000",-,248,0
+"General administration, plan-
+ning & support Service",Rural Water Services,"110,194,745","481,894","109,712,851",0.44,248,0
+,"Operation And Maintenance
+Of Rural Water Services","53,010,875",-,"53,010,875",-,248,0
+,Sub-total,"163,205,620","481,894","162,723,726",0.3,248,0
+Pending Bills,Pending Bills,"106,653,092","69,570,275","37,082,818",65.2,248,0
+,Sub-total,"106,653,092","69,570,275","37,082,818",65.2,248,0
+,TOTAL,"389,016,404","101,184,823","287,831,581",26,248,0
+Grand Total,,"8,919,882,766","2,423,057,337","6,496,825,429",27.2,248,0

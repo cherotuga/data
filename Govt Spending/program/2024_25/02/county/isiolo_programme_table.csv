@@ -3,39 +3,39 @@ mates (Kshs.Million)",col_3,"Actual Expenditure as
 of 31 December 2024
 (Kshs.Million)",col_5,"Absorption Rate
 (%)",col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,183,1
-County Assembly,,,,,,,,183,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,183,0
+County Assembly,,,,,,,,183,0
 "Legislative
-service",Legislative service,556.24,0.00,227.87,0.00,41,∞,183,1
-,Sub Total,556.24,0.00,227.87,0.00,41,∞,183,1
+service",Legislative service,556.24,0.00,227.87,0.00,41,∞,183,0
+,Sub Total,556.24,0.00,227.87,0.00,41,∞,183,0
 "Infrastructure
-support",Infrastructure support,0.00,70.00,0.00,40.00,∞,57,183,1
-,Sub-Total,0.00,70.00,0.00,40.00,∞,57,183,1
-Grand Total,,556.24,70.00,227.87,40.00,41,57,183,1
-OFFICE OF THE GOVERNOR,,,,,,,,183,1
+support",Infrastructure support,0.00,70.00,0.00,40.00,∞,57,183,0
+,Sub-Total,0.00,70.00,0.00,40.00,∞,57,183,0
+Grand Total,,556.24,70.00,227.87,40.00,41,57,183,0
+OFFICE OF THE GOVERNOR,,,,,,,,183,0
 "County Gov-
 ernance and
 Coordination
-Affairs",County Governance,76.08,,10.91,,14,∞,183,1
+Affairs",County Governance,76.08,,10.91,,14,∞,183,0
 ,"General Administration Planning
-& Support Services",232.57,,107.04,,46,∞,183,1
-,Sub-Total,308.65,-,117.96,,38,∞,183,1
+& Support Services",232.57,,107.04,,46,∞,183,0
+,Sub-Total,308.65,-,117.96,,38,∞,183,0
 "Human Re-
 sources Mgt &
 Deployment","General Administration Planning
-& Support Services",30.54,,15.19,,50,∞,183,1
+& Support Services",30.54,,15.19,,50,∞,183,0
 ,"Human Resource Planning &
-Development",8.65,,1.75,,20,∞,183,1
-,Board Operation & Management,10.26,,0.13,,1,∞,183,1
-,Board Operation & Management,5.10,,0.00,,-,∞,183,1
-,Sub-Total,54.54,,17.07,,31,∞,183,1
+Development",8.65,,1.75,,20,∞,183,0
+,Board Operation & Management,10.26,,0.13,,1,∞,183,0
+,Board Operation & Management,5.10,,0.00,,-,∞,183,0
+,Sub-Total,54.54,,17.07,,31,∞,183,0
 "Prudent use
 of Financial
 Resources","General Administration Planning
-& Support Services",0.00,,0.00,,∞,∞,183,1
+& Support Services",0.00,,0.00,,∞,∞,183,0
 ,"Efficiency Monitoring & Commu-
-nity Engagement",18.85,,8.41,,45,∞,183,1
-,Sub-Total,18.85,,8.41,,45,∞,183,1
+nity Engagement",18.85,,8.41,,45,∞,183,0
+,Sub-Total,18.85,,8.41,,45,∞,183,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,184,0
 "Legal & Legisla-
 tive Services",Legal Services,32.48,,15.50,,48,∞,184,0
@@ -283,3 +283,29 @@ Health Services",43.11,6.00,1.00,-,2,∞,187,0
 ,"Pharmaceutical & Pharmaceutical
 Commodities",237.68,15.00,53.28,,22,-,187,0
 ,Sub-Total,938.28,53.00,359.55,-,38,-,187,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,188,0
+"Health Preven-
+tive and Promo-
+tive Services","Preventive and Promotive Health
+Services",0.00,19.62,,6.23,∞,32,188,0
+,Human Resource Management,0.00,-,0.00,,∞,∞,188,0
+,Primary Health Care,374.43,36.63,180.68,-,48,-,188,0
+,Nutrition,4.43,2.50,0.48,-,11,-,188,0
+,Community Health Services,40.36,-,4.68,,12,∞,188,0
+,Communicable Diseases Control,17.08,-,2.75,,16,∞,188,0
+,"Public Health Emergency Coor-
+dination",20.00,-,0.00,-,-,∞,188,0
+,Sub-Total,456.30,58.75,188.59,6.23,41,11,188,0
+,FIF,100.00,-,,,-,∞,188,0
+,Total,"1,494.58",111.75,548.14,6.23,37,6,188,0
+TOWN ADMINISTRATOR,,,,,,,,188,0
+"Municipal Ad-
+ministration","General Administration and
+Planning",71.33,,8.48,,12,∞,188,0
+,Infrastructural Development,0.00,63.66,-,-,∞,-,188,0
+,Municipality Amenities,8.20,104.00,3.60,-,44,-,188,0
+,Municipal Disaster Management,6.39,-,1.95,-,31,∞,188,0
+,"Municipal Transport Services &
+Management",0.00,85.37,-,3.88,∞,5,188,0
+,Sub-Total,85.92,253.04,14.03,3.88,16,2,188,0
+Grand Total,,"4,421.12","2,412.43","1,644.04",483.47,37,20,188,0

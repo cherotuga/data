@@ -2,27 +2,27 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs.),"Absorption
 Rate (%)",page_number,table_index
-County Assembly,,,,,,155,1
+County Assembly,,,,,,155,0
 "Legislation and Oversight
-services",,"785,986,944","471,380,710","314,606,234",59.97,155,1
+services",,"785,986,944","471,380,710","314,606,234",59.97,155,0
 ,"Legislation and Oversight
-services","785,986,944","471,380,710","314,606,234",59.97,155,1
-Representation services,,"153,630,023","94,157,389","59,472,634",61.29,155,1
-,Representation services,"153,630,023","94,157,389","59,472,634",61.29,155,1
+services","785,986,944","471,380,710","314,606,234",59.97,155,0
+Representation services,,"153,630,023","94,157,389","59,472,634",61.29,155,0
+,Representation services,"153,630,023","94,157,389","59,472,634",61.29,155,0
 "General Administration
-and support services",,"558,405,027","217,612,363","340,792,664",38.97,155,1
+and support services",,"558,405,027","217,612,363","340,792,664",38.97,155,0
 ,"General Administration and
-support services","558,405,027","217,612,363","340,792,664",38.97,155,1
-,Sub-Total,"1,498,021,994","783,150,461","714,871,533",52.28,155,1
-County Executive,,,,,,155,1
+support services","558,405,027","217,612,363","340,792,664",38.97,155,0
+,Sub-Total,"1,498,021,994","783,150,461","714,871,533",52.28,155,0
+County Executive,,,,,,155,0
 "General Administration
-and Support Services",,"326,967,488","183,717,991","143,249,497",56.19,155,1
+and Support Services",,"326,967,488","183,717,991","143,249,497",56.19,155,0
 ,"General Administration Plan-
-ning and Support Services","326,967,488","183,717,991","143,249,497",56.19,155,1
-Representation services,,"58,613,503","15,783,566","42,829,937",26.93,155,1
-,Representation services,"58,613,503","15,783,566","42,829,937",26.93,155,1
-,Sub-Total,"385,580,991","199,501,557","186,079,434",51.74,155,1
-County Public Service Board,,,,,,155,1
+ning and Support Services","326,967,488","183,717,991","143,249,497",56.19,155,0
+Representation services,,"58,613,503","15,783,566","42,829,937",26.93,155,0
+,Representation services,"58,613,503","15,783,566","42,829,937",26.93,155,0
+,Sub-Total,"385,580,991","199,501,557","186,079,434",51.74,155,0
+County Public Service Board,,,,,,155,0
 "Leadership and Admin of HR Management and Develop-
 ment in County Public Service",,"62,096,211","30,685,082","31,411,129",49.42,156,0
 ,"Human Resource develop-
@@ -130,3 +130,37 @@ of sports","148,445,280","66,085,091","82,360,189",44.52,157,0
 "Land Management and
 Physical Planning; &
 Housing Development",,"476,752,477","112,993,922","363,758,555",23.70,157,0
+,"Land Management and Phys-
+ical Planning","362,470,216","90,396,626","272,073,590",24.94,158,0
+,Housing Development,"114,282,261","22,597,296","91,684,965",19.77,158,0
+"Municipal Administration
+& Urban Development",,"22,189,438","7,923,630","14,265,808",35.71,158,0
+,"Municipal Administration
+and Urban Development","22,189,438","7,923,630","14,265,808",35.71,158,0
+,Sub-Total,"498,941,915","120,917,552","378,024,363",24.23,158,0
+"Trade, Tourism, Industry & Co-Operative",,,,,,158,0
+"Industrial, Investments,
+Tourism, Trade and Coop-
+erative Development",,"528,100,912","114,559,221","413,541,691",21.69,158,0
+,"General Administration,
+Planning and Support Ser-
+vices","142,002,334","65,264,472","76,737,862",45.96,158,0
+,"Trade Administration, Devel-
+opment and Promotion","298,500,000",49294749,"249,205,251",16.51,158,0
+,"Tourism promotion and mar-
+keting","16,500,000",0,"16,500,000",-,158,0
+,"Co-operative Development
+and Management","41,000,000",0,"41,000,000",-,158,0
+,Industrialization,"5,098,578",0,"5,098,578",-,158,0
+,Enterprise development,"25,000,000",0,"25,000,000",-,158,0
+,Sub-Total,"528,100,912","114,559,221","413,541,691",21.69,158,0
+"Roads, Transport & Public Works",,,,,,158,0
+"Administration, planning
+& support Services",,"456,755,348","221,767,317","234,988,031",48.55,158,0
+,"General Administration and
+Support services","456,755,348","221,767,317","234,988,031",48.55,158,0
+Road Transport,,"1,435,155,033","146,350,904","1,288,804,129",10.20,158,0
+,"Construction of Roads and
+Bridges","1,435,155,033","146,350,904","1,288,804,129",10.20,158,0
+,Sub-Total,"1,891,910,381","368,118,221","1,523,792,160",19.46,158,0
+,Grand-Total,"17,506,867,082","8,388,840,670","9,118,026,412",47.92,158,0

@@ -2,39 +2,39 @@ Program,Sub Program,"Approved Budget
 (Kshs.)","Actual Payments
 (Kshs.)",Variance (Kshs.),"Absorption
 %",page_number,table_index
-County Assembly,,,,,,72,1
-"General Administration, Planning and Support Services",,"214,594,283","170,814,074","134,797,966",79.6,72,1
+County Assembly,,,,,,72,0
+"General Administration, Planning and Support Services",,"214,594,283","170,814,074","134,797,966",79.6,72,0
 ,"General administration, planning
-and support services","214,594,283","170,814,074","134,797,966",79.6,72,1
-Legislation and Representation,,"313,954,712","227,395,159","81,116,406",72.4,72,1
-,Legislation and representation,"313,954,712","227,395,159","81,116,406",72.4,72,1
-Legislative Oversight,,"59,679,404","46,274,500","13,404,904",77.5,72,1
-,Legislative oversight,"59,679,404","46,274,500","13,404,904",77.5,72,1
-Sub-Total,,"588,228,399","444,483,733","229,319,276",75.6,72,1
-Office of the Governor,,,,,,72,1
-General Administration and Support Services,,"122,014,510","90,369,834","31,644,676",74.1,72,1
+and support services","214,594,283","170,814,074","134,797,966",79.6,72,0
+Legislation and Representation,,"313,954,712","227,395,159","81,116,406",72.4,72,0
+,Legislation and representation,"313,954,712","227,395,159","81,116,406",72.4,72,0
+Legislative Oversight,,"59,679,404","46,274,500","13,404,904",77.5,72,0
+,Legislative oversight,"59,679,404","46,274,500","13,404,904",77.5,72,0
+Sub-Total,,"588,228,399","444,483,733","229,319,276",75.6,72,0
+Office of the Governor,,,,,,72,0
+General Administration and Support Services,,"122,014,510","90,369,834","31,644,676",74.1,72,0
 ,"General administration and support
-services","122,014,510","90,369,834","31,644,676",74.1,72,1
-"Open Governance, Transparency and Accountability",,"20,274,853","12,077,656","8,197,197",59.6,72,1
-,Governance,"20,274,853","12,077,656","8,197,197",59.6,72,1
-Sub-Totals,,"142,289,363","102,447,490","39,841,873",72.0,72,1
-Finance and Economic Planning,,,,,,72,1
-General administration and support services,,"73,170,796","47,062,697","26,108,099",64.3,72,1
+services","122,014,510","90,369,834","31,644,676",74.1,72,0
+"Open Governance, Transparency and Accountability",,"20,274,853","12,077,656","8,197,197",59.6,72,0
+,Governance,"20,274,853","12,077,656","8,197,197",59.6,72,0
+Sub-Totals,,"142,289,363","102,447,490","39,841,873",72.0,72,0
+Finance and Economic Planning,,,,,,72,0
+General administration and support services,,"73,170,796","47,062,697","26,108,099",64.3,72,0
 ,"General administration and support
-services","73,170,796","47,062,697","26,108,099",64.3,72,1
-Financial Management,,"114,009,415","81,270,541","37,521,474",71.3,72,1
+services","73,170,796","47,062,697","26,108,099",64.3,72,0
+Financial Management,,"114,009,415","81,270,541","37,521,474",71.3,72,0
 ,"Monitoring, Evaluation and report-
-ing","664,641","458,725","205,916",69.0,72,1
-,Economic Planning & Budgeting,"106,105,524","78,459,124","32,146,400",73.9,72,1
-,Accounting services,"2,394,061","1,576,933","1,099,728",65.9,72,1
-,Supply Chain Management,"1,330,110","469,980","860,130",35.3,72,1
-,Revenue Management Services,"3,515,079","305,779","3,209,300",8.7,72,1
-"General Administration, Planning and Support Services",,"102,103,501","12,028,890","90,074,611",11.8,72,1
+ing","664,641","458,725","205,916",69.0,72,0
+,Economic Planning & Budgeting,"106,105,524","78,459,124","32,146,400",73.9,72,0
+,Accounting services,"2,394,061","1,576,933","1,099,728",65.9,72,0
+,Supply Chain Management,"1,330,110","469,980","860,130",35.3,72,0
+,Revenue Management Services,"3,515,079","305,779","3,209,300",8.7,72,0
+"General Administration, Planning and Support Services",,"102,103,501","12,028,890","90,074,611",11.8,72,0
 ,"General administration, planning
-and support services","102,103,501","12,028,890","90,074,611",11.8,72,1
-Sub-Total,,"289,283,712","140,362,128","153,704,184",48.5,72,1
-Agriculture and Irrigation,,,,,,72,1
-General administration and support services,,"94,560,436","66,923,283","27,637,153",70.8,72,1
+and support services","102,103,501","12,028,890","90,074,611",11.8,72,0
+Sub-Total,,"289,283,712","140,362,128","153,704,184",48.5,72,0
+Agriculture and Irrigation,,,,,,72,0
+General administration and support services,,"94,560,436","66,923,283","27,637,153",70.8,72,0
 ,"General administration and support
 services","94,560,436","66,923,283","27,637,153",70.8,73,0
 Crop Development,,"568,302,630","203,859,501","364,443,129",35.9,73,0
@@ -100,3 +100,55 @@ Road Improvement,,"9,248,000","4,833,110","4,414,890",52.3,73,0
 Sub-Total,,"584,094,086","192,586,058","391,508,029",33.0,73,0
 "Tourism, Culture, Wildlife, Trade and Industry",,,,,,73,0
 General administration and support services,,"36,168,213","23,638,501","12,529,712",65.4,73,0
+,"General administration and support
+services","36,168,213","23,638,501","12,529,712",65.4,74,0
+Tourism Development,,"8,524,861","499,650","8,025,211",5.9,74,0
+,Tourism Development,"8,524,861","499,650","8,025,211",5.9,74,0
+Trade and Enterprise Development,,"3,794,640",0,"3,794,640",-,74,0
+,Trade and enterprise development,"3,794,640",0,"3,794,640",-,74,0
+Culture and Heritage Preservation,,"5,659,550",0,"5,659,550",-,74,0
+,Culture and Heritage Preservation,"5,659,550",0,"5,659,550",-,74,0
+Sub-Total,,"54,147,264","24,138,151","30,009,113",44.6,74,0
+"Youth Affairs, Sports, ICT and Social Services",,,,,,74,0
+General administration and support services,,"52,522,775","25,901,362","104,850,222",49.3,74,0
+,"General administration and support
+services","52,522,775","25,901,362","104,850,222",49.3,74,0
+Sports Development,,"31,954,650","6,173,940","25,780,710",19.3,74,0
+,Sports Infrastructure Development,"13,027,800",-,"13,027,800",-,74,0
+,Sports Talent Development,"18,926,850","6,173,940","12,752,910",32.6,74,0
+Social Empowerment,,"62,458,483","715,000","61,743,483",1.1,74,0
+,Social Empowerment,"62,458,483","715,000","61,743,483",1.1,74,0
+ICT Services,,"7,190,436",-,"7,190,436",-,74,0
+,ICT Services,"7,190,436",-,"7,190,436",-,74,0
+,Sub-Total,"154,126,344","32,790,302","199,564,851",21.3,74,0
+Public Service Management and County Administration,,,,,,74,0
+General administration and support services,,"125,492,385.00","52,475,918","73,216,418",41.7,74,0
+,"General administration and support
+services","125,492,385.00","52,475,918","73,216,418",41.7,74,0
+Public Service Management,,"28,978,819.00","4,143,070","24,835,749",14.3,74,0
+,,"1,560,080.00",-,"1,560,080",-,74,0
+,"Coordination of government func-
+tions","26,643,739.00","4,143,070","22,500,669",15.5,74,0
+,"Citizen participation and Civic Edu-
+cation","775,000.00",-,"775,000",-,74,0
+Sub-Total,,"154,471,204","56,618,988","98,852,216",36.7,74,0
+County Public Service Board,,,,,,74,0
+General administration and support services,,"46,892,282","19,504,609","27,387,673",41.6,74,0
+,"General administration and support
+services","46,892,283","19,504,609","27,387,674",41.6,74,0
+Sub-Total,,"46,892,282","19,504,609","27,387,673",41.6,74,0
+"Livestock Production, Fisheries and Cooperative Development",,,,,,74,0
+General administration and support services,,"98,056,162","63,154,221","34,901,941",64.4,74,0
+,"General administration and support
+services","98,056,162","63,154,221","34,901,941",64.4,74,0
+Livestock Development,,"60,853,661","7,002,670","53,850,991",11.5,74,0
+,Livestock Production,"53,822,329","6,267,670","47,554,659",11.6,74,0
+,"Livestock Extension and Training
+Services","7,031,332","735,000","6,296,332",10.5,74,0
+Cooperative Development,,"8,179,272","899,236","7,280,036",11.0,74,0
+,Cooperatives development,"8,179,272","899,236","7,280,036",11.0,74,0
+Veterinary Services,,"38,265,070","1,402,780","36,862,290",3.7,74,0
+,Disease Surveillance and control,"25,642,170","1,258,780","24,383,390",4.9,74,0
+,A I Services,"12,622,900","144,000","12,478,900",1.1,74,0
+Sub-Total,,"205,354,165","72,458,907","132,895,258",35.3,74,0
+Grand Total,,"5,977,738,490","2,772,749,888","3,204,988,602",46.4,74,0

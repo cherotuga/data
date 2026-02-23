@@ -1,75 +1,89 @@
-Programme,Sub- Programme,"Approved Budget
-(Kshs)","Actual Payments
-(Kshs)",Variance (Kshs),"Absorption
-(%)",page_number,table_index,"Approved Bud-
+Programme,Sub- Programme,"Approved Bud-
 get (Kshs)","Actual Pay-
 ments (Kshs)","Variance
-(Kshs.)"
-"Legislation and Over-
-sight Services","County Assembly Ad-
-ministration offices","172,253,556",-,"172,253,556",-,213,0,,,
-,Sub Total,"172,253,556",-,"172,253,556",-,213,0,,,
-Financial Services,Procurement Services,"430,300,000","130,000,000","300,300,000",30.2,213,0,,,
-,Sub Total,"430,300,000","130,000,000","300,300,000",30.2,213,0,,,
-"Administration &
-Compensation","Administration Ser-
-vices","3,467,690,856","739,561,695","2,728,129,161",21.3,213,0,,,
-,"Administration and
-Support Services","216,284,891","25,766,373","190,518,518",11.9,213,0,,,
-,Sub Total,"3,683,975,747","765,328,068","2,918,647,679",20.8,213,0,,,
-"Water Provision Ser-
-vices","Water Storage Struc-
-tures","1,304,518,191",-,"1,304,518,191",-,213,0,,,
-,"Water provision ser-
-vices","616,020,707","93,151,669","522,869,038",15.1,213,0,,,
-,Sub Total,"1,920,538,898","93,151,669","1,827,387,229",4.9,213,0,,,
-"Solar Energy and Envi-
-ronmental Services",Street lighting,"93,701,231",-,"93,701,231",-,213,0,,,
-,"Environmental Protec-
-tion","24,223,992",-,"24,223,992",-,213,0,,,
-,Sub Total,"117,925,223",-,"117,925,223",-,213,0,,,
-,Grand Total,"13,254,971,045","1,743,344,265","11,511,626,780",13.2,213,0,,,
+(Kshs.)","Absorption
+(%)",page_number,table_index
 "County Assembly of Marsabit
-operational and oversight",Operations and Oversight,,,,9.0%,217,1,"869,412,996","74,754,005","794,658,991"
+operational and oversight",Operations and Oversight,"869,412,996","74,754,005","794,658,991",9.0%,217,0
 "Physical Planning and Devel-
-opment",Urban Development Services,,,,0.0%,217,1,"72,900,000",,"72,900,000"
+opment",Urban Development Services,"72,900,000",,"72,900,000",0.0%,217,0
 ,"Lands and Physical Planning Ser-
-vices",,,,0.0%,217,1,"76,900,000",,"76,900,000"
+vices","76,900,000",,"76,900,000",0.0%,217,0
 ,"General administration planning
-and Support Services",,,,19.0%,217,1,"123,637,768","23,776,215","99,861,553"
-,Sub total,,,,9.0%,217,1,"273,437,768","23,776,215","249,661,553"
+and Support Services","123,637,768","23,776,215","99,861,553",19.0%,217,0
+,Sub total,"273,437,768","23,776,215","249,661,553",9.0%,217,0
 Education,"General Administration, Planning
-and Support Services",,,,16.0%,217,1,"329,673,491","53,569,113","276,104,378"
-,Pre – Primary Education,,,,-,217,1,"121,400,000",-,"121,400,000"
-,Youth Development,,,,-,217,1,"109,950,000",-,"109,950,000"
-,Vocational Education and Training,,,,-,217,1,"7,000,000",-,"7,000,000"
-,Sports,,,,-,217,1,"61,200,000",-,"61,200,000"
-,Sub total,,,,9.0%,217,1,"629,223,491","53,569,113","575,654,378"
+and Support Services","329,673,491","53,569,113","276,104,378",16.0%,217,0
+,Pre – Primary Education,"121,400,000",-,"121,400,000",-,217,0
+,Youth Development,"109,950,000",-,"109,950,000",-,217,0
+,Vocational Education and Training,"7,000,000",-,"7,000,000",-,217,0
+,Sports,"61,200,000",-,"61,200,000",-,217,0
+,Sub total,"629,223,491","53,569,113","575,654,378",9.0%,217,0
 Executive Services,"General Administration, Planning
-and Support Services",,,,7.0%,217,1,"1,085,000,000","72,150,897","1,012,849,103"
-,Management of County Affairs,,,,-!,217,1,-,-,-
-,Public Sector Advisory Services,,,,-,217,1,-,-,-
-,Inter/Intra Governmental,,,,-,217,1,-,-,-
-,County Legal Services,,,,-!,217,1,-,-,-
-,Sub total,,,,7.0%,217,1,"1,085,000,000","72,150,897","1,012,849,103"
+and Support Services","1,085,000,000","72,150,897","1,012,849,103",7.0%,217,0
+,Management of County Affairs,-,-,-,-!,217,0
+,Public Sector Advisory Services,-,-,-,-,217,0
+,Inter/Intra Governmental,-,-,-,-,217,0
+,County Legal Services,-,-,-,-!,217,0
+,Sub total,"1,085,000,000","72,150,897","1,012,849,103",7.0%,217,0
 Administration and ICT,"General administration planning
-and Support Services",,,,14.0%,217,1,"306,400,000","43,042,666","263,357,334"
-,ICT infrastructure,,,,0.0%,217,1,"3,500,000",,"3,500,000"
+and Support Services","306,400,000","43,042,666","263,357,334",14.0%,217,0
+,ICT infrastructure,"3,500,000",,"3,500,000",0.0%,217,0
 ,"Coordination of functions of de-
-volved Units",,,,-,217,1,-,-,-
+volved Units",-,-,-,-,217,0
 ,"Public Participation and Civic Ed-
-ucation",,,,-,217,1,-,-,-
-,Sub total,,,,14.0%,217,1,"309,900,000","43,042,666","266,857,334"
+ucation",-,-,-,-,217,0
+,Sub total,"309,900,000","43,042,666","266,857,334",14.0%,217,0
 "Agriculture and Livestock
 Development","General Administration, Planning
-and Support Services",,,,21.0%,217,1,"189,029,716","39,822,508","149,207,208"
+and Support Services","189,029,716","39,822,508","149,207,208",21.0%,217,0
 ,"Livestock Resources Management
-and Development",,,,-,217,1,-,,-
+and Development",-,,-,-,217,0
 ,"Fisheries Development and Man-
-agement",,,,0.0%,217,1,"56,750,000",,"56,750,000"
+agement","56,750,000",,"56,750,000",0.0%,217,0
 ,"Crop Development and Manage-
-ment",,,,,217,1,"46,713,970",-,"46,713,970"
-,Sub total,,,,14.0%,217,1,"292,493,686","39,822,508","252,671,178"
-Health Services,Curative Health Services,,,,0.0%,217,1,"180,815,000",,"180,815,000"
+ment","46,713,970",-,"46,713,970",,217,0
+,Sub total,"292,493,686","39,822,508","252,671,178",14.0%,217,0
+Health Services,Curative Health Services,"180,815,000",,"180,815,000",0.0%,217,0
 ,"General Administration, Planning
-and Support Services",,,,20.0%,217,1,"1,655,019,330","337,964,132","1,317,055,198"
+and Support Services","1,655,019,330","337,964,132","1,317,055,198",20.0%,217,0
+,Maternal and child health,"10,000,000",-,"10,000,000",0.0%,218,0
+,Sub total,"1,845,834,330","337,964,132","1,507,870,198",18.0%,218,0
+County Public Service Board,"General administration planning
+and Support Services","95,868,570","14,283,007","81,585,563",15.0%,218,0
+,"Human Resource Management
+and Development","7,000,000",-,"7,000,000",0.0%,218,0
+,Sub total,"102,868,570","14,283,007","88,585,563",14.0%,218,0
+Culture and Social Services,Youth Development,"9,000,000",,"9,000,000",,218,0
+,Culture Services,"23,300,000",,"23,300,000",,218,0
+,Social Services,"41,400,000",,"41,400,000",0.0%,218,0
+,"General administration, planning
+and support services","82,770,872","13,083,883","69,686,989",16.0%,218,0
+,Sub total,"156,470,872","13,083,883","143,386,989",8.0%,218,0
+"Finance and Economic Plan-
+ning","General administration planning
+and Support Services","2,028,019,640","50,523,012","1,977,496,628",2.0%,218,0
+,Public Finance Management,"19,300,000",-,"19,300,000",,218,0
+,"Economic and financial policy For-
+mulation","14,000,000",-,"14,000,000",0.0%,218,0
+,Sub total,"2,061,319,640","50,523,012","2,010,796,628",2.0%,218,0
+"Roads, Housing And Public
+Works","Road Transport Infrastructure De-
+velopment","465,300,000",-,"465,300,000",0.0%,218,0
+,Housing Development,"42,900,758",-,"42,900,758",,218,0
+,"General administration planning
+and Support Services","46,489,380","13,583,442","32,905,938",29.0%,218,0
+,Sub total,"554,690,138","13,583,442","541,106,696",2.0%,218,0
+"Trade, Industry & Enterprise
+Development","General administration planning
+and Support Services","102,850,000","17,032,930","85,817,070",17.0%,218,0
+,Trade and Industrial Development,-,-,-,,218,0
+,Enterprise Development,"2,000,000",-,"2,000,000",0.0%,218,0
+,Sub total,"104,850,000","17,032,930","87,817,070",16.0%,218,0
+Water,Water Resources Management,"505,500,000",-,"54,624,099",0.0%,218,0
+,"General administration planning
+and Support Services","93,147,470","26,240,202","209,600",28.0%,218,0
+,"Natural Resources Conservation
+and Management","61,169,560",-,"475,900",0.0%,218,0
+,Sub total,"659,817,030","26,240,202","55,309,599",4.0%,218,0
+Grand Total,,"8,945,318,521","779,826,011","7,587,225,280",8.7%,218,0

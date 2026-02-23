@@ -1,73 +1,180 @@
-Programme,Sub-Programme,col_2,"Approved Bud-
+Programme,Sub-Programme,"Approved Bud-
 get (Kshs)","Actual Pay-
 ments (Kshs)","Variance
 (Kshs.)","Implementation
-Status (%)",page_number,table_index
+Status (%)",col_6,page_number,table_index
+Office Of Governor,,,,,,,82,0
+"General Administration
+Planning & Support Ser-
+vices","Management Of County Affairs
+(Office Of Governor)","123,633,521","110,978,715","12,654,806",89.7,,82,0
+"County Leadership and Co-
+ordination","Sub-County Administration and
+Field Services","41,211,174","36,992,905","4,218,269",89.7,,82,0
+,"Management Of County Execu-
+tive Services (Office Of County
+Secretary)","24,726,704","22,195,743","2,530,961",89.7,,82,0
+"County Leadership and Co-
+ordination","Public Sector Advisory Services
+(Legal, Political & Economic
+Advisors)","16,484,470","14,797,162","1,687,308",89.7,,82,0
+Sub Total,,"206,055,869","184,964,525","21,091,344",89.7,,82,0
+County Public Service Board,,,,,,,82,0
+"Administration Of Human
+Resources In Public Service","Performance Management &
+Discipline","7,365,991","6,689,020","676,970",90.8,,82,0
+,"Administration Of Board Pro-
+grammes","10,832,339","9,836,795","995,545",90.8,,82,0
+,"Recruitment & Selection, Career
+Management, Hr Policy & Audit","15,165,275","13,771,512","1,393,763",90.8,,82,0
+,"Quality Service Delivery In The
+County Public Service","9,965,752","9,049,851","915,901",90.8,,82,0
+Sub Total,,"43,329,357","39,347,178","3,982,179",90.8,,82,0
+Public Service and Administration,,,,,,,82,0
+"General Administration
+Planning & Support Ser-
+vices","Service Delivery and Manage-
+ment Of County Affairs","126,993,014","119,525,648","7,467,366",94.1,,82,0
+Public Service,"Human Resource Development
+& Culture Change Management","90,709,296","85,375,463","5,333,833",94.1,,82,0
+,"Office Infrastructure Develop-
+ment","145,134,873","136,600,741","8,534,132",94.1,,82,0
+Sub Total,,"362,837,183","341,501,852","21,335,331",94.1,,82,0
+Finance and Economic Planning,,,,,,,82,0
+"General Administration
+Planning & Support Ser-
+vices","Administration, Planning and
+Support Services","32,552,981","18,956,226","13,596,756",58.2,,82,0
+"Economic Policy and Coun-
+ty Planning","Economic Development Plan-
+ning and Coordination","30,602,113","17,820,198","12,781,915",58.2,,82,0
+"Financial Management Ser-
+vices",Revenue Management Services,"32,552,981","18,956,226","13,596,756",58.2,,82,0
+,"Control and Management Of
+Public Finances","16,276,491","9,478,113","6,798,378",58.2,,82,0
+,,,,,,63,82,0
 Monitoring and Evaluation,"Monitoring and Evaluation Of
-Projects",,"19,531,789","11,373,736","8,158,053",58.2,83,0
-Research and Statistics,County Database and Profile,,"16,276,491","9,478,113","6,798,378",58.2,83,0
+Projects","19,531,789","11,373,736","8,158,053",58.2,,83,0
+Research and Statistics,County Database and Profile,"16,276,491","9,478,113","6,798,378",58.2,,83,0
 "Kenya Devolution Support
 Programme","Kenya Devolution Support Pro-
-gramme",,"49,130,823","28,609,821","20,521,002",58.2,83,0
-Sub Total,,,"196,923,669","114,672,432","82,251,237",58.2,83,0
+gramme","49,130,823","28,609,821","20,521,002",58.2,,83,0
+Sub Total,,"196,923,669","114,672,432","82,251,237",58.2,,83,0
 "Lands, Physical Planning and Urban Development",,,,,,,83,0
 Land Policy and Planning,"Spatial Planning and Urban
-Planning",,"72,400,289","14,703,600","57,696,689",20.3,83,0
-,Survey and Land Planning,,"77,202,725","15,678,915","61,523,810",20.3,83,0
+Planning","72,400,289","14,703,600","57,696,689",20.3,,83,0
+,Survey and Land Planning,"77,202,725","15,678,915","61,523,810",20.3,,83,0
 "Environment Management
 & Natural Resources Con-
 servation","Environment Management and
-Natural Resources Conservation",,"92,643,270","18,814,698","73,828,572",20.3,83,0
+Natural Resources Conservation","92,643,270","18,814,698","73,828,572",20.3,,83,0
 "General Administration,
 Planning & Support Ser-
 vices","General Administration and
-Support Services",,"61,762,180","12,543,132","49,219,048",20.3,83,0
-Sub Total,,,"304,008,464","61,740,346","242,268,118",20.3,83,0
+Support Services","61,762,180","12,543,132","49,219,048",20.3,,83,0
+Sub Total,,"304,008,464","61,740,346","242,268,118",20.3,,83,0
 "Investment, Industrialization, Trade and Tourism",,,,,,,83,0
 "Administrative Support
-Services",Administrative Support Services,,"8,773,631","7,271,936","1,501,694",82.8,83,0
+Services",Administrative Support Services,"8,773,631","7,271,936","1,501,694",82.8,,83,0
 "Trade Development and
 Promotion","Trade Development and Promo-
-tion",,"35,780,126","29,656,001","6,124,125",82.8,83,0
+tion","35,780,126","29,656,001","6,124,125",82.8,,83,0
 "Industrial Development and
 Investment","Industrial Development and In-
-vestment",,"16,336,377","13,540,244","2,796,134",82.8,83,0
-Tourism Development,Tourism Development,,"13,366,127","11,078,381","2,287,746",82.8,83,0
-Sub Total,,,"74,256,261","61,546,562","12,709,699",82.8,83,0
+vestment","16,336,377","13,540,244","2,796,134",82.8,,83,0
+Tourism Development,Tourism Development,"13,366,127","11,078,381","2,287,746",82.8,,83,0
+Sub Total,,"74,256,261","61,546,562","12,709,699",82.8,,83,0
 "Agriculture, Livestock, Fisheries and Co-Operative Development",,,,,,,83,0
 "Administrative Support
-Services",Administrative Support Services,,"85,058,321","32,474,606","52,583,715",38.1,83,0
+Services",Administrative Support Services,"85,058,321","32,474,606","52,583,715",38.1,,83,0
 "Crop Development and
 Management","Crop Development and Manage-
-ment",,"317,090,654","121,062,747","196,027,906",38.1,83,0
+ment","317,090,654","121,062,747","196,027,906",38.1,,83,0
 "Agribusiness and Informa-
 tion Management","Agribusiness and Information
-Management",,"87,819,589","33,528,837","54,290,753",38.1,83,0
+Management","87,819,589","33,528,837","54,290,753",38.1,,83,0
 "Livestock Resources Man-
 agement & Development","Livestock Resources Manage-
-ment and Development",,"118,013,209","45,056,526","72,956,683",38.1,83,0
-Fisheries Development,Fisheries Development,,"67,553,530","25,791,413","41,762,117",38.1,83,0
-Sub Total,,,"675,535,303","257,914,129","417,621,174",38.1,83,0
+ment and Development","118,013,209","45,056,526","72,956,683",38.1,,83,0
+Fisheries Development,Fisheries Development,"67,553,530","25,791,413","41,762,117",38.1,,83,0
+Sub Total,,"675,535,303","257,914,129","417,621,174",38.1,,83,0
 "Water, Environment and Natural Resources",,,,,,,83,0
 "Water Supply and Sewerage
-Services",Domestic Water Supply,,"49,942,725","30,704,925","19,237,800",61.4,83,0
-Irrigation,Provision Of Irrigation Water,,"47,445,589","29,169,678","18,275,910",61.4,83,0
+Services",Domestic Water Supply,"49,942,725","30,704,925","19,237,800",61.4,,83,0
+Irrigation,Provision Of Irrigation Water,"47,445,589","29,169,678","18,275,910",61.4,,83,0
 "General Administration,
 Planning & Support Ser-
 vices","General Administration and
-Support Services",,"27,468,499","16,887,709","10,580,790",61.4,83,0
-Sub Total,,,"124,856,812","76,762,311","48,094,501",61.4,83,0
+Support Services","27,468,499","16,887,709","10,580,790",61.4,,83,0
+Sub Total,,"124,856,812","76,762,311","48,094,501",61.4,,83,0
 Health,,,,,,,83,0
-Curative Health Services,Primary Health Care,,"1,303,684,649","1,147,976,656","155,707,993",88.0,83,0
+Curative Health Services,Primary Health Care,"1,303,684,649","1,147,976,656","155,707,993",88.0,,83,0
 "Preventive and Promotive
 Health Services","Health Promotion & Disease
-Control",,"481,432,902","423,932,071","57,500,831",88.0,83,0
+Control","481,432,902","423,932,071","57,500,831",88.0,,83,0
 "General Administration
 Planning & Support Ser-
-vices",General Administration Services,,"373,501,928","328,892,033","44,609,895",88.0,83,0
-Sub Total,,,"2,158,619,480","1,900,800,761","257,818,719",88.0,83,0
+vices",General Administration Services,"373,501,928","328,892,033","44,609,895",88.0,,83,0
+Sub Total,,"2,158,619,480","1,900,800,761","257,818,719",88.0,,83,0
 Embu Level 5 Hospital,,,,,,,83,0
-Curative Health Services,Primary Health Care,"401,625,407",,"313,181,286","88,444,120",77.9,83,0
+Curative Health Services,Primary Health Care,"401,625,407","313,181,286","88,444,120",77.9,,83,0
 "Preventive and Promotive
 Health Services","Health Promotion & Disease
-Control","82,489,271",,"64,323,859","18,165,412",77.9,83,0
+Control","82,489,271","64,323,859","18,165,412",77.9,,83,0
+"General Administration
+Planning & Support Ser-
+vices","General Administration Ser-
+vices","55,508,131","43,284,383","12,223,748",77.9,,84,0
+Sub Total,,"539,622,809","420,789,528","118,833,281",77.9,,84,0
+"Infrastructure, Public Works and Housing",,,,,,,84,0
+"General Administration
+Planning & Support Ser-
+vices","General Administration Ser-
+vices","179,278,529","144,779,489","34,499,041",80.7,,84,0
+Roads Transport,"Road Infrastructure and Public
+Works","448,196,324","361,948,721","86,247,602",80.7,,84,0
+Energy and Housing,Energy and Housing,"268,917,794","217,169,233","51,748,561",80.7,,84,0
+Sub Total,,"896,392,647","723,897,443","172,495,204",80.7,,84,0
+"Education, Science and Technology",,,,,,,84,0
+"General Administration,
+Planning & Support Ser-
+vices","General Administration and
+Support Services","131,900,231","118,112,177","13,788,053",89.5,,84,0
+"Quality Assurance and
+Standards","Quality Assurance and Stan-
+dards","109,916,859","98,426,815","11,490,044",89.5,,84,0
+"Ecde and Tertiary Educa-
+tion (Polytechnics)","Ecde and Tertiary Education
+(Polytechnics)","197,850,346","177,168,266","20,682,080",89.5,,84,0
+Sub Total,,"439,667,435","393,707,258","45,960,177",89.5,,84,0
+"Youth Empowerment, Sports, Gender, Culture, Children and Social Services",,,,,,,84,0
+"Policy and General Admin-
+istrative Services",General Administrative Unit,"6,560,046","3,576,471","2,983,576",54.5,,84,0
+"Gender and Social Devel-
+opment","Communication Mobilization
+and Development","9,840,070","5,364,706","4,475,364",54.5,,84,0
+,Social Welfare Services,"6,560,046","3,576,471","2,983,576",54.5,,84,0
+,"Vocational Rehabilitation and
+Training","6,560,046","3,576,471","2,983,576",54.5,,84,0
+,"Gender Mainstreaming and
+Development","9,840,070","5,364,706","4,475,364",54.5,,84,0
+Children Services,"Child Rehabilitation and Cus-
+tody","6,560,046","3,576,471","2,983,576",54.5,,84,0
+"Culture and Cultural Pres-
+ervation",Cultural Preservation,"6,560,046","3,576,471","2,983,576",54.5,,84,0
+"Youth Development and
+Empowerment Services","Youth Development and Em-
+powerment Services","6,560,046","3,576,471","2,983,576",54.5,,84,0
+"Management & Develop-
+ment Of Sport & Sport Fa-
+cilities","Community Sports Pro-
+gramme","6,560,046","3,576,471","2,983,576",54.5,,84,0
+Sub Total,,"65,600,464","35,764,707","29,835,757",54.5,,84,0
+County Assembly,,,,,,,84,0
+"General Administration
+Planning & Support Ser-
+vices","General Administration Plan-
+ning and Support Services","286,817,143","260,583,594","26,233,550",90.8,,84,0
+Legislation,Legislation,"405,701,445","289,475,941","116,225,503",71.3,,84,0
+Sub Total,,"692,518,588","550,059,535","142,459,053",79.4,,84,0
+Grand Total,,"6,780,224,341","5,163,468,567","1,616,755,774",76.1,,84,0

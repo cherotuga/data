@@ -2,34 +2,34 @@ Programme,Sub- Programme,Approved Budget (Kshs),"Actual Payments
 (Kshs)","Variance
 (Kshs)","Absorption
 (%)",page_number,table_index
-County Assembly,Office of The Speaker,"18,090,000","1,432,818","16,657,182",7.9,161,1
+County Assembly,Office of The Speaker,"18,090,000","1,432,818","16,657,182",7.9,161,0
 ,"Representation, Legislative and Over-
-sight Services","185,071,420","48,408,782","136,662,638",26.2,161,1
-,County Assembly Service Board,"969,920,620","261,323,208","708,597,412",26.9,161,1
-,Sub Total,"1,173,082,040","311,164,808","861,917,232",26.5,161,1
+sight Services","185,071,420","48,408,782","136,662,638",26.2,161,0
+,County Assembly Service Board,"969,920,620","261,323,208","708,597,412",26.9,161,0
+,Sub Total,"1,173,082,040","311,164,808","861,917,232",26.5,161,0
 County Executive,"Administration, Planning and Support
-Services","388,699,172","92,634,604","296,064,568",23.8,161,1
-,Office of The County Secretary,"29,520,000","630,000","28,890,000",2.1,161,1
-,Legal Services,"14,500,000","508,405","13,991,595",3.5,161,1
-,Communication Services,"9,250,000","831,600","8,418,400",9.0,161,1
-,Special Programmes,"6,950,000","840,800","6,109,200",12.1,161,1
-,Public Private Partnership,"3,400,000","516,500","2,883,500",15.2,161,1
-,Advisory Services,"3,250,000","439,000","2,811,000",13.5,161,1
-,County Public Service Board,"30,120,200","4,803,700","25,316,500",15.9,161,1
-,Sub Total,"485,689,372","101,204,609","384,484,763",20.8,161,1
+Services","388,699,172","92,634,604","296,064,568",23.8,161,0
+,Office of The County Secretary,"29,520,000","630,000","28,890,000",2.1,161,0
+,Legal Services,"14,500,000","508,405","13,991,595",3.5,161,0
+,Communication Services,"9,250,000","831,600","8,418,400",9.0,161,0
+,Special Programmes,"6,950,000","840,800","6,109,200",12.1,161,0
+,Public Private Partnership,"3,400,000","516,500","2,883,500",15.2,161,0
+,Advisory Services,"3,250,000","439,000","2,811,000",13.5,161,0
+,County Public Service Board,"30,120,200","4,803,700","25,316,500",15.9,161,0
+,Sub Total,"485,689,372","101,204,609","384,484,763",20.8,161,0
 "Administration, Cor-
 porate Services and
 Stakeholder manage-
 ment","Administration, Planning and Support
-Services","579,211,277","192,480,801","386,730,476",33.2,161,1
-,Devolved Units Services,"45,144,044","1,193,619","43,950,425",2.6,161,1
-,Human Resource Development,"8,000,000","705,700","7,294,300",8.8,161,1
-,Enforcement Services,"12,800,000","550,000","12,250,000",4.3,161,1
-,Stakeholder Management,"14,925,000","834,400","14,090,600",5.6,161,1
-,Public Participation and Civic Education,"15,075,000","1,376,000","13,699,000",9.1,161,1
-,Disaster Management,"14,804,282",-,"14,804,282",-,161,1
-,Fleet Management,"22,000,000","4,600,505","17,399,495",20.9,161,1
-,Sub Total,"711,959,603","201,741,025","510,218,578",28.3,161,1
+Services","579,211,277","192,480,801","386,730,476",33.2,161,0
+,Devolved Units Services,"45,144,044","1,193,619","43,950,425",2.6,161,0
+,Human Resource Development,"8,000,000","705,700","7,294,300",8.8,161,0
+,Enforcement Services,"12,800,000","550,000","12,250,000",4.3,161,0
+,Stakeholder Management,"14,925,000","834,400","14,090,600",5.6,161,0
+,Public Participation and Civic Education,"15,075,000","1,376,000","13,699,000",9.1,161,0
+,Disaster Management,"14,804,282",-,"14,804,282",-,161,0
+,Fleet Management,"22,000,000","4,600,505","17,399,495",20.9,161,0
+,Sub Total,"711,959,603","201,741,025","510,218,578",28.3,161,0
 "Finance & Economic
 planning","Administration, Coordination and Sup-
 port Services","924,750,533","333,270,858","591,479,675",36.0,162,0
@@ -92,3 +92,8 @@ Services",Administration and Planning Services,"59,206,460","18,106,064","41,100
 ,Cultural Services,"20,559,921","1,150,000","19,409,921",5.6,162,0
 ,Social Development,"3,300,000",-,"3,300,000",-,162,0
 ,Sub Total,"210,661,962","26,388,524","184,273,438",12.5,162,0
+Kisii town,"General Administration, Planning and
+Support Services","127,905,459","29,473,229","98,432,230",23.0,163,0
+,Infrastructure Development,"234,001,587","13,077,703","220,923,884",5.6,163,0
+,Sub Total,"361,907,046","42,550,932","319,356,114",11.8,163,0
+Grand Total,,"12,656,214,782","3,289,434,430","9,366,780,352",26.0,163,0

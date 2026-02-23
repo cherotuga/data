@@ -2,32 +2,32 @@ Programme,Sub-Programme,"Gross Approved Esti-
 mates FY 2024/25",col_3,"Actual Expenditure as
 of 31 March 2025",col_5,"Absorption Rate
 (%)",col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,359,1
-"Land, Physical Planning & Mining",,,,,,,,359,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,359,0
+"Land, Physical Planning & Mining",,,,,,,,359,0
 "Programme 1: General adminis-
 tration & planning","SP1. General administration &
-planning",65.44,-,38.15,-,58,,359,1
+planning",65.44,-,38.15,-,58,,359,0
 "Programme 2: : Land Survey &
-Mapping",SP2. Land Survey & Mapping,1.93,36.57,1.40,13.50,73,37,359,1
-Programme 3: Urban planning,SP3.1 Urban planning,4.70,48.35,4.13,8.41,88,17,359,1
+Mapping",SP2. Land Survey & Mapping,1.93,36.57,1.40,13.50,73,37,359,0
+Programme 3: Urban planning,SP3.1 Urban planning,4.70,48.35,4.13,8.41,88,17,359,0
 "Programme 4: Mining mapping &
 development","SP4. 1 Mining mapping & devel-
-opment",1.08,1.60,-,1.60,0,100,359,1
+opment",1.08,1.60,-,1.60,0,100,359,0
 "Programme 5: Environment
 management and protection","SP 5. 1 Environment manage-
-ment and protection",10.35,459.11,2.88,113.33,28,25,359,1
-,Sub Total,83.50,545.63,46.56,136.84,56,25,359,1
-Wote Municipality,,,,,,,,359,1
-Wote Municipality,SP 1. 1 Wote Municipality,67.93,57.51,38.08,1.68,56,3,359,1
-,Sub Total,67.93,57.51,38.08,1.68,56,3,359,1
-Emali-Sultan Municipality,,-,-,-,-,,,359,1
+ment and protection",10.35,459.11,2.88,113.33,28,25,359,0
+,Sub Total,83.50,545.63,46.56,136.84,56,25,359,0
+Wote Municipality,,,,,,,,359,0
+Wote Municipality,SP 1. 1 Wote Municipality,67.93,57.51,38.08,1.68,56,3,359,0
+,Sub Total,67.93,57.51,38.08,1.68,56,3,359,0
+Emali-Sultan Municipality,,-,-,-,-,,,359,0
 Emali-Sultan Municipality,"SP 1. 1 Emali-Sultan Munici-
-pality",32.04,42.75,7.26,12.30,23,29,359,1
-,Sub Total,32.04,42.75,7.26,12.30,23,29,359,1
-Sand Authority,,,,,,,,359,1
+pality",32.04,42.75,7.26,12.30,23,29,359,0
+,Sub Total,32.04,42.75,7.26,12.30,23,29,359,0
+Sand Authority,,,,,,,,359,0
 "General administration &
 planning","SP 1.1: General administration &
-Planning",57.5,5.00,38.18,2.00,66,40,359,1
+Planning",57.5,5.00,38.18,2.00,66,40,359,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,360,0
 ,Sub Total,57.75,5.00,38.18,2.00,66,40,360,0
 Health Services,,,,,,,,360,0
@@ -169,3 +169,36 @@ and Licensing",3.97,-,2.09,-,53,,361,0
 "General administration &
 planning","SP1: General Administration &
 Planning",98.95,10.65,58.28,3.55,59,33,361,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,362,0
+"Water Infrastructure Develop-
+ment","SP 2.1: Water harvesting and
+storage",3.84,196.99,2.04,31.29,53,16,362,0
+,"SP2: Piped water supply infra-
+structure",3.68,197.98,2.24,80.64,61,41,362,0
+,SP.3: Groundwater development,3.38,122.97,2.41,23.32,71,19,362,0
+,Sub Total,109.85,528.59,64.97,138.79,59,26,362,0
+"Agriculture, Livestock, Fisheries And Cooperative Development",,,,,,,,362,0
+"General administration &
+planning","SP1: General Administration &
+Planning",236.99,184.53,172.89,21.17,73,11,362,0
+"Land, Crop development &
+productivity","SP 2: Land, Crop development &
+productivity",2.58,78.68,2.04,24.92,79,32,362,0
+"Agribusiness and information
+management","SP3: Agribusiness and informa-
+tion management",5.22,30.85,2.30,0.50,44,2,362,0
+"Livestock Production, Manage-
+ment and Development","SP 4:Livestock Production, Man-
+agement and Development",10.95,57.61,5.54,17.88,51,31,362,0
+Cooperative Development,SP 5:Cooperative Development,1.90,4.60,0.90,0.70,47,15,362,0
+,Sub Total,257.65,356.26,183.67,65.17,71,18,362,0
+Makueni Fruit Development and Marketing Authority,,,,,,,,362,0
+"General Administration & Sup-
+port Services","P1: General administration &
+planning",35.56,46.50,14.73,29.02,41,62,362,0
+,Sub Total,35.56,46.50,14.73,29.02,41,62,362,0
+County Assembly,,,,,,,,362,0
+Legislation and Representation,"SP1: Legislation and Represen-
+tation",906.12,79.35,441.95,-,49,0.00,362,0
+,Sub Total,906.12,79.35,619.79,-,68,0.00,362,0
+Total County Budget,,"7,928.8","4,299.6","5,228.1","1,274.3",66,30,362,0

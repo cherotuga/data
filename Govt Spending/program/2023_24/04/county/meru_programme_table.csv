@@ -5,21 +5,21 @@ Expenditure","Recurrent
 Expenditure","Development
 Expenditure","Recurrent
 Expenditure","Development
-Expenditure",361,1
-COUNTY ASSEMBLY OF MERU,,,,,,,,361,1
+Expenditure",361,0
+COUNTY ASSEMBLY OF MERU,,,,,,,,361,0
 Legislation and Representation,"Legislation and
-Representation","428,942,285",-,"428,940,831",-,100.0,-,361,1
-Legislative Oversight,Legislative Oversight,"241,864,596",-,"241,864,596",-,100.0,-,361,1
+Representation","428,942,285",-,"428,940,831",-,100.0,-,361,0
+Legislative Oversight,Legislative Oversight,"241,864,596",-,"241,864,596",-,100.0,-,361,0
 "General Admin, Planning &
 Support","General Admin,
-Planning & Support","311,571,414","40,000,000","311,555,362","7,982,674",100.0,20.0,361,1
-Sub-Total,,"982,378,295","40,000,000","982,360,789","7,982,674",100.0,20.0,361,1
-OFFICE OF THE GOVERNOR,,,,,,,,361,1
-Headquarters,Headquarters,"87,071,815",-,"82,189,273",-,94.4,-,361,1
-Communication,Communication,"25,359,340",-,"23,974,425",-,94.5,-,361,1
+Planning & Support","311,571,414","40,000,000","311,555,362","7,982,674",100.0,20.0,361,0
+Sub-Total,,"982,378,295","40,000,000","982,360,789","7,982,674",100.0,20.0,361,0
+OFFICE OF THE GOVERNOR,,,,,,,,361,0
+Headquarters,Headquarters,"87,071,815",-,"82,189,273",-,94.4,-,361,0
+Communication,Communication,"25,359,340",-,"23,974,425",-,94.5,-,361,0
 Monitoring and Evaluation,"Monitoring and
-Evaluation","13,009,200",-,"8,857,586",-,68.1,-,361,1
-339,,,,,,,,361,1
+Evaluation","13,009,200",-,"8,857,586",-,68.1,-,361,0
+339,,,,,,,,361,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -154,3 +154,24 @@ Cooperatives Development,"Cooperatives
 Development","12,288,600","18,072,588","9,514,028","9,643,343",77.4,53.4,363,0
 Tourism,Tourism,"15,696,620",-,"8,070,519",-,51.4,-,363,0
 Trade,Trade,"13,667,116","533,026,150","11,756,327","171,159,287",86.0,32.1,363,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure",364,0
+Sub-Total,,"41,652,336","551,098,738","29,340,874","180,802,630",70.4,32.8,364,0
+YOUTH AFFAIRS & SPORTS,,,,,,,,364,0
+Youth Affairs Program me,"Youth Affairs
+Programme","8,379,000","9,882,458","6,536,349","6,997,700",78.0,70.8,364,0
+Sports Development,Sports Development,"34,757,143","45,250,000","28,588,549","43,592,443",82.3,96.3,364,0
+Meru Youth Service,Meru Youth Service,"25,000,000","20,000,000","25,000,000","19,884,708",100.0,99.4,364,0
+Gender Mainstreaming,"Gender
+Mainstreaming","27,725,110","69,000,000","14,108,101","43,877,505",50.9,63.6,364,0
+Sub-Total,,"95,861,253","144,132,458","74,232,999","114,352,356",77.4,79.3,364,0
+COUNTY PUBLIC SERVICE BOARD,,,,,,,,364,0
+Human Resource Management,"Human Resource
+Management","30,366,217",-,"21,389,739",-,70.4,-,364,0
+Sub-Total,,"30,366,217",-,"21,389,739",-,70.4,-,364,0
+Grand Total,,"8,482,054,443","3,749,121,220","7,981,947,985","2,974,299,268",94.1,79.3,364,0

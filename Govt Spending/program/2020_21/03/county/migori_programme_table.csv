@@ -2,42 +2,42 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)","Variance
 (Kshs.)",Absorption (%),page_number,table_index
-"Agriculture, Livestock and Fisheries Development",,,,,,231,1
+"Agriculture, Livestock and Fisheries Development",,,,,,231,0
 "Policy, Planning, General Admin-
 istration and Support Services
-(Agriculture Development",General administration,"154,658,939.09","97,046,357.90","57,612,581.19",62.7,231,1
+(Agriculture Development",General administration,"154,658,939.09","97,046,357.90","57,612,581.19",62.7,231,0
 ,"Field Extension Services and
-support programme","6,170,000.00","451,159.00","5,718,841.00",7.3,231,1
-,sub-total,"160,828,939.09","97,497,516.90","63,331,422.19",60.6,231,1
-Donor Funds,Donor Funds,"12,000,000.00",-,"12,000,000.00",-,231,1
-,sub-total,"12,000,000.00",,"12,000,000.00",-,231,1
-Pending bills,Pending bills,"4,103,000.00",-,"4,103,000.00",-,231,1
-,sub-total,"4,103,000.00",-,"4,103,000.00",-,231,1
+support programme","6,170,000.00","451,159.00","5,718,841.00",7.3,231,0
+,sub-total,"160,828,939.09","97,497,516.90","63,331,422.19",60.6,231,0
+Donor Funds,Donor Funds,"12,000,000.00",-,"12,000,000.00",-,231,0
+,sub-total,"12,000,000.00",,"12,000,000.00",-,231,0
+Pending bills,Pending bills,"4,103,000.00",-,"4,103,000.00",-,231,0
+,sub-total,"4,103,000.00",-,"4,103,000.00",-,231,0
 "Policy, Planning, General Admin-
 istration and Support Services
-(Livestock Development)",General administration,"4,806,000.00",-,"4,806,000.00",-,231,1
-,sub-total,"4,806,000.00",-,"4,806,000.00",-,231,1
+(Livestock Development)",General administration,"4,806,000.00",-,"4,806,000.00",-,231,0
+,sub-total,"4,806,000.00",-,"4,806,000.00",-,231,0
 "Livestock production and man-
 agement","Enterprise Development And
-Value Addition","3,687,639.69","460,920.00","3,226,719.69",12.5,231,1
-,sub-total,"3,687,639.69","460,920.00","3,226,719.69",12.5,231,1
-Pending Bills,Pending Bills,"1,303,760.00",-,"1,303,760.00",-,231,1
-,sub-total,"1,303,760.00",-,"1,303,760.00",-,231,1
+Value Addition","3,687,639.69","460,920.00","3,226,719.69",12.5,231,0
+,sub-total,"3,687,639.69","460,920.00","3,226,719.69",12.5,231,0
+Pending Bills,Pending Bills,"1,303,760.00",-,"1,303,760.00",-,231,0
+,sub-total,"1,303,760.00",-,"1,303,760.00",-,231,0
 "Policy, Planning, General Admin-
 istration and Support Services
-(Fisheries Development)",General administration,"5,502,139.69","130,000.00","5,372,139.69",2.3,231,1
+(Fisheries Development)",General administration,"5,502,139.69","130,000.00","5,372,139.69",2.3,231,0
 ,"Field Extension Services and
-support programme","3,610,500.00","575,400.00","3,035,100.00",15.9,231,1
-,sub-total,"9,112,639.69","705,400.00","8,407,239.69",7.7,231,1
-Pending Bills,Pending Bills,"1,296,000.00",-,"1,296,000.00",-,231,1
-,sub-total,"1,296,000.00",-,"1,296,000.00",-,231,1
+support programme","3,610,500.00","575,400.00","3,035,100.00",15.9,231,0
+,sub-total,"9,112,639.69","705,400.00","8,407,239.69",7.7,231,0
+Pending Bills,Pending Bills,"1,296,000.00",-,"1,296,000.00",-,231,0
+,sub-total,"1,296,000.00",-,"1,296,000.00",-,231,0
 "Policy, Planning, General Ad-
 ministration and Support Ser-
 vices(Veterinary Services Depart-
-ment)",General administration,"6,484,000.00",-,"6,484,000.00",-,231,1
+ment)",General administration,"6,484,000.00",-,"6,484,000.00",-,231,0
 ,"Field Extension Services and
-support programme",,-,0,-,231,1
-,sub-total,"7,184,000.00",-,"7,184,000.00",-,231,1
+support programme",,-,0,-,231,0
+,sub-total,"7,184,000.00",-,"7,184,000.00",-,231,0
 Veterinary services,"Livestock disease control &
 management","1,750,000.00","680,400.00","1,069,600.00",38.8,232,0
 ,"Veterinary public health man-
@@ -467,3 +467,48 @@ nity Projects)","341,778,763.00",-,"341,778,763.00",-,237,0
 Maintenance","98,000,000.00",-,"98,000,000.00",-,237,0
 ,Rural Access Roads,"38,494,923.48",-,"38,494,923.48",-,237,0
 ,sub-total,"1,011,560,193.74","103,724,020.73","907,836,173.01",10.2,237,0
+Pending Bills - Roads Total,Pending Bills,"417,061,180.04","293,011,776.18","124,049,403.86",70.2,238,0
+,Pending bills KRB roads,"83,007,247.94","16,204,188.00","66,803,059.94",19.5,238,0
+,sub-total,"500,068,427.98","309,215,964.18","190,852,463.80",61.8,238,0
+,Sub Total Kshs,"1,610,501,226.79","456,286,202.51","1,154,215,024.28",28.3,238,0
+Water and Energy,,,,,,238,0
+"Water supply and management
+services","Urban water Supply and Man-
+agement Services","23,100,000.00","12,420,063.00","10,679,937.00",53.7,238,0
+,Rural Water Services,"800,000.00","800,000.00",-,100,238,0
+,sub-total,"23,900,000.00","13,220,063.00","10,679,937.00",55.3,238,0
+"General administration, planning
+& support Service","General Administration, Poli-
+cies and Legal Framework","46,807,088.00","18,337,104.90","28,469,983.10",39.1,238,0
+,sub-total,"46,807,088.00","18,337,104.90","28,469,983.10",39.1,238,0
+,Energy,"5,000,000.00","4,500,192.50","499,807.50",90,238,0
+Alternative Energy Services,Green Energy Development,"5,000,000.00","4,500,192.50","499,807.50",90,238,0
+,sub-total,"5,000,000.00","4,500,192.50","499,807.50",90,238,0
+Pending Bills,Pending Bills,"11,874,604.00","469,000.00","11,405,604.00",3.9,238,0
+,sub-total,"11,874,604.00","469,000.00","11,405,604.00",3.9,238,0
+"Water supply and management
+services",Rural water Services,"27,076,000.00",-,"27,076,000.00",-,238,0
+,sub-total,"27,076,000.00",-,"27,076,000.00",-,238,0
+"General administration, planning
+& support Service",Rural Water Services,"95,950,625.00","481,653.87","95,468,971.13",0.5,238,0
+,"Operation And Maintenance of
+Rural Water Services","49,910,440.00",-,"49,910,440.00",-,238,0
+,sub-total,"144,176,065.00","481,653.87","143,694,411.13",0.3,238,0
+Pending Bills,Pending Bills,"106,653,092.38","79,416,803.88","27,236,288.50",74.4,238,0
+,sub-total,"106,653,092.38","79,416,803.88","27,236,288.50",74.4,238,0
+,Sub Total Kshs,"364,671,849.38","116,424,818.15","248,247,031.23",31.9,238,0
+County Assembly,,,,,,238,0
+Oversight Management services,"Committees Management Ser-
+vices","104,850,000.00","73,293,447.71","31,556,552.29",69.9,238,0
+,sub-total,"104,850,000.00","73,293,447.71","31,556,552.29",69.9,238,0
+Legislative services,Representation,"105,712,000.00","91,156,740.00","14,555,260.00",86.2,238,0
+,sub-total,"105,712,000.00","91,156,740.00","14,555,260.00",86.2,238,0
+"General administration and sup-
+portive service(Clerk Depart-
+ment)",Administrative Services,"616,272,225.00","358,113,003.28","258,159,221.72",58.1,238,0
+,Car Grant (Non-ceiling item),"120,000,000.00",-,"120,000,000.00",-,238,0
+,sub-total,"616,272,225.00","358,113,003.28","258,159,221.72",58.1,238,0
+"General administration and sup-
+portive service",Administrative Services,"50,000,000",,"50,000,000.00",-,238,0
+,sub-total,"50,000,000",,"50,000,000.00",-,238,0
+Grand Total,,"9,156,789,688.97","3,627,766,473.73","5,529,023,215.24",39.6,238,0

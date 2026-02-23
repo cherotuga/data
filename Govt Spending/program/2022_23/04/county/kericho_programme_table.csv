@@ -2,14 +2,14 @@ Programme,Sub-Programme,"Approved Supplementary 2
 Estimates FY 2022/23 (Kshs.)",col_3,"Actual Expenditure 22nd July -
 23rd June (Kshs.)",col_5,"Absorption Rate
 %",col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,194,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,194,0
 "County
 Coordination
 Services","County Coordina-
-tion Services","166,179,145",-,"169,717,64",3 -,10,2 -,194,1
+tion Services","166,179,145",-,"169,717,64",3 -,10,2 -,194,0
 "Public sector
 advisory services","Economic and Social
-Advisory Service",,,,-,,-,194,1
+Advisory Service",,,,-,,-,194,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,195,0
 ,,"166,179,145",-,"169,717,643",-,102,-,195,0
 ,,,,,,,,195,0
@@ -184,3 +184,19 @@ Human Resources
 and Public Service","General Administra-
 tion, Planning and
 Support Services","284,084,073","5,950,340","261,965,243","5,949,712",92,100,197,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,198,0
+"Administration of
+Human Resources
+and Public Service","Human Resource
+Development","140,786,184",-,"93,188,717",-,66,-,198,0
+,,"424,870,257","5,950,340","355,153,960","5,949,712",84,100,198,0
+"County Executive
+sub-Total",,"4,891,472,900","2,582,612,374","4,525,682,075","2,182,937,623",93,85,198,0
+Speaker's office,Speaker's office,"395,261,219.00",-,"395,261,219.00",-,100,-,198,0
+Clerk's Office,Clerk's Office,"530,229,713.00","45,673,899.00","502,622,725.00",-,95,-,198,0
+"County Assembly
+Service Board","County Assembly
+Service Board","8,322,996.00",,"8,322,996.00",-,100,-,198,0
+"County Assembly
+Sub-total",,"933,813,928.00","45,673,899.00","906,206,940.00",-,97,-,198,0
+Grand Total,,"5,825,286,828","2,628,286,273","5,431,889,015","2,182,937,623",93,83,198,0

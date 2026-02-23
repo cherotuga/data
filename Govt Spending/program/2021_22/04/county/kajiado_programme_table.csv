@@ -1,32 +1,32 @@
 Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Absorption (%),page_number,table_index
-101024660,"General Administration, Planning & Support Services","731,053,556","527,499,724",72.2,136,1
-101024660,General Administration and Support Services,"731,053,556","527,499,724",72.2,136,1
-,Livestock Resources Management Development,"3,541,682","323,600",9.1,136,1
-103034660,Veterinary Services,"3,541,682","323,600",9.1,136,1
-,Fisheries Development and Management,"2,745,714","494,200",18.0,136,1
-104024660,Fisheries,"2,745,714","494,200",18.0,136,1
-,Land Policy and Planning,"48,318,438","10,542,199",21.8,136,1
-106034660,Physical Planning,"14,712,000","2,680,500",18.2,136,1
-106044660,Land Survey and Mapping,"7,919,838","4,609,900",58.2,136,1
-106054660,Housing,"5,395,600","912,999",16.9,136,1
-106064660,Land administration,"6,541,000","1,489,800",22.8,136,1
-106074660,Urban Development,"13,750,000","849,000",6.2,136,1
+101024660,"General Administration, Planning & Support Services","731,053,556","527,499,724",72.2,136,0
+101024660,General Administration and Support Services,"731,053,556","527,499,724",72.2,136,0
+,Livestock Resources Management Development,"3,541,682","323,600",9.1,136,0
+103034660,Veterinary Services,"3,541,682","323,600",9.1,136,0
+,Fisheries Development and Management,"2,745,714","494,200",18.0,136,0
+104024660,Fisheries,"2,745,714","494,200",18.0,136,0
+,Land Policy and Planning,"48,318,438","10,542,199",21.8,136,0
+106034660,Physical Planning,"14,712,000","2,680,500",18.2,136,0
+106044660,Land Survey and Mapping,"7,919,838","4,609,900",58.2,136,0
+106054660,Housing,"5,395,600","912,999",16.9,136,0
+106064660,Land administration,"6,541,000","1,489,800",22.8,136,0
+106074660,Urban Development,"13,750,000","849,000",6.2,136,0
 ,"Animal Husbandry Livestock Resource Management &
-Development","262,493,385","157,865,746",60.1,136,1
-107014660,Animal Husbandry,"209,461,899","150,496,484",71.8,136,1
-107024660,County Abattoirs,"3,023,171","119,000",3.9,136,1
-107034660,Animal Disease Control,"49,075,889","7,250,262",14.8,136,1
-107044660,Livestock Sale Yards,"932,426",-,0.0,136,1
-,Agricultural Development,"36,131,517","3,404,980",9.4,136,1
-108014660,Crop Husbandry,"12,177,143","741,700",6.1,136,1
-108024660,Plant Disease Control,"3,100,018","29,400",0.9,136,1
-108034660,Agricultural Mechanization Services,"4,433,658",-,0.0,136,1
-108044660,Demonstration Farm,"622,144","9,000",1.4,136,1
-108054660,Agricultural Training Centre,"1,875,014",-,0.0,136,1
-108064660,Irrigation,"13,923,540","2,624,880",18.9,136,1
-,Environment Management,"143,947,231","105,575,612",73.3,136,1
+Development","262,493,385","157,865,746",60.1,136,0
+107014660,Animal Husbandry,"209,461,899","150,496,484",71.8,136,0
+107024660,County Abattoirs,"3,023,171","119,000",3.9,136,0
+107034660,Animal Disease Control,"49,075,889","7,250,262",14.8,136,0
+107044660,Livestock Sale Yards,"932,426",-,0.0,136,0
+,Agricultural Development,"36,131,517","3,404,980",9.4,136,0
+108014660,Crop Husbandry,"12,177,143","741,700",6.1,136,0
+108024660,Plant Disease Control,"3,100,018","29,400",0.9,136,0
+108034660,Agricultural Mechanization Services,"4,433,658",-,0.0,136,0
+108044660,Demonstration Farm,"622,144","9,000",1.4,136,0
+108054660,Agricultural Training Centre,"1,875,014",-,0.0,136,0
+108064660,Irrigation,"13,923,540","2,624,880",18.9,136,0
+,Environment Management,"143,947,231","105,575,612",73.3,136,0
 109014660,Environmental Protection,"136,977,231","101,657,762",74.2,137,0
 109024660,Noise Pollution Management,"2,650,000","1,399,250",52.8,137,0
 109034660,Control of Air Pollution,"870,000","399,200",45.9,137,0
@@ -124,3 +124,9 @@ Development","262,493,385","157,865,746",60.1,136,1
 ,Office of the Clerk,"54,554,000","53,777,308",98.6,138,0
 ,Directorate of Finance & Compliance,"13,610,000","12,755,071",93.7,138,0
 ,Directorate of Administration Liaison & Support Services,"80,681,026","79,996,129",99.2,138,0
+,County Assembly Service Board,"430,243,789","319,908,853",74.4,139,0
+,"Legislation, Representation, and Oversight",,,,139,0
+,Assembly,"209,531,708","208,637,105",99.6,139,0
+,Office of the Speaker,"25,884,000","24,391,131",94.2,139,0
+,Directorate of Legislation & Procedures,"60,900,","60,460,582",99.3,139,0
+,Grand Total,"10,836,790,439","7,651,077,506",70.6,139,0

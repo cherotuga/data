@@ -1,21 +1,21 @@
 Programme,"Sub- Pro-
 gramme",Approved Estimates (Kshs),col_3,Actual Payments (Kshs),col_5,Absorption Rate (%),col_7,page_number,table_index
 ,,"Recurrent Esti-
-mates","Development
-Estimates","Recurrent
+mates","Developmen
+Estimates","t Recurrent
 Expenditure","Development
 Expenditure","Recurrent
 Expenditure","Development
-Expenditure",179,1
+Expenditure",179,0
 "Legislation and
 Oversight","Legislation and
-Oversight","580,207,279","146,845,583","60,866,127",-,10.5,0.0,179,1
-Sub Total,,"580,207,279","146,845,583","60,866,127",-,10.5,0.0,179,1
+Oversight","580,207,279","146,845,583","60,866,127",-,10.5,0.0,179,0
+Sub Total,,"580,207,279","146,845,583","60,866,127",-,10.5,0.0,179,0
 "Office of the
 Governor and
 Deputy Gov-
 ernor","County Execu-
-tive Services","335,418,284",-,"54,791,733",-,16.3,0.0,179,1
+tive Services","335,418,284",-,"54,791,733",-,16.3,0.0,179,0
 ,,"Recurrent Esti-
 mates","Development
 Estimates","Recurrent
@@ -281,3 +281,42 @@ Planning","3,190,000.00",-,-,,0.0,0.0,183,0
 and Mapping",-,"18,333,333.00",-,,0.0,0.0,183,0
 ,"Survey and
 Mapping","505,000.00",-,-,,0.0,0.0,183,0
+,,"Recurrent Esti-
+mates","Development
+Estimates","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure",184,0
+"Housing
+Development","Improvement
+and Develop-
+ment of Human
+Settlements","420,000.00",-,-,,0.0,0.0,184,0
+Sub Total,,"33,968,028","18,333,333","10,425,549",-,30.7,0.0,184,0
+"Transport Man-
+agement","General
+Administration
+and Planning","61,511,285.00",-,"24,283,277",,39.5,0.0,184,0
+"Disaster
+Management","Fire Fighting
+and Emergency
+Services","4,507,000.00",-,"2,750,000",,61.0,0.0,184,0
+"Roads
+Development
+Maintenance
+and
+Management","Construction
+and
+Maintenance
+of Roads and
+Bridges","1,300,000.00","308,182,419.0",,"47,488,190",0.0,15.4,184,0
+"Infrastructure
+Development,
+Maintenance
+and
+Management","Infrastructure
+Development
+Services","9,700,000.00",-,"2,200,000",,22.7,0.0,184,0
+Sub Total,,"77,018,285","308,182,419","29,233,277","47,488,190",38.0,15.4,184,0
+Grand Total,,"4,650,262,727","1,901,222,043","745,437,286","149,507,043",16.0,7.9,184,0

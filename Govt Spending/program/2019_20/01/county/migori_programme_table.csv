@@ -1,35 +1,35 @@
 Programme,Sub- Programme,Approved Budget (Kshs),Actual Payments (Kshs),Variance,Absorption (%),page_number,table_index
-HEALTH,,,,,,214,1
+HEALTH,,,,,,214,0
 "Planning and
 administrative
 support services","Health Management Informative
-System","2,500,000",-,"2,500,000",-,214,1
+System","2,500,000",-,"2,500,000",-,214,0
 ,"Administrative And Support
-Services","1,354,609,800","346,092,708","1,008,517,092",25.6,214,1
-,Sub total,"1,357,109,800","346,092,708","1,011,017,092",25.5,214,1
+Services","1,354,609,800","346,092,708","1,008,517,092",25.6,214,0
+,Sub total,"1,357,109,800","346,092,708","1,011,017,092",25.5,214,0
 "Preventive And
 Promotive Health
-Services",Community Health Services,"52,860,000",-,"52,860,000",-,214,1
+Services",Community Health Services,"52,860,000",-,"52,860,000",-,214,0
 ,"Sanitation And Environmental
-Health Services","1,000,000",-,"1,000,000",-,214,1
-,Human Nutrition And Dietetics,"3,000,000",-,"3,000,000",-,214,1
-,Communicable Disease Control,"1,000,000",-,"1,000,000",-,214,1
-,Hiv And Aids Management,"2,800,000",-,"2,800,000",-,214,1
-,Disease Surveillance/,"1,500,000",-,"1,500,000",-,214,1
+Health Services","1,000,000",-,"1,000,000",-,214,0
+,Human Nutrition And Dietetics,"3,000,000",-,"3,000,000",-,214,0
+,Communicable Disease Control,"1,000,000",-,"1,000,000",-,214,0
+,Hiv And Aids Management,"2,800,000",-,"2,800,000",-,214,0
+,Disease Surveillance/,"1,500,000",-,"1,500,000",-,214,0
 ,"Emergency Preparedness And
-Response","1,000,000",-,"1,000,000",-,214,1
-,Health Promotion,"1,500,000",-,"1,500,000",-,214,1
-,Family& Reproductive Health,"12,600,000",-,"12,600,000",-,214,1
-,Sub total,"77,260,000",-,"77,260,000",-,214,1
+Response","1,000,000",-,"1,000,000",-,214,0
+,Health Promotion,"1,500,000",-,"1,500,000",-,214,0
+,Family& Reproductive Health,"12,600,000",-,"12,600,000",-,214,0
+,Sub total,"77,260,000",-,"77,260,000",-,214,0
 "Curative ,
 Rehabilitative and
 Referral services","Pharmaceutical And Non –
-Pharmaceutical Commodities","242,880,395","7,064,573","235,815,822",2.9,214,1
-,Diagnostic Services,"2,500,000",-,"2,500,000",-,214,1
-,Sub total,"245,380,395","7,064,573","238,315,822",2.9,214,1
+Pharmaceutical Commodities","242,880,395","7,064,573","235,815,822",2.9,214,0
+,Diagnostic Services,"2,500,000",-,"2,500,000",-,214,0
+,Sub total,"245,380,395","7,064,573","238,315,822",2.9,214,0
 "Infrastructure
-Development",Infrastructure Development,"301,196,664",-,"301,196,664",-,214,1
-,Sub total,"301,196,664",-,"301,196,664",-,214,1
+Development",Infrastructure Development,"301,196,664",-,"301,196,664",-,214,0
+,Sub total,"301,196,664",-,"301,196,664",-,214,0
 External Funding,Donor Funds,"97,800,000",-,"97,800,000",-,215,0
 ,Conditional Grants,"153,570,778",-,"153,570,778",-,215,0
 ,Sub total,"251,370,778",-,"251,370,778",-,215,0
@@ -383,3 +383,38 @@ and Support
 Services(SPEAKER
 DEPARTMENT)",Administrative services,"15,000,000",-,"15,000,000",-,219,0
 ,Sub total,"15,000,000",-,"15,000,000",-,219,0
+"Oversight
+Management Service","Committees management
+services","120,850,000","20,788,873","100,061,127",17.2,220,0
+,Sub total,"120,850,000","20,788,873","100,061,127",17.2,220,0
+Legislative Service,Representation,"14,130,048",-,"14,130,048",-,220,0
+,Sub total,"14,130,048",-,"14,130,048",-,220,0
+"General
+Administration
+and Support
+Services(CLERK
+DEPARTMENT)",Administrative services,"634,147,017","39,730,513","594,416,503",6.3,220,0
+,Citizen Engagement,"102,000,000",-,"102,000,000",-,220,0
+,Sub totals,"736,147,017","39,730,513","696,416,503",5.4,220,0
+WATER AND ENERGY,,,,,,220,0
+"Water supply and
+management services","Urban water Supply and
+Management Services","35,000,000","5,582,905","29,417,095",16,220,0
+,Rural water services,"150,837,907",-,"150,837,907",-,220,0
+,"Water conservation, protection
+and governance","480,000",-,"480,000",-,220,0
+,Sub total,"186,317,907","5,582,905","180,735,002",3,220,0
+"General
+administration,
+planning & support
+Service","General Administration ,policies
+and legal framework","68,787,583","7,158,298","61,629,284",10.4,220,0
+,Sub total,"68,787,583","7,158,298","61,629,284",10.4,220,0
+"Alternative Energy
+Services",Green Energy Development,"81,942,430",-,"81,942,430",-,220,0
+,Sub total,"81,942,430",-,"81,942,430",-,220,0
+"Operation And
+maintenance Of Rural
+Water Services",Water supplies and sewerage,"12,000,000",-,"12,000,000",-,220,0
+Sub total,,"12,000,000",-,"12,000,000",-,220,0
+Grand Total,,"8,462,640,607","832,538,324.20","7,630,102,283",9.8,220,0

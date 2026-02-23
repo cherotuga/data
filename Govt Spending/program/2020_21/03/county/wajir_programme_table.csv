@@ -5,33 +5,33 @@ Programme,Sub- Programme,"Approved Budget
 Kshs.)",Absorption (%),page_number,table_index,"Actual Payments
 (Ksh)","Variance
 (Kshs.)"
-County Executive,,,,,,382,1,,
-Office of the Deputy Governor,Office of the Deputy Governor,"26,000,000","18,998,000","7,002,000",73.1%,382,1,,
-Office of the Governor,Office of the Governor,"384,625,059","164,740,031","219,885,028",42.8%,382,1,,
-,Total,"410,625,059","183,738,031","226,887,028",44.7%,382,1,,
-County Assembly,,,,,,382,1,,
+County Executive,,,,,,382,0,,
+Office of the Deputy Governor,Office of the Deputy Governor,"26,000,000","18,998,000","7,002,000",73.1%,382,0,,
+Office of the Governor,Office of the Governor,"384,625,059","164,740,031","219,885,028",42.8%,382,0,,
+,Total,"410,625,059","183,738,031","226,887,028",44.7%,382,0,,
+County Assembly,,,,,,382,0,,
 "General Administration and
 Support Service","General Administration and Sup-
-port Service","870,194,403","565,369,964","304,824,439",65.0%,382,1,,
-,Total,"870,194,403","565,369,964","304,824,439",65.0%,382,1,,
+port Service","870,194,403","565,369,964","304,824,439",65.0%,382,0,,
+,Total,"870,194,403","565,369,964","304,824,439",65.0%,382,0,,
 "Finance and Economic
-Planning",,,,,,382,1,,
-County Service,County Service,"62,049,793","5,125,000","56,924,793",8.3%,382,1,,
-Supply Chain Service,Supply Chain Service,"71,576,720","9,861,249","61,715,471",13.8%,382,1,,
-Asset Management,Asset Management,"8,684,936",,"8,684,936",0.0%,382,1,,
-Revenue,Revenue,"64,735,450","10,065,000","54,670,450",15.5%,382,1,,
-Internal,Internal,"14,722,161","545,140","14,177,021",3.7%,382,1,,
-Budget,Budget,"12,052,544","2,078,622","9,973,922",17.2%,382,1,,
-County Integrated,County Integrated,"115,419,234",,"115,419,234",0.0%,382,1,,
+Planning",,,,,,382,0,,
+County Service,County Service,"62,049,793","5,125,000","56,924,793",8.3%,382,0,,
+Supply Chain Service,Supply Chain Service,"71,576,720","9,861,249","61,715,471",13.8%,382,0,,
+Asset Management,Asset Management,"8,684,936",,"8,684,936",0.0%,382,0,,
+Revenue,Revenue,"64,735,450","10,065,000","54,670,450",15.5%,382,0,,
+Internal,Internal,"14,722,161","545,140","14,177,021",3.7%,382,0,,
+Budget,Budget,"12,052,544","2,078,622","9,973,922",17.2%,382,0,,
+County Integrated,County Integrated,"115,419,234",,"115,419,234",0.0%,382,0,,
 "County Statistical Information
 Service","County Statistical Information
-Service","3,007,000",,"3,007,000",0.0%,382,1,,
+Service","3,007,000",,"3,007,000",0.0%,382,0,,
 "County Monitoring & Evalua-
 tion Service","County Monitoring & Evaluation
-Service","2,059,000",,"2,059,000",0.0%,382,1,,
+Service","2,059,000",,"2,059,000",0.0%,382,0,,
 "General Administration and
 Support Service","General Administration and Sup-
-port Service","266,334,444","431,218,670","(164,884,226)",161.9%,382,1,,
+port Service","266,334,444","431,218,670","(164,884,226)",161.9%,382,0,,
 "Public Health, Medical Service and Sanitation",,,,,,383,0,,
 Curative,Curative,"831,685,636",,,36.2%,383,0,"301,386,475","530,299,161"
 General Administration,General Administration,"1,799,829,088",,,87.5%,383,0,"1,574,837,657","224,991,431"
@@ -103,3 +103,53 @@ Support Service",ECD,"28,434,599",,,13.7%,383,0,"3,902,000","24,532,599"
 "IC and E-Government,
 Trade, Industrialization and
 Cooperative Development",,,,,,383,0,,
+Trade Services,Business Support,"21,293,000",,,-,384,0,-,"21,293,000"
+,Infrastructure,"36,281,809",,,23.4%,384,0,"8,497,402","27,784,407"
+Coop Services,Coop Support,"23,016,880",,,1.3%,384,0,"300,000","22,716,880"
+Investment & Industry,Support Service,"8,759,160",,,3.9%,384,0,"340,800","8,418,360"
+,Infrastructure,"2,000,000",,,-,384,0,-,"2,000,000"
+"General Administration and
+Support Service","General Administration and Sup-
+port Service","89,334,940",,,18.1%,384,0,"16,134,771","73,200,169"
+ICT Service,Service,"39,301,600",,,7.2%,384,0,"2,822,735","36,478,865"
+,Infrastructure,"3,000,000",,,-,384,0,-,"3,000,000"
+,Total,"222,987,389",,,12.6%,384,0,"28,095,708","194,891,681"
+"Public Services, Special
+Programs and Decentraliza-
+tion Unit",,,,,,384,0,,
+Governance and Ethics,Governance and Ethics,"22,386,382",,,-,384,0,-,"22,386,382"
+"Town Administration and
+decentralized","Town Administration and decen-
+tralized","202,136,733",,,7.7%,384,0,"15,633,183","186,503,550"
+HRM,HRM,"311,413,605",,,72.5%,384,0,"225,858,930","85,554,675"
+Peace,Peace,"75,040,567",,,49.9%,384,0,"37,458,500","37,582,067"
+Public Participation,Public Participation,"79,104,892",,,4.0%,384,0,"3,156,500","75,948,392"
+Disaster,Disaster,"94,349,889",,,6.5%,384,0,"6,120,192","88,229,697"
+Intergovernmental,Intergovernmental,"10,821,568",,,4.0%,384,0,"435,600","10,385,968"
+EMU,EMU,"33,316,544",,,-,384,0,-,"33,316,544"
+,Total,"828,570,180",,,34.8%,384,0,"288,662,905","539,907,275"
+"Energy, Environment and
+Natural Resources",,,,,,384,0,,
+Energy Services,Energy Services,"92,434,374",,,60.3%,384,0,"55,753,675","36,680,699"
+Environment,Environment,"159,300,000",,,-,384,0,-,"159,300,000"
+Natural Resources,Natural Resources,"4,125,000",,,-,384,0,-,"4,125,000"
+"General Administration and
+Support Service","General Administration and Sup-
+port Service","66,871,654",,,-,384,0,-,"66,871,654"
+,Total,"322,731,028",,,17.3%,384,0,"55,753,675","266,977,353"
+County Public Service Board,,,,,,384,0,,
+"General Administration and
+Support Service","General Administration and Sup-
+port Service","84,969,616",,,16.7%,384,0,"14,182,444","70,787,172"
+,Total,"84,969,616",,,16.7%,384,0,"14,182,444","70,787,172"
+WAJWASCO,,,,,,384,0,,
+"General Administration and
+Support Service","General Administration and Sup-
+port Service","574,822,868",,,44.6%,384,0,"256,101,324","318,721,544"
+,Total,"574,822,868",,,44.6%,384,0,"256,101,324","318,721,544"
+Wajir Municipality,,,,,,384,0,,
+"General Administration and
+Support Service","General Administration and Sup-
+port Service","432,993,763",,,40.8%,384,0,"176,504,853","256,488,910"
+Total,,"432,993,763",,,40.8%,384,0,"176,504,853","256,488,910"
+Grand Total,,"10,944,104,687",,,48.9%,384,0,"5,356,139,863","5,587,964,824"

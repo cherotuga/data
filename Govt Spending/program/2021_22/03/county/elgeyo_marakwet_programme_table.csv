@@ -3,22 +3,22 @@ Program,Sub- Programme,"Approved Budget
 (Kshs)","Variance
 (Kshs.)","Absorption
 (%)",page_number,table_index
-County Assembly,,,,,,79,1
+County Assembly,,,,,,79,0
 "General administration, planning and support
-services",,"226,239,780.00","210,708,572.00","15,531,208.00",93,79,1
+services",,"226,239,780.00","210,708,572.00","15,531,208.00",93,79,0
 ,"General administration, planning
-and support services","226,239,780.00","210,708,572.00","15,531,208.00",93,79,1
-Legislation and representation,,"312,835,742.00","234,636,698.00","78,199,044.00",75,79,1
-,Legislation and representation,"312,835,742.00","234,636,698.00","78,199,044.00",75,79,1
-Legislative oversight,,"54,179,450.00","52,163,590.00","2,015,860.00",96,79,1
-,Legislative oversight,"54,179,450.00","52,163,590.00","2,015,860.00",96,79,1
-Sub Total for County Assembly,,"593,254,972.00","497,508,860.00","95,746,112.00",84,79,1
-,,,,,,79,1
-Office of the Governor,,,,,,79,1
-Program,Sub Program,Approved Budget,Actual Payments,Variance,Absorption,79,1
-General administration and support services,,"176,099,179.00","120,111,693.40","55,987,485.60",68,79,1
+and support services","226,239,780.00","210,708,572.00","15,531,208.00",93,79,0
+Legislation and representation,,"312,835,742.00","234,636,698.00","78,199,044.00",75,79,0
+,Legislation and representation,"312,835,742.00","234,636,698.00","78,199,044.00",75,79,0
+Legislative oversight,,"54,179,450.00","52,163,590.00","2,015,860.00",96,79,0
+,Legislative oversight,"54,179,450.00","52,163,590.00","2,015,860.00",96,79,0
+Sub Total for County Assembly,,"593,254,972.00","497,508,860.00","95,746,112.00",84,79,0
+,,,,,,79,0
+Office of the Governor,,,,,,79,0
+Program,Sub Program,Approved Budget,Actual Payments,Variance,Absorption,79,0
+General administration and support services,,"176,099,179.00","120,111,693.40","55,987,485.60",68,79,0
 ,"General administration and sup-
-port services","176,099,179.00","120,111,693.40","55,987,485.60",68,79,1
+port services","176,099,179.00","120,111,693.40","55,987,485.60",68,79,0
 Governance,,"49,895,562.00","15,947,728.55","33,947,833.45",32,80,0
 ,Governance,"49,895,562.00","15,947,728.55","33,947,833.45",32,80,0
 Sub Total for Office of the Governor,,"225,994,741.00","136,059,421.95","89,935,319.05",60,80,0
@@ -161,3 +161,13 @@ Program,Sub Program,Approved Budget,Actual Payments,Variance,Absorption,82,0
 General administration and support services,,"1,685,867,002.00","1,063,733,803.25","622,133,198.75",63,82,0
 ,Default - Non Programmatic,"1,685,867,002.00","1,063,733,803.25","622,133,198.75",63,82,0
 Preventive and Promotive Health,,"57,284,046.00","2,440,017.05","54,844,028.95",4,82,0
+,"Community and Environmental
+Health","57,284,046.00","2,440,017.05","54,844,028.95",4,83,0
+Curative and Rehabilitative Health,,"437,066,925.00","62,634,856.00","374,432,069.00",14,83,0
+,Commodity management,"500,000.00","495,050.00","4,950.00",99,83,0
+,County Hospitals,"255,236,206.00","20,396,601.00","234,839,605.00",8,83,0
+,Primary Care Units,"152,050,719.00","41,743,205.00","110,307,514.00",27,83,0
+,Emergency Medical Services,"29,280,000.00",-,"29,280,000.00",0,83,0
+Sub-Total For Health and Sanitation,,"2,180,217,973.00","1,128,808,676.30","1,051,409,296.70",52,83,0
+,,,,,,83,0
+Grand Total,,"6,454,702,080.00","2,909,085,431.20","3,707,630,837.80",45,83,0

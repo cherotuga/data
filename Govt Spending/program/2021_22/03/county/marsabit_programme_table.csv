@@ -3,41 +3,41 @@ Programme,Sub- Programme,"Approved Budget
 ments (Kshs)","Variance
 (Kshs.)","Absorption
 (%)",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,260,1
-A. County Assembly of Marsabit,,,,,,260,1
+,,A,B,C=A-B,D=B/A*100,260,0
+A. County Assembly of Marsabit,,,,,,260,0
 "1: General Adminis-
 tration Support Ser-
 vices","SP 1.1 salaries and allowances for em-
-ployees and MCAs","224,678,668","121,451,721","103,226,947",46.0,260,1
+ployees and MCAs","224,678,668","121,451,721","103,226,947",46.0,260,0
 ,"SP 1.2 Hospitality, Catering services, do-
 nations and gifts, boards, committees,
-conferences and seminars","51,400,000","22,443,400","28,956,600",56.0,260,1
-Total Expenditure For Programme 1,,"276,078,668","143,895,121","132,183,547",100,260,1
+conferences and seminars","51,400,000","22,443,400","28,956,600",56.0,260,0
+Total Expenditure For Programme 1,,"276,078,668","143,895,121","132,183,547",100,260,0
 "Programme 2: Legisla-
 ture And Oversight","SP 2.1 Domestic and foreign accommo-
 dation, air travel and daily subsistence
-allowance","103,257,475","61,384,184","41,873,291",41.0,260,1
+allowance","103,257,475","61,384,184","41,873,291",41.0,260,0
 ,"SP 2.2 ICT, Hansard and Communica-
-tion equipment","10,500,000","3,232,000","7,268,000",69.0,260,1
-,SP 2.3 Mortgage & Car Loans and tax,"46,987,786",,"46,987,786",100.0,260,1
+tion equipment","10,500,000","3,232,000","7,268,000",69.0,260,0
+,SP 2.3 Mortgage & Car Loans and tax,"46,987,786",,"46,987,786",100.0,260,0
 ,"SP 2.4 Staff Trainings and Development
-and Tuitions","34,950,000","23,637,760","11,312,240",32.0,260,1
-,SP 2.5 Public Participation,-,-,-,-,260,1
-Total Expenditure For Programme 2,,"195,695,261","88,253,944","107,441,317",100,260,1
+and Tuitions","34,950,000","23,637,760","11,312,240",32.0,260,0
+,SP 2.5 Public Participation,-,-,-,-,260,0
+Total Expenditure For Programme 2,,"195,695,261","88,253,944","107,441,317",100,260,0
 "Programme 3: County
 Assembly Infrastruc-
-ture Improvement",SP 3.11 Equipping of library,-,-,-,-,260,1
-,SP 3.12 Maintenance of motor vehicle,"9,000,000","7,558,549","1,441,451",16.0,260,1
+ture Improvement",SP 3.11 Equipping of library,-,-,-,-,260,0
+,SP 3.12 Maintenance of motor vehicle,"9,000,000","7,558,549","1,441,451",16.0,260,0
 ,"SP 3.13 Purchase of furniture and gener-
-al equipment","7,366,678","750,000","6,616,678",90.0,260,1
+al equipment","7,366,678","750,000","6,616,678",90.0,260,0
 ,"SP 3.14 Construction of County Assem-
 bly Headquarters and modern chambers,
 purchase of land for speaker's residence,
 construction and equipping of ward of-
-fices","110,250,000",-,"110,250,000",100.0,260,1
-,SP 3.15 Improvement of ICT services,-,-,-,-,260,1
+fices","110,250,000",-,"110,250,000",100.0,260,0
+,SP 3.15 Improvement of ICT services,-,-,-,-,260,0
 ,"SP 3.16 Maintenance of plants, machin-
-ery & other assets","10,016,760","303,548","9,713,212",97.0,260,1
+ery & other assets","10,016,760","303,548","9,713,212",97.0,260,0
 ,,A,B,C=A-B,D=B/A*100,261,0
 ,"SP 3.17 Electricity, water and sewerage
 and other utility charges","13,428,878","6,369,500","7,059,378",53.0,261,0
@@ -151,3 +151,5 @@ Support Services","102,850,000","76,132,113","26,717,887",0.7,262,0
 Support Services","93,147,470","74,194,573","209,600",0.8,262,0
 ,"Natural Resources Conservation and
 Management","61,169,560","41,389,292","475,900",0.7,262,0
+,,A,B,C=A-B,D=B/A*100,263,0
+Grand Total,,"8,945,318,521","5,629,582,850","2,455,420,767",62.9,263,0

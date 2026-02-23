@@ -2,27 +2,27 @@ Programme,Sub- Programme,"Approved Budget
 (Ksh)","Actual Pay-
 ments (Ksh)",Variance,"Absorption
 (%)",page_number,table_index
-County Public Service Board,County Public Service Board,"12,550,000",-,"12,550,000",-,278,1
-Sub Total,,"12,550,000",-,"12,550,000",-,278,1
+County Public Service Board,County Public Service Board,"12,550,000",-,"12,550,000",-,278,0
+Sub Total,,"12,550,000",-,"12,550,000",-,278,0
 "General administration, planning and
-support services",Service Delivery Unit,"12,480,000","1,404,650","11,075,350",11.3,278,1
+support services",Service Delivery Unit,"12,480,000","1,404,650","11,075,350",11.3,278,0
 ,"Governor's Office & Investment
-Promotion","76,432,000","13,792,951","62,639,049",18.0,278,1
+Promotion","76,432,000","13,792,951","62,639,049",18.0,278,0
 ,"Liaison and Intergovernmental
-Relations","23,203,558","1,311,530","21,892,028",5.7,278,1
+Relations","23,203,558","1,311,530","21,892,028",5.7,278,0
 ,"Civic Education and Public
-Participation","8,000,000","1,042,817","6,957,183",13.0,278,1
-Sub total,,"120,115,558","17,551,948","102,563,610",14.6,278,1
-County Secretary,County Secretary-Administration,"7,788,205","1,346,960","6,441,245",17.3,278,1
+Participation","8,000,000","1,042,817","6,957,183",13.0,278,0
+Sub total,,"120,115,558","17,551,948","102,563,610",14.6,278,0
+County Secretary,County Secretary-Administration,"7,788,205","1,346,960","6,441,245",17.3,278,0
 ,"Communication and Public
-Relations","11,388,144","428,850","10,959,294",3.8,278,1
-,Cabinet Affairs,"724,000","130,500","593,500",18.0,278,1
+Relations","11,388,144","428,850","10,959,294",3.8,278,0
+,Cabinet Affairs,"724,000","130,500","593,500",18.0,278,0
 Human Resource Management,"Payroll (Including Compensation
-to employees)","1,904,310,000","452,029,819","1,452,280,181",23.7,278,1
+to employees)","1,904,310,000","452,029,819","1,452,280,181",23.7,278,0
 ,"Human Resource Management
 (Including employee gratuity,
-pension and medical insurance)","108,650,100","332,400","108,317,700",0.3,278,1
-Sub Total,,"2,032,860,449","454,268,529","1,578,591,920",22.3,278,1
+pension and medical insurance)","108,650,100","332,400","108,317,700",0.3,278,0
+Sub Total,,"2,032,860,449","454,268,529","1,578,591,920",22.3,278,0
 County Attorney Services,legal and public affairs,"15,280,000","2,605,660","12,674,340",17.1,279,0
 Sub Total,,"15,280,000","2,605,660","12,674,340",17.1,279,0
 Public Finance Management,County Funds,"220,400,000",-,"220,400,000",-,279,0
@@ -86,3 +86,48 @@ versal health care and grants)","475,755,836","49,127,934","426,627,902",10.3,27
 support services",Solid Waste and Cemeteries,"7,603,000","1,135,076","6,467,924",14.9,279,0
 ,Infrastructure and Equipment,"110,000,000",-,"110,000,000",-,279,0
 Sub total,,"601,008,836","52,007,640","549,001,196",8.7,279,0
+Crop development and management,land and crop development,"175,366,372","1,192,890","174,173,482",0.7,280,0
+"Livestock resources management and
+development","livestock production and man-
+agement","10,110,000","464,970","9,645,030",4.6,280,0
+,Veterinary Services,"13,115,000","712,844","12,402,156",5.4,280,0
+"Fisheries Development and manage-
+ment","fisheries policy, strategy and
+capacity building","4,500,000","307,000","4,193,000",6.8,280,0
+"General administration, planning and
+support services",Institution Support (ATCs),"10,014,500","895,201","9,119,299",8.9,280,0
+,"Agriculture Mechanization
+Services","7,080,000","68,810","7,011,190",1.0,280,0
+,"General administration and
+Extension Services","18,097,971","2,342,240","15,755,731",12.9,280,0
+,"Subsidized Artificial Insemina-
+tion","8,050,000","505,750","7,544,250",6.3,280,0
+Sub Total,,"246,333,843","6,489,705","239,844,138",2.6,280,0
+Trade development and promotion,"Financial and Trade Services
+(excluding CEKEB, county cor-
+poration &Micro-Finance fund)","32,613,401","1,727,595","30,885,806",5.3,280,0
+Industrial development and investment,"Industrial and Enterprise Devel-
+opment (Inclusive of KDSP )","338,210,000","418,118","337,791,882",0.1,280,0
+,Weights & Measures,"1,820,000","251,606","1,568,394",13.8,280,0
+"Cooperative development and man-
+agement",Cooperative advisory services,"16,770,000","2,031,012","14,738,988",12.1,280,0
+Sub Total,,"389,413,401","4,428,331","384,985,070",1.1,280,0
+Sports,Sports Development,"99,046,200","6,906,080","92,140,120",7.0,280,0
+Youth Affairs,Youth Affairs,"16,125,000","2,884,310","13,240,690",17.9,280,0
+Arts & Theater,Arts & Theater,"6,322,000","850,065","5,471,935",13.4,280,0
+Sub Total,,"121,493,200","10,640,455","110,852,745",8.8,280,0
+Water Resource Development.,"water resource conservation and
+protection, infrastructure and
+flood control","245,870,000","2,088,789","243,781,211",0.8,280,0
+Environment,"environmental support and
+management","27,600,000","433,540","27,166,460",1.6,280,0
+Tourism development and promotion,"tourism infrastructure develop-
+ment","11,918,000","1,309,670","10,608,330",11.0,280,0
+Irrigation and Drainage infrastructure,"promotion of irrigation and
+drainage development and man-
+agement","16,640,000","103,600","16,536,400",0.6,280,0
+Sub Total,,"302,028,000","3,935,599","298,092,401",1.3,280,0
+County Assembly,"legislative, oversight and rep-
+resentation","782,899,801","148,931,224","633,968,577",19.0,280,0
+Sub Total,,"782,899,801","148,931,224","633,968,577",19.0,280,0
+Grand Total,,"6,521,891,236","748,626,214","5,773,265,022",11.5,280,0

@@ -2,7 +2,7 @@ Programme,Sub Programme,Description,"Approved Bud-
 get (Kshs.)","Actual Payments
 (Kshs.)","Variance
 (Kshs.)",page_number,table_index
--,,Default - Non-Programmatic,-,-,-,347,1
+-,,Default - Non-Programmatic,-,-,-,347,0
 ,-,Default - Non-Programmatic,-,-,-,348,0
 101000000,,Land Policy and Planning,"279,877,543","61,459,394","218,418,149",348,0
 ,101010000,"Development Planning and Land Re-
@@ -197,3 +197,12 @@ and Support Services","669,452,973","104,541,401","564,911,572",351,0
 ,902020000,"Public Records and Archives Manage-
 ment","77,539,430",-,"77,539,430",351,0
 903000000,,The Arts,-,-,-,351,0
+,903010000,Film Services,-,-,-,352,0
+,903020000,,-,-,-,352,0
+904000000,,Library Services,-,-,-,352,0
+,904010000,Library Services,-,-,-,352,0
+,904020000,,-,-,-,352,0
+905000000,,"General Administration, Planning
+and Support Services",-,-,-,352,0
+,905020000,,-,-,-,352,0
+,,Grand Total,"8,500,581,903","1,374,449,639","7,126,132,264",352,0

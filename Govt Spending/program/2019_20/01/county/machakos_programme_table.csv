@@ -1,138 +1,153 @@
-Department,Sub- Programme,"Approved Budget
-(Kshs)","Actual
-Payments
-(Kshs)",Variance,Absorption (%),page_number,table_index,Programme,"Approved Budget
+Programme,Sub- Programme,"Approved Budget
 (Ksh)","Actual Payments
-(Ksh)"
-"Infrastructure, Urban
-Development & Energy",Totals,"39,083,436","3,023,662","36,059,774",7.7,179,0,,,
-,"P 1: Administration, planning & support
-Services","25,408,436","3,023,662","22,384,774",11.9,179,0,,,
-,P 4: Infrastructure Development,"13,675,000",-,"13,675,000",-,179,0,,,
-Lamu Municipality,TOTALS,"50,000,000",-,"50,000,000",-,179,0,,,
-,"P 1: Administration, planning & support
-Services","2,450,000",-,"2,450,000",-,179,0,,,
-,P 1: Urban Development,"47,550,000",-,"47,550,000",-,179,0,,,
-TOTAL VOTED EXPENDITURE,,"2,318,735,350","345,917,384","1,972,817,966",14.9,179,0,,,
-,,,,,,183,1,Office of the Governor,,
-,"Co-ordination and
-Supervisory Services",,,"531,514,505",4.8,183,1,"Co-ordination and
-Supervisory Services","558,128,499","26,613,994"
-,Sub total,,,"531,514,505",4.8,184,0,,"558,128,499","26,613,994"
-,,,,,,184,0,Finance and Revenue Management,,
-,Revenue Management,,,"171,788,585",8.1,184,0,Revenue Management,"186,928,163","15,139,578"
-,"Budget Formulation,
+(Ksh)",Variance,Absorption (%),page_number,table_index
+Office of the Governor,,,,,,183,0
+"Co-ordination and
+Supervisory Services","Co-ordination and
+Supervisory Services","558,128,499","26,613,994","531,514,505",4.8,183,0
+,Sub total,"558,128,499","26,613,994","531,514,505",4.8,184,0
+Finance and Revenue Management,,,,,,184,0
+Revenue Management,Revenue Management,"186,928,163","15,139,578","171,788,585",8.1,184,0
+Financial Management,"Budget Formulation,
 Coordination and
-Implementation",,,"111,321,440",3.7,184,0,Financial Management,"115,652,240","4,330,800"
-,Supply Chain Management,,,"4,271,964",-,184,0,Supply Chain Management,"4,271,964",-
-,Accounts Services,,,"10,725,603",0.1,184,0,Accounts Services,"10,735,603","10,000"
-,Audit Services,,,"4,071,320",0.7,184,0,Audit Services,"4,101,320","30,000"
-,"Human Resource
+Implementation","115,652,240","4,330,800","111,321,440",3.7,184,0
+Supply Chain Management,Supply Chain Management,"4,271,964",-,"4,271,964",-,184,0
+Accounts Services,Accounts Services,"10,735,603","10,000","10,725,603",0.1,184,0
+Audit Services,Audit Services,"4,101,320","30,000","4,071,320",0.7,184,0
+"Human Resource Management
+and Support Services","Human Resource
 Management and Support
-Services",,,"282,003,460",0.1,184,0,"Human Resource Management
-and Support Services","282,149,172","145,712"
-,"County Planning and
+Services","282,149,172","145,712","282,003,460",0.1,184,0
+"County Planning and
 Statistical Information
-Services",,,"40,864,000",2.8,184,0,"County Planning and
+Services","County Planning and
 Statistical Information
-Services","42,062,000","1,198,000"
-,Sub total,,,"625,046,372",3.2,184,0,,"645,900,462","20,854,090"
-,,,,,,184,0,"Public Service, Quality Management and ICT",,
-,Support Services,,,"(1,009,713,151)",380.9,184,0,"General Administration and
-Support Services","359,484,762","1,369,197,913"
-,Quality Management,,,"3,300,000",-,184,0,Quality Management,"3,300,000",-
-,"Human Resource Capacity
-Development",,,"93,436,384",-,184,0,"Training, Research and
-Development","93,436,384",-
-,Support Services,,,"39,492,840",-,184,0,"General Administration and
-Support Services","39,492,840",-
-,ICT Infrastructure,,,"22,837,119",-,184,0,ICT Infrastructure,"22,837,119",-
-,"Closed Circuit Television
-(CCTV)",,,"2,245,000",-,184,0,"Closed Circuit Television
-(CCTV)","2,245,000",-
-,Sub total,,,"(848,401,808)",262.9,184,0,,"520,796,105","1,369,197,913"
-,,,,,,184,0,County Public Service Board,,
-,"Human Resource
-Administration",,,"68,271,675",1.1,184,0,"Human Resource
-Administration","69,009,725","738,050"
-,Sub total,,,"68,271,675",1.1,184,0,,"69,009,725","738,050"
-,,,,,,184,0,"Roads, Transport and Public Works",,
-,Support Services,,,"232,158,967",0.1,184,0,"General Administration and
-Support Services","232,336,447","177,480"
-,"Road Development and
-Management",,,"914,395,249",0.9,184,0,"Road Development and
-Management","922,499,617","8,104,368"
-,"County Government
-Buildings Services",,,"205,750,114",27,184,0,"County Government Buildings
-Services","281,824,557","76,074,443"
-,County Fleet Management,,,"129,704,913",-,184,0,County Fleet Management,"129,704,913",-
-,Sub total,,,"1,482,009,243",5.4,184,0,,"1,566,365,534","84,356,291"
-,,,,,,184,0,Health and Emergency Services,,
-,Support Services,,,"2,826,088,326",0.1,184,0,"General Administration And
-Support Services","2,830,321,656","4,233,330"
-,"Preventive and Promotive
-Services",,,"991,772,738",-,184,0,"Preventive and Promotive
-Services","991,772,738",-
-,Emergency Services,,,"24,112,500",-,184,0,Emergency Services,"24,112,500",
-,"public health and community
-outreach",,,"108,557,389",-,184,0,"public health and community
-outreach","108,557,389",
-,Sub total,,,"3,950,530,953",0.1,184,0,,"3,954,764,283","4,233,330"
-,,,,,,184,0,"Agriculture, Food Security and Co-operative Development",,
-,Support Services,,,"261,158,807",0.3,185,0,"General Administration and
-Support Services","261,899,172","740,365"
-,"Crop Development and
-Management",,,"179,144,991",-,185,0,"Crop Development and
-Management","179,174,991","30,000"
-,"Livestock Resources
-Management",,,"92,906,412",0.2,185,0,"Livestock Resources
+Services","42,062,000","1,198,000","40,864,000",2.8,184,0
+,Sub total,"645,900,462","20,854,090","625,046,372",3.2,184,0
+"Public Service, Quality Management and ICT",,,,,,184,0
+"General Administration and
+Support Services",Support Services,"359,484,762","1,369,197,913","(1,009,713,151)",380.9,184,0
+Quality Management,Quality Management,"3,300,000",-,"3,300,000",-,184,0
+"Training, Research and
+Development","Human Resource Capacity
+Development","93,436,384",-,"93,436,384",-,184,0
+"General Administration and
+Support Services",Support Services,"39,492,840",-,"39,492,840",-,184,0
+ICT Infrastructure,ICT Infrastructure,"22,837,119",-,"22,837,119",-,184,0
+"Closed Circuit Television
+(CCTV)","Closed Circuit Television
+(CCTV)","2,245,000",-,"2,245,000",-,184,0
+,Sub total,"520,796,105","1,369,197,913","(848,401,808)",262.9,184,0
+County Public Service Board,,,,,,184,0
+"Human Resource
+Administration","Human Resource
+Administration","69,009,725","738,050","68,271,675",1.1,184,0
+,Sub total,"69,009,725","738,050","68,271,675",1.1,184,0
+"Roads, Transport and Public Works",,,,,,184,0
+"General Administration and
+Support Services",Support Services,"232,336,447","177,480","232,158,967",0.1,184,0
+"Road Development and
+Management","Road Development and
+Management","922,499,617","8,104,368","914,395,249",0.9,184,0
+"County Government Buildings
+Services","County Government
+Buildings Services","281,824,557","76,074,443","205,750,114",27,184,0
+County Fleet Management,County Fleet Management,"129,704,913",-,"129,704,913",-,184,0
+,Sub total,"1,566,365,534","84,356,291","1,482,009,243",5.4,184,0
+Health and Emergency Services,,,,,,184,0
+"General Administration And
+Support Services",Support Services,"2,830,321,656","4,233,330","2,826,088,326",0.1,184,0
+"Preventive and Promotive
+Services","Preventive and Promotive
+Services","991,772,738",-,"991,772,738",-,184,0
+Emergency Services,Emergency Services,"24,112,500",,"24,112,500",-,184,0
+"public health and community
+outreach","public health and community
+outreach","108,557,389",,"108,557,389",-,184,0
+,Sub total,"3,954,764,283","4,233,330","3,950,530,953",0.1,184,0
+"Agriculture, Food Security and Co-operative Development",,,,,,184,0
+"General Administration and
+Support Services",Support Services,"261,899,172","740,365","261,158,807",0.3,185,0
+"Crop Development and
+Management","Crop Development and
+Management","179,174,991","30,000","179,144,991",-,185,0
+"Livestock Resources
 Management and
-Development","93,126,412","220,000"
-,Fisheries Development,,,"14,752,645",-,185,0,Fisheries Development,"14,752,645",
-,Veterinary Services,,,"82,328,402",-,185,0,Veterinary Services,"82,328,402",
-,Agriculture Training Centre,,,"15,628,231",-,185,0,Agriculture Training Centre,"15,628,231",
-,"Cooperative Development
-and Marketing",,,"91,065,157",-,185,0,"Cooperative Development and
-Marketing","91,065,157",-
-,Sub total,,,"736,984,645",0.1,185,0,,"737,975,010","990,365"
-,,,,,,185,0,"Tourism, Youth, Sports and Culture",,
-,Support Services,,,"65,215,063",0.8,185,0,"General Administration and
-Support Services","65,715,063","500,000"
-,"Heritage & Culture
-Preservation",,,"4,399,882",14.6,185,0,Heritage & Culture,"5,149,882","750,000"
-,Liquor Management,,,"1,330,790",-,185,0,Liquor Management,"1,330,790",-
-,Tourism Development,,,"10,161,278",-,185,0,"Tourism Development and
-Marketing","10,161,278",-
-,County Beautification,,,"10,800,000",-,185,0,County Image Directorate,"10,800,000",-
-,Management of Sports,,,"140,740,112",-,185,0,"Management and
+Development","Livestock Resources
+Management","93,126,412","220,000","92,906,412",0.2,185,0
+Fisheries Development,Fisheries Development,"14,752,645",,"14,752,645",-,185,0
+Veterinary Services,Veterinary Services,"82,328,402",,"82,328,402",-,185,0
+Agriculture Training Centre,Agriculture Training Centre,"15,628,231",,"15,628,231",-,185,0
+"Cooperative Development and
+Marketing","Cooperative Development
+and Marketing","91,065,157",-,"91,065,157",-,185,0
+,Sub total,"737,975,010","990,365","736,984,645",0.1,185,0
+"Tourism, Youth, Sports and Culture",,,,,,185,0
+"General Administration and
+Support Services",Support Services,"65,715,063","500,000","65,215,063",0.8,185,0
+Heritage & Culture,"Heritage & Culture
+Preservation","5,149,882","750,000","4,399,882",14.6,185,0
+Liquor Management,Liquor Management,"1,330,790",-,"1,330,790",-,185,0
+"Tourism Development and
+Marketing",Tourism Development,"10,161,278",-,"10,161,278",-,185,0
+County Image Directorate,County Beautification,"10,800,000",-,"10,800,000",-,185,0
+"Management and
 Development of Sports and
-Sports Facilities","140,740,112",-
-,Sub total,,,"232,647,125",0.5,185,0,,"233,897,125","1,250,000"
-,,,,,,185,0,County Administration and Decentralized Units,,
-,Support Services,,,"297,530,713",0.9,185,0,"General Administration and
-Support Services","300,280,713","2,750,000"
-,Civic Engagement,,,"99,436,310",-,185,0,Civic Engagement,"99,436,310",-
-,"Administration and
-Coordination Services",,,"24,492,254",-,185,0,"Administration and
-Coordination Services","24,492,254",-
-,Solid Waste Management,,,"12,800,000",-,185,0,Solid Waste Management,"12,800,000",-
-,Sanitation,,,"2,000,000",-,185,0,Sanitation Management,"2,000,000",-
-,Inspectorate Services,,,"44,695,872",-,185,0,"Inspectorate services and
-Management","44,695,872",-
-,Sub total,,,"480,955,149",0.6,185,0,,"483,705,149","2,750,000"
-,,,,,,185,0,"Trade, Industrialization and Innovation",,
-,Support Services,,,"75,362,700",3.2,185,0,"General Administration and
-Support Services","77,841,600","2,478,900"
-,Trade Development,,,"33,850,000",-,185,0,Trade Development,"33,850,000",-
-,"Business and Enterprise
-Development",,,"8,600,000",-,185,0,"Business and Enterprise
-Development","8,600,000",-
-,"Industrialization and
-innovation",,,"106,050,000",-,185,0,"Industrialization and
-innovation","106,050,000",-
-,"Investment Facilitation and
-Support",,,"11,759,324",-,185,0,"Machakos Investment
-Promotion Board","11,759,324",-
-,Legal Office,,,,0.1,185,0,County Law Office,"150,903,950","127,480"
-,Sub total,,,"386,398,494",0.7,185,0,,"389,004,874","2,606,380"
-,,,,,,185,0,County Assembly,,
+Sports Facilities",Management of Sports,"140,740,112",-,"140,740,112",-,185,0
+,Sub total,"233,897,125","1,250,000","232,647,125",0.5,185,0
+County Administration and Decentralized Units,,,,,,185,0
+"General Administration and
+Support Services",Support Services,"300,280,713","2,750,000","297,530,713",0.9,185,0
+Civic Engagement,Civic Engagement,"99,436,310",-,"99,436,310",-,185,0
+"Administration and
+Coordination Services","Administration and
+Coordination Services","24,492,254",-,"24,492,254",-,185,0
+Solid Waste Management,Solid Waste Management,"12,800,000",-,"12,800,000",-,185,0
+Sanitation Management,Sanitation,"2,000,000",-,"2,000,000",-,185,0
+"Inspectorate services and
+Management",Inspectorate Services,"44,695,872",-,"44,695,872",-,185,0
+,Sub total,"483,705,149","2,750,000","480,955,149",0.6,185,0
+"Trade, Industrialization and Innovation",,,,,,185,0
+"General Administration and
+Support Services",Support Services,"77,841,600","2,478,900","75,362,700",3.2,185,0
+Trade Development,Trade Development,"33,850,000",-,"33,850,000",-,185,0
+"Business and Enterprise
+Development","Business and Enterprise
+Development","8,600,000",-,"8,600,000",-,185,0
+"Industrialization and
+innovation","Industrialization and
+innovation","106,050,000",-,"106,050,000",-,185,0
+"Machakos Investment
+Promotion Board","Investment Facilitation and
+Support","11,759,324",-,"11,759,324",-,185,0
+County Law Office,Legal Office,"150,903,950","127,480",,0.1,185,0
+,Sub total,"389,004,874","2,606,380","386,398,494",0.7,185,0
+County Assembly,,,,,,185,0
+Legislation and Oversight,Legislation and Oversight,"1,298,145,156","187,450,107","1,110,695,049",14.4,186,0
+,Sub total,"1,298,145,156","187,450,107","1,110,695,049",14.4,186,0
+"Education, Skills Training and Social Welfare",,,,,,186,0
+"General Administration and
+Support Services",Support Services,"277,645,916","500,000","277,145,916",0.2,186,0
+Basic Education,"Provision of Education
+Services","106,594,456",-,"106,594,456",-,186,0
+Youth Development Services,Youth Empowerment,"67,813,258","250,000","67,563,258",0.4,186,0
+Gender and Social Services,Social Protection,"16,406,107",-,"16,406,107",-,186,0
+,Sub total,"468,459,737","750,000","467,709,737",0.2,186,0
+"Energy, Lands, Housing and Urban Development",,,,,,186,0
+"General Administration and
+Support Services",Support Services,"62,012,957","1,291,800","60,721,157",2.1,186,0
+"Housing and Urban
+Development",Land Policy and Planning,"1,123,306,468","1,250,000","1,122,056,468",0.1,186,0
+Energy and Natural Resources,"Energy and Natural
+Resources","87,849,140",-,"87,849,140",-,186,0
+,Sub total,"1,273,168,565","2,541,800","1,270,626,765",0.2,186,0
+"Water, Irrigation, Environment and Natural Resources",,,,,,186,0
+Water Supply and Sewerage,Water Supply and Sewerage,"338,064,789",-,"338,064,789",-,186,0
+"Irrigation Schemes
+Development and Promotion.",Irrigation Development,"188,014,626",-,"188,014,626",-,186,0
+,"Development and promotion
+of irrigation schemes","5,562,474",-,"5,562,474",-,186,0
+"General Administration and
+Support Services",Support Services,"91,298,662","556,000","90,742,662",0.6,186,0
+,Sub total,"622,940,551","556,000","622,384,551",0.1,186,0
+Grand Total,,"12,822,260,776","1,704,888,320","11,117,372,456",13.3,186,0

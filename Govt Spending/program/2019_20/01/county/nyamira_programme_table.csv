@@ -1,14 +1,14 @@
 Program,Sub Program,Description,Approved Budget,Actual Payments,Variance,"Performance
 (%)",page_number,table_index
-County Assembly,,,,,,,268,1
+County Assembly,,,,,,,268,0
 101005261,,"Policy Planning, General
 Administration and Support
-Services","273,745,677","48,130,972","225,614,705",17.6,268,1
+Services","273,745,677","48,130,972","225,614,705",17.6,268,0
 ,101015260,"General administration and
-support services","273,745,677","48,130,972","225,614,705",17.6,268,1
+support services","273,745,677","48,130,972","225,614,705",17.6,268,0
 701005261,,"General administration and
-support services","72,076,000","21,731,142","50,344,858",30.2,268,1
-,701045260,Policy and planning services,"72,076,000","21,731,142","50,344,858",30.2,268,1
+support services","72,076,000","21,731,142","50,344,858",30.2,268,0
+,701045260,Policy and planning services,"72,076,000","21,731,142","50,344,858",30.2,268,0
 708005261,,"Oversight and Management
 Services","72,289,000","29,492,100","42,796,900",40.8,269,0
 ,708015260,"Committees management
@@ -218,3 +218,12 @@ support services","352,719,942","246,161,444","106,558,498",69.8,272,0
 701005274,,"General Administration and
 Support Services","2,194,000","196,000","1,998,000",8.9,272,0
 ,701075260,Communication services,"2,194,000","196,000","1,998,000",8.9,272,0
+710005274,,"Co-ordination, Strategy and
+Human Resource Services","9,057,000","1,439,000","7,618,000",15.9,273,0
+,710015260,"Field coordination and
+administration","3,395,000","588,000","2,807,000",17.3,273,0
+,710025260,"Strategy and Advisory
+Services","1,200,000","210,000","990,000",17.5,273,0
+,710035260,Human resource management,"4,130,000","587,000","3,543,000",14.2,273,0
+,710045260,Human resource development,"332,000","54,000","278,000",16.3,273,0
+,,Total,"370,181,542","248,603,444","121,578,098",67.2,273,0

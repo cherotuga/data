@@ -5,10 +5,10 @@ Variance (Kshs)
 t","bsorp-
 ion (%)",page_number,table_index,Variance (Kshs),"Absorp-
 tion (%)"
-COUNTY EXECUTIVE,Compensation to employees,"1,494,638,552","1,287,873,481","206,765,071",86%,39,1,,
-County Executive,Use of Good and Services,"259,227,874","127,333,640","131,894,234",49%,39,1,,
-PUBLIC SERVICE BOARD,,,,-,,39,1,,
-Public service Board,Use of Good and Services,"20,034,200","5,457,290","14,576,910",27%,39,1,,
+COUNTY EXECUTIVE,Compensation to employees,"1,494,638,552","1,287,873,481","206,765,071",86%,39,0,,
+County Executive,Use of Good and Services,"259,227,874","127,333,640","131,894,234",49%,39,0,,
+PUBLIC SERVICE BOARD,,,,-,,39,0,,
+Public service Board,Use of Good and Services,"20,034,200","5,457,290","14,576,910",27%,39,0,,
 ADMINSTRATION,Use of Good and Services,"58,190,252","27,474,251",,,40,0,"30,716,001",47%
 Administration-Governance,Training Services,"100,000","33,000",,,40,0,"67,000",33%
 ,Consultancy Services,"100,000",-,,,40,0,"100,000",0%
@@ -327,3 +327,31 @@ P1. Trade Development,,,,,,45,0,,
 ,Capacity Building Of Smes,"2,000,000","24,400",,,45,0,"1,975,600",1%
 ,Trade Awards,"1,000,000","480,000",,,45,0,"520,000",48%
 Development Expenditure,,,,,,45,0,,
+P1. Trade Development,,,,,,46,0,,
+,S.P 1.1 County Enterprise Fund,"21,000,000","19,919,027",,,46,0,"1,080,973",95%
+,S.P 1.2 Market Development,"32,696,006","4,827,985",,,46,0,"27,868,021",15%
+,"S.P 1.3 Fair Trade And Consumer Pro-
+tection Practices","1,000,000",-,,,46,0,"1,000,000",0%
+P2. Energy Development,P2. Energy Development,,,,,46,0,,
+,"S.P 2.1 Power Generation And Distri-
+bution Service_ street lights","5,000,000","2,147,216",,,46,0,"2,852,784",43%
+,"S.P 2.3 Counterpart funding Matching
+Funds REA","10,000,000","10,000,000",,,46,0,-,100%
+,"S.P 2.4 Installation and Maintenance of
+street lights","20,000,000","11,823,723",,,46,0,"8,176,277",59%
+P3. Tourism Development,P3. Tourism Development,-,-,,,46,0,-,
+,"S.P 3.1 Development Of The Tourism
+Niche Products","16,100,000",-,,,46,0,"16,100,000",0%
+P4. Industry Development,,-,-,,,46,0,-,
+,"S.P 4.3 Industrial Development And
+Support","13,000,000","3,087,087",,,46,0,"9,912,913",24%
+,S.P. 4.4 . Equipping of Jua Kali sheds,"4,000,000","4,000,000",,,46,0,-,100%
+COUNTY ASSEMBLY,,,,,,46,0,-,
+Salaries and Wages,Compensation for Employees,"301,586,735","194,790,676",,,46,0,"106,796,059",65%
+,SP 1.1: Legislative Services,"142,060,336.00","102,819,811",,,46,0,"39,240,525",72%
+"P1 County Assembly Legis-
+lative Services",SP 1.2: Committee Services,"30,492,000.00","22,662,711",,,46,0,"7,829,289",74%
+,SP 2.2: Public Participation,"41,940,126.00","36,704,731",,,46,0,"5,235,395",88%
+P2 Oversight Presentation,SP 2.1: Decentralization of Services,"30,340,000.00","34,409,090",,,46,0,"-4,069,090",113%
+,SP 3.2: Administrative Services,"159,902,326.00","46,904,666",,,46,0,"112,997,660",29%
+,COUNTY TOTAL,"7,087,618,314","3,379,161,223",,,46,0,"3,708,457,091",48%

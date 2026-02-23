@@ -2,22 +2,22 @@ Programme,Sub-Programme,"Approved Estimates
 (Kshs)","Actual Expendi-
 ture (Kshs)",Variance (Kshs),"Absorption
 rate (%)",page_number,table_index
-Department of Finance and Economic Planning,,,,,,149,1
+Department of Finance and Economic Planning,,,,,,149,0
 "General adminis-
 tration and support
 services","Staff Remuneration and Welfare Sup-
-port Services","451,893,111","306,628,880","145,264,231",68,149,1
+port Services","451,893,111","306,628,880","145,264,231",68,149,0
 ,"General Logistics, Coordination and
-Asset Management Services","172,735,098","36,537,528","136,197,570",21,149,1
-,Sub total,"624,628,209","343,166,408","281,461,801",55,149,1
+Asset Management Services","172,735,098","36,537,528","136,197,570",21,149,0
+,Sub total,"624,628,209","343,166,408","281,461,801",55,149,0
 "Planning, Budgeting
 and Development Co-
 ordination Services","Economic planning and development
-coordination services","10,953,000","2,045,930","8,907,070",19,149,1
-,Resource allocation services,"9,393,200","6,297,289","3,095,911",67,149,1
+coordination services","10,953,000","2,045,930","8,907,070",19,149,0
+,Resource allocation services,"9,393,200","6,297,289","3,095,911",67,149,0
 ,"Public Participation Facilitation
-Services","12,589,000","1,077,578","11,511,422",9,149,1
-,Sub total,"32,935,200","9,420,797","23,514,403",29,149,1
+Services","12,589,000","1,077,578","11,511,422",9,149,0
+,Sub total,"32,935,200","9,420,797","23,514,403",29,149,0
 "Resource mobilisation
 services","External Resources Mobilisation
 Services",-,-,-,-,150,0
@@ -437,3 +437,51 @@ Support Services",Policy and Planning Services,"3,803,640",-,"3,803,640",-,155,0
 ,"Personnel remuneration and develop-
 ment services","3,731,949","2,000,000","1,731,949",54,155,0
 ,Administration and Support Services,"2,334,685",-,"2,334,685",-,155,0
+"Public Works and
+Infrastructure Im-
+provement Services",Sub total,"9,870,274","2,000,000","7,870,274",20,156,0
+,Transport Infrastructure Improvements,"3,000,000",-,"3,000,000",-,156,0
+,Public facilities improvement services,-,-,-,-,156,0
+,Sub total,"3,000,000",-,"3,000,000",-,156,0
+"Housing and Urban
+Development Services",Environmental Management Services,"5,000,000",-,"5,000,000",-,156,0
+,Land Use Management,-,-,-,-,156,0
+,Sub total,"5,000,000",-,"5,000,000",-,156,0
+,Total,"17,870,274","2,000,000","15,870,274",11,156,0
+Ndhiwa Municipal Board,,,,,,156,0
+"Planning, Finance
+and Administrative
+Support Services",Policy and Planning Services,"3,886,440",-,"3,886,440",-,156,0
+,"Personnel remuneration and develop-
+ment services","3,731,949","600,000","3,131,949",16,156,0
+,Administration and Support Services,"2,251,885",-,"2,251,885",-,156,0
+,Sub total,"9,870,274","600,000","9,270,274",6,156,0
+"Public Works and
+Infrastructure Im-
+provement Services",Transport Infrastructure Improvements,"3,000,000",-,"3,000,000",-,156,0
+,Public facilities improvement services,-,-,-,-,156,0
+,Sub total,"3,000,000",-,"3,000,000",-,156,0
+"Housing and Urban
+Development Services",Environmental Management Services,"5,000,000",-,"5,000,000",-,156,0
+,Land Use Management,-,-,-,-,156,0
+,Sub total,"5,000,000",-,"5,000,000",-,156,0
+,Total,"17,870,274","600,000","17,270,274",3,156,0
+Oyugis Municipal Board,,,,,,156,0
+"Planning, Finance
+and Administrative
+Support Services",Policy and Planning Services,"705,831",-,"705,831",-,156,0
+,"Personnel remuneration and develop-
+ment services","6,556,056","1,300,000","5,256,056",20,156,0
+,Administration and Support Services,"5,571,733",-,"5,571,733",-,156,0
+"Public Works and
+Infrastructure Im-
+provement Services",Sub total,"12,833,620","1,300,000","11,533,620",10,156,0
+,Transport Infrastructure Improvements,"19,800,000",-,"19,800,000",-,156,0
+,Public facilities improvement services,-,-,-,-,156,0
+,Sub total,"19,800,000",-,"19,800,000",-,156,0
+"Housing and Urban
+Development Services",Environmental Management Services,"5,000,000",-,"5,000,000",-,156,0
+,Land Use Management,-,-,-,-,156,0
+,Sub total,"5,000,000",-,"5,000,000",-,156,0
+,Total,"37,633,620","1,300,000","36,333,620",4,156,0
+GRAND TOTAL,,"11,876,978,601","5,972,891,360","5,904,087,241",50,156,0

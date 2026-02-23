@@ -1,99 +1,98 @@
-Programme,Sub Programme,Approved Budget,Actual Payments,Variance,Absorption (%),page_number,table_index,Sub- Programme,Approved Budget (Kshs),"Actual Payments
-(Kshs)"
-"Admin & co-
-ordination of
-county affairs, HR
-Dev, Management,
-Capacity Building","Human Resource Development and
-Management","54,309,000","1,867,760","52,441,240",3,127,0,,,
-,Sub Total,"54,309,000","1,867,760","52,441,240",3,127,0,,,
-"General
-Administration
-Planning and
-Support Services","General Administration Planning
-and Support Services","1,415,231,420","357,289,541","1,057,941,879",25,127,0,,,
-,Sub Total,"1,415,231,420","357,289,541","1,057,941,879",25,127,0,,,
-"Representation
-services",Representation Services,"290,650,000","30,524,601","260,125,399",11,127,0,,,
-,Sub Total,"290,650,000","30,524,601","30,524,601",11,127,0,,,
-"Promotion and
-development of
-sports; Youth
-services","General Administration and Support
-Services","259,708,552","55,340,556","204,367,996",21,127,0,,,
-,Sub Total,"259,708,552","55,340,556","204,367,996",21,127,0,,,
-ICT Services,ICT Services,"66,249,021",-,"66,249,021",-,127,0,,,
-,Sub Total,"66,249,021",-,"66,249,021",-,127,0,,,
-"Water Resources
-Management,
-Environment
-Protection and
-Conservation",Environmental Management,"55,944,735",-,"55,944,735",-,127,0,,,
-,Water Provision and Management,"144,000,000",-,"144,000,000",-,127,0,,,
-,"Renewable Energy and Climate
-Change","5,000,000",-,"5,000,000",-,127,0,,,
-,Sub Total,"204,944,735",-,"204,944,735",-,127,0,,,
-"Administration
-Planning and
-Support Service","General Administration and Support
-Services","241,811,792","79,488,894","162,322,898",33,127,0,,,
-,Sub Total,"241,811,792","79,488,894","162,322,898",33,127,0,,,
-Total,,"15,638,800,000","2,537,568,290","13,101,231,710",16,127,0,,,
-County Attorney,,,,"30,905,107",33.2,131,1,"Administration Planning And
-Support Services","46,287,500","15,382,393"
-,,,,"30,905,107",33.2,131,1,Sub Total,"46,287,500","15,382,393"
-Agriculture,,,,"198,789,332",21.0,131,1,"Administration, Planning and
-Support services","251,490,561","52,701,229"
-,,,,"48,747,191",-,131,1,Food Sufficiency Initiatives,"48,747,191",-
-,,,,"46,207,962",-,131,1,"Agribusiness and Information
-Management","46,207,962",-
-,,,,"63,877,882",-,131,1,"Irrigation and Drainage
-Infrastructure","63,877,882",
-,,,,"357,622,368",12.8,131,1,Sub total,"410,323,597","52,701,229"
+Programme,Sub- Programme,Approved Budget (Kshs),"Actual Payments
+(Kshs)",Variance,Absorption (%),page_number,table_index
+County Attorney,"Administration Planning And
+Support Services","46,287,500","15,382,393","30,905,107",33.2,131,0
+,Sub Total,"46,287,500","15,382,393","30,905,107",33.2,131,0
+Agriculture,"Administration, Planning and
+Support services","251,490,561","52,701,229","198,789,332",21.0,131,0
+,Food Sufficiency Initiatives,"48,747,191",-,"48,747,191",-,131,0
+,"Agribusiness and Information
+Management","46,207,962",-,"46,207,962",-,131,0
+,"Irrigation and Drainage
+Infrastructure","63,877,882",,"63,877,882",-,131,0
+,Sub total,"410,323,597","52,701,229","357,622,368",12.8,131,0
 "Devolution, Public
 service and Disaster
-management",,,,"8,580,000",-,132,0,"Strategic Human Resource
-Management","8,580,000",-
-,,,,"286,349,866",3.8,132,0,"General Administration, Planning
-& Support Services","297,597,866","11,248,000"
-,,,,"294,929,866",3.7,132,0,Sub total,"306,177,866","11,248,000"
-Education,,,,"349,488,297",26.5,132,0,"General administration, planning
-and support services","475,242,071","125,753,774"
-,,,,-,-,132,0,"Early Childhood development
-education","224,304,462",-
-,,,,"284,560,000",19.7,132,0,Education support services,"354,560,000","70,000,000"
-,,,,-,-,132,0,Vocation Education and training,"102,546,266",-
-,,,,"960,899,025",16.9,132,0,Sub total,"1,156,652,799","195,753,774"
+management","Strategic Human Resource
+Management","8,580,000",-,"8,580,000",-,132,0
+,"General Administration, Planning
+& Support Services","297,597,866","11,248,000","286,349,866",3.8,132,0
+,Sub total,"306,177,866","11,248,000","294,929,866",3.7,132,0
+Education,"General administration, planning
+and support services","475,242,071","125,753,774","349,488,297",26.5,132,0
+,"Early Childhood development
+education","224,304,462",-,-,-,132,0
+,Education support services,"354,560,000","70,000,000","284,560,000",19.7,132,0
+,Vocation Education and training,"102,546,266",-,-,-,132,0
+,Sub total,"1,156,652,799","195,753,774","960,899,025",16.9,132,0
 "Environment,
 Forestry, Natural
-Resources & Wildlife",,,,"36,075,502",1.9,132,0,"Environment management and
-protection","36,790,702","715,200"
-,,,,"36,075,502",1.9,132,0,Sub Total,"36,790,702","715,200"
-Economic Planning,,,,"14,389,300",0.9,132,0,"Administration, Support and
-Planning Services","14,523,500","134,200"
-,,,,"3,258,260",7.7,132,0,County Fiscal Planning,"3,531,500","273,240"
-,,,,"8,372,936",3.5,132,0,"Statistical Information services /
-Monitoring","8,673,266","300,330"
-,,,,"26,020,496",2.6,132,0,Sub total,"26,728,266","707,770"
-Finance,,,,"161,656,321",3.4,132,0,"Administration, Support and
-Planning Services","167,345,535","5,689,214"
-,,,,"18,583,380",4.8,132,0,"Budget Formulation, Coordination
-and Management","19,523,500","940,120"
-,,,,"7,983,850",3.1,132,0,Audit Service,"8,240,000","256,150"
-,,,,"14,945,540",2.0,132,0,Accounting Services,"15,255,350","309,810"
-,,,,"3,988,220",6.7,132,0,Supply Chain Management,"4,275,000","286,780"
-,,,,"22,186,998",1.7,132,0,"Resource Mobilization &
-Revenue Management","22,574,998","388,000"
-,,,,"229,344,309",3.3,132,0,Sub total,"237,214,383","7,870,074"
-Gender,,,,"12,600,682",21.7,132,0,General administration,"16,099,500","3,498,818"
-,,,,"12,600,682",21.7,132,0,Sub total,"16,099,500","3,498,818"
-Health,,,,"108,269,413",-,132,0,Curative and rehabilitative,"108,269,413",-
-,,,,"2,378,064,845",18.0,132,0,"General Administration, Planning
-& Support Services","2,898,629,546","520,564,701"
-,,,,"35,321,229",-,132,0,.Maternal and Child Health,"35,321,229",-
-,,,,"2,521,655,488",17.1,132,0,Sub total,"3,042,220,189","520,564,701"
-Lands & Energy,,,,"95,694,578",0.2,132,0,"General Administration Planning
-and Support services","95,891,349","196,771"
-,,,,"117,795,600",0.2,132,0,Land policy and planning,"118,000,000","204,400"
-,,,,-,-,132,0,Alternative Energy Technologies,"78,500,000",-
-,,,,"291,990,178",0.1,132,0,Sub total,"292,391,349","401,171"
+Resources & Wildlife","Environment management and
+protection","36,790,702","715,200","36,075,502",1.9,132,0
+,Sub Total,"36,790,702","715,200","36,075,502",1.9,132,0
+Economic Planning,"Administration, Support and
+Planning Services","14,523,500","134,200","14,389,300",0.9,132,0
+,County Fiscal Planning,"3,531,500","273,240","3,258,260",7.7,132,0
+,"Statistical Information services /
+Monitoring","8,673,266","300,330","8,372,936",3.5,132,0
+,Sub total,"26,728,266","707,770","26,020,496",2.6,132,0
+Finance,"Administration, Support and
+Planning Services","167,345,535","5,689,214","161,656,321",3.4,132,0
+,"Budget Formulation, Coordination
+and Management","19,523,500","940,120","18,583,380",4.8,132,0
+,Audit Service,"8,240,000","256,150","7,983,850",3.1,132,0
+,Accounting Services,"15,255,350","309,810","14,945,540",2.0,132,0
+,Supply Chain Management,"4,275,000","286,780","3,988,220",6.7,132,0
+,"Resource Mobilization &
+Revenue Management","22,574,998","388,000","22,186,998",1.7,132,0
+,Sub total,"237,214,383","7,870,074","229,344,309",3.3,132,0
+Gender,General administration,"16,099,500","3,498,818","12,600,682",21.7,132,0
+,Sub total,"16,099,500","3,498,818","12,600,682",21.7,132,0
+Health,Curative and rehabilitative,"108,269,413",-,"108,269,413",-,132,0
+,"General Administration, Planning
+& Support Services","2,898,629,546","520,564,701","2,378,064,845",18.0,132,0
+,.Maternal and Child Health,"35,321,229",-,"35,321,229",-,132,0
+,Sub total,"3,042,220,189","520,564,701","2,521,655,488",17.1,132,0
+Lands & Energy,"General Administration Planning
+and Support services","95,891,349","196,771","95,694,578",0.2,132,0
+,Land policy and planning,"118,000,000","204,400","117,795,600",0.2,132,0
+,Alternative Energy Technologies,"78,500,000",-,-,-,132,0
+,Sub total,"292,391,349","401,171","291,990,178",0.1,132,0
+Livestock,"Administration, Planning and
+Support services","9,100,764",-,"9,100,764",0.0,133,0
+,"Livestock Production and
+Management","79,180,000","84,000","79,096,000",0.1,133,0
+,"Livestock Value Addition and
+Marketing","8,800,000",-,-,-,133,0
+,"Food Safety and Animal Products
+Development","3,705,000",-,-,-,133,0
+,"Livestock Disease Management
+and Control","20,030,000",-,-,-,133,0
+,Sub total,"120,815,764","84,000","120,731,764",0.1,133,0
+"Office of the
+Governor",Intergovernmental Relations,"10,500,000","2,861,670","7,638,330",27.3,133,0
+,"Administration, planning and
+support services","128,969,439","10,419,294","118,550,145",8.1,133,0
+,Sub total,"139,469,439","13,280,964","126,188,475",9.5,133,0
+County Assembly,General administration,"399,227,800","134,373,770","264,854,030",37.6,133,0
+,Sub total,"399,227,800","134,373,770","264,854,030",37.6,133,0
+Public Works,"General administration, planning
+and support services","152,484,287","12,508,938","139,975,349",8.2,133,0
+,Road Transport,"534,512,032",,"534,512,032",0.0,133,0
+,Sub total,"686,996,319","12,508,938","674,487,381",1.8,133,0
+Trade & Tourism,"General Administration, Planning
+and Support services","75,876,151","11,130,532","64,745,619",14.7,133,0
+,"Trade Development and
+Promotion","254,063,361",-,-,-,133,0
+,"Co-operative Development and
+Promotion","10,178,850",,"10,178,850",-,133,0
+,"Tourism Development and
+Promotion","23,520,816",-,-,-,133,0
+,Sub total,"363,639,178","11,130,532","352,508,646",3.1,133,0
+Public Service Board,General administration,"34,864,630","6,718,569","28,146,061",19.3,133,0
+,Sub total,"34,864,178","6,718,569",-,19.3,133,0
+Water & Sanitation,"General Administration, Planning
+and Support Services","166,905,360","19,394,630","147,510,730",11.6,133,0
+,Water Resource management,"423,300,000",-,"423,300,000",-,133,0
+,Sub total,"590,205,360","19,394,630","570,810,730",3.3,133,0
+Grand Total,,"7,871,240,010","1,006,334,533","6,864,905,477",12.8,133,0

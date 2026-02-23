@@ -10,17 +10,17 @@ Expendi-
 ture","Devel-
 opment
 Expendi-
-ture",223,1,
-County Assembly,,,,,,,,223,1,
+ture",223,0,
+County Assembly,,,,,,,,223,0,
 "Legislation and
 Oversight","Legislation and
-Oversight","673,319,674","85,229,460","308,425,142.45",-,45.8,-,223,1,
-Sub Total,,"673,319,674","85,229,460","308,425,142",-,45.8,-,223,1,
-County Executive,,,,,,,,223,1,
+Oversight","673,319,674","85,229,460","308,425,142.45",-,45.8,-,223,0,
+Sub Total,,"673,319,674","85,229,460","308,425,142",-,45.8,-,223,0,
+County Executive,,,,,,,,223,0,
 "Office of the Governor
 and Deputy Governor","070601 County
 Executive Ser-
-vices","334,594,668",-,"97,924,144",-,29.3,-,223,1,
+vices","334,594,668",-,"97,924,144",-,29.3,-,223,0,
 ,,,"Development
 Expenditure","Recurrent Ex-
 penditure","Develop-
@@ -314,3 +314,31 @@ Transport and Infrastructure,,,,,,,,227,0,
 ment","020301 General
 Administration
 and Planning",,-,"16,656,893",-,27.1,-,227,0,"61,511,285"
+,,,"Development
+Expenditure","Recurrent Ex-
+penditure","Develop-
+ment Expen-
+diture","Recurrent
+Expendi-
+ture","Devel-
+opment
+Expendi-
+ture",228,0,"Recurrent Ex-
+penditure"
+Disaster Management,"020401 Fire
+Fighting and
+Emergency
+Services",,-,"1,313,400",-,59.1,-,228,0,"2,222,083"
+"Roads Development
+Maintenance and
+Management","020601 Construc-
+tion and Mainte-
+nance of Roads
+and Bridges",,"348,422,832","228,750","62,987,556",17.6,18.1,228,0,"1,300,000"
+"Infrastructure Devel-
+opment, Maintenance
+and Management","020801 Infra-
+structure Devel-
+opment Services",,-,"3,854,801",-,39.7,-,228,0,"9,700,000"
+Sub Total,,,"348,422,832","22,053,844","62,987,556",29.5,18.1,228,0,"74,733,368"
+Grand Total,,,"2,449,104,181","1,721,407,531","267,461,987",35.9,10.9,228,0,"4,791,443,225"

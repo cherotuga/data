@@ -2,18 +2,18 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)","Variance
 (Kshs.)",Absorption (%),page_number,table_index
-COUNTY ASSEMBLY,,,,,,291,1
+COUNTY ASSEMBLY,,,,,,291,0
 "Legislation and Repre-
 sentation","Legislation and Rep-
-resentation","501,410,701.06","491,482,940.27","9,927,760.79",98.02,291,1
-Legislative Oversight,Legislative Oversight,"225,571,489.34","218,852,839.04","6,718,650.30",97.02,291,1
+resentation","501,410,701.06","491,482,940.27","9,927,760.79",98.02,291,0
+Legislative Oversight,Legislative Oversight,"225,571,489.34","218,852,839.04","6,718,650.30",97.02,291,0
 "General Admin, Plan-
 ning & Support","General Admin, Plan-
-ning & Support","349,678,178.60","250,738,503.69","98,939,674.91",71.71,291,1
-,,"1,076,660,369.00","961,074,283.00","115,586,086",89.26,291,1
-DEPARTMENT: OFFICE OF THE GOVERNOR,,,,,,291,1
+ning & Support","349,678,178.60","250,738,503.69","98,939,674.91",71.71,291,0
+,,"1,076,660,369.00","961,074,283.00","115,586,086",89.26,291,0
+DEPARTMENT: OFFICE OF THE GOVERNOR,,,,,,291,0
 General Administration,"General Administra-
-tion","260,520,561.00","224,865,341.10","35,655,219.90",86.31,291,1
+tion","260,520,561.00","224,865,341.10","35,655,219.90",86.31,291,0
 "Governor Press/Com-
 munication and Events","Governor Press/
 Communication and
@@ -141,3 +141,25 @@ Total,,"291,630,385.00","182,423,536.79","109,206,848.21",62.55,293,0
 DEPARTMENT: 'YOUTH AFFAIRS & SPORTS,,,,,,293,0
 General Administration,"General Administra-
 tion","37,869,071.00","37,869,070.95",0.05,100.00,293,0
+Youth Affairs,Youth Affairs,"101,265,086.00","64,980,133.30","36,284,952.70",64.17,294,0
+Sports Development,Sports Development,"53,287,299.00","45,605,566.80","7,681,732.20",85.58,294,0
+"Arts and Culture Devel-
+opment","Arts and Culture De-
+velopment","26,139,990.00","12,425,280.80","13,714,709.20",47.53,294,0
+Total,,"218,561,446.00","160,880,051.85","57,681,394.15",73.61,294,0
+DEPARTMENT: COUNTY PUBLIC SERVICE BOARD,,,,,,294,0
+"Human Resource Man-
+agement","Human Resource
+Management","45,198,022.00","38,385,002.97","6,813,019.03",84.93,294,0
+Total,,"45,198,022.00","38,385,002.97","6,813,019.03",84.93,294,0
+"DEPARTMENT: ENVIRONMENT, NATURAL RESOURCES & CLIMATE CHANGE",,,,,,294,0
+General Administration,"General Administra-
+tion","69,591,450.75","56,220,413.47","13,371,037.28",80.79,294,0
+"Environmental Man-
+agemental and climate
+change mitigation plans","Environmental Man-
+agemental and climate
+change mitigation
+plans","11,555,750.00","1,699,000.00","9,856,750.00",14.70,294,0
+Total,,"81,147,200.75","57,919,413.47","23,227,787.28",71.38,294,0
+GRAND TOTAL,,"12,541,154,589.00","10,007,921,037.12","2,533,233,551.88",79.80,294,0

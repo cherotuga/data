@@ -6,13 +6,13 @@ Estimates","Recurrent
 Expenditure","Development
 Expenditure","Recurrent
 Expenditure","Development
-Expenditure",218,1
-County Assembly,,,,,,,,218,1
+Expenditure",218,0
+County Assembly,,,,,,,,218,0
 "Legislation and
 Oversight","Legislation and
-Oversight","673,319,674","85,229,460","673,223,673.9","0 5,520,678.00",100.0,6.5,218,1
-Sub Total,,"673,319,674","85,229,460","673,223,67","4 5,520,678",100.0,6.5,218,1
-County Executive,,,,,,,,218,1
+Oversight","673,319,674","85,229,460","673,223,673.9","0 5,520,678.00",100.0,6.5,218,0
+Sub Total,,"673,319,674","85,229,460","673,223,67","4 5,520,678",100.0,6.5,218,0
+County Executive,,,,,,,,218,0
 ,,"Recurrent
 Estimates","Development
 Estimates","Recurrent
@@ -229,3 +229,63 @@ Services","030603 Inspections
 and Investigations for
 Cooperatives","70,000",-,"17,600",-,25.1,-,221,0
 Sub Total,,"47,839,441","285,700,000","44,368,890","272,241,803",92.7,95.3,221,0
+,,"Recurrent
+Estimates","Development
+Estimates","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure",222,0
+Environment and Natural Resources,,,,,,,,222,0
+Water Supply Services,"090101 Water and
+Irrigation",-,"161,843,333",-,-,-,-,222,0
+Energy Programme,"090301 Energy
+Services","405,000",-,"70,000",-,17.3,-,222,0
+"Cleaning and Waste
+Management","090502 Environment
+Management and
+Protection","675,800",-,-,-,-,-,222,0
+"Environment
+Management and
+Protection","100401 Environment
+Management and
+Protection","11,000,000","131,648,938","11,000,000","125,432,036.00",100.0,95.3,222,0
+Nema,"090401 Waste
+Management Services","107,408,439",-,"102,906,029",-,95.8,-,222,0
+Sub Total,,"119,489,239","293,492,271","113,976,029","125,432,036",95.4,42.7,222,0
+"Lands, Housing and Urban Development",,,,,,,,222,0
+"Land and Physical
+Planning","010601 General
+Administration and
+Planning","29,853,028",-,"26,835,722",-,89.9,-,222,0
+,"010604 County
+Spatial Planning","3,190,000",-,"1,522,028",,47.7,-,222,0
+,"010605 Town Zoning
+and Mapping",-,"56,433,333",,"11,455,307.20",-,20.3,222,0
+,"010607 Survey and
+Mapping","505,000",-,"366,200",-,72.5,-,222,0
+"Housing
+Development","010701 Improvement
+and Development of
+Human Settlements","420,000",-,"231,700",-,55.2,-,222,0
+Sub Total,,"33,968,028","56,433,333","28,955,650","11,455,307",85.2,20.3,222,0
+Transport and Infrastructure,,,,,,,,222,0
+"Transport
+Management","020301 General
+Administration and
+Planning","61,511,285",-,"61,157,784",-,99.4,-,222,0
+Disaster Management,"020401 Fire Fighting
+and Emergency
+Services","2,222,083",-,"1,962,083",-,88.3,-,222,0
+"Roads Development
+Maintenance and
+Management","020601 Construction
+and Maintenance of
+Roads and Bridges","1,300,000","348,422,832","1,000,000","208,702,108",76.9,59.9,222,0
+"Infrastructure
+Development,
+Maintenance and
+Management","020801 Infrastructure
+Development Services","9,700,000",-,"9,692,336",-,99.9,-,222,0
+Sub Total,,"74,733,368","348,422,832","73,812,203","208,702,108",98.8,59.9,222,0
+Grand Total,,"4,791,443,225","2,449,104,181","4,723,873,405","1,311,475,981",98.6,53.5,222,0

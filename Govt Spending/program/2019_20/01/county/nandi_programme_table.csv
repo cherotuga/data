@@ -2,46 +2,46 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance,"Absorption
 (%)",page_number,table_index
-County Executive,\,,,,,256,1
+County Executive,\,,,,,256,0
 "General Administration and
-Support Services",General Administration Planning,"353,185,993","77,569,940","275,616,053",22,256,1
-,Sub total,"353,185,993","77,569,940","275,616,053",22,256,1
-Physical Infrastructure,Construction of Governor's offices,"20,780,655",-,"20,780,655",-,256,1
-,Sub total,"20,780,655",-,"20,780,655",-,256,1
+Support Services",General Administration Planning,"353,185,993","77,569,940","275,616,053",22,256,0
+,Sub total,"353,185,993","77,569,940","275,616,053",22,256,0
+Physical Infrastructure,Construction of Governor's offices,"20,780,655",-,"20,780,655",-,256,0
+,Sub total,"20,780,655",-,"20,780,655",-,256,0
 "Finance and Economic
-Planning",\,,,,,256,1
+Planning",\,,,,,256,0
 "General Administration and
-Support Services",General Administration Planning,"363,522,915","113,098,776","250,424,139",31.1,256,1
-,Sub total,"363,522,915","113,098,776","250,424,139",31.1,256,1
+Support Services",General Administration Planning,"363,522,915","113,098,776","250,424,139",31.1,256,0
+,Sub total,"363,522,915","113,098,776","250,424,139",31.1,256,0
 "Revenue Enhancement and
 Infrastructure","Revenue Collection and
-Management Phase 1","42,139,914",-,"42,139,914",-,256,1
-,Sub total,"42,139,914",-,"42,139,914",-,256,1
+Management Phase 1","42,139,914",-,"42,139,914",-,256,0
+,Sub total,"42,139,914",-,"42,139,914",-,256,0
 "Devolved Units and Special
-Programmes",\,,,,,256,1
+Programmes",\,,,,,256,0
 "Administration and Support of
-Human Resources",Administration and Support Services,"553,657,040","107,369,985","446,287,054",19.4,256,1
-,ICT Support Services,"9,667,014",-,"9,667,014",-,256,1
-,Sub total,"563,324,054","107,369,985","455,954,068",19.1,256,1
+Human Resources",Administration and Support Services,"553,657,040","107,369,985","446,287,054",19.4,256,0
+,ICT Support Services,"9,667,014",-,"9,667,014",-,256,0
+,Sub total,"563,324,054","107,369,985","455,954,068",19.1,256,0
 County Administrative Services,"Urban Planning, Investment and
-Research","171,371,115",-,"171,371,115",-,256,1
-,Sub total,"171,371,115",-,"171,371,115",-,256,1
-Health and Sanitation,\,,,,,256,1
+Research","171,371,115",-,"171,371,115",-,256,0
+,Sub total,"171,371,115",-,"171,371,115",-,256,0
+Health and Sanitation,\,,,,,256,0
 "Health Service and Delivery
 Administration Services","Health Service and Delivery
-Administration Services","1,216,884,321","304,749,902","912,134,419",25.0,256,1
-,Physical Planning,"415,563,515",-,"415,563,515",-,256,1
-,Sub total,"1,632,447,836","304,749,902","1,327,697,934",18.7,256,1
+Administration Services","1,216,884,321","304,749,902","912,134,419",25.0,256,0
+,Physical Planning,"415,563,515",-,"415,563,515",-,256,0
+,Sub total,"1,632,447,836","304,749,902","1,327,697,934",18.7,256,0
 "Preventive and Promotive Health
-Services",Community Health Services,"553,721,800","106,167,938","447,553,862",19.2,256,1
-,Sub total,"553,721,800","106,167,938","447,553,862",19.2,256,1
+Services",Community Health Services,"553,721,800","106,167,938","447,553,862",19.2,256,0
+,Sub total,"553,721,800","106,167,938","447,553,862",19.2,256,0
 Curative Health Services,"Curative Health Management
-Services","411,942,186","23,992,625","387,949,561",5.8,256,1
-,Sub total,"411,942,186","23,992,625","387,949,561",5.8,256,1
+Services","411,942,186","23,992,625","387,949,561",5.8,256,0
+,Sub total,"411,942,186","23,992,625","387,949,561",5.8,256,0
 "Health Sector Programme
 Support (DANIDA FUNDS)","County Health Facility Support
-(DANIDA)","16,031,250",-,"16,031,250",-,256,1
-,Sub total,"16,031,250",-,"16,031,250",-,256,1
+(DANIDA)","16,031,250",-,"16,031,250",-,256,0
+,Sub total,"16,031,250",-,"16,031,250",-,256,0
 "Agriculture, Livestock and
 Fisheries",\,,,,,257,0
 "Administration and General
@@ -106,3 +106,27 @@ Areas and Distribution of Water","502,694,582",-,"502,694,582",-,257,0
 ,Sub total,"502,694,582",-,"502,694,582",-,257,0
 "Roads, Transport and Public
 Works",\,,,,,257,0
+"General Administration and
+Planning",General Administration and Planning,"105,751,476","5,251,344","100,500,132",5,258,0
+,Sub total,"105,751,476","5,251,344","100,500,132",5,258,0
+Road Transport,Bridges and Foot Bridges,"30,000,000",-,"30,000,000",-,258,0
+,Road-Works,"424,338,867",-,"424,338,867",-,258,0
+,Sub total,"454,338,867",-,"454,338,867",-,258,0
+"Trade and Industrial
+Development",\,,,,,258,0
+"General Administration and
+Planning",General Administration and Planning,"46,570,435","15,919,468","30,650,967",34.2,258,0
+,Sub total,"46,570,435","15,919,468","30,650,967",34.2,258,0
+Trade Development,Trade Development and Promotion,"97,993,000",-,"97,993,000",-,258,0
+,Sub total,"97,993,000",-,"97,993,000",-,258,0
+Public Service and Labour,\,,,,,258,0
+"General Administration and
+Planning",General Administration and Planning,"27,799,559","1,514,782","26,284,777",5.4,258,0
+,Sub total,"27,799,559","1,514,782","26,284,777",5.4,258,0
+County Assembly,\,,,,,258,0
+"General Administration and
+Support Services",Administration and Support Services,"200,250,000",-,"200,250,000",-,258,0
+,Sub total,"200,250,000",-,"200,250,000",-,258,0
+County Assembly Service Board,Personnel Services,"649,760,252","157,424,762","492,335,490",24.2,258,0
+,Sub total,"649,760,252","157,424,762","492,335,490",24.2,258,0
+Grand Total,,"8,106,669,476","1,050,542,312","7,006,127,163",13,258,0

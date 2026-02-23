@@ -1,32 +1,32 @@
 Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs.),Absorption (%),page_number,table_index
-County Assembly,Office of the speaker,"38,389,787","16,845,218","21,544,569",43.9,149,1
+County Assembly,Office of the speaker,"38,389,787","16,845,218","21,544,569",43.9,149,0
 ,"Representation, legislative and oversight
-services","546,943,330","383,376,108","163,567,222",70.1,149,1
-,County Assembly Service Board,"572,867,588","260,127,875","312,739,713",45.4,149,1
-,Sub total,"1,158,200,705","660,349,201","497,851,504",57.0,149,1
+services","546,943,330","383,376,108","163,567,222",70.1,149,0
+,County Assembly Service Board,"572,867,588","260,127,875","312,739,713",45.4,149,0
+,Sub total,"1,158,200,705","660,349,201","497,851,504",57.0,149,0
 County Executive,"Administration, planning and support
-services","435,192,154","264,755,654","170,436,500",60.8,149,1
-,office of the county secretary,"39,520,000","20,793,885","18,726,115",52.6,149,1
-,legal services,"25,700,000","13,206,147","12,493,853",51.4,149,1
-,communication services,"44,144,924","6,222,124","37,922,800",14.1,149,1
-,special programmes,"8,350,000","2,930,370","5,419,630",35.1,149,1
-,public private partnership,"2,500,000","1,231,000","1,269,000",49.2,149,1
-,Advisory services,"4,350,000",,"4,350,000",0.0,149,1
-,County public service Board,"33,792,000","13,762,996","20,029,004",40.7,149,1
-,Sub total,"593,549,078","322,902,176","270,646,902",54.4,149,1
+services","435,192,154","264,755,654","170,436,500",60.8,149,0
+,office of the county secretary,"39,520,000","20,793,885","18,726,115",52.6,149,0
+,legal services,"25,700,000","13,206,147","12,493,853",51.4,149,0
+,communication services,"44,144,924","6,222,124","37,922,800",14.1,149,0
+,special programmes,"8,350,000","2,930,370","5,419,630",35.1,149,0
+,public private partnership,"2,500,000","1,231,000","1,269,000",49.2,149,0
+,Advisory services,"4,350,000",,"4,350,000",0.0,149,0
+,County public service Board,"33,792,000","13,762,996","20,029,004",40.7,149,0
+,Sub total,"593,549,078","322,902,176","270,646,902",54.4,149,0
 "Administration, cooperate
 services and Stakeholder
 management","Administration, planning and support
-services","601,610,804","415,798,340","185,812,464",69.1,149,1
-,devolved units services,"65,745,650","18,386,074","47,359,576",28.0,149,1
-,Human Resource development,"10,060,000","4,498,611","5,561,389",44.7,149,1
-,Enforcement services,"13,300,000",,"13,300,000",0.0,149,1
-,Stakeholder management,"23,808,809","4,377,877","19,430,932",18.4,149,1
-,Public participation and civic Education,"13,820,000","10,577,043","3,242,957",76.5,149,1
-,Disaster management,"15,130,000","4,988,735","10,141,265",33.0,149,1
-,Sub total,"743,475,263","458,626,680","284,848,583",61.7,149,1
+services","601,610,804","415,798,340","185,812,464",69.1,149,0
+,devolved units services,"65,745,650","18,386,074","47,359,576",28.0,149,0
+,Human Resource development,"10,060,000","4,498,611","5,561,389",44.7,149,0
+,Enforcement services,"13,300,000",,"13,300,000",0.0,149,0
+,Stakeholder management,"23,808,809","4,377,877","19,430,932",18.4,149,0
+,Public participation and civic Education,"13,820,000","10,577,043","3,242,957",76.5,149,0
+,Disaster management,"15,130,000","4,988,735","10,141,265",33.0,149,0
+,Sub total,"743,475,263","458,626,680","284,848,583",61.7,149,0
 "Finance & Economic
 planning","Administration, coordination and sup-
 port services","1,056,699,209","773,319,590","283,379,590",73.0,150,0
@@ -79,3 +79,14 @@ velopment",Administration and planning services,"204,699,806","83,821,145","120,
 ,Liquor licensing,"1,950,000","1,380,000","570,000",70.8,150,0
 ,Betting and gaming,"8,050,000","4,466,224","3,583,776",55.5,150,0
 ,Sub total,"231,520,806","95,434,171","136,086,635",41.2,150,0
+"Culture and Social Ser-
+vices",Administration and planning services,"59,465,252","32,993,152","26,472,100",55.5,151,0
+,Sports development,"153,303,443","28,572,865","124,730,578",18.6,151,0
+,Cultural services,"40,797,540","18,956,768","21,840,772",46.5,151,0
+,Social development,"2,700,000",,"2,700,000",0.0,151,0
+,Sub total,"256,266,235","80,522,785","175,743,450",31.4,151,0
+Kisii town,"General administration, planning and
+support services","141,962,275","62,512,656","79,449,619",44.0,151,0
+,Infrastructure development,"302,245,723","73,223,300","229,022,423",24.2,151,0
+,Sub total,"444,207,998","135,735,956","308,472,042",30.6,151,0
+GRAND TOTAL,,"12,768,740,961","6,868,846,154","5,899,894,807",53.8,151,0

@@ -4,22 +4,22 @@ get
 (Kshs)","Variance
 (Kshs.)","Absorption
 (%)",page_number,table_index
-Water and Natural Resources,,,,,,56,1
+Water and Natural Resources,,,,,,56,0
 "General administration, planning
 and support services","General administration, planning
-and support services","157,766,722","74,251,927","83,514,795",47.1,56,1
+and support services","157,766,722","74,251,927","83,514,795",47.1,56,0
 "Water and sewerage services man-
 agement","Water and sewerage services man-
-agement","65,000,000","65,000,000",-,100.0,56,1
-,,"96,279,340","41,019,814","55,259,526",42.6,56,1
+agement","65,000,000","65,000,000",-,100.0,56,0
+,,"96,279,340","41,019,814","55,259,526",42.6,56,0
 "Forest conservation, protection
 and management","Forest conservation, protection
-and management","144,000,000",-,"144,000,000",0.0,56,1
-Sub total,,"463,046,062","180,271,741","282,774,321",38.9,56,1
-"Trade, Energy and Industrialization",,,,,,56,1
+and management","144,000,000",-,"144,000,000",0.0,56,0
+Sub total,,"463,046,062","180,271,741","282,774,321",38.9,56,0
+"Trade, Energy and Industrialization",,,,,,56,0
 "General administration, planning
 and support services","General administration, planning
-and support services","83,319,413","72,061,017","11,258,396",86.5,56,1
+and support services","83,319,413","72,061,017","11,258,396",86.5,56,0
 "Energy access and Industrial de-
 velopment","Energy access and Industrial de-
 velopment","13,793,500","13,071,000","722,500",94.8,57,0
@@ -89,7 +89,6 @@ and support services","34,148,688","35,659,368","(1,510,680)",104.4,57,0
 and support services","General administration, planning
 and support services","6,185,300","6,185,300",-,100.0,57,0
 Governance and National Values,Governance and National Values,"2,400,000","2,400,000",-,100.0,57,0
-Sub total,,"42,733,988","44,244,668","(1,510,680)",103.5,57,0
 Public Administration/ Sub County Administration,,,,,,58,0
 "General Administration, Planning
 and support services","General Administration, Planning
@@ -161,6 +160,59 @@ Sanitation Management,Sanitation Management,"25,491,544","1,477,300","24,014,244
 Public health Department,Public health Department,"8,008,550",-,"8,008,550",-,58,0
 Sub total,,"4,002,080,668","3,091,956,785","910,123,883",77.3,58,0
 County Secretary,,,,,,58,0
+"ICT and information management
+services","ICT and information management
+services","28,065,073","10,895,073","17,170,000",38.8,59,0
+Kenya devolution development,Kenya devolution development,"212,537,789","54,443,858","158,093,931",25.6,59,0
+Sub total,,"491,966,493","262,052,028","229,914,465",53.3,59,0
+Roads and Public Works,,,,,,59,0
 "General administration, planning
-and support services","General administration ,planning
-and support services","251,363,631","196,713,097","54,650,534",78.3,58,0
+and support services","General administration, planning
+and support services","495,444,099","404,367,642","91,076,457",81.6,59,0
+"General administration, planning
+and support services","public safety and transport oper-
+ations","5,316,000",-,"5,316,000",-,59,0
+"General administration, planning
+and support services",building standard and civil works,"2,936,000",-,"2,936,000",-,59,0
+"General administration, planning
+and support services","Transport and infrastructure de-
+velopment and management","1,062,847,329","830,453,443","232,393,886",78.1,59,0
+Sub Total,,"1,566,543,428","1,234,821,085","331,722,343",78.8,59,0
+"Agriculture, Livestock, Fisheries, Irrigation and Co-operative Development",,,,,,59,0
+"General administration, planning
+and support services","General administration, planning
+and support services","488,989,146","418,633,674","70,355,471",85.6,59,0
+"Other Capital grants and trans-
+fers-ASDSP and NARGIP",-,"514,827,731","230,090,976","284,736,755",44.7,59,0
+infrastructure and civil works,-,"69,022,194","65,254,459","3,767,735",94.5,59,0
+"Crop development and manage-
+ment","Crop development and manage-
+ment","98,155,938","94,018,138","4,137,800",95.8,59,0
+"Agricultural Institutions and De-
+velopment","Agricultural Institutions and De-
+velopment","4,275,308","3,450,000","825,308",80.7,59,0
+Ward Fund projects,-,"8,681,882","4,053,615","4,628,267",46.7,59,0
+Sub total,,"1,183,952,199","815,500,863","368,451,336",68.9,59,0
+Gender Youth Culture and Sports,,,,,,59,0
+"General Administration, Planning
+and support services","General Administration, Planning
+and support services","82,017,275","77,247,472","4,769,803",94.2,59,0
+"Sports and talent development &
+management","Sports and talent development &
+management","28,934,000","27,201,580","1,732,420",94.0,59,0
+Infrastructure and civil works,Infrastructure and civil works,"3,611,843","3,461,798","150,045",95.8,59,0
+"Sports Facility development and
+management","Sports Facility development and
+management","160,359,765","160,151,477","208,288",99.9,59,0
+Sub total,,"274,922,883","268,062,328","6,860,555",97.5,59,0
+County Assembly,,,,,,59,0
+"General administration, planning
+and support services",Administrative Services,"550,391,156","540,198,532","10,192,624",98.1,59,0
+Legislation,Legislation,"30,848,646","22,486,196","8,362,450",72.9,59,0
+"Representation and Outreach Ser-
+vices",Representation,"74,665,244","35,499,443","39,165,801",47.5,59,0
+Oversight,Oversight Activities,"211,756,638","269,441,875","(57,685,237)",127.2,59,0
+General Infrastructure,Infrastructure Development,"169,925,397","147,639,941","22,285,456",86.9,59,0
+,Infrastructure and Civil Works,"35,000,000","7,106,011","27,893,989",20.3,59,0
+Sub total,,"1,072,587,081","1,022,371,998","50,215,083",95.3,59,0
+Grand Total,,"13,836,129,305","10,815,859,033","3,020,270,272",78.2,59,0

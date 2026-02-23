@@ -3,30 +3,30 @@ FY 2022/23 (Kshs.)","Actual Expenditure
 Q2 FY 2022/23
 (Kshs.)",Variance (Kshs.),"Absorption Rate
 (%)",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,272,1
-Education,,,,,,272,1
+,,A,B,C=A-B,D=B/A*100,272,0
+Education,,,,,,272,0
 "General Administration
 & Planning services","Personnel services
-Administration Services",,,,,272,1
-,,"4,736,405","2,569,705","2,166,700",54.3,272,1
+Administration Services",,,,,272,0
+,,"4,736,405","2,569,705","2,166,700",54.3,272,0
 "Vocational Training
-Institutes.",Vocational Training Institutes.,"29,647,149","10,745,150","18,901,999",36.2,272,1
+Institutes.",Vocational Training Institutes.,"29,647,149","10,745,150","18,901,999",36.2,272,0
 "Collaboration with
 Stakeholders","Collaboration with Stakehold-
-ers.","3,500,000",-,"3,500,000",-,272,1
+ers.","3,500,000",-,"3,500,000",-,272,0
 "Gender Culture and
 Social Services.","Gender Culture and Social
-Services.","7,878,948",-,"7,878,948",-,272,1
-Youth and Sports.,Youth & Sports,"13,000,000","3,745,159","9,254,841",28.8,272,1
+Services.","7,878,948",-,"7,878,948",-,272,0
+Youth and Sports.,Youth & Sports,"13,000,000","3,745,159","9,254,841",28.8,272,0
 "Education & Library
 Services","Education and Library Ser-
-vices.","91,660,000","28,935,650","62,724,350",31.6,272,1
+vices.","91,660,000","28,935,650","62,724,350",31.6,272,0
 "Talent Development
 Services","Child care & rehabilitation
-Talent Development","2,603,136",-,"2,603,136",-,272,1
-,,"500,000",-,"500,000",-,272,1
-Sub-total,,"153,525,638","45,995,664","107,529,974",30.0,272,1
-County Assembly,,,,,,272,1
+Talent Development","2,603,136",-,"2,603,136",-,272,0
+,,"500,000",-,"500,000",-,272,0
+Sub-total,,"153,525,638","45,995,664","107,529,974",30.0,272,0
+County Assembly,,,,,,272,0
 ,,A,B,C=A-B,D=B/A*100,273,0
 "General Administration
 & Planning Services",Administration services,"397,721,447","182,428,024","215,293,423",45.9,273,0
@@ -210,3 +210,22 @@ ment Services",Internal Audit Services,"8,008,222","5,522,553","2,485,669",69.0,
 ,County Emergency Fund,"50,000,000",-,"50,000,000",-,275,0
 ,"Supply chain management ser-
 vices","2,813,518","1,403,300","1,410,218",49.9,275,0
+,,A,B,C=A-B,D=B/A*100,276,0
+"Development Planning
+Services","Monitoring and Evaluation
+Services","588,000","510,750","77,250",86.9,276,0
+,Integrated Planning,"1,418,436","796,900","621,536",,276,0
+,"Strategic Partnership & Col-
+laboration","13,000,000",-,"13,000,000",-,276,0
+,"Research, Statistics & Docu-
+mentation","4,158,140","4,503,665.00","-345,525",108.3,276,0
+,Participatory Budgeting,"3,725,000","1,768,961","1,956,039",47.5,276,0
+Sub-total,,"604,530,207","62,628,663","541,901,544",10.4,276,0
+Rumuruti Municipality,,,,,,276,0
+"General Administration
+and Planning Services",Administration Services,"1,000,000","500,000","500,000",50,276,0
+"Roads Network Im-
+provement Housing and
+Urban Development",Road Network improvement,"4,983,144","4,983,144",-,100,276,0
+Sub-Total,,"6,983,144","500,000",,7.2,276,0
+GRAND TOTAL,,"6,853,164,314","2,278,426,276","4,574,738,038",33.2,276,0
