@@ -3,14 +3,14 @@ gramme",Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)","Variance
 (Kshs.)",Absorption (%),page_number,table_index
-County Assembly,,,,,,71,1
-"General administration, planning and support services",,"354,591,122","92,958,457","261,632,665",26.2,71,1
-County Assembly,,,,,,71,1
-"General administration, planning and support services",,"354,591,122","92,958,457","261,632,457",26.2,71,1
+County Assembly,,,,,,71,0
+"General administration, planning and support services",,"354,591,122","92,958,457","261,632,665",26.2,71,0
+County Assembly,,,,,,71,0
+"General administration, planning and support services",,"354,591,122","92,958,457","261,632,457",26.2,71,0
 ,"General administration, planning and support
-services","354,591,122","92,958,457","261,632,665",26.2,71,1
-Legislation and representation,,"129,484,400","32,396,916","97,087,484",25.0,71,1
-,Legislation and representation,"129,484,400","32,396,916","97,087,484",25.0,71,1
+services","354,591,122","92,958,457","261,632,665",26.2,71,0
+Legislation and representation,,"129,484,400","32,396,916","97,087,484",25.0,71,0
+,Legislation and representation,"129,484,400","32,396,916","97,087,484",25.0,71,0
 Legislative oversight,,"109,179,450","26,401,403","82,778,047",24.2,72,0
 ,Legislative oversight,"109,179,450","26,401,403","82,778,047",24.2,72,0
 Sub Total For County Assembly,,"593,254,972","151,756,776","441,498,196",25.6,72,0
@@ -131,3 +131,6 @@ Public Service Management,,"47,927,166","160,000","47,767,166",0.3,73,0
 ,SP 4.1 Human Resource Management,"495,000","10,000","485,000",2.0,73,0
 ,Coordination of government functions,"47,057,166","150,000","46,907,166",0.3,73,0
 ,Citizen participation and Civic Education,"375,000",-,"375,000",-,73,0
+Sub Total for Public Service Management,,"262,563,146","22,302,683","240,260,463",8.5,74,0
+,,,,,,74,0
+GRAND TOTAL,,"6,652,216,820","818,111,560","5,834,105,260",12.3,74,0

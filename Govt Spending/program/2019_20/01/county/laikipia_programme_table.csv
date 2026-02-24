@@ -3,20 +3,20 @@ Programme,Sub- Programme,"Estimated Budget
 (Ksh)",Variance,"Absorption
 (%)",page_number,table_index
 "General Administration
-Services",Headquarter Administration Services,"23,056,602","9,410,680","13,645,922",41,170,1
+Services",Headquarter Administration Services,"23,056,602","9,410,680","13,645,922",41,170,0
 ,"Agriculture Sector Extension
-Management","8,312,612","187,800","8,124,812",2,170,1
+Management","8,312,612","187,800","8,124,812",2,170,0
 "Livestock Resources
 Management and
 Development","SP2 Livestock Production and
-Management","500,000",-,"500,000",-,170,1
+Management","500,000",-,"500,000",-,170,0
 ,"SP4 Animal Health and Disease
-Management and Control","514,500",-,"514,500",-,170,1
+Management and Control","514,500",-,"514,500",-,170,0
 "Fisheries Productivity
 Program","Promotion of Irrigation and Drainage
-Development and Management","300,000",-,"300,000",-,170,1
+Development and Management","300,000",-,"300,000",-,170,0
 "Physical Planning and
-Survey",Physical Planning and Survey,"580,000",-,"580,000",-,170,1
+Survey",Physical Planning and Survey,"580,000",-,"580,000",-,170,0
 "Land and Housing
 Management",Housing improvement,"425,000",-,"425,000",-,171,0
 "Public Works Service
@@ -89,3 +89,45 @@ Financial Services,Accounting and Reporting Services,"4,375,000","987,250","3,38
 "Monitoring and
 Evaluation Services","National Integrated Monitoring and
 Evaluation","9,475,000","3,194,100","6,280,900",34,171,0
+"Intergovernmental
+Relations","Grants and Transfers to Government
+entities","15,000,000",-,"15,000,000",0,172,0
+Enhanced Staff Welfare,Car and mortgage -state officer,"5,000,000",-,"5,000,000",-,172,0
+"Economic Planning
+Services",Integrated planning Services,"1,500,000","178,500","1,321,500",12,172,0
+,Research Statistics and Documentation,"1,000,000","643,200","356,800",64,172,0
+,"Integrated Monitoring and Evaluation
+Services","412,500","215,400","197,100",52,172,0
+,Integrated planning Services,"1,500,000","178,500","1,321,500",12,172,0
+"Human Capital
+Management and
+Development",Information and Records management,"965,750",-,"965,750",-,172,0
+"Security and Policing
+Support Services",Urban Facilities Management Services,"7,000,000",-,"7,000,000",-,172,0
+"Public Finance
+Management Services",Internal Audit Service,"2,130,000","627,849","1,502,151",29,172,0
+"Development Planning
+Services",Integrated Planning Services,"25,000",-,"25,000",-,172,0
+,"Participatory Budgeting Support
+Services","2,000,000",-,"2,000,000",-,172,0
+,"Research Statistics and Documentation
+Service","370,000",-,"370,000",-,172,0
+,Programme monitoring and Evaluation,"1,250,000","214,000","1,036,000",17,172,0
+,"Youth Development Empowerment
+Services","25,000",-,"25,000",-,172,0
+"Sports Improvement and
+Support Program",Sports promotion services,"1,750,000",-,"1,750,000",-,172,0
+"Children Support
+Program","Children institutions support program
+(CEDC)","2,500,000","110,884","2,389,116",4,172,0
+"Natural Resources
+Conservation and
+Management",Administration and Planning Services,"2,754,897",-,"2,754,897",-,172,0
+,Personnel Services,"1,250,000",-,"1,250,000",-,172,0
+,"Strategic Project Monitoring and
+intervention","500,000",-,"500,000",-,172,0
+,Administration and Planning Services,"2,754,897",-,"2,754,897",-,172,0
+"General Administration
+Support Services",General administration support services,"167,975,324","58,905,769","109,973,248",34.5,172,0
+Legislative and Oversight,Legislative and oversight,"73,052,721","35,767,503","37,285,218",47.9,172,0
+Total,,"1,114,951,977","691,988,249.00","422,963,728",62.0,172,0

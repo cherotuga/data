@@ -1,18 +1,18 @@
 Programme,Sub-program,"Approved Budget
 (Kshs)",Actual Payments (Kshs),Variance (Kshs),Absorption (%),page_number,table_index,col_6
-Department of Public Service,,"2,056,933,665","979,369,816","1,077,563,849",47.6,47,1,
-Operations and Maintenance,,"205,000,000","75,182,900","129,817,100",36.7,47,1,
-,Use of Goods and Services,"205,000,000","75,182,900","129,817,100",36.7,47,1,
-Salaries and Wages,,"1,851,933,665","904,186,916","947,746,749",48.8,47,1,
-,Personnel Emoluments,"1,851,933,665","904,186,916","947,746,749",48.8,47,1,
-Department of Medical Services and Public Health,,"2,031,628,666","812,552,626","1,219,076,040",40.0,47,1,
-Curative Services,,"183,391,102","72,644,134","110,746,968",39.6,47,1,
-,Curative Services,"183,391,102","72,644,134","110,746,968",39.6,47,1,
-Health Care Financing,,"184,408,000","92,175,000","92,233,000",50.0,47,1,
+Department of Public Service,,"2,056,933,665","979,369,816","1,077,563,849",47.6,47,0,
+Operations and Maintenance,,"205,000,000","75,182,900","129,817,100",36.7,47,0,
+,Use of Goods and Services,"205,000,000","75,182,900","129,817,100",36.7,47,0,
+Salaries and Wages,,"1,851,933,665","904,186,916","947,746,749",48.8,47,0,
+,Personnel Emoluments,"1,851,933,665","904,186,916","947,746,749",48.8,47,0,
+Department of Medical Services and Public Health,,"2,031,628,666","812,552,626","1,219,076,040",40.0,47,0,
+Curative Services,,"183,391,102","72,644,134","110,746,968",39.6,47,0,
+,Curative Services,"183,391,102","72,644,134","110,746,968",39.6,47,0,
+Health Care Financing,,"184,408,000","92,175,000","92,233,000",50.0,47,0,
 ,"Cash Transfers to Health Fa-
-cilities.","152,034,644","84,345,000","67,689,644",55.5,47,1,
+cilities.","152,034,644","84,345,000","67,689,644",55.5,47,0,
 ,"DANIDA Funds disburse-
-ments","15,660,000","7,830,000","7,830,000",50.0,47,1,
+ments","15,660,000","7,830,000","7,830,000",50.0,47,0,
 ,"User fees forgone disburse-
 ments","16,713,356",-,"16,713,356",-,48,0,
 Health Infrastructure,,"240,407,763","14,020,972","226,386,791",5.8,48,0,

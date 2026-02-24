@@ -3,13 +3,13 @@ Program,Sub-program,"Approved Budget
 (Kshs.)","Variance
 (Kshs.)","Absorption Rate
 (%)",page_number,table_index
-County Executive,County Executive,"417,473,336","309,966,017","107,507,31",9 74.2,579,1
+County Executive,County Executive,"417,473,336","309,966,017","107,507,31",9 74.2,579,0
 ,"General Administration and
-Support Services",-,-,-,,579,1
-,County Executive Services,"417,473,336","309,966,017","107,507,31",9 74.2,579,1
+Support Services",-,-,-,,579,0
+,County Executive Services,"417,473,336","309,966,017","107,507,31",9 74.2,579,0
 "County Public Service
-Board",County Public Service Board,-,-,-,,579,1
-,,-,-,-,,579,1
+Board",County Public Service Board,-,-,-,,579,0
+,,-,-,-,,579,0
 "County Assembly Ad-
 ministration","County Assembly Administra-
 tion","853,341,593","304,060,643","549,280,950",35.6,580,0
@@ -188,3 +188,27 @@ Public Service,Public Service,"361,074,480","165,117,804","195,956,676",45.7,583
 ,Public Participation,-,-,-,-,583,0
 ,"Administration of Human Re-
 sources","361,074,480","165,117,804","195,956,676",45.7,583,0
+,Decentralised Unit,"30,708,400","4,206,260","26,502,140",13.7,584,0
+,"Administration of Human Re-
+sources","30,708,400","4,206,260","26,502,140",13.7,584,0
+Public Participation,Public Participation,"12,602,000","1,029,300","11,572,700",8.2,584,0
+,Public Participation,"12,602,000","1,029,300","11,572,700",8.2,584,0
+Conflict Resolution,Conflict Resolution,"24,919,901","3,490,800","21,429,101",14.0,584,0
+,,"24,919,901","3,490,800","21,429,101",14.0,584,0
+"Intergovernmental
+Relations",Intergovernmental Relations,"6,356,624","130,000","6,226,624",2.0,584,0
+,County Executive Services,"6,356,624","130,000","6,226,624",2.0,584,0
+Disaster Management,Disaster Management,"213,719,800","201,792,300","11,927,500",94.4,584,0
+,,"213,719,800","201,792,300","11,927,500",94.4,584,0
+"Service Delivery
+and Performance
+Contracting","Service Delivery and Perfor-
+mance Contracting","7,478,400","652,300","6,826,100",8.7,584,0
+,,"7,478,400","652,300","6,826,100",8.7,584,0
+Governance and Ethics,Governance and Ethics,"10,763,600","352,360","10,411,240",3.3,584,0
+,,"10,763,600","352,360","10,411,240",-,584,0
+ICT,ICT,"83,812,668","22,137,180","61,675,488",26.4,584,0
+,"General Administration & sup-
+port services","83,812,668","22,137,180","61,675,488",26.4,584,0
+,Public Participation,"713,575,546","31,193,930","682,381,616",4.4,584,0
+Grand Total,Grand Total,"11,662,196,313","2,722,986,617","8,070,536,432",23.4,584,0

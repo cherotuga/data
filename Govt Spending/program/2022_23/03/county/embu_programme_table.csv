@@ -9,30 +9,30 @@ Expenditure","Recur-
 rent
 Expendi-
 ture","Development
-Expenditure",96,1
-OFFICE OF GOVERNOR,,,,,,,,96,1
+Expenditure",96,0
+OFFICE OF GOVERNOR,,,,,,,,96,0
 "P1: General Adminis-
 tration Planning and
 Support Services","SP1.1: Manage-
 ment of County
 Affairs (Office of
-Governor)","156,525,723",-,"77,477,106",-,49.5,-,96,1
+Governor)","156,525,723",-,"77,477,106",-,49.5,-,96,0
 "P2: County Leader-
 ship and Coordination","SP2.1: Sub-County
 Administration
-and Field Services","52,175,241",-,"25,825,702",-,49.5,-,96,1
+and Field Services","52,175,241",-,"25,825,702",-,49.5,-,96,0
 ,"SP2.2: Manage-
 ment of County
 Executive Services
 (Office of County
-Secretary)","31,305,145",-,"15,495,421",-,49.5,-,96,1
+Secretary)","31,305,145",-,"15,495,421",-,49.5,-,96,0
 "P3: County
 Leadership and
 Coordination","SP3.1: Public
 Sector Advisory
 Services (Legal,
 Political, and Eco-
-nomic Advisors)","20,870,096",-,"10,330,281",-,49.5,-,96,1
+nomic Advisors)","20,870,096",-,"10,330,281",-,49.5,-,96,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -358,3 +358,34 @@ structure","16,195,852","43,089,209","1,100,824",-,6.8,-,101,0
 ,"SP2.2: Public
 Works","243,362","647,466","16,541",-,6.8,-,101,0
 Sub Total,,"17,542,800","46,672,775","1,192,375",-,6.8,-,101,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recur-
+rent
+Expendi-
+ture","Development
+Expenditure",102,0
+EMBU - FINANCING LOCALLY LED CLIMATE ACTION PROGRAM,,,,,,,,102,0
+"P: 1: General Admin-
+istration Planning and
+Support Services","SP: 1: General
+Administration
+Planning and Sup-
+port Services","4,206,421","16,060,880","1,343,166",-,31.9,-,102,0
+"P2: Environment
+Conservation and
+Management","SP1.2: Manage
+Climate Risks","6,793,579","25,939,120","2,169,280",-,31.9,-,102,0
+Sub Total,,"11,000,000","42,000,000","3,512,446",-,31.9,-,102,0
+COUNTY ASSEMBLY,,,,,,,,102,0
+"P: 1: General Admin-
+istration Planning and
+Support Services","SP: 1: General
+Administration
+Planning and Sup-
+port Services","490,469,650","90,000,000","281,400,001","26,981,251",57.4,30.0,102,0
+P: 1: Legislation,SP: 1: Legislation,"357,479,766",-,"187,600,000",-,52.5,-,102,0
+Sub Total,,"847,949,416","90,000,000","469,000,001","26,981,251",55.3,30.0,102,0
+Grand Total,,"5,052,731,731","2,235,001,405","2,765,209,701","126,042,499",54.7,5.6,102,0

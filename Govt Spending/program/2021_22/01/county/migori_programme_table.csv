@@ -5,25 +5,25 @@ Programme,Sub- Programme,"Approved Budget
 (%)",page_number,table_index
 "Agriculture, Livestock De-
 velopment and Fisheries
-Development",,,,,,228,1
+Development",,,,,,228,0
 "Policy, planning, general
 administration and support
-services (Agriculture)",General administration,"236,433,710","23,834,918","212,598,792",10.1,228,1
+services (Agriculture)",General administration,"236,433,710","23,834,918","212,598,792",10.1,228,0
 ,"Field extension services
-and support Programme","10,947,800",-,"10,947,800",-,228,1
+and support Programme","10,947,800",-,"10,947,800",-,228,0
 ,"Agriculture, research
 training, and infrastruc-
-ture development","2,419,790",-,"2,419,790",-,228,1
+ture development","2,419,790",-,"2,419,790",-,228,0
 ,"Agricultural mechani-
-zation","1,700,000",-,"1,700,000",-,228,1
+zation","1,700,000",-,"1,700,000",-,228,0
 "Crop development and
-management",Crop development,"6,820,400",-,"6,820,400",-,228,1
-External funding,Donor funds,"333,708,021",-,"333,708,021",-,228,1
+management",Crop development,"6,820,400",-,"6,820,400",-,228,0
+External funding,Donor funds,"333,708,021",-,"333,708,021",-,228,0
 "Policy, planning, general
 administration, and sup-
-port services (Fisheries)",General administration,"9,551,744",-,"9,551,744",-,228,1
+port services (Fisheries)",General administration,"9,551,744",-,"9,551,744",-,228,0
 ,"Field extension services
-and support programme","320,000",-,"320,000",-,228,1
+and support programme","320,000",-,"320,000",-,228,0
 "Fisheries development and
 management","Capture fisheries devel-
 opment","6,212,000",-,"6,212,000",-,229,0
@@ -319,3 +319,35 @@ promotion of SMEs ser-
 vices","2,820,000",-,"2,820,000",-,232,0
 "Policy, planning and ad-
 ministrative support",Administrative support,"184,319,025","8,389,942","175,929,083",4.6,232,0
+"Industrial development
+and investment services","Industrial parks and
+infrastructure develop-
+ment","2,088,000",-,"2,088,000",-,233,0
+"Cooperative development
+services","Cooperative develop-
+ment services and pro-
+motion","2,520,000",-,"2,520,000",-,233,0
+,"Cooperative oversight
+and compliance","1,416,000",-,"1,416,000",-,233,0
+Tourism development,"Tourism promotion, in-
+vestment and marketing","2,391,890",-,"2,391,890",-,233,0
+"Trade and markets promo-
+tion and development","Metrological laboratory
+services","3,060,000",-,"3,060,000",-,233,0
+"Alcoholic drinks and drug
+abuse control",Liquor licensing,"3,720,000",-,"3,720,000",-,233,0
+,Sub-total,"202,334,915","8,389,942","193,944,973",4.1,233,0
+Water and Energy,,,,,-,233,0
+"Policy, general administra-
+tion, and support services","Policies and legal
+framework","432,000",-,"432,000",-,233,0
+"Water supply and manage-
+ment services","Urban water supply and
+sewerage","329,167,035",-,"329,167,035",-,233,0
+"General administration,
+planning and support ser-
+vices","General administration,
+policies and legal frame-
+work","63,272,276","3,211,180","60,061,096",5.1,233,0
+,Sub-total,"392,871,311","3,211,180","389,660,131",0.8,233,0
+Grand Total,,"8,829,409,564","582,774,869","8,246,634,695",6.6,233,0

@@ -2,35 +2,35 @@ Programme,Sub-Programme,"Approved Esti-
 mates (Kshs.)","Expenditure
 (Kshs.)",Variance (Kshs.),"Implementation
 Status (%",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,136,1
-Governor's Office,,,,,,136,1
+,,A,B,C=A-B,D=B/A*100,136,0
+Governor's Office,,,,,,136,0
 "County Coordination
-Services",County Coordination Services,"142,296,799","142,038,064","258,736",99.8,136,1
+Services",County Coordination Services,"142,296,799","142,038,064","258,736",99.8,136,0
 "Public Sector Advi-
 sory Services","Economic and Social Advisory
-Service","23,432,859","23,041,351","391,508",98.3,136,1
-Sub Total,,"165,729,658","165,079,415","650,244",99.6,136,1
-Finance And Economic Planning,,,,,,136,1
+Service","23,432,859","23,041,351","391,508",98.3,136,0
+Sub Total,,"165,729,658","165,079,415","650,244",99.6,136,0
+Finance And Economic Planning,,,,,,136,0
 "Administration, Plan-
 ning And Support
-Services.",Administration Services.,"568,782,744","544,331,724","24,451,020",95.7,136,1
+Services.",Administration Services.,"568,782,744","544,331,724","24,451,020",95.7,136,0
 "Administration, Plan-
 ning And Support
 Services.","Monitoring Budget Implementa-
-tion and Reporting","20,678,041","18,756,240","1,921,801",90.7,136,1
+tion and Reporting","20,678,041","18,756,240","1,921,801",90.7,136,0
 "Public Finance Man-
 agement","Budget Formulation Coordina-
-tion and management","36,607,709","35,146,729","1,460,980",96.0,136,1
-Audit Services,County Audit,"8,346,980","6,971,157","1,375,823",83.5,136,1
-Subtotal,,"634,415,474","605,205,850","29,209,624",95.4,136,1
-"Agriculture, Livestock And Fisheries",,,,,,136,1
+tion and management","36,607,709","35,146,729","1,460,980",96.0,136,0
+Audit Services,County Audit,"8,346,980","6,971,157","1,375,823",83.5,136,0
+Subtotal,,"634,415,474","605,205,850","29,209,624",95.4,136,0
+"Agriculture, Livestock And Fisheries",,,,,,136,0
 "Policy, Strategy And
 Management Of Ag-
 riculture","Development of Agricultur-
 al Policy, Legal & Regulatory
-framework.","38,250,822","31,332,327","6,918,495",81.9,136,1
+framework.","38,250,822","31,332,327","6,918,495",81.9,136,0
 "Crop Development
-And Management",Agriculture Extension Services,"366,480,960","110,949,477","255,531,483",30.2,136,1
+And Management",Agriculture Extension Services,"366,480,960","110,949,477","255,531,483",30.2,136,0
 ,,A,B,C=A-B,D=B/A*100,137,0
 "Livestock Resource
 Management And
@@ -106,3 +106,42 @@ vices.","15,387,704","10,807,066","4,580,638",70.2,137,0
 opment And Man-
 agement","Cooperative Advisory & Exten-
 sion Services.","13,372,940","13,209,012","163,928",98.7,137,0
+,,A,B,C=A-B,D=B/A*100,138,0
+"Tourism Develop-
+ment And Marketing",Local Tourism Development.,-,-,-,-,138,0
+,,"88,594,877","76,658,532","11,936,345",86.5,138,0
+ICT And E-Government,,,,,,138,0
+"Information & Com-
+munication Service",News and Information Services,"107,765,110","74,949,878","32,815,232",69.5,138,0
+"Information & Com-
+munication Service","ICT and BPO development ser-
+vices","144,274,635","106,444,666","37,829,969",73.7,138,0
+,,"252,039,745","181,394,544","70,645,201",71.9,138,0
+County Public Service Board,,,,,,138,0
+"Administration Of
+Human Resources
+And Public Service","Establishment, Appointment,
+Discipline and Board Manage-
+ment","72,353,222","49,464,934","22,888,288",68.3,138,0
+,,"72,353,222","49,464,934","22,888,288",68.3,138,0
+Public Service Management,,,,,,138,0
+"Administration Of
+Human Resources
+And Public Service","General Administration, Plan-
+ning and Support Services","60,672,677","39,961,713","20,710,964",65.8,138,0
+"Administration Of
+Human Resources
+And Public Service",Human Resource Development,"238,577,033","227,148,627","11,428,406",95.2,138,0
+,,"299,249,710","267,110,340","32,139,370",89.2,138,0
+,,,,,,138,0
+County Assembly,,,,,,138,0
+"Legislation And Ad-
+ministration Of Hu-
+man Resources And
+Public Service","Administration of Human Re-
+sources and Public Service","14,959,130","14,955,722","3,408",100,138,0
+,"Policy planning, general admin-
+istration and support services","307,323,831","286,662,265","20,661,566",93.3,138,0
+,"Legislative Service and Over-
+sight","400,542,582","400,533,334","9,248",100,138,0
+Grand Total,,"8,746,125,948","6,499,890,001","2,246,235,947",74.3,138,0

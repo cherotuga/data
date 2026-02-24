@@ -8,34 +8,34 @@ Expenditure","Develop-
 ment Ex-
 penditure","Recurrent
 Expenditure","Development
-Expenditure",201,1
+Expenditure",201,0
 "County Assem-
-bly",,,,,,,,201,1
+bly",,,,,,,,201,0
 "Legislation and
 oversight","Legislation and
-oversight","904,732,000",-,"498,311,163",-,16.3,-,201,1
+oversight","904,732,000",-,"498,311,163",-,16.3,-,201,0
 "General
 Administration
 Planning and
 Support Services","General
 Administration
 Planning and
-Support Services","399,051,227","127,000,000","180,133,180",-,18.4,-,201,1
+Support Services","399,051,227","127,000,000","180,133,180",-,18.4,-,201,0
 "Representation
 services","Representation
-services","139,000,000",-,"47,281,195",-,20.4,-,201,1
-,Sub-Total,"1,442,783,227","127,000,000","725,725,538",-,17.3,-,201,1
-County Executive,,,,,,,,201,1
+services","139,000,000",-,"47,281,195",-,20.4,-,201,0
+,Sub-Total,"1,442,783,227","127,000,000","725,725,538",-,17.3,-,201,0
+County Executive,,,,,,,,201,0
 "Leadership &
 Coordination of
 County Admin
 & Departments","General Admin-
 istration and
-Support Services","349,615,988",-,"93,229,438",-,21.1,-,201,1
+Support Services","349,615,988",-,"93,229,438",-,21.1,-,201,0
 ,"Representation
-Services","37,086,506",-,"1,669,576",-,2.7,-,201,1
-,Sub-Total,"386,702,494",-,"94,899,014",-,19.3,-,201,1
--,,,,,,,,201,1
+Services","37,086,506",-,"1,669,576",-,2.7,-,201,0
+,Sub-Total,"386,702,494",-,"94,899,014",-,19.3,-,201,0
+-,,,,,,,,201,0
 "Leadership and
 Administration
 of Human
@@ -46,8 +46,8 @@ Service","Human
 Resource
 development
 and management
-services","85,250,972",-,"17,174,187",-,1.7,-,201,1
-,Sub-Total,"85,250,972",-,"17,174,187",-,1.7,-,201,1
+services","85,250,972",-,"17,174,187",-,1.7,-,201,0
+,Sub-Total,"85,250,972",-,"17,174,187",-,1.7,-,201,0
 ,,"Recurrent Expendi-
 ture","Development
 Expenditure","Recurrent
@@ -196,3 +196,60 @@ support services","802,193,881",-,"325,737,568",-,5.3,-,203,0
 istration","88,476,534",-,"15,470,538",-,3.4,-,203,0
 ,"Other Capital
 Grants & Trans",-,"50,000,000",-,-,-,-,203,0
+,,"Recurrent Expendi-
+ture","Development
+Expenditure","Recurrent
+Expenditure","Develop-
+ment Ex-
+penditure","Recurrent
+Expenditure","Development
+Expenditure",204,0
+,"Improvement
+of Sports Infra-
+structure",-,"136,071,184",-,-,-,-,204,0
+,Sub-Total,"145,406,534","186,071,184","44,551,294",-,13.4,-,204,0
+"Lands, Physical Planning and Housing",,,,,,,,204,0
+"Urban Areas
+Development &
+Administration","Urban Areas Ad-
+ministration and
+Management","191,952,608","186,000,000","37,671,537",-,16.1,-,204,0
+"General Ad-
+ministration,
+Planning and
+Support Services","General admin-
+istration and
+support services","202,649,501",-,"54,777,330",-,2.5,-,204,0
+"Land Use
+Management,
+Valuation & Rat-
+ing and Physical
+Planning","Land Adminis-
+tration services","45,000,000","147,543,092","106,000",-,-,-,204,0
+"Housing and
+Community
+Development","Housing Devel-
+opment",-,"95,281,719",-,"804,634",-,0.8,204,0
+,Sub-Total,"439,602,109","428,824,811","92,554,867","804,634",8.2,0.2,204,0
+"Trade, Tourism, Industry and Co-operative",,,,,,,,204,0
+"Trade, Industri-
+alization, Tour-
+ism, Investments
+and Cooperative
+Development","General Ad-
+ministration,
+Planning and
+Support Services","24,955,000",-,"2,651,260",-,4.6,-,204,0
+,"Trade Ad-
+ministration,
+Development
+and Promotion","103,453,608",-,"11,686,188",-,1.4,-,204,0
+,"Trade and
+Markets",-,"286,665,916",-,"27,074,489",-,9.4,204,0
+,"Tourism
+promotion and
+marketing",-,"16,500,000",-,-,-,-,204,0
+,Industrialization,-,"560,000,000",-,-,-,-,204,0
+,Investment,-,"5,098,576",-,-,-,-,204,0
+,Sub-Total,"128,408,608","868,264,492","14,337,448","27,074,489",-,-,204,0
+,Grand Total,"14,299,840,088","7,271,516,472","5,331,898,693","838,682,140",37.3,11.5,204,0

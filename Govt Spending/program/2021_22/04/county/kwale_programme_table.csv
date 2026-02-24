@@ -2,15 +2,15 @@ Programme,"Approved Budget
 (Kshs.)","Actual Payments
 (Kshs.)",Variance (Kshs.),"Absorption Rate
 (%)",page_number,table_index
-Finance & Economic Planning,,,,,226,1
+Finance & Economic Planning,,,,,226,0
 "Budget formulation, coordination and manage-
-ment","216,983,511","216,759,921","223,590",99.90,226,1
-Audit Services,"271,044,476","255,614,336","15,430,140",94.31,226,1
-General Administration,"640,327,306","559,788,188","80,539,118",87.42,226,1
-Revenue Collection Management,"94,399,740","76,513,758","17,885,982",81.05,226,1
-Public Finance and Accounting Services,"17,263,209","17,230,103","33,106",99.81,226,1
-Procurement Services,"10,267,000","6,867,668","3,399,332",66.89,226,1
-Risk Assurance Services,,,,,226,1
+ment","216,983,511","216,759,921","223,590",99.90,226,0
+Audit Services,"271,044,476","255,614,336","15,430,140",94.31,226,0
+General Administration,"640,327,306","559,788,188","80,539,118",87.42,226,0
+Revenue Collection Management,"94,399,740","76,513,758","17,885,982",81.05,226,0
+Public Finance and Accounting Services,"17,263,209","17,230,103","33,106",99.81,226,0
+Procurement Services,"10,267,000","6,867,668","3,399,332",66.89,226,0
+Risk Assurance Services,,,,,226,0
 Subtotal,"1,250,285,242","1,132,773,974","117,511,268",90.60,227,0
 "Agriculture, Livestock and Fisheries",,,,,227,0
 General administration and support services,"234,500,815","188,385,377","46,115,438",80.33,227,0
@@ -123,3 +123,25 @@ Human Resource Planning,"15,377,376","11,126,212","4,251,164",72.35,228,0
 "Transformation of service delivery in the public
 service","3,735,500","3,716,772","18,728",99.50,228,0
 Compensation to employees,"27,287,043","23,083,792","4,203,251",84.60,228,0
+Human Resource Planning,"2,695,250","2,651,450","43,800",98.37,229,0
+Staff Rationalisation,"3,500,000","3,433,800","66,200",98.11,229,0
+Subtotal,"52,595,169","44,012,026","8,583,143",83.68,229,0
+Public Service & Administration,,,,,229,0
+Audit Services,"233,761,910","232,060,724","1,701,186",99.27,229,0
+General Administration,"77,492,076","59,463,900","18,028,176",76.74,229,0
+County compliance and enforcement,"12,932,500","12,745,495","187,005",98.55,229,0
+Sub County Admin Msambweni,"6,768,000","7,549,178","(781,178)",111.54,229,0
+Sub County Admin Lunga Lunga,"11,744,443","9,144,643","2,599,800",77.86,229,0
+Sub County Admin Matuga,"13,382,650","12,118,764","1,263,886",90.56,229,0
+Sub County Admin Kinango,"12,471,031","8,750,814","3,720,217",70.17,229,0
+County garbage and Cleaning Services,"11,989,134","12,419,011","(429,877)",103.59,229,0
+,"6,898,158","2,846,573","4,051,585",41.27,229,0
+Subtotal,"387,439,902","357,099,102","30,340,800",92.17,229,0
+Kwale Municipality,,,,,229,0
+Personnel Services,"33,347,055","2,732,493","30,614,562",8.19,229,0
+Subtotal,"33,347,055","2,732,493","30,614,562",8.19,229,0
+Diani Municipality,,,,,229,0
+Personnel Services,"400,000",-,"400,000",-,229,0
+,"27,394,004","11,894,900","15,499,104",43.42,229,0
+Subtotal,"27,794,004","11,894,900","15,899,104",42.80,229,0
+Grand Total,"12,754,829,385","9,777,093,959","2,977,735,426",76.65,229,0

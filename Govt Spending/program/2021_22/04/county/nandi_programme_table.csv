@@ -2,37 +2,37 @@ Programme,Sub- Programme,"Approved Budget
 (Ksh)","Actual Payments
 (Ksh)",Variance,"Absorption
 (%)",page_number,table_index
-County Executive,,,,,,355,1
+County Executive,,,,,,355,0
 "General Administration
 and Planning","General Administration
-and Support services","638,347,158","613,107,223","25,239,935",96.0,355,1
-,Sub total,"638,347,158","613,107,223","25,239,935",96.0,355,1
-Physical Infrastructure,Physical Infrastructure,"58,300,000","1,485,178","56,814,822",2.5,355,1
-,Sub total,"58,300,000","1,485,178","56,814,822",2.5,355,1
+and Support services","638,347,158","613,107,223","25,239,935",96.0,355,0
+,Sub total,"638,347,158","613,107,223","25,239,935",96.0,355,0
+Physical Infrastructure,Physical Infrastructure,"58,300,000","1,485,178","56,814,822",2.5,355,0
+,Sub total,"58,300,000","1,485,178","56,814,822",2.5,355,0
 "Finance and Economic Plan-
-ning",,,,,,355,1
+ning",,,,,,355,0
 Finance and Accounting,"General Administration
-and Support services","604,888,378","593,248,751","11,639",98.1,355,1
-,Sub total,"604,888,378","593,248,751","11,639",98.1,355,1
+and Support services","604,888,378","593,248,751","11,639",98.1,355,0
+,Sub total,"604,888,378","593,248,751","11,639",98.1,355,0
 Revenue,"Revenue Collection and
-Management",-,"1,833,493","(1,833,493)",-,355,1
-,Sub total,-,"1,833,493","(1,833,493)",-,355,1
+Management",-,"1,833,493","(1,833,493)",-,355,0
+,Sub total,-,"1,833,493","(1,833,493)",-,355,0
 "Devolved Units and Special
-Programmes",,,,,,355,1
+Programmes",,,,,,355,0
 Sub-County Administration,"Administrative & Support
-of Human Resources","80,165,685","64,146,540","16,019,145",80.0,355,1
-,Sub total,"80,165,685","64,146,540","16,019,145",80.0,355,1
+of Human Resources","80,165,685","64,146,540","16,019,145",80.0,355,0
+,Sub total,"80,165,685","64,146,540","16,019,145",80.0,355,0
 Town Administration Section,"Administration and Sup-
-port of Human Services","196,821,516","116,872,449","79,949,067",59.4,355,1
-,Sub total,"196,821,516","116,872,449","79,949,067",59.4,355,1
-Health and Sanitation,,,,,,355,1
+port of Human Services","196,821,516","116,872,449","79,949,067",59.4,355,0
+,Sub total,"196,821,516","116,872,449","79,949,067",59.4,355,0
+Health and Sanitation,,,,,,355,0
 Public Health and Sanitation,"Health Service Delivery
-Administration Services","2,863,677,844","2,814,543,357","49,134,517",98.3,355,1
-,Sub total,"2,863,677,844","2,814,543,357","49,134,517",98.3,355,1
-Curative Health Services,Physical Planning,"539,446,273","344,328,695","195,117,578",63.8,355,1
-,Sub total,"539,446,273","344,328,695","195,117,578",63.8,355,1
+Administration Services","2,863,677,844","2,814,543,357","49,134,517",98.3,355,0
+,Sub total,"2,863,677,844","2,814,543,357","49,134,517",98.3,355,0
+Curative Health Services,Physical Planning,"539,446,273","344,328,695","195,117,578",63.8,355,0
+,Sub total,"539,446,273","344,328,695","195,117,578",63.8,355,0
 "Agriculture, Livestock
-and Fisheries",,,,,,355,1
+and Fisheries",,,,,,355,0
 "Agriculture and Crop
 Production","Administration and Gen-
 eral Support services","272,298,844","257,064,395","15,234,449",94.4,356,0
@@ -88,3 +88,11 @@ and Support Services","52,941,161","44,142,668","8,798,493",83.4,356,0
 Public Service and Labour,,,,,,356,0
 ,"Administration and Sup-
 port of Human Resources","42,421,494","37,392,500","5,228,994",87.7,356,0
+County Assembly,,,,,,357,0
+Administrative Section,"Administration and Sup-
+port Services","65,000,000","55,053,722","9,946,278",84.7,357,0
+,Sub total,"65,000,000","55,053,722","9,946,278",84.7,357,0
+County Assembly Service Board,"County Assembly Service
+Board","669,452,972","654,835,131","14,617,841",97.8,357,0
+,Sub total,"669,452,972","654,835,131","14,617,841",97.8,357,0
+Grand Total,,"8,965,549,809","7,610,112,916","1,357,270,386",84.9,357,0

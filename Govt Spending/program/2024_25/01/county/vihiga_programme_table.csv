@@ -2,23 +2,23 @@ Programme,Sub-Programme,"Approved Estimates FY
 2024/25",col_3,"Actual Expenditure as of 30
 September 2024",col_5,"Absorption Rate
 (%)",col_7,page_number,table_index
-,,Recurrent,Development,Recurrent,Development,Rec,Dev,611,1
+,,Recurrent,Development,Recurrent,Development,Rec,Dev,611,0
 "Administration,
 Planning and Sup-
-port Service",,"945,872,006","528,942,946","80,996,206","8,415,486",23,7,611,1
-,Administrative Service,"936,258,606","528,942,946","80,641,476","8,415,486",24,7,611,1
-,Research and Development,"9,613,400",,"354,730",-,4,!,611,1
+port Service",,"945,872,006","528,942,946","80,996,206","8,415,486",23,7,611,0
+,Administrative Service,"936,258,606","528,942,946","80,641,476","8,415,486",24,7,611,0
+,Research and Development,"9,613,400",,"354,730",-,4,!,611,0
 "Livestock Develop-
 ment and Manage-
-ment",,"5,041,000","29,820,002",-,,-,-,611,1
+ment",,"5,041,000","29,820,002",-,,-,-,611,0
 ,"Veterinary Services and
-Extension","4,541,000","3,500,000",-,,-,-,611,1
-,Livestock Extension,"500,000","8,000,000",-,,-,-,611,1
-,Value Chain Development,,"18,320,002",-,,!,-,611,1
+Extension","4,541,000","3,500,000",-,,-,-,611,0
+,Livestock Extension,"500,000","8,000,000",-,,-,-,611,0
+,Value Chain Development,,"18,320,002",-,,!,-,611,0
 "Fisheries Develop-
 ment and Manage-
-ment",,"3,541,000","14,000,000",-,,-,-,611,1
-,Promotion of Fish Farming,"3,541,000","14,000,000",-,,-,-,611,1
+ment",,"3,541,000","14,000,000",-,,-,-,611,0
+,Promotion of Fish Farming,"3,541,000","14,000,000",-,,-,-,611,0
 ,,Recurrent,Development,Recurrent,Development,Rec,Dev,612,0
 "Crop Development
 and Management",,"7,950,000","4,500,000",-,,-,-,612,0
@@ -145,3 +145,13 @@ port Service",,"100,977,562",-,-,,-,,613,0
 1003004860,,"13,665,000","51,500,000","842,800","13,319,019",6,26,613,0
 ,Water Supply Management,"9,830,000","50,500,000","842,800","13,319,019",9,26,613,0
 ,Waste Water Management,"3,835,000","1,000,000",-,,-,-,613,0
+,,Recurrent,Development,Recurrent,Development,Rec,Dev,614,0
+1004004860,,"12,535,000","15,000,000","3,346,400",,27,-,614,0
+,"Environmental Protection
+and Conservation","12,535,000","15,000,000","3,346,400",,27,-,614,0
+1005004860,,"4,910,000","11,500,000","140,000",,3,-,614,0
+,Farm Forest Management,"3,310,000","7,500,000","140,000",,4,-,614,0
+,"Natural Resources manage-
+ment","1,600,000","4,000,000",-,,-,-,614,0
+,,,,,,,,614,0
+,GRAND TOTAL,"4,394,295,430","2,101,601,766","632,021,314","93,677,840",14,6,614,0

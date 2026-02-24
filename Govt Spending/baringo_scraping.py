@@ -35,15 +35,20 @@ class HealthBudgetAnalyzer:
             print("Loading semantic similarity model...")
             self.model = SentenceTransformer('all-MiniLM-L6-v2')
         
-        # Health reference texts for semantic similarity
+        # Health reference texts for semantic similarity - Enhanced with maternal/child health
         self.health_references = [
             "healthcare services medical treatment",
-            "hospital administration clinical services", 
+            "hospital administration clinical services",
             "preventive health public health programs",
             "curative medical care rehabilitation",
             "health infrastructure medical facilities",
             "primary healthcare community health",
-            "health administration medical staff"
+            "health administration medical staff",
+            # Maternal & Child Health references:
+            "maternal health child health family planning",
+            "maternity services immunisation vaccinati  on",
+            "reproductive health pregnancy care newborn",
+            "mama packs antenatal postnatal care"
         ]
         
         # Use provided embeddings or create new ones
@@ -53,15 +58,52 @@ class HealthBudgetAnalyzer:
             print("Creating health reference embeddings...")
             self.health_embeddings = self.model.encode(self.health_references)
         
-        # Keywords for quick screening
+        # Keywords for quick screening - Enhanced with maternal & child health terms
         self.obvious_health_keywords = [
-            'health', 'medical', 'hospital', 'curative', 'rehabilitative', 
-            'preventive', 'promotive', 'clinical', 'clinic'
+            'health', 'medical', 'hospital', 'curative', 'rehabilitative',
+            'preventive', 'promotive', 'clinical', 'clinic',
+            # Maternal & Child Health additions:
+            'maternal', 'maternity', 'child', 'children', 'paediatric', 'pediatric',
+            'family planning', 'immunisation', 'immunization', 'vaccination', 'vaccine',
+            'mama', 'mother', 'infant', 'newborn', 'pregnancy', 'antenatal', 'postnatal'
         ]
-        
+
+        # Compound health keywords for multi-word terms
+        self.compound_health_keywords = [
+            'family planning',
+            'maternal health',
+            'child health',
+            'reproductive health',
+            'mama packs',
+            'immunisation services',
+            'immunization services',
+            'vaccination programme',
+            'vaccination program',
+            'maternity services',
+            'antenatal care',
+            'postnatal care'
+        ]
+
+        # Compound non-health keywords for multi-word terms (highest veto priority)
+        self.compound_non_health_keywords = [
+            'early childhood development',
+            'children total',
+            'child development',
+            'child protection',
+            'child welfare',
+            'animal vaccination',
+            'livestock vaccination',
+            'veterinary services',
+            'animal health services',
+            'child care services'
+        ]
+
         self.obvious_non_health_keywords = [
-            'agriculture', 'livestock', 'roads', 'trade', 'industrial', 
-            'land', 'urban development', 'crop', 'fisheries'
+            'agriculture', 'livestock', 'roads', 'trade', 'industrial',
+            'land', 'urban development', 'crop', 'fisheries', 'education',
+            'animal',
+            # Enhanced education-related terms
+            'ecd', 'ecde', 'polytechnic', 'vocational', 'school'
         ]
 
         # Subtotal keywords
@@ -136,9 +178,14 @@ class HealthBudgetAnalyzer:
         self.data[self.programme_col] = self.data[self.programme_col].replace('', np.nan)
         self.data[self.programme_col] = self.data[self.programme_col].fillna(method='ffill')
 
+        # Standardize programme and sub-programme text for clean display
+        print("Standardizing programme and sub-programme text...")
+        self.data[self.programme_col] = self.data[self.programme_col].apply(self._standardize_text_for_display)
+        self.data[self.subprogramme_col] = self.data[self.subprogramme_col].apply(self._standardize_text_for_display)
+
         # Create clean versions of budget columns (now handled in setup methods)
         # Budget columns and data flags are created in _setup_rec_dev_columns() or _setup_simple_columns()
-        
+
         # NEW: Normalize programme subtotals for cross-quarter compatibility
         self._normalize_programme_subtotals()
         
@@ -1122,10 +1169,27 @@ class HealthBudgetAnalyzer:
                 })
                 continue
         
-            # Step 2: Check for obvious NON-HEALTH keywords first (veto power)
+            # Step 2a: Check for compound NON-HEALTH keywords first (highest veto power)
             combined_text_normalized = self._normalize_programme_text(combined_text)
             non_health_found = False
-        
+
+            # Check compound non-health phrases first
+            for keyword in self.compound_non_health_keywords:
+                if keyword in combined_text_normalized:
+                    classifications.append({
+                        'index': idx,
+                        'classification': 'NOT_HEALTH',
+                        'method': 'COMPOUND_NON_HEALTH_VETO',
+                        'confidence': 0.95,
+                        'text': combined_text
+                    })
+                    non_health_found = True
+                    break
+
+            if non_health_found:
+                continue
+
+            # Step 2b: Check for obvious NON-HEALTH keywords (veto power)
             for keyword in self.obvious_non_health_keywords:
                 if keyword in combined_text_normalized:
                     classifications.append({
@@ -1225,7 +1289,81 @@ class HealthBudgetAnalyzer:
         text = ' '.join(text.split())
         return text.strip()
 
-    
+    def _standardize_text_for_display(self, text):
+        """Standardize text for clean display in Excel output (preserves capitalization)"""
+        if pd.isna(text):
+            return ''
+
+        # Convert to string
+        text = str(text)
+
+        # Fix hyphenated line breaks: "Administra-\ntion" -> "Administration"
+        text = re.sub(r"-\s*\n\s*", "", text)
+
+        # Replace line breaks/tabs with single space
+        text = re.sub(r"[\r\n\t]+", " ", text)
+
+        # Fix common spacing issues
+        text = text.replace(' ,', ',')  # Remove space before comma
+        text = text.replace('  ', ' ')  # Collapse double spaces
+
+        # Standardize title case for common patterns
+        # Handle "Programme N:" patterns
+        text = re.sub(r'programme\s+(\d+):', lambda m: f'Programme {m.group(1)}:', text, flags=re.IGNORECASE)
+        text = re.sub(r'programme\s+(\d+)\s*\n', lambda m: f'Programme {m.group(1)} ', text, flags=re.IGNORECASE)
+
+        # Collapse multiple spaces after all replacements
+        text = ' '.join(text.split())
+
+        # Title case for common health terms (preserves acronyms)
+        def smart_title_case(match_text):
+            """Apply title case but preserve common acronyms and special patterns"""
+            # Common acronyms to preserve (case-insensitive check)
+            acronyms = ['ICT', 'HIV', 'AIDS', 'TB', 'FIF', 'IT', 'LAN', 'COVID', 'WHO', 'UN']
+
+            # Split by spaces while preserving special separators
+            words = match_text.split()
+            result = []
+
+            for word in words:
+                # Handle words with slashes (e.g., "HIV/AIDS")
+                if '/' in word:
+                    parts = word.split('/')
+                    capitalized_parts = []
+                    for part in parts:
+                        clean_part = re.sub(r'[^\w]', '', part)  # Remove punctuation for checking
+                        if clean_part.upper() in acronyms:
+                            capitalized_parts.append(part.upper())
+                        else:
+                            capitalized_parts.append(part.capitalize())
+                    result.append('/'.join(capitalized_parts))
+                # Handle words in parentheses (e.g., "(FIF)")
+                elif re.match(r'\(([A-Za-z]+)\)', word):
+                    inner = re.match(r'\(([A-Za-z]+)\)', word).group(1)
+                    if inner.upper() in acronyms:
+                        result.append(f'({inner.upper()})')
+                    else:
+                        result.append(word.capitalize())
+                # Preserve standalone acronyms
+                elif word.upper() in acronyms:
+                    result.append(word.upper())
+                # Preserve Roman numerals
+                elif re.match(r'^[IVX]+$', word.upper()):
+                    result.append(word.upper())
+                # Title case everything else
+                else:
+                    result.append(word.capitalize())
+
+            return ' '.join(result)
+
+        # Apply smart title casing
+        text = smart_title_case(text)
+
+        # Fix comma-capitalization after title casing (handles "Administration,planning")
+        text = re.sub(r',([a-z])', lambda m: f', {m.group(1).upper()}', text)
+
+        return text.strip()
+
     def _is_explicit_health_programme(self, programme):
         """Check if programme is explicitly health-related with flexible matching"""
         programme_normalized = self._normalize_programme_text(programme)
@@ -1321,13 +1459,24 @@ class HealthBudgetAnalyzer:
     
 
     def _quick_keyword_screen(self, text, idx):
-        """Enhanced keyword screening with administration-aware logic"""
+        """Enhanced keyword screening with maternal/child health and compound keyword support"""
         row = self.data.loc[idx]
-    
+
         # Normalize text to handle line breaks and formatting issues
         text_normalized = self._normalize_programme_text(text)
-    
-        # Check for obvious health keywords (unchanged)
+
+        # Check for compound health keywords first (higher priority for multi-word terms)
+        for keyword in self.compound_health_keywords:
+            if keyword in text_normalized:
+                return {
+                    'index': idx,
+                    'classification': 'HEALTH',
+                    'method': 'KEYWORD_HEALTH',
+                    'confidence': 0.95,  # Higher confidence for compound matches
+                    'text': text
+                }
+
+        # Check for obvious health keywords
         for keyword in self.obvious_health_keywords:
             if keyword in text_normalized:
                 return {

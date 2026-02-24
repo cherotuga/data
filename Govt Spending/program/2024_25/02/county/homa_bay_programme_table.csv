@@ -5,13 +5,13 @@ Expenditure
 (Kshs)","Absorp-
 tion rate
 (%)",page_number,table_index
-Department of Finance and Economic Planning,,,,,,164,1
+Department of Finance and Economic Planning,,,,,,164,0
 "General administration
 and support services","Staff Remuneration and Welfare
-Support Services","451,893,111","223,754,172","359,390,967",20.5,164,1
+Support Services","451,893,111","223,754,172","359,390,967",20.5,164,0
 ,"General Logistics, Coordination
-and Asset Management Services","172,735,098","38,955,376","164,443,339",4.8,164,1
-,Subtotal,"624,628,209","262,709,548","523,834,306",16.1,164,1
+and Asset Management Services","172,735,098","38,955,376","164,443,339",4.8,164,0
+,Subtotal,"624,628,209","262,709,548","523,834,306",16.1,164,0
 "Planning, Budgeting and
 Development Coordina-
 tion Services","Economic planning and develop-
@@ -508,3 +508,18 @@ Services",Policy and Planning Services,"705,831",-,"705,831",-,172,0
 development services","6,556,056","1,300,000","5,256,056",19.8,172,0
 ,"Administration and Support
 Services","5,571,733",-,"5,571,733",-,172,0
+"Public Works and Infra-
+structure Improvement
+Services",Subtotal,"12,833,620","1,300,000","11,533,620",10.1,173,0
+,"Transport Infrastructure Improve-
+ments","19,800,000",-,"19,800,000",-,173,0
+,"Public facilities improvement
+services",-,-,-,-,173,0
+,Subtotal,"19,800,000",-,"19,800,000",-,173,0
+"Housing and Urban De-
+velopment Services","Environmental Management
+Services","5,000,000",-,"5,000,000",-,173,0
+,Land Use Management,-,-,-,-,173,0
+,Subtotal,"5,000,000",-,"5,000,000",-,173,0
+,Total,"37,633,620","1,300,000","36,333,620",3.5,173,0
+GRAND TOTAL,,"11,876,978,601","4,372,626,922","7,504,351,679",36.8,173,0

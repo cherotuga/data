@@ -2,9 +2,9 @@ Programme,Sub- Programme,"Approved Budget
 (Ksh)","Actual Payments
 (Ksh)","Variance
 (Kshs.)",Absorption (%),page_number,table_index
-COUNTY ASSEMBLY,,,,,,222,1
+COUNTY ASSEMBLY,,,,,,222,0
 "Legislation and Repre-
-sentation",Legislation,"456,774,801.06","26,298,000.70","430,476,800.3",6 5.76%,222,1
+sentation",Legislation,"456,774,801.06","26,298,000.70","430,476,800.3",6 5.76%,222,0
 legislative Oversight,Oversight,"247,715,982.34","29,863,210.00","217,852,772.34",12.06%,223,0
 "General Admin, Plan-
 ning and Support",General Administration,"304,169,585.60","27,838,789.30","276,330,796.30",9.15%,223,0
@@ -134,3 +134,18 @@ Sports Development,Sports Development,"37,000,000.00",-,"37,000,000.00",0.00%,22
 "Arts and Culture Devel-
 opment","Arts and Culture Develop-
 ment","27,426,211.28",-,"27,426,211.28",0.00%,224,0
+Total,,"193,445,282.28","18,637,884.60","174,807,397.68",9.63%,225,0
+DEPARTMENT: COUNTY PUBLIC SERVICE BOARD,,,,,,225,0
+"Human Resource Man-
+agement","Human Resource Manage-
+ment","45,198,021.68",-,"45,198,021.68",0.00%,225,0
+Total,,"45,198,021.68",-,"45,198,021.68",0.00%,225,0
+"DEPARTMENT: ENVIRONMENT, NATURAL RESOURCES & CLIMATE CHANGE",,,,,,225,0
+General Administration,General Administration,"50,147,867.00","6,591,863.95","43,556,003.05",13.14%,225,0
+"Environmental Man-
+agemental and climate
+change mitigation plans","Environmental Manage-
+mental and climate change
+mitigation plans","11,600,000.00",,"11,600,000.00",0.00%,225,0
+Total,,"61,747,867.00","6,591,863.95","55,156,003.05",10.68%,225,0
+GRAND TOTAL,,"11,300,645,778.26","1,322,997,330.87","9,977,648,447.39",11.71%,225,0

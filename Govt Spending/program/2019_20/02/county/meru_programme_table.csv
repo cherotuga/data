@@ -1,23 +1,23 @@
 Programme,Sub- Programme,Approved Budget (Kshs),"Actual Payments
 (Kshs)",Variance,"Absorption
 (%)",page_number,table_index
-HEALTH SERVICE,,,,,,209,1
+HEALTH SERVICE,,,,,,209,0
 "Preventive and Promotive Health
-Care Services",Preventive Services,"25,652,122",-,"25,652,122",-,209,1
-,Promotive health care,-,-,0.00,-,209,1
-,Sub total,"25,652,122",,,,209,1
-Curative Health,Curative health care services,"721,075,173","1141,042,255","580,032,918",19.6,209,1
-,Tertiary care,,,,,209,1
-,Sub total,,,,,209,1
+Care Services",Preventive Services,"25,652,122",-,"25,652,122",-,209,0
+,Promotive health care,-,-,0.00,-,209,0
+,Sub total,"25,652,122",,,,209,0
+Curative Health,Curative health care services,"721,075,173","1141,042,255","580,032,918",19.6,209,0
+,Tertiary care,,,,,209,0
+,Sub total,,,,,209,0
 "General Administration and
 Planning","General Administration and
-Planning","2,594,105,378","1,240,747,603","1,353,357,775",47.8,209,1
-,Sub total,,,,,209,1
-OFFICE OF THE GOVERNOR,,,,,,209,1
+Planning","2,594,105,378","1,240,747,603","1,353,357,775",47.8,209,0
+,Sub total,,,,,209,0
+OFFICE OF THE GOVERNOR,,,,,,209,0
 "General Administration and
 Planning","General Administration and
-Planning","105,043,999","59,154,261.30","45,889,737.70",56.3,209,1
-Communication and Events,Communication and Events,"25,650,000","6,590,000","19,060,000",25.7,209,1
+Planning","105,043,999","59,154,261.30","45,889,737.70",56.3,209,0
+Communication and Events,Communication and Events,"25,650,000","6,590,000","19,060,000",25.7,209,0
 "Disaster Management, Rescue
 and Emergency","Disaster Management, Res-
 cue and Emergency","18,200,000","6,441,250","11,758,750",35.4,210,0
@@ -94,3 +94,53 @@ County Enforcement Service,"County Law Enforcement
 Service","2,030,000",-,"2,030,000",-,210,0
 Human Resource Management,"Human Resource Manage-
 ment","820,353,506","142,674,424.70","677,679,081.30",17.4,210,0
+"Legal Representation and Adviso-
+ry Service","Legal Representation and Ad-
+visory Service","157,800,353","87,000,000","69,840,353",55.7,211,0
+"Town Management & Adminis-
+tration","Town Management & Ad-
+ministration","12,007,393","3,554,219","8,453,174",29.6,211,0
+"ROAD, TRANSPORT AND ENERGY",,,,,,211,0
+"General Administration and
+Planning","General Administration and
+Planning","68,879,845","30,743,817.35","38,136,027.65",44.6,211,0
+Electrification and Street Lighting,"Electrification and Street
+Lighting","32,400,155","3,539,539","28,860,616",10.9,211,0
+Road Transport,Road Transport,"983,816,212","157,574,297","826,241,915",16.0,211,0
+"TRADE, INVESTMENT, INDUSTRIALIZATION, TOURISM AND COOPERATIVE DEVELOPMENT",,,,,,211,0
+"General Administration and
+Planning","General Administration and
+Planning","49,800,000","26,536,146.50","23,263,853.50",53.3,211,0
+Trade Development & Promotion,"Trade Development & Pro-
+motion","109,124,044","4,998,752","104,125,292",4.6,211,0
+Cooperative Development,Cooperative Development,"20,000,000","4,979,682","15,020,318",24.9,211,0
+"Tourism Development and Pro-
+motion","Tourism Development and
+Promotion","37,580,000","3,790,849","33,789,151",10.1,211,0
+YOUTH AFFAIRS AND SPORT,,,,,,211,0
+"General Administration and
+Planning","General Administration and
+Planning","31,200,000","14,242,166.65","16,957,833.55",45.6,211,0
+Youth Affairs,Youth Affairs,"73,537,156","17,836,971","4355,700,185",24.3,211,0
+Sport Development,Sport Development,"78,150,000","9,470,400","68,679,600",12.1,211,0
+Arts and Culture Development,"Arts and Culture Develop-
+ment","26,500,000","12,603,740","13,896,260",47.6,211,0
+COUNTY PUBLIC SERVICE BOARD,,,,,,211,0
+"General Administration and
+Planning","General Administration and
+Planning","25,381,034","12,535,999","12,845,035",49.4,211,0
+"ENVIRONMENT, WILDLIFE AND NATURAL RESOURCE",,,,,,211,0
+"General Administration and
+Planning","General Administration and
+Planning","44,100,000","16,185,511.60","27,914,488.40",36.7,211,0
+"Environment Management and
+Protection","Environment Management
+and Protection","33,400,000",0.00,"33,400,000",0.0,211,0
+COUNTY ASSEMBLY,,,,,,211,0
+"General Administration and
+Planning","General Administration and
+Planning","223,944,036","94,621,942.06","129,322,093.94",42.3,211,0
+Legislative and Representation,"Legislative and Representa-
+tion","536,240,684","215,080,728.54","321,159,955.46",40.1,211,0
+Legislative Oversight,Legislative Oversight,"235,035,280","135,679,328.95","99,355,951.05",57.7,211,0
+Grand Total,,"11,193,652,518","3,493,073,073.55","7,700,579,444.45",31.2,211,0

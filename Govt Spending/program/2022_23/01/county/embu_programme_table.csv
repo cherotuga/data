@@ -3,27 +3,27 @@ Programme,Sub-Programme,"Approved Budget
 ture (Kshs.)",Variance (Kshs.),"Absorp-
 tion
 (Kshs.)",page_number,table_index
-OFFICE OF GOVERNOR,,,,,,90,1
+OFFICE OF GOVERNOR,,,,,,90,0
 "P1: General Administration Plan-
 ning and Support Services","SP1.1: Management of County
-Affairs (Office of Governor)","94,510,072","8,006,176","86,503,895",8.5,90,1
+Affairs (Office of Governor)","94,510,072","8,006,176","86,503,895",8.5,90,0
 "P2: County Leadership and Coor-
 dination","SP2.1: Sub-County Adminis-
-tration and Field Services","31,503,357","2,668,725","28,834,632",8.5,90,1
+tration and Field Services","31,503,357","2,668,725","28,834,632",8.5,90,0
 ,"SP2.2: Management of County
 Executive Services (Office of
-County Secretary)","18,902,014","1,601,235","17,300,779",8.5,90,1
+County Secretary)","18,902,014","1,601,235","17,300,779",8.5,90,0
 "P3: County Leadership and Co-
 ordination","SP3.1: Public Sector Advisory
 Services (Legal, Political, and
-Economic Advisors)","12,601,343","1,067,490","11,533,853",8.5,90,1
-Sub Total,,"157,516,786","13,343,627","144,173,159",8.5,90,1
-COUNTY PUBLIC SERVICE BOARD,,,,,,90,1
+Economic Advisors)","12,601,343","1,067,490","11,533,853",8.5,90,0
+Sub Total,,"157,516,786","13,343,627","144,173,159",8.5,90,0
+COUNTY PUBLIC SERVICE BOARD,,,,,,90,0
 "P1: Administration of Human
 Resources in Public Service","SP1.1: Performance Manage-
-ment & Discipline","5,214,729","750,015","4,464,714",14.4,90,1
+ment & Discipline","5,214,729","750,015","4,464,714",14.4,90,0
 ,"SP1.2: Administration of
-board programmes","7,668,720","1,102,964","6,565,756",14.4,90,1
+board programmes","7,668,720","1,102,964","6,565,756",14.4,90,0
 ,"SP1.3: Recruitment and Selec-
 tion, Career Management, HR
 Policy & Audit","10,736,208","1,544,150","9,192,058",14.4,91,0
@@ -59,12 +59,11 @@ P3: Children Services,"SP3.1: Child Rehabilitation
 and Custody","11,227,934","540,923","10,687,010",4.8,91,0
 "P4: Culture and Cultural Preser-
 vation",SP 4.1 Cultural Preservation,"7,485,289","360,616","7,124,674",4.8,91,0
-Sub Total,,"74,852,892","3,606,156","71,246,736",4.8,91,0
-,,,,,,91,0
-FINANCE AND ECONOMIC PLANNING,,,,,,91,0
-"P1: General Administration
-Planning and Support Services","SP1.1: Administration, Plan-
-ning and Support Services","22,326,885","4,174,246","18,152,640",18.7,91,0
+"Sub Total 74,852,892 3,606,156 71,246,736 4.8",,,,,,91,0
+"FINANCE AND ECONOMIC PLANNING
+P1: General Administration SP1.1: Administration, Plan-
+22,326,885 4,174,246 18,152,640 18.7
+Planning and Support Services ning and Support Services",,,,,,91,0
 "P2:Economic Policy and County
 Planning","SP 2.1: Economic Develop-
 ment Planning and Coordi-

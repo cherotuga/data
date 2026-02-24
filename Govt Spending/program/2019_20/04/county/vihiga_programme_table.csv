@@ -1,6 +1,175 @@
 Program,Sub Programme,Approved Budget,Actual Payments,Variance,"Implementation
 Status",page_number,table_index
-,,(Kshs.),(Kshs.),(Kshs.),(%),400,2
+,,(Kshs.),(Kshs.),(Kshs.),(%),400,0
 "Administration,
 Planning and
-Support Service",,"770,301,309","413,431,401","356,869,908",53.7,400,2
+Support Service",,"770,301,309","413,431,401","356,869,908",53.7,400,0
+,Administrative Service,"807,804,037","413,431,401","394,372,636",51.2,401,0
+,"Research and
+Development","200,000",0,"200,000",0,401,0
+"Livestock
+Development and
+Management",,"24,684,833","16,768,969","7,915,864",67.9,401,0
+,"Veterinary Services and
+Extension","16,280,357","11,779,269","4,501,088",72.4,401,0
+,Livestock Extension,"8,404,476","4,989,700","3,414,776",59.4,401,0
+"Fisheries
+Development and
+Management",,"8,000,000","3,244,365","4,755,635",40.6,401,0
+,"Promotion of Fish
+Farming","8,000,000","3,244,365","4,755,635",40.6,401,0
+"Crop Development
+and Management",,"6,501,076","3,476,858","3,024,218",53.5,401,0
+,Crop Extension,"6,501,076","3,476,858","3,024,218",53.5,401,0
+"Cooperatives
+Development",,"5,000,000","3,985,060","1,014,940",79.7,401,0
+,"Cooperative
+Development Services","5,000,000","3,985,060","1,014,940",79.7,401,0
+"1 Urban and
+Physical Planning
+and Housing
+Services",,"498,361,024","47,518,287","450,842,737",9.5,401,0
+,"Urban and Physical
+Planning","488,361,024","47,518,287","440,842,737",9.7,401,0
+,Housing Development,"10,000,000",0,"10,000,000",0,401,0
+"Administration,
+Planning and
+Support Service",,"553,310,737","333,752,754","219,557,983",60.3,401,0
+,Administrative Service,"553,310,737","333,752,754","219,557,983",60.3,401,0
+"Public Finance
+Management",,"1,000,000",0,"1,000,000",0,401,0
+,Purchase of a trailer,"1,000,000",0,"1,000,000",0,401,0
+"Transport
+Management",,"28,302,400","24,247,658","4,054,742",85.7,401,0
+,"Transport System
+Management","11,900,000","11,899,999",1.4,100,401,0
+,Mechanical Services,"16,402,400","12,347,660","4,054,741",75.3,401,0
+"Infrastructure
+Development",,"1,785,000","1,695,000","90,000",95,401,0
+,Roads Maintenance,"1,785,000","1,695,000","90,000",95,401,0
+"Administration,
+Planning and
+Support Service",,"136,066,977","102,207,942","33,859,035",75.1,401,0
+,Administrative Service,"136,066,977","102,207,942","33,859,035",75.1,401,0
+"Tourism
+Development",,"1,977,264",0,"1,977,264.00",0,401,0
+,"Tourism Promotion and
+Branding","1,977,264",0,"1,977,264",0,401,0
+"Administration,
+Planning and
+Support Service",,"1,194,536,088","986,103,873","208,432,215",82.6,401,0
+,Administrative Service,"280,205,342","84,605,842","195,599,500",30.2,401,0
+,"Human Resource
+Management and
+Development","858,125,535","857,546,868","578,667",99.9,401,0
+,Healthcare Financing,"56,205,211","43,951,163","12,254,048",78.2,401,0
+"Promotive and
+Preventive
+Healthcare Services",,"29,475,181","13,537,064","15,938,117",45.9,401,0
+,Public Health Services,"15,777,497","9,008,064","6,769,433",57.1,401,0
+,"Community Health
+Strategy","6,402,000","953,200","5,448,800",14.9,401,0
+,Health Promotion,"6,465,684","3,436,200","3,029,484",53.1,401,0
+,Reproductive Healthcare,"340,000",0,"340,000",0,401,0
+,"Disease Surveillance and
+Emergency","490,000","139,600","350,400",28.5,401,0
+,Medical services,"287,541,894","111,202,263","176,339,631",38.7,402,0
+,County referral services,"240,000","100,000","140,000",41.7,402,0
+,"Drugs and Other Medical
+Supplies","140,000","58,500","81,500",41.8,402,0
+"Child and Maternal
+Health Care",,"36,893,276","22,690,528","14,202,748",61.5,402,0
+,"Antenatal and Post Natal
+healthcare","1,800,000","100,000","1,700,000",5.6,402,0
+,"Antenatal and Post Natal
+Healthcare","1,240,000","74,771","1,165,229",6,402,0
+,Maternity Services,"32,473,276","21,310,057","11,163,219",65.6,402,0
+,"Newborn, Child and
+Adolescent Health","1,140,000","1,066,000","74,000",93.5,402,0
+,Nutrition Services,"240,000","139,700","100,300",58.2,402,0
+"Administration,
+Planning and
+Support Service",,"366,811,321","279,482,713","87,328,608",76.2,402,0
+,Administrative Service,"366,811,321","279,482,713","87,328,608",76.2,402,0
+"Vocational
+Education and
+Training",,"81,040,800","65,582,710","15,458,090",80.9,402,0
+,"Youth Polytechnic
+Development","81,040,800","65,582,710","15,458,090",80.9,402,0
+"Early Childhood
+Development",,"92,159,930","87,836,686","4,323,244",95.3,402,0
+,ECD Development,"92,159,930","87,836,686","4,323,244",95.3,402,0
+"Administration,
+Planning and
+Support Service",,"1,996,520,302","1,750,103,585","246,416,717",87.7,402,0
+,Administrative Service,"1,945,359,664","1,723,259,416","222,100,248",88.6,402,0
+,County Administration,"32,637,698","15,496,130","12,757,966",47.5,402,0
+,"County Radio
+Information Services","18,522,940","6,964,437","11,558,503",37.6,402,0
+"Public Finance
+Management",,"65,089,672","62,720,845","2,368,827",96.4,402,0
+,"Public Finance
+Management","15,939,787","15,752,430","187,357",98.8,402,0
+,Accounting Services,"9,652,480","8,506,025","1,146,455",88.1,402,0
+,Audit Services,"8,112,129","7,752,055","360,074",95.6,402,0
+,"Budget Formulation
+Coordination","9,397,403","9,327,685","69,718",99.3,402,0
+,Resource Mobilization,"11,804,273","11,794,495","9,778",99.9,402,0
+,"Budget Expenditure
+Management","10,183,600","9,588,155","595,445",94.2,402,0
+"County Planning
+Services",,"11,768,640","11,429,210","339,430",97.1,402,0
+,"Monitoring and
+Evaluation","5,536,620","5,254,965","281,655",94.9,402,0
+,"Coordination of Policy
+Formulation and Plans","6,232,020","6,174,245","57,775",99.1,402,0
+"Coordination
+and Supervisory
+Services",,"400,000",0,"400,000",0,402,0
+,"Performance
+Management","200,000",0,"200,000",0,402,0
+,"Disaster Management
+and Mitigation","200,000",0,"200,000",0,402,0
+,County Executive,"300,000",0,"300,000",0,403,0
+,County Secretary,"5,837,378","1,929,355","3,908,023",33.1,403,0
+,Legal Services,"6,700,000","5,275,814","1,424,186",78.7,403,0
+"Legislation and
+Oversight",,"302,009,425","275,008,662","27,000,763",91.1,403,0
+,"Legislation and
+Oversight","302,009,425","275,008,662","27,000,763",91.1,403,0
+"Administration,
+Planning and
+Support Service",,"108,915,980","70,221,323","38,694,657",64.5,403,0
+,Administrative Service,"107,715,980","69,065,853","38,650,127",64.1,403,0
+,Technical Conferences,"500,000","483,150","16,850",96.6,403,0
+,Elderly Fund,"700,000","672,320","27,680",96,403,0
+,,"89,703,612","54,993,570","34,710,042",61.3,403,0
+,Promotion of Sports,"70,783,112","41,116,870","29,666,242",58.1,403,0
+,"Promotion of Culture
+and Heritage","10,483,900","5,725,000","4,758,900",54.6,403,0
+,Recreation and Arts,"8,436,600","8,151,700","284,900",96.6,403,0
+,,"9,550,000","3,403,200","6,146,800",35.6,403,0
+,Social Protection,"1,150,000","141,200","1,008,800",12.3,403,0
+,"Gender, Children,
+Youth and People with
+Disability","8,400,000","3,262,000","5,138,000",38.8,403,0
+"Administration,
+Planning and
+Support Service",,"195,447,120","121,112,341","74,334,780",62,403,0
+,Administrative Service,"189,947,120","121,112,340","68,834,780",63.8,403,0
+,Financial Services,"5,500,000",0,"5,500,000",0,403,0
+,,"23,009,870","12,212,275","10,797,595",53.1,403,0
+,"Water Supply
+Management","22,009,870","12,212,275","9,797,595",55.5,403,0
+,"Waste Water
+Management","1,000,000",0,"1,000,000",0,403,0
+,,"12,149,669","5,478,250","6,671,419",45.1,403,0
+,"Environmental
+Protection and
+Conservation","12,149,669","5,478,250","6,671,419",45.1,403,0
+,,"3,500,000",0,"3,500,000",0,403,0
+,"Farm Forest
+Management","2,000,000",0,"2,000,000",0,403,0
+,"Natural Resources
+management","1,500,000",0,"1,500,000",0,403,0
+,Grand Total,"6,955,030,778","4,886,427,459","2,068,603,319",70.3,403,0

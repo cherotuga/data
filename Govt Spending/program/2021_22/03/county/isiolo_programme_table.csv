@@ -3,26 +3,26 @@ get (Kshs)","Actual Pay-
 ments (Kshs)",Variance (Kshs.),"Absorption Rate
 (%)",page_number,table_index
 101003510,"Livestock resource management and develop-
-ment","113,509,713","9,020,418","104,489,295",7.9,116,1
-,Livestock Production,"113,509,713","9,020,418","104,489,295",7.9,116,1
-103003510,"Administrative, planning, and support services","50,748,528","6,199,973","44,548,555",12.2,116,1
-,Administration and Support Services,"50,748,528","6,199,973","44,548,555",12.2,116,1
-105003510,Value Addition,"27,672,762","15,200,000","12,472,762",54.9,116,1
-,Veterinary Support Services,"27,672,762","15,200,000","12,472,762",54.9,116,1
+ment","113,509,713","9,020,418","104,489,295",7.9,116,0
+,Livestock Production,"113,509,713","9,020,418","104,489,295",7.9,116,0
+103003510,"Administrative, planning, and support services","50,748,528","6,199,973","44,548,555",12.2,116,0
+,Administration and Support Services,"50,748,528","6,199,973","44,548,555",12.2,116,0
+105003510,Value Addition,"27,672,762","15,200,000","12,472,762",54.9,116,0
+,Veterinary Support Services,"27,672,762","15,200,000","12,472,762",54.9,116,0
 107003510,"Planning and Survey of Urban Areas (Modo-
-gashe and Ol ndonyiro)","24,132,288","1,883,489","22,248,799",7.8,116,1
-,Administration and Planning Services,"24,132,288","1,883,489","22,248,799",7.8,116,1
-109003510,Land Survey and land use planning,"28,766,821","6,885,815","21,881,006",23.9,116,1
-,County land planning and spatial development,"28,766,821","6,885,815","21,881,006",23.9,116,1
-204003510,Public Works,"18,250,840","6,654,639","11,596,201",36.5,116,1
-,Road Improvement,"18,250,840","6,654,639","11,596,201",36.5,116,1
-207003510,Municipal Administration,"70,990,354","40,775,133","30,215,221",57.4,116,1
-,General Administration and Planning,"70,990,354","40,775,133","30,215,221",57.4,116,1
-301003510,Trade development and promotion,"60,935,150","22,655,020","38,280,130",37.2,116,1
+gashe and Ol ndonyiro)","24,132,288","1,883,489","22,248,799",7.8,116,0
+,Administration and Planning Services,"24,132,288","1,883,489","22,248,799",7.8,116,0
+109003510,Land Survey and land use planning,"28,766,821","6,885,815","21,881,006",23.9,116,0
+,County land planning and spatial development,"28,766,821","6,885,815","21,881,006",23.9,116,0
+204003510,Public Works,"18,250,840","6,654,639","11,596,201",36.5,116,0
+,Road Improvement,"18,250,840","6,654,639","11,596,201",36.5,116,0
+207003510,Municipal Administration,"70,990,354","40,775,133","30,215,221",57.4,116,0
+,General Administration and Planning,"70,990,354","40,775,133","30,215,221",57.4,116,0
+301003510,Trade development and promotion,"60,935,150","22,655,020","38,280,130",37.2,116,0
 ,"Entrepreneurship and business management
-training","60,935,150","22,655,020","38,280,130",37.2,116,1
-304003510,Tourism Promotion,"233,605,944","50,471,117","183,134,827",21.6,116,1
-,Tourism Development,"233,605,944","50,471,117","183,134,827",21.6,116,1
+training","60,935,150","22,655,020","38,280,130",37.2,116,0
+304003510,Tourism Promotion,"233,605,944","50,471,117","183,134,827",21.6,116,0
+,Tourism Development,"233,605,944","50,471,117","183,134,827",21.6,116,0
 401003510,Health Preventive and Promotive Services,"12,060,000","7,413,249","4,646,751",61.5,117,0
 ,Preventive and Promotive Health Services,-,"3,750,000","- 3,750,000",-,117,0
 ,"Disease Surveillance and Epidemic prepared-
@@ -136,3 +136,15 @@ gramme) Conditional Grant","120,374,189",-,"120,374,189",-,119,0
 services","19,700,000","1,903,000","17,797,000",9.7,119,0
 ,Empowerment Support Services,"12,000,000",-,"12,000,000",-,119,0
 1002003510,Water Supply and Storage Services,"152,225,167","106,328,780","45,896,387",69.8,119,0
+,Water Supply and Storage,"152,225,167","106,328,780","45,896,387",69.8,120,0
+,Civil Works-Establishment of Dams & Pans,-,-,-,-,120,0
+1003003510,"Conservation of Environment & Natural Re-
+sources","43,806,739","34,519,836","9,286,903",78.8,120,0
+,Environmental Conservation,"43,806,739","34,519,836","9,286,903",78.8,120,0
+,Sub Total,"2,096,309,055","760,928,457","1,335,380,598",36.3,120,0
+72200,,"180,819,594","60,484,862","120,334,732",33.5,120,0
+,Legislative service,"180,819,594","60,484,862","120,334,732",33.5,120,0
+72400,,"267,433,086","86,796,097","180,636,989",32.5,120,0
+,Administration Support Services,"267,433,086","86,796,097","180,636,989",32.5,120,0
+,Infrastructural Development,"102,000,000",-,"102,000,000",-,120,0
+,Grand Total,"6,367,840,135","3,414,433,895","2,953,406,240",53.6,120,0

@@ -1,48 +1,48 @@
 Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs),Absorption (%),page_number,table_index
-"Agriculture, Livestock, Fisheries",,,,,,55,1
+"Agriculture, Livestock, Fisheries",,,,,,55,0
 "General Administration,
 planning and support
-services",Administrative and Support Services,"8,811,476","5,415,420","3,396,056",61.5,55,1
+services",Administrative and Support Services,"8,811,476","5,415,420","3,396,056",61.5,55,0
 ,"Human Resource Management and
-Development.","289,172,958","177,599,578","111,573,380",61.4,55,1
+Development.","289,172,958","177,599,578","111,573,380",61.4,55,0
 ,"Policy, Legal and Regulatory Frame-
-work","2,000,000","1,764,270","235,730",88.2,55,1
-,Planning and financial Management,"2,615,043","1,959,886","655,157",74.9,55,1
-,Sector Coordination,"1,500,000",-,"1,500,000",0,55,1
-,Leadership and Governance,"1,000,000",-,"1,000,000",0,55,1
+work","2,000,000","1,764,270","235,730",88.2,55,0
+,Planning and financial Management,"2,615,043","1,959,886","655,157",74.9,55,0
+,Sector Coordination,"1,500,000",-,"1,500,000",0,55,0
+,Leadership and Governance,"1,000,000",-,"1,000,000",0,55,0
 "Land and Crop Develop-
 ment and Management","Agricultural extension and training
-services","2,340,000",-,"2,340,000",0,55,1
-,Crop production and productivity,"62,631,411",-,"62,631,411",0,55,1
+services","2,340,000",-,"2,340,000",0,55,0
+,Crop production and productivity,"62,631,411",-,"62,631,411",0,55,0
 ,"Soil rehabilitation, protection and con-
-servation","600,000",-,"600,000",0,55,1
-,Value addition and Agro processing,"700,000",-,"700,000",0,55,1
-,Agri nutrition and food utilization,"500,000",-,"500,000",0,55,1
-,Irrigation Extension and training,"600,000",-,"600,000",0,55,1
+servation","600,000",-,"600,000",0,55,0
+,Value addition and Agro processing,"700,000",-,"700,000",0,55,0
+,Agri nutrition and food utilization,"500,000",-,"500,000",0,55,0
+,Irrigation Extension and training,"600,000",-,"600,000",0,55,0
 ,"Irrigation infrastructure development
-and agricultural water storage","10,000,000",-,"10,000,000",0,55,1
+and agricultural water storage","10,000,000",-,"10,000,000",0,55,0
 "Livestock development
 and management","Livestock production extension, Train-
-ing and Information Services","2,896,991",-,"2,896,991",0,55,1
-,Value addition and processing,"80,000,000","29,202,382","50,797,618",36.5,55,1
+ing and Information Services","2,896,991",-,"2,896,991",0,55,0
+,Value addition and processing,"80,000,000","29,202,382","50,797,618",36.5,55,0
 ,"Livestock production value chain de-
 velopment (Dairy ,Poultry, Honey &
-Rabbit value chains)","7,500,000","1,993,331","5,506,669",26.6,55,1
-,Disease and Vector Control,"4,000,000",-,"4,000,000",0,55,1
-,Food Safety And Quality Control,"7,000,000",-,"7,000,000",0,55,1
-,Veterinary Extension Services,"1,000,000",-,"1,000,000",0,55,1
-,Breeding and AI Subsidy programme,"5,000,000",-,"5,000,000",0,55,1
+Rabbit value chains)","7,500,000","1,993,331","5,506,669",26.6,55,0
+,Disease and Vector Control,"4,000,000",-,"4,000,000",0,55,0
+,Food Safety And Quality Control,"7,000,000",-,"7,000,000",0,55,0
+,Veterinary Extension Services,"1,000,000",-,"1,000,000",0,55,0
+,Breeding and AI Subsidy programme,"5,000,000",-,"5,000,000",0,55,0
 "Fisheries development
-and management",Fisheries extension service and training,"2,500,000",-,"2,500,000",0,55,1
+and management",Fisheries extension service and training,"2,500,000",-,"2,500,000",0,55,0
 ,"Fisheries product value-chain develop-
-ment","4,904,380",-,"4,904,380",0,55,1
+ment","4,904,380",-,"4,904,380",0,55,0
 "Cooperatives Develop-
 ment and Management","Cooperatives extension service and
 training (Co-operative Governance
-(Training))","1,950,069",-,"1,950,069",0,55,1
-,Cooperatives Audit Services,"250,000",-,"250,000",0,55,1
+(Training))","1,950,069",-,"1,950,069",0,55,0
+,Cooperatives Audit Services,"250,000",-,"250,000",0,55,0
 ,"Production, Agro processing, value
 addition & Marketing (Input and In-
 frastructural Support to Cooperatives)","28,000,000",-,"28,000,000",0,56,0
@@ -267,3 +267,58 @@ and management",Administrative services,"23,270,614","34,277,525","-11,006,911",
 ,Payment of utilities,"1,040,000",-,"1,040,000",0,58,0
 ,Human Resource Management,"46,696,748","18,318,813","28,377,935",39.2,58,0
 ,Staff training,"2,000,000",-,"2,000,000",0,58,0
+,DHRC Meeting,"1,000,000",-,"1,000,000",0,59,0
+,Staff bonding,"1,200,000",-,"1,200,000",0,59,0
+,Planning and Budgeting,"2,500,000",-,"2,500,000",0,59,0
+,"Development Historical and cultural
+sites","5,925,672",-,"5,925,672",0,59,0
+,Promotion of communities culture,"14,700,000",-,"14,700,000",0,59,0
+,Sports and cultural association,"17,000,000",-,"17,000,000",0,59,0
+,Liquor and Licensing,"2,500,000",-,"2,500,000",0,59,0
+"Gender Equality And
+Empowerment Of Vul-
+nerable Groups",Gender equality framework,"6,500,000",-,"6,500,000",0,59,0
+,Gender empowerment,"4,000,000",-,"4,000,000",0,59,0
+,Gender mainstreaming,"2,000,000",-,"2,000,000",0,59,0
+,Disability mainstreaming,"2,000,000",-,"2,000,000",0,59,0
+"Sports Facility Develop-
+ment and Management",Development of sports facility,"178,616,377","73,997,220","104,619,157",41.4,59,0
+"Sports talent develop-
+ment and management","Sports and talent development estab-
+lished","4,850,004",-,"4,850,004",0,59,0
+"Youth Development and
+Management",Youth development services,"8,700,000",-,"8,700,000",0,59,0
+Total,,"324,499,415","126,593,558","197,905,857",39.0,59,0
+Public Service,,,,-,,59,0
+"General administration
+and support services",Administrative services,"31,016,784","15,652,722","15,364,062",50.5,59,0
+"Human Resource Man-
+agement and Develop-
+ment","Human Resource Management & De-
+velopment","7,391,056","4,489,765","2,901,291",60.7,59,0
+,Ethics governors and national,"8,695,000",-,"8,695,000",0,59,0
+Total,,"47,102,840","20,142,487","26,960,353",42.8,59,0
+Governors & Deputy Governor,,-,,-,0,59,0
+"General Administration,
+Planning and Support
+Services",Feasibility Studies/ advisory services,"1,000,000",-,"1,000,000",0,59,0
+,Human Resource Management,"251,261,866","124,396,869","126,864,998",49.5,59,0
+,Administrative services,"153,241,950","111,413,900","41,828,050",72.7,59,0
+"County Executive Com-
+mittee Affairs","Leadership and Coordination of
+County Departments and Agencies","10,500,000",-,"10,500,000",0,59,0
+"County Strategic and Ser-
+vice Delivery",Staff Management Services.,"24,996,184",-,"24,996,184",0,59,0
+Total,,"441,000,000","235,810,769","205,189,232",53.5,59,0
+County Assembly,,,,,,59,0
+"General Administration,
+Planning and Support
+Services","General Administration, Planning and
+Support Services","594,372,529","219,289,546","375,082,983",36.9,59,0
+Legislation,,"16,153,646","7,511,710","8,641,936",46.5,59,0
+"Representation and out-
+reach services",,"48,533,200","15,798,540","32,734,660",32.6,59,0
+Oversight,,"193,637,940","94,008,675","99,629,265",48.5,59,0
+General infrastructure,,"15,000,000",,"15,000,000",0.0,59,0
+Total,,"867,697,315","336,608,471","531,088,844",38.8,59,0
+Grand Total,,"11,902,328,883","4,171,353,498","7,730,975,385",35.0,59,0

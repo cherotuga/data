@@ -1,36 +1,36 @@
 Programme,Sub-Programme,Approved Estimates FY 2023/24,col_3,"Actual Expenditure as of
 31st December 2023",col_5,Absorption Rate (%),col_7,page_number,table_index
 ,,"Rec Esti-
-mates",Dev Estimates,Rec Exp,Dev Exp,Rec,Dev,179,1
-"Trade, Industrialization and Tourism",,,,,,,,179,1
+mates",Dev Estimates,Rec Exp,Dev Exp,Rec,Dev,179,0
+"Trade, Industrialization and Tourism",,,,,,,,179,0
 "Development of Small
 scale and Medium
 Trade","Other Operating Expenses
-- Other",-,"50,000,000",-,"5,074,780",-,10.1,179,1
+- Other",-,"50,000,000",-,"5,074,780",-,10.1,179,0
 "Trade Development
 and Investment","Modern Market infra-
-structure development",-,"115,800,000",-,"21,930,154",-,18.9,179,1
+structure development",-,"115,800,000",-,"21,930,154",-,18.9,179,0
 "Industrial Promotion
-and development",Industrial development,-,"45,000,000",-,-,-,-,179,1
+and development",Industrial development,-,"45,000,000",-,-,-,-,179,0
 ,"Cottage industrial
 development and SME
-development",-,"220,000,000",-,-,-,-,179,1
-Tourism Development,Heritage Tourism,-,"5,000,000",-,-,-,-,179,1
+development",-,"220,000,000",-,-,-,-,179,0
+Tourism Development,Heritage Tourism,-,"5,000,000",-,-,-,-,179,0
 "Fairtrade and consum-
 er protection","Weights and Measures in-
-frastructure development",-,"5,000,000",-,-,-,-,179,1
-Grand Total,,-,"440,800,000",-,"27,004,934",,6.1%,179,1
-"Roads, Public Works & Energy",,,,,,,,179,1
-Major Roads,Bitumen road,-,"463,600,000",-,"199,305,037",-,43.0%,179,1
-RMLF,Road maintenance,-,"62,500,000",-,-,-,-,179,1
-10KM,Gravel road,-,"600,000,000",-,"54,823,367",-,9.1%,179,1
+frastructure development",-,"5,000,000",-,-,-,-,179,0
+Grand Total,,-,"440,800,000",-,"27,004,934",,6.1%,179,0
+"Roads, Public Works & Energy",,,,,,,,179,0
+Major Roads,Bitumen road,-,"463,600,000",-,"199,305,037",-,43.0%,179,0
+RMLF,Road maintenance,-,"62,500,000",-,-,-,-,179,0
+10KM,Gravel road,-,"600,000,000",-,"54,823,367",-,9.1%,179,0
 Bridges,"Bridge and culvert instal-
-lation",-,"16,170,000",-,"9,220,280",-,57.0%,179,1
-Other Infrastructure,,-,"166,977,000",-,-,-,-,179,1
-Sub-Total,,-,"1,309,247,000",-,"263,348,684",,20.1%,179,1
-Health Services,,,,,,,,179,1
+lation",-,"16,170,000",-,"9,220,280",-,57.0%,179,0
+Other Infrastructure,,-,"166,977,000",-,-,-,-,179,0
+Sub-Total,,-,"1,309,247,000",-,"263,348,684",,20.1%,179,0
+Health Services,,,,,,,,179,0
 401024810,"Community Health
-Strategy","254,371,825",-,"16,246,357",-,6.4,-,179,1
+Strategy","254,371,825",-,"16,246,357",-,6.4,-,179,0
 ,,"Rec Esti-
 mates",Dev Estimates,Rec Exp,Dev Exp,Rec,Dev,180,0
 401034810,"Disease Surveillance and
@@ -143,3 +143,10 @@ ing Centres (ATC)",Bukura recurrent,"5,956,382",,-,-,-,-,181,0
 Semi-Autonomous Gov-
 ernment Agencies",-,"10,000,000",-,"1,834,749",-,18.3,181,0
 ,Sub-Total,"5,956,382","10,000,000",-,"1,834,749",-,18.3,181,0
+,,"Rec Esti-
+mates",Dev Estimates,Rec Exp,Dev Exp,Rec,Dev,182,0
+Irrigation,Irrigation recurrent,"10,397,005",,"512,787",-,4.9,-,182,0
+,"Other Infrastructure and
+Civil Works",,"18,756,630",-,"4,100,554",-,21.9,182,0
+,Sub-Total,"10,397,005","18,756,630","512,787","4,100,554",4.9,21.9,182,0
+Grand Total,,"157,466,388","1,222,579,238","44,357,574","250,041,143",28.2,20.5,182,0

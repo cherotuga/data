@@ -2,38 +2,38 @@ Programme,Sub-Programme,"Approved Estimates
 (Kshs.)",col_3,"Actual Expenditure
 (Kshs.)",col_5,"Absorption Rate
 (%)",col_7,page_number,table_index
-,,Recurrent,Development,Recurrent,Development,Rec,Dev,571,1
-Department of the County Assembly,,,,,,,,571,1
-Programme 1.,,"801, 348, 339","544, 762, 151","579, 515, 669","87, 162, 679",,,571,1
-,S.P. 2. Legislation,"324, 904, 421",-,"228, 260, 784",-,70,-,571,1
-,S.P. 3. Oversight,"43, 100, 000",-,"37, 296, 000",-,87,-,571,1
+,,Recurrent,Development,Recurrent,Development,Rec,Dev,571,0
+Department of the County Assembly,,,,,,,,571,0
+Programme 1.,,"801, 348, 339","544, 762, 151","579, 515, 669","87, 162, 679",,,571,0
+,S.P. 2. Legislation,"324, 904, 421",-,"228, 260, 784",-,70,-,571,0
+,S.P. 3. Oversight,"43, 100, 000",-,"37, 296, 000",-,87,-,571,0
 ,"S.P 4. Staff management
-and development","444, 412, 838","544, 762, 151","313, 958, 885","87, 162, 679",71,16,571,1
-,Sub Total,"801, 348, 339","544, 762, 151","579, 515, 669","87, 162, 679",72,16,571,1
-Department of Finance and Economic Planning,,,,,,,,571,1
-Programme 3.,,"864, 756, 557","58, 973, 185","464, 033, 733",-,,,571,1
-,S.P. 1. Financial services,"16, 327, 000",-,"8, 955, 137",-,55,-,571,1
+and development","444, 412, 838","544, 762, 151","313, 958, 885","87, 162, 679",71,16,571,0
+,Sub Total,"801, 348, 339","544, 762, 151","579, 515, 669","87, 162, 679",72,16,571,0
+Department of Finance and Economic Planning,,,,,,,,571,0
+Programme 3.,,"864, 756, 557","58, 973, 185","464, 033, 733",-,,,571,0
+,S.P. 1. Financial services,"16, 327, 000",-,"8, 955, 137",-,55,-,571,0
 ,"S.P. 2. Administration
 planning, revenue &
-accounting","659, 918, 159","58, 973, 185","369, 160, 632","20, 536, 440",56,35,571,1
-,S.P. 3. Procurement,"10, 754, 630",-,"6, 281, 294",-,58,-,571,1
-,S.P. 4. Budget services,"102, 239, 223",-,"47, 461, 799",-,46,-,571,1
+accounting","659, 918, 159","58, 973, 185","369, 160, 632","20, 536, 440",56,35,571,0
+,S.P. 3. Procurement,"10, 754, 630",-,"6, 281, 294",-,58,-,571,0
+,S.P. 4. Budget services,"102, 239, 223",-,"47, 461, 799",-,46,-,571,0
 ,"S.P. 5. Internal Audit
-Services","8, 139, 329",-,"3, 759, 270",-,46,-,571,1
+Services","8, 139, 329",-,"3, 759, 270",-,46,-,571,0
 ,"S.P. 6. Economic planning
-services","28, 772, 329",-,"12, 679, 996",-,44,-,571,1
+services","28, 772, 329",-,"12, 679, 996",-,44,-,571,0
 ,"S.P. 7. Economic Planning
-Services","27, 881, 426",-,"10, 876, 537",-,39,-,571,1
-,S.P. 9. Public participation,"8, 324, 461",-,"3, 135, 068",-,38,-,571,1
-,Sub-Total,"864, 756, 557","58, 973, 185","464, 033, 733","20, 536, 440",54,35,571,1
-Department of Health Services.,,,,,,,,571,1
-Programme 1.,,"2,253,339,757",-,"1,008,258,212",-,,,571,1
+Services","27, 881, 426",-,"10, 876, 537",-,39,-,571,0
+,S.P. 9. Public participation,"8, 324, 461",-,"3, 135, 068",-,38,-,571,0
+,Sub-Total,"864, 756, 557","58, 973, 185","464, 033, 733","20, 536, 440",54,35,571,0
+Department of Health Services.,,,,,,,,571,0
+Programme 1.,,"2,253,339,757",-,"1,008,258,212",-,,,571,0
 ,"S.P. 1. General administra-
-tion & planning","1,725,523,280",-,"671, 243, 639",-,39,-,571,1
+tion & planning","1,725,523,280",-,"671, 243, 639",-,39,-,571,0
 ,"S.P. 2. Curative healthcare
-services","191, 190, 963",-,"144, 373, 284",-,76,-,571,1
+services","191, 190, 963",-,"144, 373, 284",-,76,-,571,0
 ,"S.P. 3. Preventive, promo-
-tive & rehabilitative","114, 889, 848",-,"63, 934, 635",-,56,-,571,1
+tive & rehabilitative","114, 889, 848",-,"63, 934, 635",-,56,-,571,0
 ,,Recurrent,Development,Recurrent,Development,Rec,Dev,572,0
 ,"S.P. 5. Facility improve-
 ment fund","98, 360, 771",-,"59, 933, 447",-,61,-,572,0
@@ -135,3 +135,27 @@ opment","3, 730, 538",-,"1, 842, 170",-,49,-,573,0
 "Department of Tourism, culture, sports and arts.",,,,,,,,573,0
 Programme 1.,,-,"153, 889, 004",-,"116, 622, 432",-,-,573,0
 ,S.P. 5. Sports,-,"153, 889, 004",-,"116, 622, 432",-,76,573,0
+,,Recurrent,Development,Recurrent,Development,Rec,Dev,574,0
+Programme 2.,,"128, 946, 347",-,"80, 975, 736",-,,,574,0
+,"S.P. 3. General administra-
+tion, planning","78, 691, 818",-,"48, 082, 405",-,33,-,574,0
+,"S.P. 4. Communication
+services","21, 854, 529",-,"15, 020, 236",-,28,-,574,0
+,S.P. 5. Wildlife Services,"28, 400, 000",-,"17, 873, 094",-,38,-,574,0
+,Sub total,"128, 946, 347","153, 889, 004","80, 975, 736","116, 622, 432",63,76,574,0
+Siaya municipality,,,,,,,,574,0
+Programme 6.,,"47, 434, 778","48, 140, 671","9, 530, 030","13, 283, 000",-,-,574,0
+,"S.P. 6. General administra-
+tion, planning","47, 434, 778","48, 140, 671","9, 530, 030","13, 283, 000",20,28,574,0
+,Sub total,"47, 434, 778","48, 140, 671","9, 530, 030",-,20,28,574,0
+Bondo municipality,,,,,,,,574,0
+Programme 6.,,"28, 841, 170","14, 607, 520","5, 552, 355","3, 820, 781",,,574,0
+,"S.P. 6. General administra-
+tion, planning","28, 841, 170","14, 607, 520","5, 552, 355","3,820, 781",19,26,574,0
+,Sub total,"28, 841, 170","14, 607, 520","5, 552, 355","3, 820, 781",19,26,574,0
+Ugunja municipality,,,,,,,,574,0
+Programme 6.,,"23, 060, 647","15, 038, 880","5, 581, 974",-,,,574,0
+,"S.P. 6. General administra-
+tion, planning","23, 060, 647","15, 038, 880","5, 581, 974",-,24,0,574,0
+,Sub total,"23, 060, 647","15, 038, 880","5, 581, 974",-,24,0,574,0
+Grand Total,,"6,073,307,294","4,874,826,184","3,515,508,878","1,776,777,609",58,36,574,0

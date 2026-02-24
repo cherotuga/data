@@ -7,16 +7,16 @@ June 2023
 (Kshs.)",col_6,"Absorption
 Rate (%)",col_8,page_number,table_index,"Approved Estimates
 (Kshs.)"
-,,,,Dev,Rec,Dev,Rec,Dev,100,1,
-,,,,,,,,,100,1,
+,,,,Dev,Rec,Dev,Rec,Dev,100,0,
+,,,,,,,,,100,0,
 "Agriculture
 and Irrigation","General admin-
 istration and
 support services","General ad-
 ministration
 and support
-services","99,199,387","541,430,254","83,870,731","329,789,302",84.5,60.9,100,1,
-,,,,,,,,,100,1,
+services","99,199,387","541,430,254","83,870,731","329,789,302",84.5,60.9,100,0,
+,,,,,,,,,100,0,
 "Livestock
 Production,
 Fisheries and
@@ -26,8 +26,8 @@ istration and
 support services","General ad-
 ministration
 and support
-services","95,356,098",-,"67,947,723",-,71.3,-,100,1,
-,,,,,,,,,100,1,
+services","95,356,098",-,"67,947,723",-,71.3,-,100,0,
+,,,,,,,,,100,0,
 ,,,,Dev,Rec,Dev,Rec,Dev,101,0,Rec
 "Trade, Tourism,
 Co-operative
@@ -108,3 +108,63 @@ support services","General ad-
 ministration
 and support
 services",,"89,077,879","70,899,281","45,360,476",92.0,50.9,101,0,"77,059,204"
+,,,,Dev,Rec,Dev,Rec,Dev,102,0,Rec
+,,,,,,,,,102,0,
+"Finance and
+Economic
+Planning","General admin-
+istration and
+support services","General ad-
+ministration
+and support
+services",,-,"157,999,354",-,97.5,-,102,0,"162,039,456"
+,"Financial Man-
+agement","Financial
+Management",,-,"61,664,576",-,86.7,-,102,0,"71,144,179"
+,"General ad-
+ministration,
+planning and
+support services","General ad-
+ministration,
+planning
+and support
+services",,-,"8,444,520",-,88.3,-,102,0,"9,562,542"
+,,,,,,,,,102,0,
+"County Public
+Service Board","General ad-
+ministration,
+planning and
+support services","General ad-
+ministration,
+planning
+and support
+services",,"2,500,000","44,383,094","2,492,725",98.7,99.7,102,0,"44,980,938"
+,,,,,,,,,102,0,
+"Office of Gov-
+ernor","General ad-
+ministration,
+planning and
+support services","General ad-
+ministration,
+planning
+and support
+services",,-,"189,913,789",-,93.4,-,102,0,"203,237,177"
+,,,,,,,,,102,0,
+"County Assem-
+bly","Legislation and
+Representation","Legislation
+and Repre-
+sentation",,-,"262,026,338",-,96.7,-,102,0,"271,078,235"
+,"Legislative
+Oversight","Legislative
+Oversight",,-,"46,678,800",-,100.0,-,102,0,"46,679,450"
+,"General Ad-
+ministration,
+Planning and
+Support Ser-
+vices","General Ad-
+ministration,
+Planning
+and Support
+Services",,-,"406,426,875",,97.8,-,102,0,"415,434,652"
+Total,,,,"2,264,898,059","3,769,503,206","1,390,643,910",94.4,61.4,102,0,"3,991,288,162"

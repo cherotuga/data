@@ -7,18 +7,18 @@ Expenditure","Recurrent De
 Expenditure E
 %","velopment
 xpenditure
-%",628,1
-Programme 1-COUNTY EXECUTIVE,,,,,,,628,1
+%",628,0
+Programme 1-COUNTY EXECUTIVE,,,,,,,628,0
 "SP 1 - (General Administration,
-Planning and Support Services)",416.73,113.37,384.88,109.49,92,96,628,1
-SP 2 -(County Public service Board,15.84,-,14.85,-,94,-,628,1
-SP 3 -(County Executive Affairs),37.31,-,34.70,-,93,-,628,1
+Planning and Support Services)",416.73,113.37,384.88,109.49,92,96,628,0
+SP 2 -(County Public service Board,15.84,-,14.85,-,94,-,628,0
+SP 3 -(County Executive Affairs),37.31,-,34.70,-,93,-,628,0
 "SP 4-(Liaison and Intergovernmental
-service)",21.85,-,20.80,-,95,-,628,1
-TOTAL,491.73,113.37,455.23,109.49,93,96,628,1
-Programme 2 - FINANCE &ECONOMIC PLANNING,,,,,,,628,1
+service)",21.85,-,20.80,-,95,-,628,0
+TOTAL,491.73,113.37,455.23,109.49,93,96,628,0
+Programme 2 - FINANCE &ECONOMIC PLANNING,,,,,,,628,0
 "SP 1(General Administration,
-Planning and Support Services",226.18,35.38,223.57,20.01,99,56,628,1
+Planning and Support Services",226.18,35.38,223.57,20.01,99,56,628,0
 ,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -133,3 +133,41 @@ TOTAL,107.57,63.40,101.31,34.52,94,54,630,0
 "Programme 12 - COUNTY PUBLIC SERVICE, ICT AND DECENTRALISED UNITS",,,,,,,630,0
 "SP 1 - (General Administration, Plan-
 ning and Support Services)",385.99,5.00,366.85,4.99,95,99,630,0
+,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure
+%","Development
+Expenditure
+%",631,0
+SP 2-(Human Resource),13.29,-,12.45,-,94,-,631,0
+SP 3-(Legal Services),11.82,-,8.16,-,69,-,631,0
+SP 4 - (Records Management),16.60,-,13.68,-,82,-,631,0
+SP 5- (Communication Services),4.20,-,4.10,-,98,-,631,0
+"SP 6 - (ICT Infrastructure Connec-
+tivity)",28.18,-,18.41,-,65,-,631,0
+SP 7 - (Field Administration),15.48,-,14.04,-,91,-,631,0
+TOTAL,475.55,5.00,437.70,5.00,92,-,631,0
+Programme 13 -SPECIAL PROGRAMMES AND DIRECTORATES,,,,,,,631,0
+"SP 1 - (General Administration, Plan-
+ning and Support Services)",19.59,-,18.85,-,96,-,631,0
+SP 2 -(Dairy Development),-,-,-,-,-,-,631,0
+SP 3-(Cash crop production),-,-,-,-,-,-,631,0
+"SP 4-(Investment and Cooperative
+development)",-,-,-,-,-,-,631,0
+"SP 5 - (Emergency and disaster
+response)",42.88,-,36.76,-,86,-,631,0
+"SP 6 -(Peace building and reconcili-
+ation)",19.10,-,18.03,-,94,-,631,0
+"SP 7- ( Resource mobilization and
+Coordination)",2.73,-,2.73,-,100,-,631,0
+SP 8(Gender and special needs),7.84,-,6.95,-,89,-,631,0
+TOTAL,92.15,-,83.31,-,90,-,631,0
+Programme 14 -COUNTY ASSEMBLY,,,,,,,631,0
+"SP 1 - (General Administration, Plan-
+ning and Support Services)",405.19,115.91,402.18,100.72,99,-,631,0
+SP 2 -(Legislation and Representation),264.46,-,262.86,-,99,-,631,0
+SP 3-(Staff Affairs and development),50.50,-,50.49,-,100,-,631,0
+TOTAL,720.15,115.91,715.53,100.72,9,86,631,0

@@ -102,3 +102,30 @@ Total,-,"5,030,248,645.90","1,321,416,518.30","3,708,832,127.60",26,285,0
 "DEPARTMENT: 'ROADS, TRANSPORT & ENERGY",,,,,,285,0
 "General Administra-
 tion-Roads",General Administration-Roads,"592,470,127.00","250,000.00","592,220,127.00",0,285,0
+,,A,B,C=A-B,D=B/A*100,286,0
+Energy,Energy,"24,590,814.00","250,000.00","24,340,814.00",1,286,0
+Total,-,"617,060,941.00","500,000.00","616,560,941.00",0,286,0
+"DEPARTMENT: 'TRADE, TOURISM & COOPERATIVES DEVELOPMENT",,,,,,286,0
+Headquarters,Headquarters,-,-,-,0,286,0
+Co-operatives Development,Co-operatives Development,"40,628,097.00","200,000.00","40,428,097.00",0,286,0
+Tourism Development,Tourism Development,"55,000,000.00","150,000.00","54,850,000.00",0,286,0
+Trade Development,Trade Development,"80,000,000.00","150,000.00","79,850,000.00",0,286,0
+Total,-,"175,628,097.00","500,000.00","175,128,097.00",0,286,0
+DEPARTMENT: 'YOUTH AFFAIRS & SPORTS,,,,,,286,0
+General Administration,General Administration,-,-,-,0,286,0
+Youth Affairs,Youth Affairs,"161,650,000.00","150,000.00","161,500,000.00",0,286,0
+Sports Development,Sports Development,"40,000,000.00","150,000.00","39,850,000.00",0,286,0
+"Arts and Culture
+Development",Arts and Culture Development,"35,000,000.00","200,000.00","34,800,000.00",1,286,0
+Total,-,"236,650,000.00","500,000.00","236,150,000.00",0,286,0
+DEPARTMENT: COUNTY PUBLIC SERVICE BOARD,,,,,,286,0
+"Human Resource Manage-
+ment",Human Resource Management,"30,000,000.00","250,000.00","29,750,000.00",1,286,0
+Total,-,"30,000,000.00","250,000.00","29,750,000.00",1,286,0
+"DEPARTMENT: ENVIRONMENT, NATURAL RESOURCES & CLIMATE CHANGE",,,,,,286,0
+General Administration,General Administration,"45,500,592.37","250,000.00","45,250,592.37",1,286,0
+,"Environmental Managemental and
+climate change mitigation plans","31,600,000.00","1,699,000.00","29,901,000.00",5,286,0
+Total,,"77,100,592.37","1,949,000.00","75,151,592.37",3,286,0
+"COUNTY TOTAL BUD-
+GET",,"10,204,300,370.41","1,676,810,301.90","8,527,490,068.51",16,286,0

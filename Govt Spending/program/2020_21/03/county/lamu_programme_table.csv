@@ -2,50 +2,50 @@ Programme,Sub- Programme,"Approved Budget
 (Ksh)","Actual Payments
 (Ksh)",Variance (Kshs.),"Absorption Rate
 (%)",page_number,table_index
-Department County Assembly,,,,,,190,1
+Department County Assembly,,,,,,190,0
 County Assembly,"P.1 Administra-
 tion, planning and
-support services.","201,237,120","94,361,964","106,875,157",46.90,190,1
+support services.","201,237,120","94,361,964","106,875,157",46.90,190,0
 ,"P.2 Legislation and
-Oversight","198,762,880","78,290,824","120,472,056",39.40,190,1
-,Development,"120,000,000","2,737,552","117,262,448",2.30,190,1
-,Subtotal,"520,000,000","175,390,340","344,609,661",33.70,190,1
-Department County Executive,,,,,,190,1
+Oversight","198,762,880","78,290,824","120,472,056",39.40,190,0
+,Development,"120,000,000","2,737,552","117,262,448",2.30,190,0
+,Subtotal,"520,000,000","175,390,340","344,609,661",33.70,190,0
+Department County Executive,,,,,,190,0
 County Executive,"P 1: Executive
-Services","349,758,249","213,186,713","136,571,536",61.00,190,1
+Services","349,758,249","213,186,713","136,571,536",61.00,190,0
 ,"P.2 Office of the
 Governor & Dep-
-uty Governor","27,645,940","13,405,731","14,240,209",48.50,190,1
-,Development,"105,996,000",-,"105,996,000",0.00,190,1
-,Subtotal,"483,400,189","226,592,444","256,807,745",46.90,190,1
-Department Finance,,,,,,190,1
+uty Governor","27,645,940","13,405,731","14,240,209",48.50,190,0
+,Development,"105,996,000",-,"105,996,000",0.00,190,0
+,Subtotal,"483,400,189","226,592,444","256,807,745",46.90,190,0
+Department Finance,,,,,,190,0
 "Finance, Economy And Strategic Planning","3213000101 Head-
-quarters","108,564,736","67,930,511","40,634,225",62.60,190,1
+quarters","108,564,736","67,930,511","40,634,225",62.60,190,0
 ,"3213000401
 Budget, Economic
-& Financial","9,554,900","3,365,255","6,189,645",35.20,190,1
-,Development,"4,297,382",-,"4,297,382",0.00,190,1
-,Subtotal,"122,417,018","71,295,766","51,121,252",58.20,190,1
-Department Agriculture & Irrigation,,,,,,190,1
+& Financial","9,554,900","3,365,255","6,189,645",35.20,190,0
+,Development,"4,297,382",-,"4,297,382",0.00,190,0
+,Subtotal,"122,417,018","71,295,766","51,121,252",58.20,190,0
+Department Agriculture & Irrigation,,,,,,190,0
 Agriculture & Irrigation,"3214000201
 Directorate of
-Agriculture &","51,006,370","35,826,816","15,179,554",70.20,190,1
-,Extension Services,,,,,190,1
+Agriculture &","51,006,370","35,826,816","15,179,554",70.20,190,0
+,Extension Services,,,,,190,0
 ,"3214000701 Crop
 Productivity and
-Output","15,487,030","3,427,248","12,059,782",22.10,190,1
+Output","15,487,030","3,427,248","12,059,782",22.10,190,0
 ,"3214000901
 Conditional
 Grants (KCSAP &
-ASDSP)","52,248,686","331,800","51,916,886",0.60,190,1
-,Development,"260,582,998","4,862,657","255,720,341",1.90,190,1
-,Subtotal,"379,325,084","44,448,521","334,876,563",11.70,190,1
-"Department Land, Physical Planning",,,,,,190,1
+ASDSP)","52,248,686","331,800","51,916,886",0.60,190,0
+,Development,"260,582,998","4,862,657","255,720,341",1.90,190,0
+,Subtotal,"379,325,084","44,448,521","334,876,563",11.70,190,0
+"Department Land, Physical Planning",,,,,,190,0
 "Land, Physical Planning","3215000101 Head-
-quarters","26,138,961","13,192,308","12,946,653",50.50,190,1
-,Development,"128,192,264",-,"128,192,264",0.00,190,1
-,Subtotal,"154,331,225","13,192,308","141,138,917",8.50,190,1
-Department Education,,,,,,190,1
+quarters","26,138,961","13,192,308","12,946,653",50.50,190,0
+,Development,"128,192,264",-,"128,192,264",0.00,190,0
+,Subtotal,"154,331,225","13,192,308","141,138,917",8.50,190,0
+Department Education,,,,,,190,0
 Education,"3216000101 Head-
 quarters","77,625,690","53,435,881","24,189,809",68.80,191,0
 ,"3216000201 Early
@@ -114,3 +114,32 @@ quarters","23,757,400","9,118,574","14,638,826",38.40,191,0
 ,Development,"86,354,910",-,"86,354,910",-,191,0
 ,Subtotal,"110,112,310","9,118,574","100,993,736",8.30,191,0
 Department Public Health Environment and Sanitation,,,,,,191,0
+Public Health Environment and Sanitation,"3225000100
+Headquarters
+Administrative","60,682,106","43,731,012","16,951,095",72.10,192,0
+,"3225000201
+Public Health and
+Sanitation","1,633,190","405,700","1,227,490",24.80,192,0
+,Development,"30,770,304",-,"30,770,304",-,192,0
+,Subtotal,"93,085,600","44,136,712","48,948,889",47.40,192,0
+Department Fisheries Development,,,,,,192,0
+Fisheries Development,"3226000100
+Headquarters
+Administrative","34,016,205","19,046,938","14,969,267",56.00,192,0
+,Development,"26,360,000",-,"26,360,000",0.00,192,0
+,Subtotal,"60,376,205","19,046,938","41,329,267",31.50,192,0
+Department Infrastructure and Energy,,,,,,192,0
+Infrastructure and Energy,"3228000101
+Administration
+Headquarters","32,882,174","22,496,299","10,385,875",68.40,192,0
+,Development,"244,025,839",-,"244,025,839",-,192,0
+,Subtotal,"276,908,013","22,496,299","254,411,714",8.10,192,0
+Department Lamu Municipality,,,,,,192,0
+Lamu Municipality,"3229000101
+Administration
+Headquarters","29,188,532","16,526,623","12,661,909",56.60,192,0
+,"3229000201 KUSP
+Headquarters","48,261,250",-,"48,261,250",0.00,192,0
+,Development,"88,872,538",-,"88,872,538",0.00,192,0
+,Subtotal,"166,322,320","16,526,623","149,795,697",9.90,192,0
+Grand Total,,"4,756,654,041","1,610,532,290","3,141,670,952",33.90,192,0

@@ -7,10 +7,10 @@ Expenditure","Development
 Expenditure","Recurrent
 Expenditure","Develop-
 ment Ex-
-penditure",563,1
-"Agriculture, Livestock",,,,,,,,563,1
+penditure",563,0
+"Agriculture, Livestock",,,,,,,,563,0
 "Crop Devel-
-opment",Crop Diversification,-,"346,041,386",-,"324,075,860",-,93.7,563,1
+opment",Crop Diversification,-,"346,041,386",-,"324,075,860",-,93.7,563,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -150,3 +150,39 @@ Economic Planning,,,,,,,,565,0
 Research and
 Development
 Planning",,-,"11,800,000",-,-,-,-,565,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Develop-
+ment Ex-
+penditure",566,0
+"Adminis-
+trative and
+Support
+Services","Administrative and
+Support Services","43,553,780",-,"42,152,233",-,96.8,-,566,0
+,Sub-Total,"43,553,780","11,800,000","42,152,233",-,96.8,-,566,0
+Municipality Board of Kitale,,,,,,,,566,0
+"Adminis-
+trative And
+Support
+Services","Administrative and
+Support Services","24,492,705","23,039,916","22,617,818",-,-,-,566,0
+,Sub-Total,"24,492,705","23,039,916","22,617,818",-,-,-,566,0
+County Attorney,,,,,,,,566,0
+"Adminis-
+trative and
+Support
+Services","Administrative and
+Support Services","54,157,180",-,"52,599,891",-,97.1,-,566,0
+,Sub-Total,"54,157,180",-,"52,599,891",-,97.1,-,566,0
+County Assembly,,,,,,,,566,0
+"Adminis-
+trative and
+Support
+Services","Administrative and
+Support Services","759,771,133","325,650,000","759,771,133","285,939,756",100,87.8,566,0
+,Sub-Total,"759,771,133","325,650,000","759,771,133","285,939,756",100,87.8,566,0
+Grand Total,,"5,830,719,889","4,354,436,180","5,797,842,140","2,602,683,819",99.4,59.7,566,0

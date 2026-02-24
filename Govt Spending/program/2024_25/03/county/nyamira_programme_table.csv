@@ -3,34 +3,34 @@ Estimates
 (Kshs.)",col_3,"Actual Expenditure
 (Kshs.)",col_5,"Absorption Rate
 (%)",col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,514,1
-Nyamira County Assembly,,,,,,,,514,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,514,0
+Nyamira County Assembly,,,,,,,,514,0
 "Policy planning, general
 administration and sup-
 port services","General administration and
-support services","284,308,536",0,"77,670,818",0,27,0,514,1
+support services","284,308,536",0,"77,670,818",0,27,0,514,0
 ,"Policy planning and Support
-services","89,065,500",0,0,0,0,0,514,1
-,Infrastructure Development,,"98,000,000",0,"30,615,445",0,31,514,1
-Oversight,Oversight,"43,506,030",0,"15,000,000",0,34,0,514,1
+services","89,065,500",0,0,0,0,0,514,0
+,Infrastructure Development,,"98,000,000",0,"30,615,445",0,31,514,0
+Oversight,Oversight,"43,506,030",0,"15,000,000",0,34,0,514,0
 "Legislation and Repre-
 sentation","Legislation and Representa-
-tion","282,882,597",0,"169,452,369",0,60,0,514,1
-,Sub-Total,"699,762,663","98,000,000","262,123,187","30,615,445",37,31,514,1
-County Executive,,,,,,,,514,1
+tion","282,882,597",0,"169,452,369",0,60,0,514,0
+,Sub-Total,"699,762,663","98,000,000","262,123,187","30,615,445",37,31,514,0
+County Executive,,,,,,,,514,0
 "General Administration
 Support Services","General administration sup-
-port services","292,621,030",0,"46,272,033",0,16,0,514,1
+port services","292,621,030",0,"46,272,033",0,16,0,514,0
 ,"Policy development and sup-
-port services","105,534,627",0,"70,978,631",0,67,0,514,1
+port services","105,534,627",0,"70,978,631",0,67,0,514,0
 "Governance & Coordina-
 tion services","County results coordination
-and liaison services","33,721,880",0,7792204,0,23,0,514,1
+and liaison services","33,721,880",0,7792204,0,23,0,514,0
 ,"Intergovernmental & Public
-Relations","24,640,000",0,0,0,0,0,514,1
+Relations","24,640,000",0,0,0,0,0,514,0
 ,"Executive management and
-liaison services","41,316,354",0,19943500,0,48,0,514,1
-,Sub Total,"497,833,891",0,"144,986,368",0,29,0,514,1
+liaison services","41,316,354",0,19943500,0,48,0,514,0
+,Sub Total,"497,833,891",0,"144,986,368",0,29,0,514,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,515,0
 Department of Finance and Economic Planning,,,,,,,,515,0
 Policy and planning,Policy and planning,"6,098,000",0,5500000,0,90,,515,0
@@ -223,3 +223,42 @@ Curative Health Services,"Facility infrastructural
 services",,"35,000,000",,0,0,0,517,0
 ,Sub Total,"1,226,102,127","35,000,000","628,777,812",0,51,0,517,0
 Keroka Municipality Board,,,,,,,,517,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,518,0
+"General administration
+and support services","General administration and
+support services","15,512,809",0,0,0,0,0,518,0
+,Environment services,"1,400,000",0,0,0,0,0,518,0
+"Infrastructural
+development and fire
+safety","Infrastructural development
+and fire safety",200000,"13,000,000",0,0,0,0,518,0
+,Sub Total,"17,112,809","13,000,000",0,0,0,0,518,0
+Nyamira - Revenue Board,,,,,,,,518,0
+"General administration
+and support services","General administration and
+support services","3,622,500",0,"1,000,000",0,28,0,518,0
+"Internal resource
+mobilisation",internal Resource mobilisation,"4,100,000",0,0,0,0,0,518,0
+,Sub Total,"7,722,500",0,"1,000,000",0,13,0,518,0
+Nyamira Disability Board,,,,,,,,518,0
+"General administration
+and support services","General administration and
+support services","4,722,500",0,0,0,0,0,518,0
+,Policy and planning,"1,500,000",0,0,0,0,0,518,0
+,Sub Total,"6,222,500",0,0,0,0,0,518,0
+Nyamira - Investment Cooperation,,,,,,,,518,0
+"General administration
+and support services","General administration and
+support services","2,722,500",0,"1,580,000",0,58,0,518,0
+,Policy and planning services,"5,500,000",0,0,0,0,0,518,0
+,Sub Total,"8,222,500",0,"1,580,000",0,19,0,518,0
+Nyamira Water & Sanitation Company,,,,,,,,518,0
+"General administration
+and support services","General administration and
+support services","2,722,500",0,"2,474,431",0,91,0,518,0
+"Infrastructural
+development and fire
+safety","Infrastructural development
+and fire safety","32,277,500",0,0,0,0,0,518,0
+,Sub Total,"35,000,000",0,"2,474,431",0,7,0,518,0
+,Grand Total,"5,232,290,380","2,870,607,162","2,817,658,521","652,801,772",54,23,518,0

@@ -1,81 +1,124 @@
 Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
-(Kshs)",Variance,"Absorption
-(%)",page_number,table_index,Absorption (%)
-Land Policy and Physical Planning,"Land Policy and Physical
-Planning","118,796,000","16,379,615","102,416,385",13.8,382,0,
-Public Works and Transport Services,"Public Works and Transport
-Services","19,728,100",-,"19,728,100",-,382,0,
-,Sub total,"204,243,326","28,463,230","175,780,096",13.9,382,0,
-WAJWASCO,,,,,,382,0,
-WAJWASCO,WAJWASCO,"416,327,493","41,391,138","374,936,355",9.9,382,0,
-,Sub total,"416,327,493","41,391,138","374,936,355",9.9,382,0,
-COUNTY PUBLIC SERVICE BOARD,,,,,,382,0,
-County Public Service Board Services,"County Public Service Board
-Services","67,259,465","26,481,324","40,778,141",39.4,382,0,
-,,"67,259,465","26,481,324","40,778,141",39.4,382,0,
-MUNICIPALITY,,,,,,382,0,
-Urban Development Services,Urban Development Services,"466,609,262","128,120,000","338,489,262",27.5,382,0,
-,Sub total,"466,609,262","128,120,000","338,489,262",27.5,382,0,
-Grand Total,,"9,666,416,132","3,057,527,433","6,616,941,011",31.6,382,0,
+(Kshs)",Variance,Absorption (%),page_number,table_index
 County Executive,"General Administration ,plan-
-ning and Support Services","418,648,977.03","206,666,122.85","211,982,854.18",,387,0,49.4
-,County Executive affairs,"36,857,399.49","17,457,824.00","19,399,575.49",,387,0,47.4
-,County Public service Board,"5,591,520.00","1,481,784.00","4,109,736.00",,387,0,26.5
-,Field Administration service,"10,515,680.00","5,342,350.00","5,173,330.00",,387,0,50.8
+ning and Support Services","418,648,977.03","206,666,122.85","211,982,854.18",49.4,387,0
+,County Executive affairs,"36,857,399.49","17,457,824.00","19,399,575.49",47.4,387,0
+,County Public service Board,"5,591,520.00","1,481,784.00","4,109,736.00",26.5,387,0
+,Field Administration service,"10,515,680.00","5,342,350.00","5,173,330.00",50.8,387,0
 ,"Liaison and Intergovernmental
-service","12,933,850.48","3,698,282.50","9,235,567.98",,387,0,28.6
+service","12,933,850.48","3,698,282.50","9,235,567.98",28.6,387,0
 "Finance &Economic Plan-
 ning","General Administration ,plan-
-ning and Support Services","204,018,468.41","74,124,636.10","129,893,832.31",,387,0,36.3
-,Treasury Accounting Services,"2,273,440.00","1,955,994.00","317,446.00",,387,0,86.0
+ning and Support Services","204,018,468.41","74,124,636.10","129,893,832.31",36.3,387,0
+,Treasury Accounting Services,"2,273,440.00","1,955,994.00","317,446.00",86.0,387,0
 ,"Supply Chain Management ser-
-vices","3,142,816.00","1,176,180.00","1,966,636.00",,387,0,37.4
-,Resource Mobilization,"7,492,000.00","2,842,690.00","4,649,310.00",,387,0,37.9
-,Internal Audit services,"4,033,600.00","1,764,250.00","2,269,350.00",,387,0,43.7
-,Budget Formulation services,"14,469,479.54","4,861,465.00","9,608,014.54",,387,0,33.6
-,Economic Planning,"61,871,728.06","13,342,694.80","48,529,033.26",,387,0,21.6
-,Project Management,-,-,-,,387,0,-
-,Monitoring and Evaluation,"2,798,000.00","1,855,000.00","943,000.00",,387,0,66.3
+vices","3,142,816.00","1,176,180.00","1,966,636.00",37.4,387,0
+,Resource Mobilization,"7,492,000.00","2,842,690.00","4,649,310.00",37.9,387,0
+,Internal Audit services,"4,033,600.00","1,764,250.00","2,269,350.00",43.7,387,0
+,Budget Formulation services,"14,469,479.54","4,861,465.00","9,608,014.54",33.6,387,0
+,Economic Planning,"61,871,728.06","13,342,694.80","48,529,033.26",21.6,387,0
+,Project Management,-,-,-,-,387,0
+,Monitoring and Evaluation,"2,798,000.00","1,855,000.00","943,000.00",66.3,387,0
 "Roads, Public Works,
 Transport and Infrastruc-
 ture","General Administration ,plan-
-ning and Support Services","54,486,183.23","26,072,958.20","28,413,225.03",,387,0,47.9
-,Road Transport,"172,102,760.75","12,890,561.10","159,212,199.65",,387,0,7.5
-,Public Works,"16,006,546.00","5,216,840.40","10,789,705.60",,387,0,32.6
-,Vehicle Maintenance Unit,-,-,-,,387,0,-
-,Ward Specific Projects,"139,795,936.02","36,185,077.10","103,610,858.92",,387,0,25.9
+ning and Support Services","54,486,183.23","26,072,958.20","28,413,225.03",47.9,387,0
+,Road Transport,"172,102,760.75","12,890,561.10","159,212,199.65",7.5,387,0
+,Public Works,"16,006,546.00","5,216,840.40","10,789,705.60",32.6,387,0
+,Vehicle Maintenance Unit,-,-,-,-,387,0
+,Ward Specific Projects,"139,795,936.02","36,185,077.10","103,610,858.92",25.9,387,0
 Health and Sanitation,"General Administration ,plan-
-ning and Support Services",-,-,-,,387,0,-
-,Preventive Health Services,"92,094,286.61","33,949,098.75","58,145,187.86",,387,0,36.9
-,Kapenguria Referral Hospital,"202,562,790.23","34,825,146.60","167,737,643.63",,387,0,17.2
-,Kacheliba Sub county Hospital,"17,860,000.00","5,220,000.00","12,640,000.00",,387,0,29.2
-,Sigor Sub county Hospital,"16,860,000.00","5,228,000.00","11,632,000.00",,387,0,31.0
-,Chepareria Sub county Hospital,"19,890,000.00","5,270,400.00","14,619,600.00",,387,0,26.5
-,Sanitation,-,-,-,,387,0,-
-,Ward Specific,"145,921,820.30","8,050,916.20","137,870,904.10",,387,0,5.5
+ning and Support Services",-,-,-,-,387,0
+,Preventive Health Services,"92,094,286.61","33,949,098.75","58,145,187.86",36.9,387,0
+,Kapenguria Referral Hospital,"202,562,790.23","34,825,146.60","167,737,643.63",17.2,387,0
+,Kacheliba Sub county Hospital,"17,860,000.00","5,220,000.00","12,640,000.00",29.2,387,0
+,Sigor Sub county Hospital,"16,860,000.00","5,228,000.00","11,632,000.00",31.0,387,0
+,Chepareria Sub county Hospital,"19,890,000.00","5,270,400.00","14,619,600.00",26.5,387,0
+,Sanitation,-,-,-,-,387,0
+,Ward Specific,"145,921,820.30","8,050,916.20","137,870,904.10",5.5,387,0
 "Education and Technical
 Training","General Administration ,plan-
-ning and Support Services","363,880,943.84","134,497,705.00","229,383,238.84",,387,0,37.0
-,ECD Services,"14,481,552.14","523,630.00","13,957,922.14",,387,0,3.6
-,Youth Vocational training,"40,775,680.00","7,397,450.00","33,378,230.00",,387,0,18.1
-,Bursary Fund,"412,000,000.00","231,000,000.00","181,000,000.00",,387,0,56.1
-,Ward specific,"120,040,700.00",-,"120,040,700.00",,387,0,0.0
+ning and Support Services","363,880,943.84","134,497,705.00","229,383,238.84",37.0,387,0
+,ECD Services,"14,481,552.14","523,630.00","13,957,922.14",3.6,387,0
+,Youth Vocational training,"40,775,680.00","7,397,450.00","33,378,230.00",18.1,387,0
+,Bursary Fund,"412,000,000.00","231,000,000.00","181,000,000.00",56.1,387,0
+,Ward specific,"120,040,700.00",-,"120,040,700.00",0.0,387,0
 Agriculture and Irrigation,"General Administration, Plan-
-ning and Support Services","95,332,474.20","39,890,669.15","55,441,805.05",,387,0,41.8
+ning and Support Services","95,332,474.20","39,890,669.15","55,441,805.05",41.8,387,0
 ,"Crop Development and Man-
-agement","217,319,566.25","78,252,210.05","139,067,356.20",,387,0,36.0
+agement","217,319,566.25","78,252,210.05","139,067,356.20",36.0,387,0
 ,"Cash Crop Production (Special
-Programs)","1,042,000.00","475,900.00","566,100.00",,387,0,45.7
-,Ward specific,"12,499,300.00","999,924.00","11,499,376.00",,387,0,8.0
+Programs)","1,042,000.00","475,900.00","566,100.00",45.7,387,0
+,Ward specific,"12,499,300.00","999,924.00","11,499,376.00",8.0,387,0
 Pastoral Economy,"General Administration, Plan-
-ning and Support Services","86,147,851.28","40,835,158.85","45,312,692.43",,387,0,47.4
+ning and Support Services","86,147,851.28","40,835,158.85","45,312,692.43",47.4,387,0
 ,"Livestock production and Range
-Management","71,259,062.00","8,852,154.00","62,406,908.00",,387,0,12.4
-,Livestock Disease management,"10,337,095.00","2,702,000.00","7,635,095.00",,387,0,26.1
-,Fisheries Development,"434,400.00","195,900.00","238,500.00",,387,0,45.1
+Management","71,259,062.00","8,852,154.00","62,406,908.00",12.4,387,0
+,Livestock Disease management,"10,337,095.00","2,702,000.00","7,635,095.00",26.1,387,0
+,Fisheries Development,"434,400.00","195,900.00","238,500.00",45.1,387,0
 ,"Nasukuta Livestock Improve-
-ment Centre","52,287,096.00",-,"52,287,096.00",,387,0,-
-,Ward specific,"29,477,687.00",-,"29,477,687.00",,387,0,-
+ment Centre","52,287,096.00",-,"52,287,096.00",-,387,0
+,Ward specific,"29,477,687.00",-,"29,477,687.00",-,387,0
 ,"Dairy Development (Special
-Programme)","20,642,000.00","241,500.00","20,400,500.00",,387,0,1.2
+Programme)","20,642,000.00","241,500.00","20,400,500.00",1.2,387,0
+"Trade, Industrialization,
+Investment & Cooperative
+Development","General Administration, Plan-
+ning and Support Services","46,028,946.16","19,346,854.05","26,682,092.11",42.0,388,0
+,Cooperative Development,"104,446,644.00","23,367,038.90","81,079,605.10",22.4,388,0
+,"Trade, License and Market De-
+velopment","2,688,800.00","886,114.05","1,802,685.95",33.0,388,0
+,Ward specific,"21,211,968.20",-,"21,211,968.20",-,388,0
+"Lands, Housing, Physical
+Planning and Urban De-
+velopment","General Administration, Plan-
+ning and Support Services","45,328,435.40","20,233,129.60","25,095,305.80",44.6,388,0
+,"Land Policy and Physical Plan-
+ning","1,348,800.00","361,600.00","987,200.00",26.8,388,0
+,Housing Development,"912,000.00","394,600.00","517,400.00",43.3,388,0
+,Urban Development,"37,458,946.00",-,"37,458,946.00",0.0,388,0
+,Kapenguria Municipality,"186,529,609.10","55,016,654.35","131,512,954.75",29.5,388,0
+,Ward specific,"5,708,751.00",-,"5,708,751.00",0.0,388,0
+"Water, Environment and
+Natural Resources","General Administration, Plan-
+ning and Support Services","49,330,524.12","19,316,899.95","30,013,624.17",39.2,388,0
+,Water Supply Services,"122,896,600.00","4,165,800.00","118,730,800.00",3.4,388,0
+,"Environment & Natural Re-
+source Development","137,104,800.00","1,042,020.00","136,062,780.00",0.8,388,0
+,Ward Specific,"116,807,247.00",-,"116,807,247.00",0.0,388,0
+"Youths, Sports, Tourism,
+Gender and Social Servic-
+es.","General Administration, Plan-
+ning and Support Services","29,295,948.64","7,237,220.30","22,058,728.34",24.7,388,0
+,Tourism Development,"4,743,213.10","1,203,430.00","3,539,783.10",25.4,388,0
+,"Gender, Youths and sports De-
+velopment","106,817,937.76","2,145,000.00","104,672,937.76",2.0,388,0
+,Culture and Social Development,"4,929,718.40","826,960.00","4,102,758.40",16.8,388,0
+,Ward Specific,"25,249,200.00","11,300,000.00","13,949,200.00",44.8,388,0
+"County Public Service,
+ICT and Decentralized
+units","General Administration, Plan-
+ning and Support Services","229,702,230.81","100,099,144.95","129,603,085.86",43.6,388,0
+,Human Resource,"1,256,000.00","351,746.00","904,254.00",28.0,388,0
+,Legal Services,"1,536,000.00","640,100.00","895,900.00",41.7,388,0
+,Records Management,"384,000.00","10,200.00","373,800.00",2.7,388,0
+,Communication Services,"720,000.00","243,800.00","476,200.00",33.9,388,0
+,ICT Infrastructure Connectivity,"1,616,422.40","412,000.00","1,204,422.40",25.5,388,0
+"Special Programmes and
+Directorates","General Administration, Plan-
+ning and Support Services","16,004,561.10","2,255,496.75","13,749,064.35",14.1,388,0
+,"Investment and Cooperative de-
+velopment","575,900.00","256,470.00","319,430.00",44.5,388,0
+,"Emergency and disaster re-
+sponse","9,342,000.00","465,000.00","8,877,000.00",5.0,388,0
+,"Peace building and reconcilia-
+tion","5,818,000.00","2,826,591.00","2,991,409.00",48.6,388,0
+,"Resource mobilization and Co-
+ordination","1,350,000.00","625,000.00","725,000.00",46.3,388,0
+,Gender and special needs,"8,640,000.00","1,731,550.00","6,908,450.00",20.0,388,0
+County Assembly,"General Administration, Plan-
+ning and Support Services","432,888,081","135,202,305","297,685,776",31.2,388,0
+,Legislation and Representation,"165,779,054","109,872,649","55,906,405",66.3,388,0
+,Staff Affairs and Development,"125,815,273",-,"125,815,273",-,388,0
+Grand Total,,"6,421,802,100","2,095,158,244","4,326,643,856",32.6,388,0

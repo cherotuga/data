@@ -1,42 +1,42 @@
 Programme,Sub-Programme,"Revised Gross Approved Estimates
 (Kshs.)",col_3,Actual Expenditure (Kshs.),col_5,"Absorption Rate
 (%)",col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,182,1
-Office of the Governor and Deputy Governor,,,,,,,,182,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,182,0
+Office of the Governor and Deputy Governor,,,,,,,,182,0
 "General Administra-
 tion, Planning and
 Support Service","General Administra-
 tion, Planning and
-Support Service","127,027,549",-,"55,970,574",-,44.1,0,182,1
+Support Service","127,027,549",-,"55,970,574",-,44.1,0,182,0
 "Coordination Devolu-
-tion Service",County Executive,"39,810,000",-,"11,752,348",-,29.5,0,182,1
+tion Service",County Executive,"39,810,000",-,"11,752,348",-,29.5,0,182,0
 ,"Intergovernmental
-Relation","23,468,000",-,"8,689,686",-,37,0,182,1
-,County Advisory,"19,465,828",-,"5,837,670",-,30,0,182,1
-,Special Programs,"20,720,000",-,"6,617,410",-,31.9,0,182,1
+Relation","23,468,000",-,"8,689,686",-,37,0,182,0
+,County Advisory,"19,465,828",-,"5,837,670",-,30,0,182,0
+,Special Programs,"20,720,000",-,"6,617,410",-,31.9,0,182,0
 ,"Information,
 Communication and
-Technologies","20,711,000",,"6,459,051",,31.2,0,182,1
-,Sub Total,"251,202,377",-,"95,326,739",-,37.9,0,182,1
-County Public Service Board,,,,,,,,182,1
+Technologies","20,711,000",,"6,459,051",,31.2,0,182,0
+,Sub Total,"251,202,377",-,"95,326,739",-,37.9,0,182,0
+County Public Service Board,,,,,,,,182,0
 "General Administra-
 tion, Planning and
 Support Service","General Administra-
 tion, Planning and
-Support Service","134,820,567",-,"49,548,119",-,36.8,0,182,1
-,Sub-Total,"134,820,567",-,"49,548,119",-,368,0,182,1
-Department of Medical Service and Public Health,,,,,,,,182,1
+Support Service","134,820,567",-,"49,548,119",-,36.8,0,182,0
+,Sub-Total,"134,820,567",-,"49,548,119",-,368,0,182,0
+Department of Medical Service and Public Health,,,,,,,,182,0
 "General Administra-
 tion, Planning and
 Support Service","General Administra-
 tion, Planning and
-Support Service","2,744,241,305",-,"1,458,819,366",-,53.2,0,182,1
+Support Service","2,744,241,305",-,"1,458,819,366",-,53.2,0,182,0
 "Curative and Rehabil-
-itative",Hospital Service,"16,460,500","98,100,000","6,436,062","27,446,450",39.1,28,182,1
+itative",Hospital Service,"16,460,500","98,100,000","6,436,062","27,446,450",39.1,28,182,0
 ,"Health Products and
-Technologies","200,276,176",-,"157,680,706",-,78.7,0,182,1
+Technologies","200,276,176",-,"157,680,706",-,78.7,0,182,0
 ,"Emergency Re-
-sponses","6,582,400",-,"4,317,450",-,65.6,0,182,1
+sponses","6,582,400",-,"4,317,450",-,65.6,0,182,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,183,0
 "Public Health and
 Sanitation","Reproductive Ma-
@@ -245,3 +245,31 @@ Support Service","General Administra-
 tion, Planning and
 Support Service","85,376,381",-,"45,822,072",-,53.7,0,185,0
 Urban Infrastructure,Urban Infrastructure,"3,548,194","225,000,000","2,307,680",-,65,0,185,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,186,0
+"Environmental Man-
+agement and Public
+Health","Environmental Man-
+agement and Public
+Health","11,780,000",-,"5,305,782",-,45,0,186,0
+,Sub Total,"100,704,575","225,000,000","53,435,534",-,53.1,0,186,0
+County Attorney,,,,,,,,186,0
+"General Administra-
+tion, Planning and
+Support Service","General Administra-
+tion, Planning and
+Support Service","141,980,491",-,"93,230,678",-,65.7,0,186,0
+,Sub Total,"141,980,491",-,"93,230,678",-,65.7,0,186,0
+Department of Kitengella Municipality,,,,,,,,186,0
+"General Administra-
+tion, Planning and
+Support Service","General Administra-
+tion, Planning and
+Support Service","36,596,802",-,"23,755,221",-,0,0,186,0
+Urban Infrastructure,Urban Infrastructure,"2,680,000","66,000,000","1,169,095",-,43.6,0,186,0
+"Environmental Man-
+agement and Public
+Health","Environmental Man-
+agement and Public
+Health","4,165,000",-,"625,000",-,15,0,186,0
+,Sub Total,"43,441,802","66,000,000","25,549,316",-,58.8,0,186,0
+Grand Total,,"9,123,907,706","4,068,554,975","4,897,577,739","756,594,252",53.7,18.6,186,0

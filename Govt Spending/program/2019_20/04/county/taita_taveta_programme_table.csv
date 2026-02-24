@@ -1,18 +1,18 @@
 Programme,Sub- Programme,"Approved Bud-
 get (Ksh)","Actual Pay-
 ments (Ksh)",Variance,Absorption (%),page_number,table_index
-0,Default - Non Programmatic,-,"(1,389,014)","1,389,014",-,349,1
+0,Default - Non Programmatic,-,"(1,389,014)","1,389,014",-,349,0
 ,"Administration Planning and Support Ser-
-vices","69,764,884","57,363,067","12,401,817",82.2,349,1
-101013260,Administration Planning and Support Services,"69,764,884","57,363,067","12,401,817",82.2,349,1
-,Infrastructure Development programme,"289,935,925","186,516,009","103,419,916",64.3,349,1
-103013260,Infrastructure Development programme,"289,935,925","186,516,009","103,419,916",64.3,349,1
-,Agricultural Development Programme,"208,900,108","157,595,399","51,304,709",75.4,349,1
-104013260,Agricultural Development Programme,"208,900,108","157,595,399","51,304,709",75.4,349,1
-,Livestock and Fisheries Development,,,,,349,1
-105013260,Livestock and Fisheries Development,,,,,349,1
+vices","69,764,884","57,363,067","12,401,817",82.2,349,0
+101013260,Administration Planning and Support Services,"69,764,884","57,363,067","12,401,817",82.2,349,0
+,Infrastructure Development programme,"289,935,925","186,516,009","103,419,916",64.3,349,0
+103013260,Infrastructure Development programme,"289,935,925","186,516,009","103,419,916",64.3,349,0
+,Agricultural Development Programme,"208,900,108","157,595,399","51,304,709",75.4,349,0
+104013260,Agricultural Development Programme,"208,900,108","157,595,399","51,304,709",75.4,349,0
+,Livestock and Fisheries Development,,,,,349,0
+105013260,Livestock and Fisheries Development,,,,,349,0
 ,"General Administration and support ser-
-vices programme","74,826,791","66,346,318","8,480,473",88.7,349,1
+vices programme","74,826,791","66,346,318","8,480,473",88.7,349,0
 301013260,"General Administration and support services
 programme","74,826,791","66,346,318","8,480,473",88.7,350,0
 ,Trade Development programme.,-,"123,905","(13,006,000)",-,350,0

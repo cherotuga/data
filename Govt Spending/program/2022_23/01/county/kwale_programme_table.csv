@@ -3,35 +3,35 @@ FY 2022/23 (Kshs.)","Actual Expenditure
 Q1 FY 2022/23
 (Kshs.)","Absorption
 Rate (% )",page_number,table_index
-,A,B,D=B/A*100,224,1
-Finance and Economic Planning,,,,224,1
-"Budget formulation, coordination and management (0703023060)","99,078,505.00","7,459,038.25",7.53,224,1
-General Administration (0704043060),"706,545,521.00","16,989,285.75",2.40,224,1
-Revenue Collection Management (0710013060),"32,356,800.00","994,000.00",3.07,224,1
-Public Finance and Accounting Services (0711013060),"20,407,012.00","979,911.00",4.80,224,1
-Procurement Services (0711023060),"11,566,000.00","536,100.00",4.64,224,1
-Risk Assurance Services (0711033060),"18,421,325.00","604,800.00",3.28,224,1
-Personal Services (0704013060),"124,155,265.00","31,037,615.30",25.00,224,1
-TOTALS,"1,012,530,428.00","58,600,750.30",5.79,224,1
-"Agriculture, Livestock and Fisheries",,,,224,1
-General administration and support services {0102053060},"158,258,131.00","40,387,984.00",25.52,224,1
-Crop production & food security {0107013060},"46,732,018.00","633,600.00",1.36,224,1
-Dairy and meat production {0108013060},"38,204,483.00","621,000.00",1.63,224,1
-Fish production management {0109013060},"44,246,146.00","485,000.00",1.10,224,1
-Livestock disease control {0108033060},"84,016,050.00","371,000.00",0.44,224,1
-"Farm land utilization, mechanization & crop storage {0107033060}","54,758,860.00","5,366,800.00",9.80,224,1
-"Agricultural extension, research & training. {0107023060}","4,525,000.00","218,800.00",4.84,224,1
-Total,"430,740,688.00","48,084,184.00",11.16,224,1
-"Land, Environment, Mining and natural resources",,,,224,1
-0102053060 (General administration and Support services,"38,026,033.00","1,386,280.00",3.65,224,1
-0102063060 (Personnel Services),"26,941,639.00","11,224,027.00",41.66,224,1
-'0102073060 (),-,-,-,224,1
-0104013060 (Physical development plans),"48,900,000.00",-,-,224,1
-0105013060 (Establishment of squatter settlement schemes,"30,600,000.00","51,625.00",0.17,224,1
-0106023060 (County Environmental Awareness Initiative),"3,100,000.00",-,-,224,1
-0901023060 (),"100,000.00",-,-,224,1
-TOTAL,"147,667,672.00","12,661,932.00",8.57,224,1
-Medical and Public Health Services,,,,224,1
+,A,B,D=B/A*100,224,0
+Finance and Economic Planning,,,,224,0
+"Budget formulation, coordination and management (0703023060)","99,078,505.00","7,459,038.25",7.53,224,0
+General Administration (0704043060),"706,545,521.00","16,989,285.75",2.40,224,0
+Revenue Collection Management (0710013060),"32,356,800.00","994,000.00",3.07,224,0
+Public Finance and Accounting Services (0711013060),"20,407,012.00","979,911.00",4.80,224,0
+Procurement Services (0711023060),"11,566,000.00","536,100.00",4.64,224,0
+Risk Assurance Services (0711033060),"18,421,325.00","604,800.00",3.28,224,0
+Personal Services (0704013060),"124,155,265.00","31,037,615.30",25.00,224,0
+TOTALS,"1,012,530,428.00","58,600,750.30",5.79,224,0
+"Agriculture, Livestock and Fisheries",,,,224,0
+General administration and support services {0102053060},"158,258,131.00","40,387,984.00",25.52,224,0
+Crop production & food security {0107013060},"46,732,018.00","633,600.00",1.36,224,0
+Dairy and meat production {0108013060},"38,204,483.00","621,000.00",1.63,224,0
+Fish production management {0109013060},"44,246,146.00","485,000.00",1.10,224,0
+Livestock disease control {0108033060},"84,016,050.00","371,000.00",0.44,224,0
+"Farm land utilization, mechanization & crop storage {0107033060}","54,758,860.00","5,366,800.00",9.80,224,0
+"Agricultural extension, research & training. {0107023060}","4,525,000.00","218,800.00",4.84,224,0
+Total,"430,740,688.00","48,084,184.00",11.16,224,0
+"Land, Environment, Mining and natural resources",,,,224,0
+0102053060 (General administration and Support services,"38,026,033.00","1,386,280.00",3.65,224,0
+0102063060 (Personnel Services),"26,941,639.00","11,224,027.00",41.66,224,0
+'0102073060 (),-,-,-,224,0
+0104013060 (Physical development plans),"48,900,000.00",-,-,224,0
+0105013060 (Establishment of squatter settlement schemes,"30,600,000.00","51,625.00",0.17,224,0
+0106023060 (County Environmental Awareness Initiative),"3,100,000.00",-,-,224,0
+0901023060 (),"100,000.00",-,-,224,0
+TOTAL,"147,667,672.00","12,661,932.00",8.57,224,0
+Medical and Public Health Services,,,,224,0
 ,A,B,D=B/A*100,225,0
 Finance and Economic Planning,,,,225,0
 General Administration(0403013060),"96,994,205.00","9,524,168.00",9.82,225,0

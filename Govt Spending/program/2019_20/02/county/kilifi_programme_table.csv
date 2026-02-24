@@ -1,25 +1,25 @@
 Programme,Sub- Programme,Approved Budget (Kshs),Actual Payments (Kshs),Absorption (%),page_number,table_index
-County Attorney,Administration Planning And Support Services,"102,575,000.00","54,070,459.00",52.7,124,1
-,Sub total,"102,575,000.00","54,070,459.00",52.7,124,1
-Agriculture,"Administration, Planning and Support services","628,693,052.00","17,165,745.75",2.7,124,1
-,Food Sufficiency Initiatives,"55,747,191.00","2,269,257.80",4.1,124,1
-,Agribusiness and Information Management,"38,207,963.00","1,986,135.00",5.2,124,1
-,Irrigation and Drainage Infrastructure,"108,034,621.75","1,747,850.00",1.6,124,1
-,Sub total,"830,682,827.75","23,168,988.55",2.8,124,1
+County Attorney,Administration Planning And Support Services,"102,575,000.00","54,070,459.00",52.7,124,0
+,Sub total,"102,575,000.00","54,070,459.00",52.7,124,0
+Agriculture,"Administration, Planning and Support services","628,693,052.00","17,165,745.75",2.7,124,0
+,Food Sufficiency Initiatives,"55,747,191.00","2,269,257.80",4.1,124,0
+,Agribusiness and Information Management,"38,207,963.00","1,986,135.00",5.2,124,0
+,Irrigation and Drainage Infrastructure,"108,034,621.75","1,747,850.00",1.6,124,0
+,Sub total,"830,682,827.75","23,168,988.55",2.8,124,0
 "Devolution, Public service
-and Disaster management",Risk Management,"154,205,500.00","129,580,500.35",84.0,124,1
-,Public Participation,"8,316,700.00","95,500.00",1.1,124,1
-,General Administration Planning & Support Services,"90,172,076.00","7,090,686.00",7.9,124,1
-Education,Sub total,"252,694,276.00","136,766,686.35",54.1,124,1
+and Disaster management",Risk Management,"154,205,500.00","129,580,500.35",84.0,124,0
+,Public Participation,"8,316,700.00","95,500.00",1.1,124,0
+,General Administration Planning & Support Services,"90,172,076.00","7,090,686.00",7.9,124,0
+Education,Sub total,"252,694,276.00","136,766,686.35",54.1,124,0
 ,"General administration, planning and support servic-
-es","565,857,547.00","253,329,916.15",44.8,124,1
-,Early Childhood development education,"403,342,152.00","23,122,037.75",5.7,124,1
-,Education support services,"354,560,000.00","71,760,600.00",20.2,124,1
-,Vocation Education and training,"166,716,117.00","243,050.00",0.1,124,1
+es","565,857,547.00","253,329,916.15",44.8,124,0
+,Early Childhood development education,"403,342,152.00","23,122,037.75",5.7,124,0
+,Education support services,"354,560,000.00","71,760,600.00",20.2,124,0
+,Vocation Education and training,"166,716,117.00","243,050.00",0.1,124,0
 "Environment, Forestry,
 Natural Resources & Wild-
-life",Sub total,"1,490,475,816.00","348,455,603.90",23.4,124,1
-,Environment management and protection,"62,090,702.00","16,213,399.65",26.1,124,1
+life",Sub total,"1,490,475,816.00","348,455,603.90",23.4,124,0
+,Environment management and protection,"62,090,702.00","16,213,399.65",26.1,124,0
 Economic Planning,Sub total,"62,090,702.00","16,213,399.65",26.1,125,0
 ,"Administration, Support and Planning Services","29,047,000.00","848,196.00",2.9,125,0
 ,County Fiscal Planning,"7,063,000.00","994,220.00",14.1,125,0
@@ -77,3 +77,17 @@ vices","231,930,095.00","74,362,212.35",32.1,125,0
 Public Health,Health Promotion & Non combative prevention,"355,298,457.36","124,049,805.00",34.9,125,0
 ,Sub total,"355,298,457.36","124,049,805.00",34.9,125,0
 ,General Administration,"82,345,935.00","13,098,419.85",15.9,125,0
+Physical Planning,Urban Development and Management,"58,000,000.00","550,000.00",0.9,126,0
+,Land Use and Planning,"16,399,000.00","1,421,182.00",8.7,126,0
+,Housing Development and Human Settlement,"98,069,941.00","348,000.00",0.4,126,0
+,Government Buildings,"4,476,595.00",,0.0,126,0
+,Sub total,"176,945,536.00","2,319,182.00",1.3,126,0
+Fisheries,Fisheries Policy and Capacity Development,"16,398,710.00","3,760,858.00",22.9,126,0
+,Sustainable Fisheries Production and Management,"3,294,250.00","58,200.00",1.8,126,0
+,"Assurance of Fish Safety, Value Addition and Market-
+ing","73,247,250.00","2,020,000.00",2.8,126,0
+,Marine Fisheries Production & blue economy,"45,500,000.00",-,0.0,126,0
+,Sub total,"138,440,210.00","5,839,058.00",4.2,126,0
+ICT,ICT Support services,"69,826,139.00","244,600.00",0.4,126,0
+,Sub total,"69,826,139.00","244,600.00",0.4,126,0
+Grand Total,,"12,460,148,973","2,804,939,594",22.5,126,0

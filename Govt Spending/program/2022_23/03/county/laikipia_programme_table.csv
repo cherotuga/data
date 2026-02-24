@@ -5,8 +5,8 @@ diture as of 31st
 March 2023","Variance
 (Kshs.)","Absorption
 Rate (% )",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,272,1
-Education,,,,,,272,1
+,,A,B,C=A-B,D=B/A*100,272,0
+Education,,,,,,272,0
 "General Administration & Plan-
 ning services",Personnel services,,,,,273,0
 ,Administration Services,"4,736,405","3,723,727","1,012,678",78.6,273,0
@@ -234,3 +234,4 @@ Planning Services",Administration Services,"2,000,000","500,000","1,500,000",25.
 Improvement Housing and
 Urban Development",Road Network improvement,"4,983,144",-,"4,983,144",-,276,0
 Sub-Total,,"6,983,144","500,000","6,483,144",7.2,276,0
+Grand Total,,"6,853,164,314","3,604,321,399","3,248,842,915",52.6,277,0

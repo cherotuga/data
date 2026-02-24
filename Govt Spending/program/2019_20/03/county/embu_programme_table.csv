@@ -2,46 +2,46 @@ Name of the Programme,Sub-Programme,"Approved Budget
 (Kshs.)","Actual Expendi-
 ture (Kshs.)",Variance (Kshs.),"Absorption
 (Kshs.)",page_number,table_index
-OFFICE OF GOVERNOR,,,,,,75,1
+OFFICE OF GOVERNOR,,,,,,75,0
 "General Administration Plan-
 ning & Support Services","Management of County Affairs
-(Office of Governor)","127,578,521","87,014,791","40,563,731",68.2,75,1
+(Office of Governor)","127,578,521","87,014,791","40,563,731",68.2,75,0
 "County Leadership and Coor-
 dination","Sub-County Administration and
-Field Services","42,526,174","29,004,930","13,521,244",68.2,75,1
+Field Services","42,526,174","29,004,930","13,521,244",68.2,75,0
 ,"Management of County Exec-
 utive Services (Office of County
-Secretary)","25,515,704","17,402,958","8,112,746",68.2,75,1
+Secretary)","25,515,704","17,402,958","8,112,746",68.2,75,0
 ,"Public Sector Advisory Services
 (Legal, Political and Economic
-Advisors)","17,010,470","11,601,972","5,408,497",68.2,75,1
-Sub Total,,"212,630,869","145,024,651","67,606,218",68.2,75,1
-COUNTY PUBLIC SERVICE BOARD,,,,,,75,1
+Advisors)","17,010,470","11,601,972","5,408,497",68.2,75,0
+Sub Total,,"212,630,869","145,024,651","67,606,218",68.2,75,0
+COUNTY PUBLIC SERVICE BOARD,,,,,,75,0
 "Administration of Human Re-
 sources in Public Service","Performance Management & Dis-
-cipline","5,530,331","3,316,412","2,213,919",60.0,75,1
+cipline","5,530,331","3,316,412","2,213,919",60.0,75,0
 ,"Administration of Board pro-
-grammes","8,132,839","4,877,076","3,255,763",60.0,75,1
+grammes","8,132,839","4,877,076","3,255,763",60.0,75,0
 ,"Recruitment and Selection, Ca-
 reer Management, HR Policy and
-Audit","11,385,975","6,827,907","4,558,068",60.0,75,1
+Audit","11,385,975","6,827,907","4,558,068",60.0,75,0
 ,"Quality service delivery in the
 County Public Service that is ef-
-fective and efficient","7,482,212","4,486,910","2,995,302",60.0,75,1
-Sub Total,,"32,531,357","19,508,305","13,023,052",60.0,75,1
-PUBLIC SERVICE AND ADMINISTRATION,,,,,,75,1
+fective and efficient","7,482,212","4,486,910","2,995,302",60.0,75,0
+Sub Total,,"32,531,357","19,508,305","13,023,052",60.0,75,0
+PUBLIC SERVICE AND ADMINISTRATION,,,,,,75,0
 "General Administration Plan-
 ning & Support Services","Service delivery and management
-of County Affairs","141,839,342","102,803,744","39,035,598",72.5,75,1
+of County Affairs","141,839,342","102,803,744","39,035,598",72.5,75,0
 Public Service,"Human Resource Development
-and Culture Change Management","101,313,816","73,431,246","27,882,570",72.5,75,1
+and Culture Change Management","101,313,816","73,431,246","27,882,570",72.5,75,0
 ,"Office Infrastructure Develop-
-ment","162,102,105","117,489,993","44,612,112",72.5,75,1
-Sub Total,,"405,255,262","293,724,982","111,530,280",72.5,75,1
-FINANCE AND ECONOMIC PLANNING,,,,,,75,1
+ment","162,102,105","117,489,993","44,612,112",72.5,75,0
+Sub Total,,"405,255,262","293,724,982","111,530,280",72.5,75,0
+FINANCE AND ECONOMIC PLANNING,,,,,,75,0
 "General Administration Plan-
 ning & Support Services","Administration, Planning & Sup-
-port Services","26,897,818","11,759,093","15,138,725",43.7,75,1
+port Services","26,897,818","11,759,093","15,138,725",43.7,75,0
 "Economic Policy and County
 Planning","Economic Development Planning
 and Coordination","25,285,858","11,054,382","14,231,476",43.7,76,0
@@ -117,3 +117,48 @@ Control","53,386,955","38,840,665","14,546,290",72.8,76,0
 "General Administration Plan-
 ning & Support Services",General Administration services,"35,924,794","28,489,417","7,435,377",79.3,76,0
 58,,,,,,76,0
+Sub Total,,"349,243,218","207,024,961","142,218,257",59.3,77,0
+"INFRASTRUCTURE, PUBLIC WORKS AND HOUSING",,,,,,77,0
+"General Administration Plan-
+ning & Support Services",General Administration Services,"150,079,361","40,900,272","109,179,089",27.3,77,0
+Roads Transport,"Road Infrastructure and Public
+Works","375,198,402","102,250,679","272,947,723",27.3,77,0
+Energy and housing,Energy and Housing,"225,119,041","61,350,408","163,768,634",27.3,77,0
+Sub Total,,"750,396,804","204,501,359","545,895,445",27.3,77,0
+"EDUCATION, SCIENCE AND TECHNOLOGY",,,,,,77,0
+"General Administration, Plan-
+ning & Support Services","General Administration and Sup-
+port Services","157,861,659","91,192,054","66,669,605",57.8,77,0
+"Quality Assurance and Stan-
+dards",Quality Assurance and standards,"131,551,383","75,993,379","55,558,004",57.8,77,0
+"ECDE and Tertiary Education
+(Polytechnics)","ECDE and Tertiary Education
+(Polytechnics)","236,792,489","136,788,081","100,004,407",57.8,77,0
+Sub Total,,"526,205,530","303,973,514","222,232,016",57.8,77,0
+"YOUTH EMPOWERMENT, SPORTS, GENDER, CULTURE, CHILDREN AND SOCIAL SERVICES",,,,,,77,0
+"Policy and General administra-
+tive services",General administrative unit,"14,005,430","3,320,683","10,684,747",23.7,77,0
+"Gender and Social Develop-
+ment","Communication mobilization and
+development","21,008,145","4,981,024","16,027,120",23.7,77,0
+,Social welfare services,"14,005,430","3,320,683","10,684,747",23.7,77,0
+,"Vocational rehabilitation and
+training","14,005,430","3,320,683","10,684,747",23.7,77,0
+,"Gender mainstreaming and devel-
+opment","21,008,145","4,981,024","16,027,120",23.7,77,0
+Children Services,Child rehabilitation and custody,"14,005,430","3,320,683","10,684,747",23.7,77,0
+"Culture and Cultural Preser-
+vation",Cultural preservation,"14,005,430","3,320,683","10,684,747",23.7,77,0
+"Youth Development and Em-
+powerment Services","Youth Development and Empow-
+erment Services","14,005,430","3,320,683","10,684,747",23.7,77,0
+"Management & development
+of Sport & Sport facilities",Community Sports programme,"14,005,430","3,320,683","10,684,747",23.7,77,0
+Sub Total,,"140,054,297","33,206,828","106,847,469",23.7,77,0
+COUNTY ASSEMBLY,,,,,,77,0
+"General Administration Plan-
+ning & Support Services","General Administration Planning
+& Support Services","315,969,837","175,244,628","140,725,209",55.5,77,0
+Legislation,Legislation,"446,937,787","247,882,667","199,055,120",55.5,77,0
+Sub Total,,"762,907,624","423,127,295","339,780,329",55.5,77,0
+Grand Total,,"6,610,962,424","3,349,180,123","3,261,782,301",50.7,77,0

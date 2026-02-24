@@ -7,21 +7,21 @@ Expenditure","Recurrent
 Expenditure","Development
 Expenditure","Recurrent
 Expenditure","Development
-Expenditure",54,1
-Administration and Public Service,,,,,,,,54,1
+Expenditure",54,0
+Administration and Public Service,,,,,,,,54,0
 "Administration
 and Public
-Service",County Executive,"156,785,227.00",-,"139,827,354.00",-,89.2,-,54,1
-,County PSB,"30,377,376.00",-,"17,425,289.00",-,57.4,-,54,1
+Service",County Executive,"156,785,227.00",-,"139,827,354.00",-,89.2,-,54,0
+,County PSB,"30,377,376.00",-,"17,425,289.00",-,57.4,-,54,0
 ,"Administration/
-Governance","11,490,000.00","31,000,000.00","8,229,300.00","23,325,655.00",71.6,75.2,54,1
-,Public Service,"2,186,580,089.00",-,"2,104,658,672.00",-,96.3,-,54,1
-,Sub-Total,"2,385,232,692.00","31,000,000.00","2,270,140,615.00","23,325,655.00",95.2,75.2,54,1
-"Finance, Economic Planning and ICT",,,,,,,,54,1
+Governance","11,490,000.00","31,000,000.00","8,229,300.00","23,325,655.00",71.6,75.2,54,0
+,Public Service,"2,186,580,089.00",-,"2,104,658,672.00",-,96.3,-,54,0
+,Sub-Total,"2,385,232,692.00","31,000,000.00","2,270,140,615.00","23,325,655.00",95.2,75.2,54,0
+"Finance, Economic Planning and ICT",,,,,,,,54,0
 Finance,"Financial
 Management
-Services","132,441,082.00",-,"126,417,767.00",-,95.5,-,54,1
-,Sub-Total,"132,441,082.00",-,"126,417,767.00",-,95.5,-,54,1
+Services","132,441,082.00",-,"126,417,767.00",-,95.5,-,54,0
+,Sub-Total,"132,441,082.00",-,"126,417,767.00",-,95.5,-,54,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -161,3 +161,37 @@ works",-,"58,274,836.00",-,"56,649,589.00",-,97.2,56,0
 ,"County Transport
 Infrastructure",-,"136,000,000.00",-,"124,149,126.00",-,91.3,56,0
 ,Sub-Total,"43,142,772.00","603,774,836.00","30,162,147.00","557,357,776.00",69.9,92.3,56,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure",57,0
+"Trade, Energy, Tourism and Industry",,,,,,,,57,0
+"Trade, Energy,
+Tourism and
+Industry",Administration,"11,226,738.00",-,"10,151,089.00",-,90.4,-,57,0
+,"Trade
+Development",-,"27,500,000.00",-,"13,888,989.00",-,50.5,57,0
+,"Energy
+Development",-,"26,000,000.00",-,"18,142,505.00",-,69.8,57,0
+,"Tourism
+Development",-,"5,000,000.00",-,"1,169,039.00",-,23.4,57,0
+,Industry,-,"50,000,000.00",-,-,-,-,57,0
+,Investment,-,"2,000,000.00",-,"799,979.00",-,40.0,57,0
+,Sub-Total,"11,226,738.00","110,500,000.00","10,151,089.00","34,000,512.00",90.4,30.8,57,0
+The County Assembly,,,,,,,,57,0
+"County
+Assembly","General
+Administration,
+Human
+Resource and
+Administrative
+Services","524,171,121.00","168,000,000.00","477,456,620.00","118,565,537.00",91.1,70.6,57,0
+,"Legislative
+Services","302,622,156.00",-,"302,622,156.00",-,100.0,-,57,0
+,"Oversight and
+Representation","75,109,979.00",-,"75,109,979.00",-,100.0,-,57,0
+,Sub-Total,"901,903,256.00","168,000,000.00","855,188,755.00","118,565,537.00",94.8,70.6,57,0
+Grand Total,,"6,134,313,178.00","2,386,787,130.00","5,630,276,507.00","1,819,861,704.00",91.8,76.2,57,0

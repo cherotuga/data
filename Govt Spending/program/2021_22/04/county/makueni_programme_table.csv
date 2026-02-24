@@ -1,9 +1,9 @@
 Department,Programme/ Sub Programme,"FY 2021/22
 Budget","FY 2021/22
 Expenditure",Absorption,Variance (Kshs.),page_number,table_index
-,Programme 1: General administration & planning,,,,,265,1
-,P1.1: General administration & planning,"642,410,018","368,656,801",5,"7 273,753,217",265,1
-,"Programme 2: Land, Crop development & productivit",,,,y,265,1
+,Programme 1: General administration & planning,,,,,265,0
+,P1.1: General administration & planning,"642,410,018","368,656,801",5,"7 273,753,217",265,0
+,"Programme 2: Land, Crop development & productivit",,,,y,265,0
 ,Programme 3: Agribusiness and information management,,,,,266,0
 ,"SP3.1: Agribusiness and information man-
 agement","226,234,168","125,733,598",56,"100,500,570",266,0
@@ -106,3 +106,28 @@ Public Service",Programme 1: General administration & planning,,,,,267,0
 ,"SP2.1: Public Participation & Civic Educa-
 tion","58,052,534","50,580,474",87,"7,472,060",267,0
 ,Programme 3: Information and communication,,,,,267,0
+,SP3.1: Information and communication,"8,150,000","6,817,909",84,"1,332,091",268,0
+,Programme 4: Enforcement and compliance,,,,,268,0
+,SP4.1: Enforcement and compliance,"54,550,000","52,270,538",96,"2,279,462",268,0
+,Programme 5: Youth Development Support & Empowerment,,,,,268,0
+,SP5.1: Youth Development,"42,003,049","37,172,646",88,"4,830,403",268,0
+,Total Budget,"457,771,035","384,752,962",84,"73,018,073",268,0
+"County Public
+Service Board",Programme 1: General Administration and Planning,,,,,268,0
+,SP1.1: General Administration and Planning,"57,722,843","45,263,611",78,"12,459,232",268,0
+,Total Budget,"57,722,843","45,263,611",78,"12,459,232",268,0
+"Finance & So-
+cio-Economic
+Planning",Programme 1: General administration & planning,,,,,268,0
+,SP1.1: General administration & planning,"719,626,268","399,955,893",56,"319,670,375",268,0
+,Programme 2: Public financial management,,,,,268,0
+,SP2.1 Accounting services,"16,965,000","15,881,879",94,"1,083,121",268,0
+,"SP2.2: Budget formulation, coordination
+and management","79,715,000","79,070,231",99,"644,769",268,0
+,SP2.3: Internal audit services,"8,165,000","7,391,129",91,"773,871",268,0
+,SP2.4: Resource mobilisation,"86,125,000","78,550,180",91,"7,574,820",268,0
+,SP2.5: Supply chain management services,"9,165,000","8,830,000",96,"335,000",268,0
+,SP2.6: Economic planning,"56,165,000","48,621,317",87,"7,543,683",268,0
+,Total Budget,"975,926,268","638,300,628",65,"337,625,640",268,0
+County Assembly,Legislation & Oversight,"787,111,681","745,814,187",95,"41,297,493",268,0
+,TOTAL COUNTY BUDGET,"11,544,836,717","8,607,212,178",75,"2,937,624,539",268,0

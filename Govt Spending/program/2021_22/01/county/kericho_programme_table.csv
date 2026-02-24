@@ -3,49 +3,49 @@ Estimates FY
 2021/22 (Kshs.)","First Quarter Expen-
 diture","Variance
 (Kshs.)",Absorption (%,page_number,table_index
-,,A,B,C=A-B,D=B/A*100,124,1
+,,A,B,C=A-B,D=B/A*100,124,0
 "Department: Gover-
-nor's Office",,,,,,124,1
-,,,,,,124,1
+nor's Office",,,,,,124,0
+,,,,,,124,0
 "County Coordination
 Services","County Coordination
-Services","119,141,040","21,083,305","98,057,735",17.7,124,1
+Services","119,141,040","21,083,305","98,057,735",17.7,124,0
 "Public sector advisory
 services","Economic and Social
-Advisory Service",,,,,124,1
-,,"119,141,040","21,083,305","98,057,735",17.7,124,1
+Advisory Service",,,,,124,0
+,,"119,141,040","21,083,305","98,057,735",17.7,124,0
 "Department: Finance
-And Economic Planning",,,,,,124,1
+And Economic Planning",,,,,,124,0
 "Administration, Planning,
 and Support Services.","Administration Ser-
-vices.","456,119,990","23,627,629","432,492,361",5.2,124,1
+vices.","456,119,990","23,627,629","432,492,361",5.2,124,0
 "Administration, Planning,
 and Support Services.","Monitoring Budget
 Implementation and
-Reporting","36,325,639","5,582,031","30,743,609",15.4,124,1
+Reporting","36,325,639","5,582,031","30,743,609",15.4,124,0
 "Public Finance Manage-
 ment","Budget Formulation
 co-ordination and
-management","590,919,010","3,484,119","587,434,891",0.6,124,1
-Audit Services,County Audit,"9,950,000","2,466,026","7,483,974",24.8,124,1
-,,"1,093,314,639","35,159,805","1,058,154,834",3.2,124,1
+management","590,919,010","3,484,119","587,434,891",0.6,124,0
+Audit Services,County Audit,"9,950,000","2,466,026","7,483,974",24.8,124,0
+,,"1,093,314,639","35,159,805","1,058,154,834",3.2,124,0
 "Department: Agricul-
 ture, Livestock And
-Fisheries",,,,,,124,1
+Fisheries",,,,,,124,0
 "Policy, Strategy and
 Management of Agri-
 culture","Development of Agri-
 cultural Policy, Legal
 & Regulatory frame-
-work.","31,611,814","3,415,877","28,195,937",10.8,124,1
+work.","31,611,814","3,415,877","28,195,937",10.8,124,0
 "Crop Development and
 Management","Agriculture Extension
-Services","526,206,615","8,968,096","517,238,519",1.7,124,1
+Services","526,206,615","8,968,096","517,238,519",1.7,124,0
 "Livestock Resource
 Management and Devel-
 opment","Livestock Disease
 Management and Con-
-trol.","15,322,657","400,137","14,922,520",2.6,124,1
+trol.","15,322,657","400,137","14,922,520",2.6,124,0
 "Livestock Resource
 Management and Devel-
 opment","Livestock Production
@@ -119,3 +119,66 @@ Transport","Maintenance of Roads
 and Bridges/Periodic
 Maintenance","27,040,317",-,"27,040,317",-,125,0
 ,,"1,395,064,846","15,204,539","1,379,860,307",1.1,125,0
+"Department: Trade,
+Industrialisation, Tour-
+ism, Wildlife, and Coop-
+erative Management",,,,,-,126,0
+"Trade development and
+investment","Fair trade Practic-
+es and Consumer
+Protection (weight &
+measures)","83,419,391","6,238,699","77,180,692",7.5,126,0
+"Trade development and
+investment","Administrative and
+Support Services.","16,125,061","2,642,689","13,482,372",16.4,126,0
+"Cooperative development
+and management","Cooperative Advisory
+& Extension Services.","32,516,870","368,000","32,148,870",1.1,126,0
+"Tourism development
+and marketing","Local Tourism Devel-
+opment.","10,000,000",-,"10,000,000",-,126,0
+,,"142,061,322","9,249,389","132,811,933",6.5,126,0
+"Department: ICT and
+E-Government",,,,,-,126,0
+"Information & Communi-
+cation Service","News and Information
+Services","63,324,799","6,439,705","56,885,094",10.2,126,0
+"Information & Communi-
+cation Service","ICT and BPO devel-
+opment services","38,593,934",-,"38,593,934",-,126,0
+,,"101,918,733","6,439,705","95,479,028",6.3,126,0
+"Department: County
+Public Service Board",,,,,-,126,0
+"Administration of Human
+Resources and Public
+Service","Establishment, Ap-
+pointment, Discipline,
+and Board Manage-
+ment.","57,386,254","8,425,541","48,960,713",14.7,126,0
+,,"57,386,254","8,425,541","48,960,713",14.7,126,0
+"Department: Public
+Service Management",,,,,-,126,0
+"Administration of Human
+Resources and Public
+Service","General Administra-
+tion, Planning and
+Support Services","309,331,290","29,935,180","279,396,110",9.7,126,0
+"Administration of Human
+Resources and Public
+Service","Human Resource
+Development","115,763,313","9,111,214","106,652,100",7.9,126,0
+,,"425,094,603","39,046,393","386,048,210",9.2,126,0
+"Department: County
+Assembly",,,,,-,126,0
+"Administration of Human
+Resources and Public
+Service","General Administra-
+tion, Planning and
+Support Services","407,091,170","76,621,019","330,470,151",18.8,126,0
+Legislative Services,,"309,716,706","42,521,397",,13.7,126,0
+"Administration of Human
+Resources and Public
+Service","Human Resource De-
+velopment","12,903,857","848,218","12,055,639",6.6,126,0
+,,"729,711,733","119,990,634","342,525,790",16.4,126,0
+Grand Total,,"8,856,938,481","657,139,758","7,546,555,204",7.4,126,0

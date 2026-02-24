@@ -4,57 +4,57 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs.)","Absorp-
 tion (%)",page_number,table_index,Programme S,ub- Programme
 "Agriculture, Cooperative
-and Livestock",,,,-,,51,1,,
+and Livestock",,,,-,,51,0,,
 "Programme 1: General Ad-
 ministration, planning and
 support services","Programme 1: General Ad-
 ministration, planning and
-support services",,,-,,51,1,,
+support services",,,-,,51,0,,
 "S.P 1.1 Administrative and
 Support Services","S.P 1.1 Administrative and
-Support Services","47,998,105","5,915,524","42,082,581",12.3,51,1,,
+Support Services","47,998,105","5,915,524","42,082,581",12.3,51,0,,
 "S.P 1.2 Human Resource
 Management and Develop-
 ment.","S.P 1.2 Human Resource Man-
-agement and Development.","314,666,000","55,643,323","259,022,677",17.7,51,1,,
+agement and Development.","314,666,000","55,643,323","259,022,677",17.7,51,0,,
 "S.P 1.3: Policy, Legal and Reg-
 ulatory Framework","S.P 1.3: Policy, Legal and Regu-
-latory Framework","7,600,000",,"7,600,000",-,51,1,,
+latory Framework","7,600,000",,"7,600,000",-,51,0,,
 "S.P 1.4: Planning and Finan-
 cial Management","S.P 1.4: Planning and Financial
-Management","11,615,043",,"11,615,043",-,51,1,,
-S.P 1.5 Sector Coordination,S.P 1.5 Sector Coordination,"4,000,000",,"4,000,000",-,51,1,,
+Management","11,615,043",,"11,615,043",-,51,0,,
+S.P 1.5 Sector Coordination,S.P 1.5 Sector Coordination,"4,000,000",,"4,000,000",-,51,0,,
 "S.P 1.7: Leadership and Gov-
 ernance","S.P 1.7: Leadership and Gover-
-nance","2,000,000",,"2,000,000",-,51,1,,
+nance","2,000,000",,"2,000,000",-,51,0,,
 "Programme 2: Land and
 Crop Development and
 Management","Programme 2: Land and Crop
 Development and Manage-
-ment",,-,-,-,51,1,,
+ment",,-,-,-,51,0,,
 "S.P 2.1: Agricultural extension
 and training services","S.P 2.1: Agricultural extension
-and training services","4,746,821",,"4,746,821",-,51,1,,
+and training services","4,746,821",,"4,746,821",-,51,0,,
 "S.P 2.2: Crop production and
 productivity","S.P 2.2: Crop production and
-productivity","157,023,942",,"157,023,942",-,51,1,,
+productivity","157,023,942",,"157,023,942",-,51,0,,
 "SP 2.4 Soil rehabilitation, pro-
 tection, and conservation","SP 2.4 Soil rehabilitation, pro-
-tection, and conservation",-,,-,-,51,1,,
+tection, and conservation",-,,-,-,51,0,,
 "SP 2. 5 Value addition and
 Agro-processing","SP 2. 5 Value addition and
-Agro-processing",-,,-,-,51,1,,
+Agro-processing",-,,-,-,51,0,,
 "SP 2.6 Agri nutrition and food
 utilization","SP 2.6 Agri nutrition and food
-utilization",-,,-,-,51,1,,
+utilization",-,,-,-,51,0,,
 "SP 2.7 Irrigation Extension
 and training","SP 2.7 Irrigation Extension and
-training","2,540,000",,"2,540,000",-,51,1,,
+training","2,540,000",,"2,540,000",-,51,0,,
 "SP 2.8 Irrigation infrastruc-
 ture development and agricul-
 tural water storage","SP 2.8 Irrigation infrastructure
 development and agricultural
-water storage",-,,-,-,51,1,,
+water storage",-,,-,-,51,0,,
 "Programme 3: Livestock de-
 velopment and management","Programme 3: Livestock de-
 velopment and management",,-,-,-,52,0,,
@@ -515,3 +515,20 @@ tional",
 ,,"674,764,545","56,948,649","617,815,896",8.4,58,0,"General Administration and
 Support Services","General Administration and
 Support Services"
+,,"18,377,800",-,"18,377,800",-,59,0,Legislation services,Legislation services
+,,"41,656,284","2,045,800","39,610,484",4.9,59,0,Oversight,Oversight
+,,"186,380,876","31,606,570","154,774,306",17.0,59,0,"Representation and outreach
+services","Representation and out-
+reach services"
+,,"20,000,000",-,"20,000,000",-,59,0,General Infrastructure,General Infrastructure
+,,"941,179,505","90,601,019","850,578,486",9.6,59,0,,
+,,,,,,59,0,"GOVERNORS & DEPUTY
+GOVERNORS",
+,,"513,714,827","73,458,113","440,256,714",14.3,59,0,"Programme 1: General Admin-
+istration planning & support",
+,,-,,-,-,59,0,"Programme 2: County Execu-
+tive Committee Affairs",
+,,-,,-,-,59,0,"Programme 3: County Strategic
+and Service Delivery.",
+,,"513,714,827","73,458,113","440,256,714",14.3,59,0,Total Expenditure,
+,,"12,760,578,248","1,134,765,214","11,625,813,034",8.9,59,0,Grand Total,

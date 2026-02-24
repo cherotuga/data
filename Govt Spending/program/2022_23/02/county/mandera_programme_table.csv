@@ -3,11 +3,42 @@ mates FY 2022/23
 (Kshs.)","Actual Expenditure
 (Kshs.)",Variance (Kshs.),"Absorption
 Rate (%)",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,316,1
+,,A,B,C=A-B,D=B/A*100,316,0
 "Agricultural and Livestock
-Sector Support",Food security Initiatives,"253,678,884","34,300,240","219,378,644",13.5,316,1
-,Livestock Production,"47,050,000","18,401,680","28,648,320",39.1,316,1
-,,"300,728,884","34,300,240","248,026,964",11.4,316,1
+Sector Support",Food security Initiatives,"253,678,884","34,300,240","219,378,644",13.5,316,0
+,Livestock Production,"47,050,000","18,401,680","28,648,320",39.1,316,0
+,,"300,728,884","34,300,240","248,026,964",11.4,316,0
 Administration Services,"Administration and
-Compensation","3,280,625,131","1,373,241,382","2,388,125,240",41.9,316,1
-,Sub Total,"3,280,625,131","1,373,241,382","2,388,125,240",41.9,316,1
+Compensation","3,280,625,131","1,373,241,382","2,388,125,240",41.9,316,0
+,Sub Total,"3,280,625,131","1,373,241,382","2,388,125,240",41.9,316,0
+,,A,B,C=A-B,D=B/A*100,317,0
+"Trade, Cooperatives
+and Investment
+Sector Support","Trade Development and
+Promotion","55,441,550","23,396,997","32,044,553",42.2,317,0
+,,"55,441,550","23,396,997","32,044,553",42.2,317,0
+"Youth Rehabilitation
+and Development",Youth Affairs,"32,744,700","25,739,700","32,744,700",78.6,317,0
+,,"32,744,700","25,739,700","32,744,700",78.6,317,0
+"ECDE and Sports
+Development Services","Early Childhood De-
+velopment Education
+(ECDE)","180,569,360","14,050,496","180,569,360",7.8,317,0
+,,"180,569,360","14,050,496","180,569,360",7.8,317,0
+"Physical Infrastructure
+Development",Health Infrastructure,"358,487,275","129,002,568","358,487,275",36.0,317,0
+,Land Survey,"395,015,000","277,000,000","363,015,000",70.1,317,0
+,Physical Infrastructure,"1,399,233,188","337,288,608","1,399,233,188",24.1,317,0
+,,"2,152,735,463","743,291,176","2,120,735,463",34.5,317,0
+"General Administration
+& Support Services","Administration,
+planning and support
+services","3,597,396,070","1,654,432,005","2,884,162,069",46.0,317,0
+,,"3,597,396,070","1,654,432,005","2,884,162,069",46.0,317,0
+Water Provision Services,Water Supply,"1,990,371,784","513,750,121","1,897,897,502",25.8,317,0
+,,"1,990,371,784","513,750,121","1,897,897,502",25.8,317,0
+"Solar Energy and
+Environmental Services","Environmental Manage-
+ment Services","27,460,000","23,890,000","27,460,000",87.0,317,0
+,,"27,460,000",-,"27,460,000",-,317,0
+,Total,"11,618,072,942","4,641,197,898.45","9,811,765,852",40,317,0

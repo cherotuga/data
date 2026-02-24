@@ -6,17 +6,17 @@ FY 2022/23
 (Kshs.)","Variance
 (Kshs.)","Absorption
 Rate (%)",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,343,1
-"Agriculture, Livestock Development and Fisheries Development",,,,,,343,1
-External Funding,Donor Fund,"175,591,511",-,"175,591,511",-,343,1
+,,A,B,C=A-B,D=B/A*100,343,0
+"Agriculture, Livestock Development and Fisheries Development",,,,,,343,0
+External Funding,Donor Fund,"175,591,511",-,"175,591,511",-,343,0
 "Fisheries development
 and management","Aquaculture Development and
-Extension Services","2,950,000",-,"2,950,000",-,343,1
+Extension Services","2,950,000",-,"2,950,000",-,343,0
 "Policy, planning, general
 administration and
 support services","Livestock Breeds Improvement &
-Upgrading","4,062,500",-,"4,062,500",-,343,1
-Crop Development,Crop Development,"10,000,000",-,"10,000,000",-,343,1
+Upgrading","4,062,500",-,"4,062,500",-,343,0
+Crop Development,Crop Development,"10,000,000",-,"10,000,000",-,343,0
 ,,A,B,C=A-B,D=B/A*100,344,0
 "Livestock Disease Control
 and Management","Livestock Disease Control and
@@ -261,3 +261,8 @@ Water And Energy,,,,,,348,0
 "Water Supply and Manage-
 ment Services",Rural Water Services,"389,592,214",-,"389,592,214",-,348,0
 ,Urban Water Supply & Mgt,"19,123,658","13,979,057","5,144,602",73,348,0
+,,A,B,C=A-B,D=B/A*100,349,0
+Alternative Energy Services,Alternative Energy Technologies,"51,998,780","11,221,193","40,777,587",22,349,0
+,Conventional Power Services,"2,500,000","84,000","2,416,000",3,349,0
+Sub total,,"463,214,652","25,284,250","437,930,402",5,349,0
+Grand total,,"10,206,987,742","2,376,647,570","7,830,340,172",23,349,0

@@ -3,15 +3,15 @@ Programme/SP,"Approved Estimates FY
 diture Q1 FY
 2022/23 (Kshs.)",Variance (Kshs.),"Absorption
 Rate (%)",page_number,table_index
-,A,B,C=A-B,D=B/A*100,505,1
-Programme 1-COUNTY EXECUTIVE,,,,,505,1
+,A,B,C=A-B,D=B/A*100,505,0
+Programme 1-COUNTY EXECUTIVE,,,,,505,0
 "SP 1 - (General Administration, planning and
-Support Services)","479,243,710","64,210,769","415,032,942",13,505,1
-SP 2 -(County Public service Board,"18,597,120","1,402,455","17,194,665",8,505,1
-SP 3 -(County Executive Affairs),"33,537,415","2,594,100","30,943,315",8,505,1
-SP 4-(Liasion and Intergovernmental service),"11,482,615","391,000","11,091,615",3,505,1
-TOTAL,"542,860,860","68,598,324","474,262,536",13,505,1
-Programme 2 - FINANCE &ECONOMIC PLANNING,,,,,505,1
+Support Services)","479,243,710","64,210,769","415,032,942",13,505,0
+SP 2 -(County Public service Board,"18,597,120","1,402,455","17,194,665",8,505,0
+SP 3 -(County Executive Affairs),"33,537,415","2,594,100","30,943,315",8,505,0
+SP 4-(Liasion and Intergovernmental service),"11,482,615","391,000","11,091,615",3,505,0
+TOTAL,"542,860,860","68,598,324","474,262,536",13,505,0
+Programme 2 - FINANCE &ECONOMIC PLANNING,,,,,505,0
 ,A,B,C=A-B,D=B/A*100,506,0
 "SP 1(General Administration, planning and Sup-
 port Services","290,472,183","60,997,507","229,474,676",21,506,0
@@ -127,3 +127,10 @@ Support Services)","474,598,120","52,559,194","422,038,926",11,507,0
 SP 2 -(Legislation and Representation),"255,146,628","141,330","255,005,298",0,507,0
 SP 3-(Staff Affairs and development),"44,300,000",,"44,300,000",0,507,0
 TOTAL,"774,044,748","52,700,524","721,344,224",7,507,0
+,A,B,C=A-B,D=B/A*100,508,0
+TOTAL EXECUTIVE AND ASSEMBLY,,,,,508,0
+Personal emoluments,"2,811,487,206","626,995,100","2,184,492,106",22,508,0
+Operation & maintenance,"2,080,485,723","43,443,709","2,037,042,014",2,508,0
+Subtotal,"4,891,972,929","670,438,809","4,221,534,120",14,508,0
+Development,"2,583,662,673",-,"2,583,662,673",0,508,0
+GRAND TOTAL,"7,475,635,602","670,438,809","6,805,196,793",9,508,0

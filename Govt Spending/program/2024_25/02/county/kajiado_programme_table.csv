@@ -4,24 +4,24 @@ Estimates (Kshs.Million",col_3,"Actual Expenditure
 Rate (%)",col_7,page_number,table_index,"Revised Gross Approved
 Estimates (Kshs.Million)","Actual Expenditure
 (Kshs.Million)"
-Office of the Governor and Deputy Governor,,,,,,,,198,1,,
+Office of the Governor and Deputy Governor,,,,,,,,198,0,,
 "General Administration,
 Planning and Support
 Service","General Administration,
-Planning and Support Service",127.03,,- 46.23,-,36,-,198,1,,
+Planning and Support Service",127.03,,- 46.23,-,36,-,198,0,,
 "Coordination Devolution
 Service","County Executive
 Intergovernmental Relation
 County Advisory
 Special Programs
 Information, Communica-
-tion and Technologies",39.81,,- 27.10,-,68,-,198,1,,
-,,23.47,,- -,-,-,-,198,1,,
-,,19.47,,- -,-,-,-,198,1,,
-,,20.72,,- -,-,-,-,198,1,,
-,,20.71,,6.18,,30,-,198,1,,
-,Sub Total,251.20,,- 79.51,-,32,-,198,1,,
-County Public Service Board,,,,,,,,198,1,,
+tion and Technologies",39.81,,- 27.10,-,68,-,198,0,,
+,,23.47,,- -,-,-,-,198,0,,
+,,19.47,,- -,-,-,-,198,0,,
+,,20.72,,- -,-,-,-,198,0,,
+,,20.71,,6.18,,30,-,198,0,,
+,Sub Total,251.20,,- 79.51,-,32,-,198,0,,
+County Public Service Board,,,,,,,,198,0,,
 "General Administration,
 Planning and Support
 Service","General Administration,
@@ -195,3 +195,24 @@ Planning and Support
 Service","General Administration,
 Planning and Support Service",,-,,-,46,-,201,0,85.38,39.42
 Urban Infrastructure,Urban Infrastructure,,225.00,,-,-,-,201,0,3.55,-
+"Environmental Management
+and Public Health","Environmental Management
+and Public Health",,-,,-,-,-,202,0,11.78,-
+,Sub Total,,225.00,,-,39,-,202,0,100.70,39.42
+County Attorney,,,,,,,,202,0,,
+"General Administration,
+Planning and Support
+Service","General Administration,
+Planning and Support Service",,-,,-,45,-,202,0,141.98,63.99
+,Sub Total,,-,,-,45,-,202,0,141.98,63.99
+Department of Kitengella Municipality,,,,,,,,202,0,,
+"General Administration,
+Planning and Support
+Service","General Administration,
+Planning and Support Service",,-,,-,50,-,202,0,36.60,18.22
+Urban Infrastructure,Urban Infrastructure,,66.00,,-,-,-,202,0,2.68,-
+"Environmental Management
+and Public Health","Environmental Management
+and Public Health",,-,,-,-,-,202,0,4.17,-
+,Sub Total,,"66,00,000",,-,42,-,202,0,43.44,18.22
+Grand Total,,,"4,068.55",,485.14,37,12,202,0,"9,123.91","3,372.00"

@@ -11,13 +11,13 @@ Expendi-
 ture","Devel-
 opment
 Expen-
-diture",123,1
+diture",123,0
 "Department of Agriculture, Livestock &
-Pastoral",,,,,,,,123,1
+Pastoral",,,,,,,,123,0
 "Programme 1: CP1:
 Agriculture","CSP 1.1 Agriculture Ad-
 ministration & Support
-Services","61,442,158.5","153,000,000","49,349,48",7,80.3,,123,1
+Services","61,442,158.5","153,000,000","49,349,48",7,80.3,,123,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -231,3 +231,39 @@ CSP2 County Sec-
 retary","CSP 2.1County Sec-
 retary","63,656,215",,"40,000,000",,62.8,,126,0
 ,,,,,,,102,126,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recur-
+rent
+Expendi-
+ture","Devel-
+opment
+Expen-
+diture",127,0
+,"CSP 2.2Operations &
+Sub-County Adminis-
+tration","104,410,000",,"44,259,056",,42.4,,127,0
+,"CSP 2.3 Intergov-
+ernmental &public
+participation","18,812,430",,"6,500,000",,34.6,,127,0
+,"CSP 2.4 County At-
+torney","48,200,000",,"5,000,000",,10.4,,127,0
+,"Human Resource De-
+partment","86,891,478",,"71,000,000",,81.7,,127,0
+,Donor coordination,"16,780,548",,"9,000,000",,53.6,,127,0
+,Sub-Total,"499,770,671",-,"225,259,056",-,45.1,,127,0
+Department County Public Service Board,,,,,,,,127,0
+"Programme 1:
+CP1: County Public
+Service Board","CSP1.1 Administration
+and Support Services","34,072,000",,"23,722,795",,69.6,,127,0
+,Sub-Total,"34,072,000",-,"23,722,795",-,69.6,,127,0
+Department County Assembly,,,,,,,,127,0
+"CP1: Administra-
+tion and Support
+Services","CSP 1.1 Administrative
+and Support Services","963,822,377","118,000,000","532,385,008","19,500,000",55.2,16.5,127,0
+,Sub-Total,"963,822,377","118,000,000","532,385,008","19,500,000",55.2,16.5,127,0
+Grand Total,,"6,445,147,479","4,081,693,291","3,723,663,89","853,061,781",57.8,20.9,127,0

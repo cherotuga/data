@@ -1,9 +1,9 @@
 Programme,Sub Programme,Approved Budget,Actual Payments,Variance,"Absorption
 (%)",page_number,table_index
-,Default - Non Programmatic,-,"5,181,500","-5,181,500",-,352,1
-,Sub Total,-,"5,181,500","-5,181,500",-,352,1
+,Default - Non Programmatic,-,"5,181,500","-5,181,500",-,352,0
+,Sub Total,-,"5,181,500","-5,181,500",-,352,0
 Programme,Sub Programme,Approved Budget,Actual Payments,Variance,"Absorption
-(%)",352,1
+(%)",352,0
 "Tourism And Wildlife
 Services",Tourism Development Services,"14,478,926",-,"14,478,926",-,355,0
 ,Sub Total,"14,478,926",-,"14,478,926",-,355,0
@@ -65,3 +65,22 @@ Service Delivery,Registry,"5,044,978",-,"5,044,978",-,355,0
 ,"Administration And Support
 Services","552,837,165.","204,897,320","347,939,845",37.1,355,0
 ,,"552,837,165","204,897,320","347,939,845",37.1,355,0
+"Kenya Devolution Support
+Programme",Kenya Devolution Support,"50,237,393","2,524,176.00","47,713,217.00",5.0,356,0
+,Sub Total,"50,237,393","2,524,176.00","47,713,217.00",5.0,356,0
+Water Supply Services,Drilling Of Boreholes,"120,391,935","43,066,031.25","77,325,903.75",35.8,356,0
+,Community Water Supplies,"68,700,000",-,"68,700,000.00",-,356,0
+,Dams And Water Pans Services,"26,100,000",-,"26,100,000.00",-,356,0
+,Sub Total,"215,191,935","43,066,031","172,125,904",20.0,356,0
+"Environmental Manage-
+ment And Protection","Protection Of Water Catchment
+Areas","15,500,000","2,140,444","13,359,556",13.8,356,0
+,Waste Collection And Disposal,"119,504,502","1,486,145","118,018,357",1.2,356,0
+,Sub Total,"135,004,502","3,626,588","131,377,913",2.7,356,0
+Rural Electrification,Electrification Of Public Institution,"5,100,000",-,"5,100,000",-,356,0
+,Sub Total,"5,100,000",-,"5,100,000",-,356,0
+,Water Supply Development,"338,632,629",-,"338,632,629",-,356,0
+,Sub Total,"338,632,629",-,"338,632,629",-,356,0
+,Waste Management And Disposal,"11,000,000",-,"11,000,000",-,356,0
+,Sub Total,"11,000,000",-,"11,000,000",-,356,0
+,Grand Total,"10,209,197,946","1,097,998,931","9,111,199,016",10.8,356,0

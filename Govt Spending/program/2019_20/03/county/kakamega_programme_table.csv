@@ -1,9 +1,10 @@
 Program,Sub Program,"Approved Budget
 (Kshs.)","Actual Payments
 (Kshs.)",Variance (Kshs.),Absorption %,page_number,table_index
-4810,,,"- 486,163,320","(486,163,320)",-,113,2
-,Default - Non Programmatic,,"- 486,163,320","(486,163,320)",-,113,2
-Livestock Resource Management and Development,,"180,752,962","90,742,365","90,010,597",50.2,113,2
+4810,,,"- 486,163,320","(486,163,320)",-,113,0
+,Default - Non Programmatic,,"- 486,163,320","(486,163,320)",-,113,0
+Livestock Resource Management and Development,,"180,752,962","90,742,365","90,010,597",50.2,113,0
+10,Polytechnic Subsidy Programme - Capitation,All sub counties,"115,000,000","102,662,000",89.3,113,0
 ,"Livestock resource management and develop-
 ment","82,121,280","56,778,352","25,342,928",69.1,114,0
 ,Livestock Value Chains Development,"5,000,000","1,718,571","3,281,429",34.4,114,0
@@ -94,3 +95,39 @@ Public finance management,,"195,510,054","105,381,501","90,128,553",53.9,115,0
 ,Revenue Mobilization,"13,799,450","5,887,991","7,911,459",42.7,115,0
 Coordination and supervisory services,,"64,759,448","31,645,881","33,113,567",48.9,115,0
 ,Coordination and supervisory services,"45,686,537","22,942,933","22,743,604",50.2,115,0
+,County Internal Audit services,"19,072,911","8,702,948","10,369,963",45.6,116,0
+County Assembly,,"1,116,936,774","218,126,755","898,810,019",19.5,116,0
+,County Assembly,"1,116,936,774","218,126,755","898,810,019",19.5,116,0
+County Public service and Administrative services,,"5,483,988,897","3,306,116,197","2,177,872,700",60.3,116,0
+,County Administration,"465,157,181","153,163,808","311,993,373",32.9,116,0
+,Human Resource Management,"5,018,831,716","3,152,952,389","1,865,879,327",62.8,116,0
+General Administration and Support services,,"41,082,354","14,488,642","26,593,712",35.3,116,0
+,Administrative Services,"41,082,354","14,488,642","26,593,712",35.3,116,0
+Alcoholics and Drinks Control,,"8,290,499","5,535,077","2,755,422",66.8,116,0
+,Alcohol and Drug Rehabilitation Program,"8,290,499","5,535,077","2,755,422",66.8,116,0
+"Investment pro-
+motion",Investment promotion,"23,905,722","8,945,121","14,960,601",37.4,116,0
+,Investment promotion,"23,905,722","8,945,121","14,960,601",37.4,116,0
+901004810,,"28,703,052","14,732,085","13,970,967",51.3,116,0
+,Administrative Services,"28,703,052","14,732,085","13,970,967",51.3,116,0
+902004810,,"51,341,209","23,052,038","28,289,171",44.9,116,0
+,Culture and Heritage Conservation,"51,341,209","23,052,038","28,289,171",44.9,116,0
+903004810,,"622,912,129","354,507,795","268,404,335",56.9,116,0
+,Development of Sports facilities,"584,400,000","316,675,406","267,724,595",54.2,116,0
+,"Promotion and Development of Sports and Tal-
+ent","38,512,129","37,832,389","679,740",98.2,116,0
+904004810,,"15,234,446","5,106,770","10,127,676",33.5,116,0
+,Youth Disability and Gender Empowerment,"15,234,446","5,106,770","10,127,676",33.5,116,0
+906004810,,"71,402,505","14,565,787","56,836,718",20.4,116,0
+,Social Development and Protection,"66,203,433","12,787,693","53,415,740",19.3,116,0
+,Child welfare Services,"5,199,072","1,778,094","3,420,978",34.2,116,0
+908004810,,"866,602","608,560","258,042",70.2,116,0
+,Library services,"866,602","608,560","258,042",70.2,116,0
+1005004810,,"128,382,315","9,062,427","119,319,888",7.1,116,0
+,Farm Forest Resource Management,"90,849,984","2,478,640","88,371,344",2.7,116,0
+,Mineral Resource Management,"37,532,331","6,583,787","30,948,544",17.5,116,0
+1006004810,,"454,131,971","132,871,862","321,260,109",29.3,116,0
+,Water Resource Supply and management,"454,131,971","132,871,862","321,260,109",29.3,116,0
+1007004810,,"24,822,174","6,269,892","18,552,282",25.3,116,0
+,Environmental Protection,"24,822,174","6,269,892","18,552,282",25.3,116,0
+Grand Total,,"15,610,382,934","8,006,601,545","7,603,781,389",51.3,116,0

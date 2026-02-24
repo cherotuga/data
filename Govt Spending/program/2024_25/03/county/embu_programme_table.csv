@@ -2,10 +2,10 @@ Programme,Sub-Programme,"Budget Estimates
 (Kshs)","Actual Expenditure
 (Kshs)","Absorption Rate
 (%)",page_number,table_index
-OFFICE OF THE GOVERNOR,,,,,122,1
+OFFICE OF THE GOVERNOR,,,,,122,0
 "General Administration Planning
 and Support Services","Management of County Affairs
-(Office of the Governor)","238,644,617","131,123,616",54.95,122,1
+(Office of the Governor)","238,644,617","131,123,616",54.95,122,0
 "County Leadership and Coordina-
 tion","Sub-County Administration and
 Field Services","73,486,843","40,377,448",54.95,123,0
@@ -140,3 +140,43 @@ ment Services","Youth Development and Empower-
 ment Services","60,999,268","25,807,015",42.31,124,0
 "Management and development of
 Sport and Sport facilities",Community Sports Programme,"51,962,339","21,983,754",42.31,124,0
+"General Administration Planning
+and Support Services",General Administration services,"27,110,786","11,469,785",42.31,125,0
+Gender and Social Development,"Gender mainstreaming and devel-
+opment","33,888,482","14,337,231",42.31,125,0
+Children Services,Child Rehabilitation and Custody,"22,592,322","9,558,154",42.31,125,0
+Culture and Cultural Preservation,Cultural Preservation,"29,370,018","12,425,600",42.31,125,0
+Sub Total,,"225,923,215","95,581,538",42.31,125,0
+"LANDS, PHYSICAL PLANNING AND URBAN DEVELOPMENT",,,,,125,0
+Land Policy and Planning,Spatial planning and urban Planning,"22,744,678","4,971,060",21.86,125,0
+"General Administration and Support
+Services","General Administration and Support
+Services","18,953,898","4,142,550",21.86,125,0
+Urban Development,Urban Development,"85,292,542","18,641,475",21.86,125,0
+Municipality of Embu,Municipality of Embu,"9,476,949","2,071,275",21.86,125,0
+"Automation of land records and
+operations",Automation,"26,535,458","5,799,570",21.86,125,0
+Valuation and Rating,Valuation,"26,535,458","5,799,570",21.86,125,0
+Sub Total,,"189,538,982","41,425,500",21.86,125,0
+EMBU COUNTY REVENUE AUTHORITY (ECRA),,,,,125,0
+"General Administration Planning
+and Support Services","General Administration Planning
+and Support Services","44,288,856","10,613,971",23.97,125,0
+"General Administration Planning
+and Support Services",Revenue Management Services,"22,110,368","5,298,823",23.97,125,0
+Sub Total,,"66,399,224","15,912,794",23.97,125,0
+EMBU MUNICIPAL BOARD,,,,,125,0
+"General Administration, Planning
+and Support Services",1) General Administration Services,"8,909,422","1,975,317",22.17,125,0
+Road Transport,"1) Rural Roads Improvement and
+Maintenance Services","132,716,364","29,424,683",22.17,125,0
+Sub Total,,"141,625,786","31,400,000",22.17,125,0
+EMBU - FINANCING LOCALLY LED CLIMATE ACTION PROGRAM,,,,,125,0
+"General Administration, Planning
+and Support Services",General Administration Services,"164,543,122","9,624,918",5.85,125,0
+Locally Led Climate Action Program,"Environment and Natural Resource
+Management","29,916,931","1,749,985",5.85,125,0
+Locally Led Climate Action Program,Urban and Rural Development,"74,792,327","4,374,962",5.85,125,0
+Locally Led Climate Action Program,Social Development and Protection,"29,916,931","1,749,985",5.85,125,0
+Sub Total,,"299,169,310","17,499,850",5.85,125,0
+Grand Total,,"8,057,493,652","3,226,593,153",40.04,125,0

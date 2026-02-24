@@ -1,31 +1,31 @@
 Programme,Sub-Programme,"Revised Gross Approved Esti-
 mates (Kshs.)",col_3,Actual Expenditure (Kshs.),col_5,"Absorption
 Rate (%)",col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,248,1
-Sports and Talent Development,,,,,,,,248,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,248,0
+Sports and Talent Development,,,,,,,,248,0
 ,"Sports and Talent Develop-
-ment","72,371,184","910,555,888","10,365,210",-,14,,248,1
-GRAND TOTAL,,"72,371,184","910,555,888","10,365,210",-,14,,248,1
-Economic Planning,,,,,,,,248,1
+ment","72,371,184","910,555,888","10,365,210",-,14,,248,0
+GRAND TOTAL,,"72,371,184","910,555,888","10,365,210",-,14,,248,0
+Economic Planning,,,,,,,,248,0
 ,"Administration, Planning,
-and Support Services","4,715,577","35,000,000","500,000",-,11,,248,1
+and Support Services","4,715,577","35,000,000","500,000",-,11,,248,0
 ,"Economic Planning and
-Statistical Services","128,050,000",-,"10,097,111",-,8,,248,1
+Statistical Services","128,050,000",-,"10,097,111",-,8,,248,0
 ,"Public Investment Man-
-agement","19,500,000",-,-,-,,,248,1
-Resource MMobilisation,,,,,,,,248,1
-,Resource MMobilisation,"317,697,153",-,"317,697,153","43,029,070",100,,248,1
-Department of Water Sanitation and Natural Resources,,,,,,,,248,1
+agement","19,500,000",-,-,-,,,248,0
+Resource MMobilisation,,,,,,,,248,0
+,Resource MMobilisation,"317,697,153",-,"317,697,153","43,029,070",100,,248,0
+Department of Water Sanitation and Natural Resources,,,,,,,,248,0
 ,"Administration, planning,
-and support services","66,313,162",-,"18,730,847",-,28,,248,1
-,,,,,,,,248,1
-,Sub Total,"66,313,162",-,"18,730,847",-,28,,248,1
-,,,,,,,,248,1
+and support services","66,313,162",-,"18,730,847",-,28,,248,0
+,,,,,,,,248,0
+,Sub Total,"66,313,162",-,"18,730,847",-,28,,248,0
+,,,,,,,,248,0
 ,"Environment Management
-and Protection",-,"45,850,000",,"10,148,530.00",,22,248,1
-,Sub-Total,-,"45,850,000",-,-,,,248,1
-Grand Total,,"66,313,162","45,850,000","18,730,847",-,28,,248,1
-Special Programmes,,,,,,,,248,1
+and Protection",-,"45,850,000",,"10,148,530.00",,22,248,0
+,Sub-Total,-,"45,850,000",-,-,,,248,0
+Grand Total,,"66,313,162","45,850,000","18,730,847",-,28,,248,0
+Special Programmes,,,,,,,,248,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,249,0
 ,Special Programmes,"75,271,412",-,"982,759",-,1,,249,0
 ,Disaster Risk Management,-,"17,571,130",-,-,,,249,0
@@ -79,3 +79,42 @@ marketing","50,856,734","40,102,989","3,204,861","19,459,254",6,49,249,0
 ,Sub Total,"50,856,734","40,102,989","3,204,861","19,459,254",6,49,249,0
 Department OF Roads,,,,,,,,249,0
 215,,,,,,,,249,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,250,0
+,202013110,"271,438,174",-,"113,625,318",0,42,,250,0
+,201013110,0,"1,752,911,050",0,"396,361,831",,23,250,0
+,Sub-Total,"271,438,174","1,752,911,050","113,625,318","396,361,831",42,23,250,0
+Grand Total,,"271,438,174","1,752,911,050","113,625,318","396,361,831",42,23,250,0
+Livestock Development,,,,,,,,250,0
+Programme 1,Sub-programme,"24,778,160","72,189,630","5,485,724","23,322,135",22,32,250,0
+,Sub-Programme,,,,,,,250,0
+,Sub Total,"24,778,160","72,189,630","5,485,724","23,322,135",22,32,250,0
+Grand Total,,"24,778,160","72,189,630","5,485,724","23,322,135",22,32,250,0
+"Gender, Cul-
+ture & Social
+Services",Administration Services,"47,097,980",,"20,512,323",0,44,,250,0
+,"Heritage Conservation
+Programme","5,000,000","15,000,000","699,500",0,14,-,250,0
+,Gender Development,"17,430,000","15,000,000",0,0,-,-,250,0
+,Social Protection,,"178,990,976",0,"20,289,089.00",,11,250,0
+"GRAND TO-
+TAL",,"69,527,980","208,990,976",0,0,-,-,250,0
+"Devolution, Civic Education, and Public Participation",,,,,,,,250,0
+,"General Administration,
+planning, and support
+services","92,590,478",-,"7,503,488",,8,,250,0
+,Sub Total,"92,590,478",-,"7,503,488",-,8,,250,0
+"Devolution, Civic Education, and Public Participation",,,,,,,,250,0
+,Devolution Services,-,"56,864,763",-,"5,043,492.00",,9,250,0
+,Sub-Total,-,"56,864,763",-,"5,043,492",,9,250,0
+Grand Total,,"92,590,478","56,864,763","7,503,488","5,043,492",8,9,250,0
+County Secretary,,,,,,,,250,0
+,Administrative services,"63,000,000",,"11,352,000",,18,,250,0
+,Sub Total,"63,000,000",,"11,352,000",0,18,,250,0
+Agriculture,,,,,,,,250,0
+,Sub-programme,"233,605,723","151,515,152","125,274,566",0,54,-,250,0
+,Sub Total,"233,605,723","151,515,152","125,274,566",0,54,-,250,0
+,Sub-programme,"23,991,850","182,580,856","10,302,537","174,113,702",43,95,250,0
+,Sub-Total,"23,991,850","182,580,856","10,302,537","174,113,702",43,95,250,0
+,Sub-programme,"1,661,000","2,500,000","775,000","998,920",47,40,250,0
+,Sub-Total,"1,661,000","2,500,000","775,000","998,920",47,40,250,0
+Grand Total,,"259,258,573","336,596,008","136,352,103","175,112,622",53,52,250,0

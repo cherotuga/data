@@ -1,23 +1,23 @@
 Programme,Sub-Programme,"Approved Budget
 (Kshs.)",col_3,"Total Actual Payments
 (Kshs.)",col_5,% Absorption,col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,462,1
-COUNTY PUBLIC SERVICE BOARD,,,,,,,,462,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,462,0
+COUNTY PUBLIC SERVICE BOARD,,,,,,,,462,0
 "General Ad-
 ministrative
 Services","General Administration
 Planning and Support
-Services","76,403,886",-,"43,012,076",-,56.3,-,462,1
-,,"76,403,886",-,"43,012,076",-,56.3,-,462,1
-FINANCE & ECONOMIC PLANNING,,,,,,,,462,1
+Services","76,403,886",-,"43,012,076",-,56.3,-,462,0
+,,"76,403,886",-,"43,012,076",-,56.3,-,462,0
+FINANCE & ECONOMIC PLANNING,,,,,,,,462,0
 "Public
 Financial
 Management","Asset Management
-Services","213,000,000",-,"17,380,654",-,8.2,-,462,1
-,Accounting Services,"97,109,248","20,000,000","14,713,718",-,15.2,-,462,1
+Services","213,000,000",-,"17,380,654",-,8.2,-,462,0
+,Accounting Services,"97,109,248","20,000,000","14,713,718",-,15.2,-,462,0
 ,"Debt Management
-Services","684,000,000",-,"2,018,450,863","1,981,509",295.1,-,462,1
-,Resource Mobilization,"225,000,000","100,000,000","42,288,659",-,18.8,-,462,1
+Services","684,000,000",-,"2,018,450,863","1,981,509",295.1,-,462,0
+,Resource Mobilization,"225,000,000","100,000,000","42,288,659",-,18.8,-,462,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,463,0
 ,"Supply Chain Manage-
 ment","153,034,372",,"74,968,563",-,49.0,-,463,0
@@ -380,3 +380,33 @@ portunities","Micro, Small and
 Medium Enterprises
 development","12,996,991",,"289,600",-,2.2,-,467,0
 ,,"614,120,582","1,634,000,000","385,749,242","287,388,596",62.8,17.6,467,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,468,0
+"INCLUSIVITY, PUBLIC PARTICIPATION & CITIZEN ENGAGEMENT",,,,,,,,468,0
+"Public
+Participa-
+tion, Citizen
+Engagement
+& Customer
+Service","Public Participation,
+Citizen Engagement &
+Customer Service","93,709,639",,"66,271,314",-,70.7,-,468,0
+,,"10,552,133",,"2,700,000",-,25.6,-,468,0
+,,"13,411,270",,-,-,-,-,468,0
+,,"13,402,944",,"900,000",-,6.7,-,468,0
+"City Culture
+Arts &
+Tourism","City Culture Arts &
+Tourism","32,226,582","100,000,000","1,278,200","12,783,064",4.0,12.8,468,0
+,,"2,843,092",,"471,700",-,16.6,-,468,0
+"Gender and
+Inclusivity",Gender and Inclusivity,"66,246,239","20,000,000","20,364,382",-,30.7,-,468,0
+"NAIROBI
+REVENUE
+AUTHOR-
+ITY",,"232,391,899","120,000,000","91,985,596","12,783,064",39.6,10.7,468,0
+"Nairobi
+Revenue
+Authority","Nairobi Revenue Author-
+ity Services","226,985,199",-,"57,407,603",-,25.3,-,468,0
+,,"226,985,199",-,"57,407,603",-,25.3,-,468,0
+,Total Voted Expenditure,"29,304,725,588","14,259,541,249","19,379,297,865","2,429,928,189",66.1,17.0,468,0

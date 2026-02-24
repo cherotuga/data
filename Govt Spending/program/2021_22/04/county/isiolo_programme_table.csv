@@ -5,10 +5,10 @@ ments (Kshs)",Variance (Kshs,"Absorption
 (%)",page_number,table_index,Variance (Kshs),"Absorption
 (%)"
 101003510,,"Livestock resource management
-and development","113,509,713","92,169,488","21,340,22",5 81.2,126,1,,
-,101023510,Livestock Production,"113,509,713","92,169,488","21,340,22",5 81.2,126,1,,
+and development","113,509,713","92,169,488","21,340,22",5 81.2,126,0,,
+,101023510,Livestock Production,"113,509,713","92,169,488","21,340,22",5 81.2,126,0,,
 103003510,,"Administrative, planning, and
-support services","50,748,528","45,583,781","5,164,74",7 89.8,126,1,,
+support services","50,748,528","45,583,781","5,164,74",7 89.8,126,0,,
 ,103013510,"Administration and Support Ser-
 vices","50,748,528","45,583,781",,,127,0,"5,164,747",89.8
 105003510,,Value Addition,"27,672,762","17,185,000",,,127,0,"10,487,762",62.1
@@ -178,3 +178,21 @@ port Programme) Conditional
 Grant","120,374,189",-,,,129,0,"120,374,189",-
 ,726013510,Kenya Devolution Support,"120,374,189",-,,,129,0,"120,374,189",-
 902003510,,,"31,700,000","3,903,000",,,129,0,"27,797,000",12.3
+,902023510,"Marginalised Group Empower-
+ment support services","19,700,000","1,903,000",,,130,0,"17,797,000",9.7
+,902033510,Empowerment Support Services,"12,000,000","2,000,000",,,130,0,"10,000,000",16.7
+1002003510,,"Water Supply and Storage Ser-
+vices","152,225,167","142,780,621",,,130,0,"9,444,546",93.8
+,1002023510,Water Supply and Storage,"152,225,167","142,780,621",,,130,0,"9,444,546",93.8
+,1002043510,"Civil Works-Establishment of
+Dams & Pans",-,-,,,130,0,-,-
+1003003510,,"Conservation of Environment &
+Natural Resources","43,806,739","41,344,756",,,130,0,"2,461,983",94.4
+,1003023510,Environmental Conservation,"43,806,739","41,344,756",,,130,0,"2,461,983",94.4
+,,"Administration Support Ser-
+vices","267,433,086","267,377,829",,,130,0,"55,257",100.0
+,,,,,,,130,0,,-
+,,Legislative service,"180,819,594","180,712,187",,,130,0,"107,407",99.9
+,,,,,,,130,0,,-
+,,Infrastructure support,"102,000,000","56,426,214",,,130,0,"45,573,786",55.3
+,,Grand Total,"6,367,840,135","4,609,911,628",,,130,0,"1,757,928,507",72.4

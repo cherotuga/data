@@ -1,23 +1,23 @@
 Program,Sub Program,Approved Budget,Actual Payments,Variance,Absorption %,page_number,table_index
 "General administration and
-support services",,"100,653,823.00","44,794,599.90","55,859,223.10",44.5,60,1
+support services",,"100,653,823.00","44,794,599.90","55,859,223.10",44.5,60,0
 ,"General administration and support
-services","100,653,823.00","44,794,599.90","55,859,223.10",44.5,60,1
-Crop Development,,"316,919,054.00","61,047,054.75","255,871,999.25",19.3,60,1
-,Cash Crops Development,"29,659,620.00",0,"29,659,620.00",0.0,60,1
-,Food Crops Development,"1,000,000.00",0,"1,000,000.00",0.0,60,1
+services","100,653,823.00","44,794,599.90","55,859,223.10",44.5,60,0
+Crop Development,,"316,919,054.00","61,047,054.75","255,871,999.25",19.3,60,0
+,Cash Crops Development,"29,659,620.00",0,"29,659,620.00",0.0,60,0
+,Food Crops Development,"1,000,000.00",0,"1,000,000.00",0.0,60,0
 ,"Agricultural Extension and Training
-Services","286,259,434.00","61,047,054.75","225,212,379.25",21.3,60,1
-Soil Conservation,,"600,000.00",0,"600,000.00",0.0,60,1
-,Soil Conservation,"600,000.00",0,"600,000.00",0.0,60,1
-Irrigation Development,,"24,700,000.00",0,"24,700,000.00",0.0,60,1
-,Irrigation Development,"24,700,000.00",0,"24,700,000.00",0.0,60,1
+Services","286,259,434.00","61,047,054.75","225,212,379.25",21.3,60,0
+Soil Conservation,,"600,000.00",0,"600,000.00",0.0,60,0
+,Soil Conservation,"600,000.00",0,"600,000.00",0.0,60,0
+Irrigation Development,,"24,700,000.00",0,"24,700,000.00",0.0,60,0
+,Irrigation Development,"24,700,000.00",0,"24,700,000.00",0.0,60,0
 "General administration and
-support services",,"96,058,255.00","44,909,375.50","51,148,879.50",46.8,60,1
+support services",,"96,058,255.00","44,909,375.50","51,148,879.50",46.8,60,0
 ,"General administration and support
-services","96,058,255.00","44,909,375.50","51,148,879.50",46.8,60,1
-,,"50,943,128.00","200,000.00","50,743,128.00",0.4,60,1
-,Livestock Production,"45,683,120.00",0,"45,683,120.00",0.0,60,1
+services","96,058,255.00","44,909,375.50","51,148,879.50",46.8,60,0
+,,"50,943,128.00","200,000.00","50,743,128.00",0.4,60,0
+,Livestock Production,"45,683,120.00",0,"45,683,120.00",0.0,60,0
 Cooperative Development,,"3,000,000.00",0,"3,000,000.00",0.0,61,0
 ,Cooperatives development,"3,000,000.00",0,"3,000,000.00",0.0,61,0
 Veterinary Services,,"29,850,000.00",0,"29,850,000.00",0.0,61,0
@@ -95,3 +95,39 @@ Health",,"1,039,657,585.00","215,841,013.75","823,816,571.25",20.8,61,0
 ,County Hospitals,"386,716,174.00","164,015,823.30","222,700,350.70",42.4,61,0
 ,Primary Care Units,"546,684,308.00","27,343,995.35","519,340,312.65",5.0,61,0
 ,Emergency Medical Services,"11,000,000.00",0,"11,000,000.00",0.0,61,0
+"General administration and
+support services",,"154,245,017.00","70,226,577.50","84,018,439.50",45.5,62,0
+,"General administration and support
+services","154,245,017.00","70,226,577.50","84,018,439.50",45.5,62,0
+"Open Governance, Trans-
+parency, and Accountability",,"48,642,406.00","24,105,200.10","24,537,205.90",49.6,62,0
+,Governance,"48,642,406.00","24,105,200.10","24,537,205.90",49.6,62,0
+"General administration and
+support services",,"88,505,897.00","36,219,632.60","52,286,264.40",40.9,62,0
+,"General administration and support
+services","88,505,897.00","36,219,632.60","52,286,264.40",40.9,62,0
+Public Service Management,,"55,604,013.00","10,890,280.20","44,713,732.80",19.6,62,0
+,Coordination of government functions,"51,629,292.00","10,690,280.00","40,939,012.00",20.7,62,0
+,"Citizen participation and Civic Educa-
+tion","3,974,721.00","200,000.20","3,774,720.80",5.0,62,0
+"General administration and
+support services",,"160,058,110.00","76,136,379.30","83,921,730.70",47.6,62,0
+,"General administration and support
+services","160,058,110.00","76,136,379.30","83,921,730.70",47.6,62,0
+Financial Management,,"23,529,693.00","8,070,865.00","15,458,828.00",34.3,62,0
+,"Monitoring, Evaluation and reporting","2,450,000.00","1,175,000.00","1,275,000.00",48.0,62,0
+,Economic Planning & Budgeting,"5,970,000.00","2,200,340.00","3,769,660.00",36.9,62,0
+,Accounting services,"3,389,693.00","527,045.00","2,862,648.00",15.5,62,0
+,Supply Chain Management,"2,690,000.00","771,680.00","1,918,320.00",28.7,62,0
+,Revenue Management Services,"9,030,000.00","3,396,800.00","5,633,200.00",37.6,62,0
+"General administration,
+planning, and support ser-
+vices",,"275,691,451.00","115,924,209.50","159,767,241.50",42.0,62,0
+,"General administration, planning and
+support services","275,691,451.00","115,924,209.50","159,767,241.50",42.0,62,0
+"Legislation and representa-
+tion",,"281,529,640.00","141,410,551.40","140,119,088.60",50.2,62,0
+,Legislation and representation,"281,529,640.00","141,410,551.40","140,119,088.60",50.2,62,0
+Legislative oversight,,"69,128,790.00","29,652,300.00","39,476,490.00",42.9,62,0
+,Legislative oversight,"69,128,790.00","29,652,300.00","39,476,490.00",42.9,62,0
+,Grand Total,"5,740,594,394.00","1,738,946,750.60","4,001,647,643.40",30.3,62,0

@@ -3,30 +3,30 @@ Programme,Sub Programme,Approved Budget,Actual Payments,Variance,Absorption (%),
 and Fisheries
 Development and
 Management","General Administration and Support
-Services","487,774,051","94,820,312","392,953,739",19,125,1
+Services","487,774,051","94,820,312","392,953,739",19,125,0
 ,"Livestock Resource Management
-and Development","133,618,241",-,"133,618,241",-,125,1
-,Fisheries Development,"7,200,000",-,"7,200,000",-,125,1
-,Crop Production and Management,"144,364,757",-,"144,364,757",-,125,1
-,Sub Total,"772,957,049","94,820,312","678,136,737",12,125,1
+and Development","133,618,241",-,"133,618,241",-,125,0
+,Fisheries Development,"7,200,000",-,"7,200,000",-,125,0
+,Crop Production and Management,"144,364,757",-,"144,364,757",-,125,0
+,Sub Total,"772,957,049","94,820,312","678,136,737",12,125,0
 "Land Management
 and Physical
 Planning; & Housing
 Development","Land Management and Physical
-Planning","197,914,246","41,023,723","156,890,523",21,125,1
-,Sub Total,"197,914,246","41,023,723","156,890,523",21,125,1
+Planning","197,914,246","41,023,723","156,890,523",21,125,0
+,Sub Total,"197,914,246","41,023,723","156,890,523",21,125,0
 "Municipal
 Administration &
 Urban Development","Municipal Administration and
-Urban Development","1,905,993,000","10,000,000","1,895,993,000",1,125,1
-,Sub Total,"1,905,993,000","10,000,000","1,895,993,000",1,125,1
+Urban Development","1,905,993,000","10,000,000","1,895,993,000",1,125,0
+,Sub Total,"1,905,993,000","10,000,000","1,895,993,000",1,125,0
 "Maintenance of
 Roads, Bridges,
 Land Transport,
 Construction &
 Maintenance","Construction Of Road and Civil
-Works","1,147,827,473","106,716,945","1,041,110,528",9,125,1
-,Sub Total,"1,147,827,473","106,716,945","1,041,110,528",9,125,1
+Works","1,147,827,473","106,716,945","1,041,110,528",9,125,0
+,Sub Total,"1,147,827,473","106,716,945","1,041,110,528",9,125,0
 "Administration,
 planning & support","General Administration and Support
 Services","305,528,910","115,096,073","190,432,837",38,126,0
@@ -107,3 +107,42 @@ Services","1,024,992,846","272,372,704","752,620,142",27,126,0
 ,Financial Management Services,"248,376,722","48,224,309","200,152,413",19,126,0
 ,Economic Planning Services,"34,091,152","8,227,502","25,863,650",24,126,0
 ,Sub Total,"1,307,460,720","328,824,515","978,636,205",25,126,0
+"Admin & co-
+ordination of
+county affairs, HR
+Dev, Management,
+Capacity Building","Human Resource Development and
+Management","54,309,000","1,867,760","52,441,240",3,127,0
+,Sub Total,"54,309,000","1,867,760","52,441,240",3,127,0
+"General
+Administration
+Planning and
+Support Services","General Administration Planning
+and Support Services","1,415,231,420","357,289,541","1,057,941,879",25,127,0
+,Sub Total,"1,415,231,420","357,289,541","1,057,941,879",25,127,0
+"Representation
+services",Representation Services,"290,650,000","30,524,601","260,125,399",11,127,0
+,Sub Total,"290,650,000","30,524,601","30,524,601",11,127,0
+"Promotion and
+development of
+sports; Youth
+services","General Administration and Support
+Services","259,708,552","55,340,556","204,367,996",21,127,0
+,Sub Total,"259,708,552","55,340,556","204,367,996",21,127,0
+ICT Services,ICT Services,"66,249,021",-,"66,249,021",-,127,0
+,Sub Total,"66,249,021",-,"66,249,021",-,127,0
+"Water Resources
+Management,
+Environment
+Protection and
+Conservation",Environmental Management,"55,944,735",-,"55,944,735",-,127,0
+,Water Provision and Management,"144,000,000",-,"144,000,000",-,127,0
+,"Renewable Energy and Climate
+Change","5,000,000",-,"5,000,000",-,127,0
+,Sub Total,"204,944,735",-,"204,944,735",-,127,0
+"Administration
+Planning and
+Support Service","General Administration and Support
+Services","241,811,792","79,488,894","162,322,898",33,127,0
+,Sub Total,"241,811,792","79,488,894","162,322,898",33,127,0
+Total,,"15,638,800,000","2,537,568,290","13,101,231,710",16,127,0

@@ -3,12 +3,12 @@ Budget (Kshs.)","Actual Pay-
 ments (Kshs)",Variance (Kshs.),"Absorp-
 tion %",page_number,table_index
 "General Administration & Planning
-services",Administration Service,"4,000,000","1,249,0","50 2,750,950",31.2,166,2
-,Personnel Services,"2,715,450","1,835,7","00 879,750",67.6,166,2
-,Policy Development,"1,000,000","148,0","00 852,000",14.8,166,2
-,Pending bills,"4,865,667",,"0 4,865,667",0.0,166,2
+services",Administration Service,"4,000,000","1,249,0","50 2,750,950",31.2,166,0
+,Personnel Services,"2,715,450","1,835,7","00 879,750",67.6,166,0
+,Policy Development,"1,000,000","148,0","00 852,000",14.8,166,0
+,Pending bills,"4,865,667",,"0 4,865,667",0.0,166,0
 Co-operative Development,"Co-operative Development and
-promotion","750,000","1,121,6","00 -371,600",149.5,166,2
+promotion","750,000","1,121,6","00 -371,600",149.5,166,0
 "Home Craft Industrialization & En-
 terprise Development",,"1,050,000","216,000","834,000",20.6,167,0
 ,"Home Craft Industrialization &
@@ -143,3 +143,32 @@ ment","6,500,000","500,000","6,000,000",7.7,168,0
 Management","7,000,000","1,706,400","5,293,600",24.4,168,0
 ,Alcohol Control Committee,"4,000,000","713,400","3,286,600",17.8,168,0
 ,Fire Services,"5,500,000","1,267,100","4,232,900",23.0,168,0
+"Public Participation & Civic Edu-
+cation",Public participation,"13,499,000","5,024,498","8,474,502",37.2,169,0
+"General Administration & Plan-
+ning Services",Administration services,"282,800,648","154,684,266","128,116,382",54.7,169,0
+Legislative Oversight,Oversight,"189,587,406","108,706,360","80,881,046",57.3,169,0
+"Infrastructure improvement servic-
+es","Infrastructure improvement
+services","76,672,607",0,"76,672,607",-,169,0
+"General Administration & Planning
+Services","Headquarters administration
+services","59,707,984","30,005,544","29,702,440",50.3,169,0
+,"Managed Specialized Equip-
+ment","88,500,000","44,000,000","44,500,000",49.7,169,0
+,Infrastructural Services,"16,246,090",,"16,246,090",0.0,169,0
+,County Administration,"16,525,728","500,000","16,025,728",3.0,169,0
+"Public Finance Management Ser-
+vices","Accounting and Reporting Ser-
+vices","20,500,000","3,604,620","16,895,380",17.6,169,0
+,Internal Audit Services,"13,020,000","3,017,283","10,002,717",23.2,169,0
+,Revenue collection services,"71,600,000","12,972,600","58,627,400",18.1,169,0
+,Fleet and Logistics,"4,500,000",,"4,500,000",-,169,0
+,"Supply chain management ser-
+vices","7,700,000","3,102,150","4,597,850",40.3,169,0
+Development Planning Services,"Integrated Monitoring and
+Evaluation Services","9,500,000","5,139,500","4,360,500",54.1,169,0
+,Planning & Budgeting,"53,010,000","14,651,660","38,358,340",27.6,169,0
+,"Grants and Transfers to Gov-
+ernment entities","343,810,217","38,267,763","305,542,454",11.1,169,0
+Total,,"7,105,627,021","2,031,923,275","5,073,703,747",28.6,169,0

@@ -1,14 +1,14 @@
 Sub- Programme,"Approved Budget
 (Kshs)",Actual Payments (Kssh),Variance (Kshs.),Absorption (%),page_number,table_index
-Default Value ( Non- Departmental),-,-,-,-,336,1
-Economic Policy and County Planning,-,-,-,-,336,1
-"General Administration, Planning and Support Services",-,-,-,-,336,1
-Default - Non Programmatic,-,-,-,-,336,1
-Environment Management and Protection,-,-,-,-,336,1
-,-,-,-,-,336,1
-Preventive &Promotive Health Services,-,-,-,-,336,1
-"General Administration, Planning & Support Services",-,-,-,-,336,1
-Revenue Management,-,-,-,-,336,1
+Default Value ( Non- Departmental),-,-,-,-,336,0
+Economic Policy and County Planning,-,-,-,-,336,0
+"General Administration, Planning and Support Services",-,-,-,-,336,0
+Default - Non Programmatic,-,-,-,-,336,0
+Environment Management and Protection,-,-,-,-,336,0
+,-,-,-,-,336,0
+Preventive &Promotive Health Services,-,-,-,-,336,0
+"General Administration, Planning & Support Services",-,-,-,-,336,0
+Revenue Management,-,-,-,-,336,0
 "General Administration, Planning & Support Services",-,-,-,-,337,0
 County Assembly Headquarters,"301,902,712","221,174,958","80,727,754",73.3,337,0
 Legislation and Representation,"301,902,712","221,174,958","80,727,754",73.3,337,0
@@ -138,3 +138,15 @@ General Administration and Support Services,-,-,-,-,339,0
 "General Administration, Planning and Support Services","511,944,906","400,268,525","111,676,381",78.2,339,0
 Legislation and Representation,"172,080,000","157,000,000","15,080,000",91.2,339,0
 ,"363,912,872","93,239,026","270,673,846",25.6,339,0
+"General Administration, Planning and Support Services","363,912,872","93,239,026","270,673,846",25.6,340,0
+,"409,337,081","302,372,000","106,965,081",73.9,340,0
+"General Administration, Planning and Support Services","409,337,081","302,372,000","106,965,081",73.9,340,0
+,"172,531,708",-,"172,531,708",-,340,0
+General Administration and Support Services,"172,531,708",-,"172,531,708",-,340,0
+,"5,753,770",-,"5,753,770",-,340,0
+General Administration and Support Services,"5,753,770",-,"5,753,770",-,340,0
+,"1,676,878",-,"1,676,878",-,340,0
+General Administration and Support Services,"1,676,878",-,"1,676,878",-,340,0
+County Assembly,-,-,-,-,340,0
+Preventive &Promotive Health Services,-,-,-,-,340,0
+Grand Total,"12,867,093,076","6,850,007,000","6,017,086,076",53.2,340,0

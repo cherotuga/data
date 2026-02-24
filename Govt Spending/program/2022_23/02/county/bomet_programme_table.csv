@@ -6,39 +6,39 @@ Expenditure","Recurrent
 Expenditure","Development
 Expenditure","Recurrent
 Expenditure","Development
-Expenditure",53,1
-Administration and Public Service,,,,,,,,53,1
+Expenditure",53,0
+Administration and Public Service,,,,,,,,53,0
 "Administration
 and Public Ser-
-vice",County Executive,"181,673,227",-,"133,308,562",-,73.4,-,53,1
-,County PSB,"37,277,376","45,089,411","17,044,300",-,45.7,-,53,1
+vice",County Executive,"181,673,227",-,"133,308,562",-,73.4,-,53,0
+,County PSB,"37,277,376","45,089,411","17,044,300",-,45.7,-,53,0
 ,"Administration/Gover-
-nance","29,695,962","22,000,000","15,410,699",-,51.9,-,53,1
-,Public Service,"1,899,058,051",-,"871,768,608",-,45.9,-,53,1
-,Sub Total,"2,147,704,616","67,089,411","1,037,532,169",-,48.3,-,53,1
-"Finance, Economic Planning and ICT",,,,,,,,53,1
-Finance,Administration,"135,066,000","64,934,000","103,130,370","6,000,000",76.4,9.2,53,1
-,Sub total,"135,066,000","64,934,000","103,130,370","6,000,000",76.4,9.2,53,1
+nance","29,695,962","22,000,000","15,410,699",-,51.9,-,53,0
+,Public Service,"1,899,058,051",-,"871,768,608",-,45.9,-,53,0
+,Sub Total,"2,147,704,616","67,089,411","1,037,532,169",-,48.3,-,53,0
+"Finance, Economic Planning and ICT",,,,,,,,53,0
+Finance,Administration,"135,066,000","64,934,000","103,130,370","6,000,000",76.4,9.2,53,0
+,Sub total,"135,066,000","64,934,000","103,130,370","6,000,000",76.4,9.2,53,0
 "Economic Plan-
-ning",Administration,"37,256,683","260,000,000","25,946,562","16,593,192",69.6,6.4,53,1
+ning",Administration,"37,256,683","260,000,000","25,946,562","16,593,192",69.6,6.4,53,0
 ,"Budget Preparation &
-Management","7,400,528",-,"4,787,000",-,64.7,-,53,1
-,M & E Services,"4,345,766",-,"2,493,300",-,57.4,-,53,1
-,Planning & Statistics,"27,290,556",-,"12,029,600",-,44.1,-,53,1
-,Sub total,"76,293,532","260,000,000","45,256,462","16,593,192",59.3,6.4,53,1
-ICT,Administration,"22,478,654","14,000,000","3,024,450",-,13.5,-,53,1
-,Sub-Total,"22,478,654","14,000,000","3,024,450",-,13.5,-,53,1
-"Agriculture, Livestock and Cooperatives",,,,,,,,53,1
-Agriculture,Administration,"41,907,309",-,"2,000,000",-,4.8,-,53,1
-,Crop Management,-,"137,414,129",-,-,-,-,53,1
-,Food & Nutrition Security,-,"9,500,000",-,-,-,-,53,1
-,Sub total,"41,907,309","146,914,129","2,000,000",-,4.8,-,53,1
+Management","7,400,528",-,"4,787,000",-,64.7,-,53,0
+,M & E Services,"4,345,766",-,"2,493,300",-,57.4,-,53,0
+,Planning & Statistics,"27,290,556",-,"12,029,600",-,44.1,-,53,0
+,Sub total,"76,293,532","260,000,000","45,256,462","16,593,192",59.3,6.4,53,0
+ICT,Administration,"22,478,654","14,000,000","3,024,450",-,13.5,-,53,0
+,Sub-Total,"22,478,654","14,000,000","3,024,450",-,13.5,-,53,0
+"Agriculture, Livestock and Cooperatives",,,,,,,,53,0
+Agriculture,Administration,"41,907,309",-,"2,000,000",-,4.8,-,53,0
+,Crop Management,-,"137,414,129",-,-,-,-,53,0
+,Food & Nutrition Security,-,"9,500,000",-,-,-,-,53,0
+,Sub total,"41,907,309","146,914,129","2,000,000",-,4.8,-,53,0
 "Livestock. Fish-
 eries & veteri-
-nary Services",Livestock Development,-,"11,500,000",-,-,-,-,53,1
-,Fisheries Development,-,"5,200,000",-,-,-,-,53,1
-,Veterinary Services,-,"48,800,000",-,-,-,-,53,1
-,Sub total,-,"65,500,000",-,-,-,-,53,1
+nary Services",Livestock Development,-,"11,500,000",-,-,-,-,53,0
+,Fisheries Development,-,"5,200,000",-,-,-,-,53,0
+,Veterinary Services,-,"48,800,000",-,-,-,-,53,0
+,Sub total,-,"65,500,000",-,-,-,-,53,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -148,3 +148,20 @@ vices","15,000,000",-,-,-,-,-,55,0
 velopment",-,"212,721,805",-,-,-,-,55,0
 ,Sub total,"1,801,587,337","212,721,805","699,837,330",-,38.8,-,55,0
 The County Assembly,,,,,,,,55,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure",56,0
+"The County As-
+sembly","General Administration,
+Human Resources and
+Administrative Services","431,223,893","250,000,000","293,357,975","49,884,968",68.0,20.0,56,0
+,Legislative Services,"290,313,576",-,"108,670,708",-,37.4,-,56,0
+,"Oversight and Represen-
+tation","39,606,379",-,"8,239,200",-,20.8,-,56,0
+,Sub total,"761,143,848","250,000,000","360,382,915","49,884,968",47.3,20.0,56,0
+,,,,,,,,56,0
+Grand Total,,"5,581,840,338","2,266,328,739","2,393,567,903","191,003,982",42.9,8.4,56,0

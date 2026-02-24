@@ -3,16 +3,16 @@ gram",Description,Approved Estimates (Kshs.),col_4,Actual Expenditure (Kshs.),co
 (%)",col_8,page_number,table_index
 ,,,Recurrent,"Develop-
 ment",Recurrent,"Develop-
-ment",Rec,Dev,302,1
-COUNTY ASSEMBLY,,,,,,,,,302,1
+ment",Rec,Dev,302,0
+COUNTY ASSEMBLY,,,,,,,,,302,0
 ,,"General Administration
-and Planning","255,997,689",,"29,417,896",,11,0,302,1
+and Planning","255,997,689",,"29,417,896",,11,0,302,0
 ,,"Legislation. Representa-
-tion and Oversight","251,002,311","104,500,000",,,0,0,302,1
-,Sub Total,,"507,000,000","104,500,000","29,417,896",,11,0,302,1
-COUNTY EXECUTIVE,,,,,,,,,302,1
-703003212,,,"79,140,798","65,796,810","11,529,708",,15,0,302,1
-,703013210,Administration Services,"79,140,798","65,796,810","11,529,708",,15,0,302,1
+tion and Oversight","251,002,311","104,500,000",,,0,0,302,0
+,Sub Total,,"507,000,000","104,500,000","29,417,896",,11,0,302,0
+COUNTY EXECUTIVE,,,,,,,,,302,0
+703003212,,,"79,140,798","65,796,810","11,529,708",,15,0,302,0
+,703013210,Administration Services,"79,140,798","65,796,810","11,529,708",,15,0,302,0
 ,,,Recurrent,"Develop-
 ment",Recurrent,"Develop-
 ment",Rec,Dev,303,0
@@ -167,3 +167,17 @@ opment",0,"232,438,138",0,0,0,0,305,0
 MUNICIPALITY OF LAMU,,,,,,,,,305,0
 101003229,,,"22,601,555",,"100,000",0,0,0,305,0
 ,101013210,Administration Services,"22,601,555",,"100,000",0,0,0,305,0
+,,,Recurrent,"Develop-
+ment",Recurrent,"Develop-
+ment",Rec,Dev,306,0
+104003229,,,0,"92,144,270",0,0,0,0,306,0
+,104013210,"Infrastructure Devel-
+opment",0,"92,144,270",0,0,0,0,306,0
+404003229,,,0,0,0,0,0,0,306,0
+,404013210,Waste management,0,0,0,0,0,0,306,0
+,Sub Total,,"22,601,555","92,144,270","100,000",0,0,0,306,0
+"DEVOLUTION, DISASTER MANAGEMENT AND RESOURCE MOBILISATION",,,,,,,,,306,0
+101003230,,,"23,529,050","307,232,161","30,000",0,0.4,0,306,0
+,101013210,Administration Services,"23,529,050","307,232,161","30,000",0,0.4,0,306,0
+,Sub Total,,"23,529,050","307,232,161","30,000",0,0.4,0,306,0
+Grand Total,,,"3,082,742,867","2,206,034,486","379,381,926",0,12.3,0,306,0

@@ -5,39 +5,39 @@ Expenditure","Recurrent
 Expenditure","Development
 Expenditure","Recurrent
 Expenditure","Development
-Expenditure",540,1
-Office of the Governor,,,,,,,,540,1
+Expenditure",540,0
+Office of the Governor,,,,,,,,540,0
 Executive Services,"County leadership &
-coordination of CDAs","41,500,000",-,"41,500,000",-,100,-,540,1
+coordination of CDAs","41,500,000",-,"41,500,000",-,100,-,540,0
 ,"County Government
-Advisory Service","51,000,000",-,"51,000,000",-,100,-,540,1
+Advisory Service","51,000,000",-,"51,000,000",-,100,-,540,0
 ,"Coordination of peace
-and cohesion","17,373,562",-,"17,373,562",-,100,-,540,1
-,Sub Total,"109,873,562",-,"109,873,562",-,,-,540,1
+and cohesion","17,373,562",-,"17,373,562",-,100,-,540,0
+,Sub Total,"109,873,562",-,"109,873,562",-,,-,540,0
 "General Adminis-
 tration, Planning and
 support services","General Administration,
 Planning and support
-services","326,768,101",-,"326,768,101",-,100,-,540,1
-,Sub Total,"326,768,101",-,"326,768,101",-,,-,540,1
-,Grand Total,"436,641,663",-,"436,641,663",-,100,-,540,1
-Finance and Economic planning,,,,,,,,540,1
+services","326,768,101",-,"326,768,101",-,100,-,540,0
+,Sub Total,"326,768,101",-,"326,768,101",-,,-,540,0
+,Grand Total,"436,641,663",-,"436,641,663",-,100,-,540,0
+Finance and Economic planning,,,,,,,,540,0
 "Public Finance Man-
-agement",PFM Enhancement,"5,789,349",-,"5,789,349",-,100,-,540,1
+agement",PFM Enhancement,"5,789,349",-,"5,789,349",-,100,-,540,0
 ,"Economic planning and
-Budgeting","33,625,694",-,"33,625,694",-,100,-,540,1
+Budgeting","33,625,694",-,"33,625,694",-,100,-,540,0
 ,"Monitoring and Eval-
-uation","17,980,523",-,"17,882,712",-,99,-,540,1
+uation","17,980,523",-,"17,882,712",-,99,-,540,0
 ,"Supply chain manage-
-ment services","20,700,000",-,"20,700,000",-,100,-,540,1
+ment services","20,700,000",-,"20,700,000",-,100,-,540,0
 ,"Own Source revenue
-collection","22,120,000",-,"21,955,215",-,99,-,540,1
-,Accounting & Finance,"24,700,000",-,"23,354,106",-,95,-,540,1
-,Internal Audit,"12,782,110",-,"11,897,200",-,93,-,540,1
-,General Administration,"408,098,096",-,"408,098,096",-,100,-,540,1
-,Development,-,"746,986,713",-,"599,442,327",-,80.2,540,1
-,Sub Total,"545,795,772",-,"543,302,371",-,100,-,540,1
-,Grand Total,"545,795,772","746,986,713","543,302,371","599,442,327",100,80,540,1
+collection","22,120,000",-,"21,955,215",-,99,-,540,0
+,Accounting & Finance,"24,700,000",-,"23,354,106",-,95,-,540,0
+,Internal Audit,"12,782,110",-,"11,897,200",-,93,-,540,0
+,General Administration,"408,098,096",-,"408,098,096",-,100,-,540,0
+,Development,-,"746,986,713",-,"599,442,327",-,80.2,540,0
+,Sub Total,"545,795,772",-,"543,302,371",-,100,-,540,0
+,Grand Total,"545,795,772","746,986,713","543,302,371","599,442,327",100,80,540,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -288,3 +288,28 @@ tion, Planning and
 support services","General Administration,
 Planning and support
 services","1,344,626",-,"1,344,626",-,100,-,544,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure",545,0
+"Land Policy and
+Planning",Physical Planning,"26,064,624","37,000,000","26,015,635","19,000,000",100,51.35,545,0
+,"Survey, Mapping and GIS","6,405,000","30,000,000","6,286,326","20,785,988",98,69.29,545,0
+,Land Administration,"10,279,500",-,"10,260,892",-,100,-,545,0
+,Grand Total,"44,093,750","67,000,000","43,907,479","39,785,988",100,59.38,545,0
+County Assembly,,,,,,,,545,0
+"General Adminis-
+tration and Support
+Services","General Administration
+and Support Services","677,653,973","365,783,780",623381874,213698147.6,92,58.42,545,0
+,Sub-Total,"677,653,973","365,783,780","623,381,874","213,698,148",92,58.42,545,0
+Hola Municipality,,,,,,,,545,0
+"General Adminis-
+tration and Support
+Services","General Administration
+and Support Services","33,575,100","50,000,000","26,523,250","49,792,505",79,99.59,545,0
+,Sub-Total,"33,575,100","50,000,000","26,523,250","49,792,505",79,99.59,545,0
+Grand Total,,"5,311,557,113","3,557,940,753","5,179,795,493","2,057,332,064",98,57.82,545,0

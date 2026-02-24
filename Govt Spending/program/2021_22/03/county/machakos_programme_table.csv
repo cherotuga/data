@@ -1,35 +1,35 @@
 Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs.),Absorption (%),page_number,table_index
-OFFICE OF THE GOVERNOR,,,,,,235,1
+OFFICE OF THE GOVERNOR,,,,,,235,0
 "Sub-programme
-1",Office of the Governor,"351,530,811","213,285,691","138,245,120",60.7,235,1
+1",Office of the Governor,"351,530,811","213,285,691","138,245,120",60.7,235,0
 "Sub-programme
-2",Transport Services,"36,917,459","17,804,874","19,112,585",48.2,235,1
+2",Transport Services,"36,917,459","17,804,874","19,112,585",48.2,235,0
 "Sub-programme
 3","Human Resource and Admin-
-istration Section","80,050,981","49,959,622","30,091,359",62.4,235,1
+istration Section","80,050,981","49,959,622","30,091,359",62.4,235,0
 "Sub-programme
-4",ICT Section,"13,659,704","7,388,573","6,271,131",54.1,235,1
+4",ICT Section,"13,659,704","7,388,573","6,271,131",54.1,235,0
 "Sub-programme
-5",Hospitality Services Section,"17,580,000","8,750,641","8,829,359",49.8,235,1
+5",Hospitality Services Section,"17,580,000","8,750,641","8,829,359",49.8,235,0
 "Sub-programme
-6",Cabinet Office,"3,461,575","2,801,180","660,395",80.9,235,1
+6",Cabinet Office,"3,461,575","2,801,180","660,395",80.9,235,0
 "Sub-programme
-7",Office of the Deputy Governor,"28,882,712","13,900,784","14,981,928",48.1,235,1
+7",Office of the Deputy Governor,"28,882,712","13,900,784","14,981,928",48.1,235,0
 "Sub-programme
 8","Directorate of Projects Deliv-
 ery, Monitoring and Evalua-
-tion","18,882,869","3,821,974","15,060,895",20.2,235,1
+tion","18,882,869","3,821,974","15,060,895",20.2,235,0
 "Sub-programme
-9",Office of the County Secretary,"9,489,914","2,020,159","7,469,755",21.3,235,1
+9",Office of the County Secretary,"9,489,914","2,020,159","7,469,755",21.3,235,0
 "Sub-programme
-10",Office of the County Advisors,"6,732,840","4,896,122","1,836,718",72.7,235,1
-TOTAL,,"567,188,865","324,629,620","242,559,245",57.2,235,1
-COUNTY PUBLIC SERVICE BOARD,,,,,,235,1
+10",Office of the County Advisors,"6,732,840","4,896,122","1,836,718",72.7,235,0
+TOTAL,,"567,188,865","324,629,620","242,559,245",57.2,235,0
+COUNTY PUBLIC SERVICE BOARD,,,,,,235,0
 "Sub-programme
 1","Human Resource and Admin-
-istration","49,763,200","9,183,160","40,580,040",18.5,235,1
+istration","49,763,200","9,183,160","40,580,040",18.5,235,0
 "ROADS, TRANSPORT AND PUBLIC WORKS",,,,,,236,0
 "Sub-programme
 1","Headquarter Administrative
@@ -231,3 +231,26 @@ ment","716,500,000","592,275","715,907,725",0.1,238,0
 4",Machakos Municipality,"8,000,000","813,000","7,187,000",10.2,238,0
 "Sub-programme
 5",Mavoko Municipality,"8,000,000","6,981,380","1,018,620",87.3,238,0
+"Sub-programme
+6",Kangundo Tala Municipality,"8,000,000","4,498,500","3,501,500",56.2,239,0
+TOTAL,,"904,190,843","46,256,310","857,934,533",5.1,239,0
+COUNTY ADMINISTRATION AND DECENTRALISED UNITS,,,,,,239,0
+"Sub-programme
+1","General Administration and
+support services","504,951,120","463,202,428","41,748,692",91.7,239,0
+"Sub-programme
+2",Civic Engagement,"500,000","170,000","330,000",34.0,239,0
+"Sub-programme
+3","Administration and Co-ordi-
+nation Services","1,650,000","679,465","970,535",41.2,239,0
+"Sub-programme
+4",Solid Waste Management,"14,684,339","4,725,496","9,958,843",32.2,239,0
+"Sub-programme
+5","Inspectorate Services and
+Management","11,655,600","6,225,600","5,430,000",53.4,239,0
+TOTAL,,"533,441,059","475,002,989","58,438,070",89.0,239,0
+COUNTY ASSEMBLY,,,,,,239,0
+"Sub-Programme
+1",Legislation and Oversight,"1,364,502,604","734,749,109","629,753,495",53.8,239,0
+Total,,"1,364,502,604","734,749,109","629,753,495",53.8,239,0
+Grand Total,,"13,089,716,880","6,566,367,281.05","13,046,699,198",50.2,239,0

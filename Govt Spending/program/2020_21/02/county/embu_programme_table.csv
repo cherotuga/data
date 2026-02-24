@@ -3,30 +3,30 @@ Name of the Programme,Sub-Programme,"Approved Budget
 (Kshs.)",Variance (Kshs.),"Absorp-
 tion
 (Kshs.)",page_number,table_index
-OFFICE OF GOVERNOR,,,,,,79,1
+OFFICE OF GOVERNOR,,,,,,79,0
 "General Administration Plan-
 ning and Support Services","Management of County Affairs (Office
-of Governor)","140,881,939","48,450,605","92,431,334",34.4%,79,1
+of Governor)","140,881,939","48,450,605","92,431,334",34.4%,79,0
 "County Leadership and Coor-
 dination","Sub-County Administration and Field
-Services","46,960,646","16,150,202","30,810,445",34.4%,79,1
+Services","46,960,646","16,150,202","30,810,445",34.4%,79,0
 ,"Management of County Executive Ser-
-vices (Office of County Secretary)","28,176,388","9,690,121","18,486,267",34.4%,79,1
+vices (Office of County Secretary)","28,176,388","9,690,121","18,486,267",34.4%,79,0
 "County Leadership and Coor-
 dination","Public Sector Advisory Services (Legal,
-Political, and Economic Advisors)","18,784,259","6,460,081","12,324,178",34.4%,79,1
-Sub Total,,"234,803,232","80,751,008","154,052,224",34.4%,79,1
-COUNTY PUBLIC SERVICE BOARD,,,,,,79,1
+Political, and Economic Advisors)","18,784,259","6,460,081","12,324,178",34.4%,79,0
+Sub Total,,"234,803,232","80,751,008","154,052,224",34.4%,79,0
+COUNTY PUBLIC SERVICE BOARD,,,,,,79,0
 "Administration of Human Re-
-sources in Public Service",Performance Management & Discipline,"7,319,914","2,280,516","5,039,398",31.2%,79,1
-,Administration of board programmes,"10,764,579","3,353,700","7,410,879",31.2%,79,1
+sources in Public Service",Performance Management & Discipline,"7,319,914","2,280,516","5,039,398",31.2%,79,0
+,Administration of board programmes,"10,764,579","3,353,700","7,410,879",31.2%,79,0
 ,"Recruitment and Selection, Career
-Management, HR Policy & Audit","15,070,411","4,695,181","10,375,230",31.2%,79,1
+Management, HR Policy & Audit","15,070,411","4,695,181","10,375,230",31.2%,79,0
 ,"Quality service delivery in the County
 Public Service that is effective and effi-
-cient","9,903,413","3,085,404","6,818,009",31.2%,79,1
-Sub Total,,"43,058,317","13,414,802","29,643,515",31.2%,79,1
-PUBLIC SERVICE AND ADMINISTRATION,,,,,,79,1
+cient","9,903,413","3,085,404","6,818,009",31.2%,79,0
+Sub Total,,"43,058,317","13,414,802","29,643,515",31.2%,79,0
+PUBLIC SERVICE AND ADMINISTRATION,,,,,,79,0
 Public Service,"Human Resource Development and
 Culture Change Management","143,202,653","65,474,962","77,727,691",45.7%,80,0
 ,Office Infrastructure Expansion,"94,544,373","43,227,476","51,316,897",45.7%,80,0
@@ -100,3 +100,51 @@ Sub Total,,"376,215,923","63,512,038","312,703,885",16.9%,80,0
 "INFRASTRUCTURE, PUBLIC WORKS AND HOUSING.",,,,,,80,0
 "General Administration Plan-
 ning and Support Services",General Administration Services,"118,873,336","20,181,678","98,691,658",17.0%,80,0
+Roads Transport,Road Infrastructure and Public Works,"891,550,021","151,362,583","740,187,438",17.0%,81,0
+Energy and housing,Energy and Housing,"178,310,004","30,272,517","148,037,488",17.0%,81,0
+Sub Total,,"1,188,733,361","201,816,777","986,916,584",17.0%,81,0
+"EDUCATION, SCIENCE AND TECHNOLOGY",,,,,,81,0
+"General Administration, Plan-
+ning and Support Services","General Administration and Support
+Services","137,698,237","50,856,884","86,841,353",36.9%,81,0
+"Quality Assurance and Stan-
+dards",Quality Assurance and standards,"68,849,118","25,428,442","43,420,676",36.9%,81,0
+"ECDE and Tertiary Education
+(Polytechnics)","ECDE and Tertiary Education (Poly-
+technics)","137,698,237","50,856,884","86,841,353",36.9%,81,0
+Sub Total,,"344,245,592","127,142,210","217,103,382",36.9%,81,0
+"LANDS,PHYSICAL PLANNING AND URBAN DEVELOPMENT",,,,,,81,0
+Land Policy and Planning,Spatial planning and urban Planning,"9,699,190",0,"9,699,190",0.0%,81,0
+,Survey and land Planning,"13,578,865",0,"13,578,865",0.0%,81,0
+"General Administration, Plan-
+ning and Support Services","General Administration and support
+Services","19,398,379",0,"19,398,379",0.0%,81,0
+"Water Supply and sewerage
+Services",Domestic water supply,"87,292,706",0,"87,292,706",0.0%,81,0
+"Environment Management and
+Natural Resources Conserva-
+tion",Environmental conservation,"9,699,190",0,"9,699,190",0.0%,81,0
+"Expansion and provision of Ir-
+rigation water",Supply of Irrigation water,"54,315,462",0,"54,315,462",0.0%,81,0
+Sub Total,,"193,983,792",0,"193,983,792",0.0%,81,0
+YOUTH EMPOWERMENT AND SPORTS,,,,,,81,0
+"Youth Development and Em-
+powerment Services","Youth Development and Empower-
+ment Services","20,594,375","295,090","20,299,286",1.4%,81,0
+"Management and development
+of Sport and Sport facilities",Community Sports programme,"16,475,500","236,072","16,239,428",1.4%,81,0
+"General Administration Plan-
+ning and Support Services",General Administration services,"4,118,875","59,018","4,059,857",1.4%,81,0
+Sub Total,,"41,188,750","590,179","40,598,571",1.4%,81,0
+EMBU COUNTY REVENUE AUTHORITY (ECRA),,,,,,81,0
+"Financial Management Ser-
+vices",Revenue Management Services,"4,708,689","204,378","4,504,311",4.3%,81,0
+,Revenue Management Services,"21,106,221","916,103","20,190,118",4.3%,81,0
+Sub Total,,"25,814,910","1,120,481","24,694,429",4.3%,81,0
+COUNTY ASSEMBLY,,,,,,81,0
+"General Administration Plan-
+ning and Support Services","General Administration Planning and
+Support Services","280,650,931","102,001,533","178,649,398",36.3%,81,0
+Legislation,Legislation,"451,906,693","164,243,800","287,662,893",36.3%,81,0
+Sub Total,,"732,557,624","266,245,333","466,312,291",36.3%,81,0
+Grand Total,,"6,464,658,318","1,887,674,168","4,576,984,150",29.2%,81,0

@@ -6,18 +6,18 @@ FY 2022/23
 (Kshs.)","Variance
 (Kshs.)","Absorption Rate
 (%)",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,78,1
-"Department of Agriculture, Livestock and Fisheries",,,,,,78,1
+,,A,B,C=A-B,D=B/A*100,78,0
+"Department of Agriculture, Livestock and Fisheries",,,,,,78,0
 "CP 1: General Administra-
 tion and support services","CSP 1.1: Administrative sup-
-port service","258,214,274","129,941,608","128,272,665",50.3,78,1
+port service","258,214,274","129,941,608","128,272,665",50.3,78,0
 "CP 2: Land use and man-
 agement","CSP 2.1: Agricultural mecha-
-nisation","10,100,000",-,"10,100,000",-,78,1
+nisation","10,100,000",-,"10,100,000",-,78,0
 "CP 3: Crop production and
-management",CSP 3.1 Input support services,"5,400,000",-,"5,400,000",-,78,1
-,CSP 3.2: Crop development,"5,400,000",-,"5,400,000",-,78,1
-,CSP 3.3: Crop protection,"5,200,000",-,"5,200,000",-,78,1
+management",CSP 3.1 Input support services,"5,400,000",-,"5,400,000",-,78,0
+,CSP 3.2: Crop development,"5,400,000",-,"5,400,000",-,78,0
+,CSP 3.3: Crop protection,"5,200,000",-,"5,200,000",-,78,0
 ,,A,B,C=A-B,D=B/A*100,79,0
 "CP 4: Agricultural Training
 and Extension Services","CSP 4.1: Agriculture
@@ -249,3 +249,12 @@ CP 62: Other projects,"CSP 62.1: Other Development
 projects","12,450,000",-,"12,450,000",-,82,0
 Sub Total,,"538,224,965","146,553,347","391,671,618",27.2,82,0
 County Assembly,,,,,,82,0
+,,A,B,C=A-B,D=B/A*100,83,0
+"CP 63: General Admin-
+istration and support
+services","CSP 63.1: Administrative sup-
+port service","851,195,833","260,147,776","591,048,057",30.6,83,0
+"CP 64: Infrastructure De-
+velopment",CSP 64.1: Infrastructure,"60,000,000",-,"60,000,000",-,83,0
+Sub Total,,"911,195,833","260,147,776","651,048,057",28.6,83,0
+Total Expenditure,,"8,118,458,146","2,526,010,283","5,592,447,863",31.1,83,0

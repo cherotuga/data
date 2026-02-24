@@ -10,24 +10,24 @@ Expendi-
 ture","Devel-
 opment
 Expendi-
-ture",286,1
-"Department: County Coordination, Administration, ICT and Public Service",,,,,,,,,286,1
+ture",286,0
+"Department: County Coordination, Administration, ICT and Public Service",,,,,,,,,286,0
 "P3 General Adminis-
 tration and Planning","Headquarter Admin-
-istration Services",0103014510,"27,000,000",-,"18,960,330",-,70,,286,1
+istration Services",0103014510,"27,000,000",-,"18,960,330",-,70,,286,0
 "Information
 Communication and
 technical","ICT Infrastructure
-and Connectivity",0505014510,"1,800,000","1,600,000","1,268,030","313,200",70,20,286,1
+and Connectivity",0505014510,"1,800,000","1,600,000","1,268,030","313,200",70,20,286,0
 "General Administra-
 tion and Planning","County Administra-
-tion - Laikipia East",0701034510,"1,800,000",-,"591,600",-,33,-,286,1
+tion - Laikipia East",0701034510,"1,800,000",-,"591,600",-,33,-,286,0
 ,"County Adminis-
 tration - Laikipia
-North",0701044510,"400,000",-,"264,600",-,66,-,286,1
+North",0701044510,"400,000",-,"264,600",-,66,-,286,0
 ,"County Administra-
-tion - Laikipia West",0701054510,"450,000",-,"121,420",-,27,-,286,1
-Sub-Total,-,-,"31,450,000","1,600,000","21,205,981","313,200",-,-,286,1
+tion - Laikipia West",0701054510,"450,000",-,"121,420",-,27,-,286,0
+Sub-Total,-,-,"31,450,000","1,600,000","21,205,981","313,200",-,-,286,0
 ,,Code,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -497,3 +497,26 @@ expenditure",-,"214,834,780",-,"149,614,013.60",-,70,-,292,0
 ,Training,-,"7,119,160",-,"2,354,320",-,33,-,292,0
 ,Public participation,-,"4,369,680",-,"3,055,440",-,70,-,292,0
 ,Sub total,-,"226,323,620",-,"155,023,773.60",-,68,-,292,0
+,,Code,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recur-
+rent
+Expendi-
+ture","Devel-
+opment
+Expendi-
+ture",293,0
+"County Assembly
+infrastructure
+services","Purchase of motor
+vehicles",-,-,-,-,-,-,-,293,0
+,"Refurbishment of
+non -residential
+buildings-",-,-,"78,000,000",-,"12,263,905",-,16,293,0
+,"Refurbishment of
+residential buildings",-,-,"2,000,000",-,-,-,-,293,0
+,Sub total,-,-,"80,000,000","387,559,434.00","12,263,905",-,15,293,0
+TOTAL,-,-,"565,809,049","80,000,000","387,559,434.00","12,263,905",68,15,293,0
+Grand Total,-,-,"4,947,907,772","2,698,834,667","3,003,479,031","793,181,251",61,29,293,0

@@ -4,34 +4,34 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs.)","Absorption
 (%)",page_number,table_index
 "Legislation and Over-
-sight",Legislation and Oversight,"1,006,961,558","680,983,042","325,978,516",67.6,173,1
-Sub Total,,"1,006,961,558","680,983,042","325,978,516",67.6,173,1
+sight",Legislation and Oversight,"1,006,961,558","680,983,042","325,978,516",67.6,173,0
+Sub Total,,"1,006,961,558","680,983,042","325,978,516",67.6,173,0
 "Office of the Gover-
 nor and Deputy Gov-
-ernor",070601 County Executive Services,"303,048,284","199,064,845.63","103,983,438",65.7,173,1
+ernor",070601 County Executive Services,"303,048,284","199,064,845.63","103,983,438",65.7,173,0
 "County Executive
-Administration",070701County Executive Services,"143,630,336","15,750,341.75","127,879,994",11.0,173,1
+Administration",070701County Executive Services,"143,630,336","15,750,341.75","127,879,994",11.0,173,0
 "Management of
 County Affairs","070801 Coordination of County
-Functions","121,452,000","102,377,330.00","19,074,670",84.3,173,1
+Functions","121,452,000","102,377,330.00","19,074,670",84.3,173,0
 "County Executive
 Committee Affairs","070901 Organization of County
-Business","6,200,000","3,181,000.00","3,019,000",51.3,173,1
+Business","6,200,000","3,181,000.00","3,019,000",51.3,173,0
 "County Public Ser-
 vice Board","071001 Human Resource Manage-
-ment","12,906,040","6,598,896.00","6,307,144",51.1,173,1
+ment","12,906,040","6,598,896.00","6,307,144",51.1,173,0
 "Administrative Sup-
-port Services",020202 ICT Governance,"3,480,000","1,994,800.00","1,485,200",57.3,173,1
+port Services",020202 ICT Governance,"3,480,000","1,994,800.00","1,485,200",57.3,173,0
 ,"020701 Government Buildings Ser-
-vices","2,567,000","774,945.00","1,792,055",30.2,173,1
-,070411 Audit Committee,"1,919,000","1,436,800.00","482,200",74.9,173,1
+vices","2,567,000","774,945.00","1,792,055",30.2,173,0
+,070411 Audit Committee,"1,919,000","1,436,800.00","482,200",74.9,173,0
 ,"070412 County Enforcement Ac-
-tivities","4,185,000","1,930,500.00","2,254,500",46.1,173,1
+tivities","4,185,000","1,930,500.00","2,254,500",46.1,173,0
 ,"070413 ICT Infrastructure Devel-
-opment Management","2,458,800","2,418,000.00","40,800",98.3,173,1
+opment Management","2,458,800","2,418,000.00","40,800",98.3,173,0
 ,"070414 ICT Systems Development
-Management","1,522,000","691,200.00","830,800",45.4,173,1
-Sub Total,,"603,368,460","336,218,658","267,149,802",55.7,173,1
+Management","1,522,000","691,200.00","830,800",45.4,173,0
+Sub Total,,"603,368,460","336,218,658","267,149,802",55.7,173,0
 "Public Finance Man-
 agement",070401 Finance Services,"560,294,675","279,451,322.36","280,843,353",49.9,174,0
 ,070402 Revenue Services,"16,800,000","14,622,265.15","2,177,735",87.0,174,0
@@ -155,3 +155,18 @@ and Planning","26,533,028","20,249,188.45","6,283,839",76.3,175,0
 ment","010701 Improvement and Develop-
 ment of Human Settlements","420,000","223,600.00","196,400",53.2,175,0
 Sub Total,,"128,160,659","23,560,341","104,600,317",18.4,175,0
+"Transport Manage-
+ment","020301 General Administration
+and Planning","61,571,285","50,350,846.80","11,220,438",81.8,176,0
+Disaster Management,"020401 Fire Fighting and Emergen-
+cy Services","4,507,000","4,390,248.00","116,752",97.4,176,0
+"Roads Development
+Maintenance and
+Management","020601 Construction and Mainte-
+nance of Roads and Bridges","613,381,564","194,018,053.59","419,363,510",31.6,176,0
+"Infrastructure Devel-
+opment, Maintenance
+and Management","020801 Infrastructure Develop-
+ment Services","9,700,000","9,267,865.00","432,135",95.5,176,0
+Sub Total,,"689,159,849","258,027,013","431,132,836",37.4,176,0
+Grnad Total,,"7,705,332,108","4,080,131,460","3,625,200,648",53.0,176,0

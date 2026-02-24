@@ -1,14 +1,14 @@
 Programme,Sub-Programme,Approved Estimates FY 2024/25,col_3,"Actual Expenditure as of 31
 December, 2024",col_5,Absorption Rate (%),col_7,page_number,table_index,col_8
-,,Rec,Dev,Rec,Dev,Rec,Dev,434,1,
-Department of County Executive,,,,,,,,434,1,
+,,Rec,Dev,Rec,Dev,Rec,Dev,434,0,
+Department of County Executive,,,,,,,,434,0,
 "General
 administration
 & support
 services","General Adminis-
-tration","101,065,257","140,000,000","89,311,199","5,996,961",88,4,434,1,
+tration","101,065,257","140,000,000","89,311,199","5,996,961",88,4,434,0,
 Pending Bills,"Pending Bills -
-2023/24FY","86,303,660","1,499,961","18,755,091",-,22,-,434,1,
+2023/24FY","86,303,660","1,499,961","18,755,091",-,22,-,434,0,
 ,,Rec,Dev,Rec,Dev,Rec,Dev,435,0,
 "Governance &
 Administration
@@ -932,3 +932,43 @@ administration
 & support
 services","Administrative
 services","43,789,750",-,"2,970,793",,7,-,448,0,
+,,Rec,Dev,Rec,Dev,Rec,Dev,449,0,
+"Oversight
+Management
+Services","Committee Manage-
+ment Services","133,173,168",-,"62,008,354",,47,-,449,0,
+,Representation,"68,278,772",-,"7,301,335",,11,-,449,0,
+,"Sub- Total- (Speak-
+ers Office)","245,241,690",-,"72,280,482",-,30,-,449,0,
+Sub- Total,,"1,036,284,847","52,636,694","341,503,118",-,33,-,449,0,
+Department of Water and Energy,,,,,,,,449,0,
+"Policy, General
+Administration
+& Support
+Services","Policies & legal
+framework",-,-,,,-,-,449,0,
+,"General administra-
+tive services","102,468,652",-,"21,640,039",,21,-,449,0,
+,"Operation & mainte-
+nance of rural water
+services","10,799,000","8,000,000",-,-,-,-,449,0,
+"Water supply
+& Management
+services","Urban Water Supply
+& sewerage services","34,441,955","20,831,998","20,914,960",-,61,-,449,0,
+,Rural Water Services,"13,979,668",-,-,,-,-,449,0,
+,"Water Conservation,
+protection, & Gover-
+nance",-,"5,200,000",,-,-,-,449,0,
+,"Community water
+services",-,"100,477,601",,-,-,-,449,0,
+Pending Bills,"Pending Bills -
+2023/24FY","49,675,692","162,264,479","34,938,231","101,430,732",70,63,449,0,
+"Donor Fund-
+ing",Donor Funding,-,"199,874,000",,-,-,-,449,0,
+"Energy
+Development
+Services","Renewable energy
+development","13,750,000","20,000,000","6,820,664",-,50,-,449,0,
+Sub- Total,,"225,114,967","516,648,078","84,313,894","101,430,732",38,20,449,0,
+Grand -Total,,"7,411,693,177","4,275,611,296","2,684,937,913","810,594,931",36,19,449,0,

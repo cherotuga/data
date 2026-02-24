@@ -3,39 +3,39 @@ Programme,Sub-Programme,"Approved Estimates
 September 2023
 (Kshs.)",col_5,"Absorption
 Rate (%)",col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,205,1
-County Assembly,,,,,,,,205,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,205,0
+County Assembly,,,,,,,,205,0
 "Legislation and
-Oversight",Legislation and Oversight,"673,319,674","85,229,460","170,350,052",-,25.3,-,205,1
-Sub Total,,"673,319,674","85,229,460","170,350,052",-,25.3,-,205,1
-County Executive,,,,,,,,205,1
+Oversight",Legislation and Oversight,"673,319,674","85,229,460","170,350,052",-,25.3,-,205,0
+Sub Total,,"673,319,674","85,229,460","170,350,052",-,25.3,-,205,0
+County Executive,,,,,,,,205,0
 "Office of the Governor
 and Deputy Governor","070601 County Executive
-Services","334,594,668",-,"43,844,468",-,13.1,-,205,1
+Services","334,594,668",-,"43,844,468",-,13.1,-,205,0
 "County Executive
 Administration","070701County Executive
-Services",-,-,-,-,-,-,205,1
+Services",-,-,-,-,-,-,205,0
 "Management of County
 Affairs","070801 Coordination of
-County Functions","117,691,297",-,"12,501,331",-,10.6,-,205,1
+County Functions","117,691,297",-,"12,501,331",-,10.6,-,205,0
 "County Executive
 Committee Affairs","070901 Organisation of
-County Business","6,200,000",-,"319,200",-,5.1,-,205,1
+County Business","6,200,000",-,"319,200",-,5.1,-,205,0
 "County Public Service
 Board","071001 Human Resource
-Management","12,906,040",-,"363,000",-,2.8,-,205,1
+Management","12,906,040",-,"363,000",-,2.8,-,205,0
 "Administrative Support
-Services",020202 ICT Governance,"3,480,000",-,"557,500",-,16.0,-,205,1
+Services",020202 ICT Governance,"3,480,000",-,"557,500",-,16.0,-,205,0
 ,"020701 Government
-Buildings Services","2,567,000",-,-,-,-,-,205,1
-,070411 Audit Committee,"1,919,000",-,-,-,-,-,205,1
+Buildings Services","2,567,000",-,-,-,-,-,205,0
+,070411 Audit Committee,"1,919,000",-,-,-,-,-,205,0
 ,"070412 County
-Enforcement Activities","4,185,000",-,-,-,-,-,205,1
+Enforcement Activities","4,185,000",-,-,-,-,-,205,0
 ,"070413 ICT Infrastructure
-Development Management","10,958,800",-,"1,700,000",-,15.5,-,205,1
+Development Management","10,958,800",-,"1,700,000",-,15.5,-,205,0
 ,"070414 ICT Systems
-Development Management","1,522,000",-,-,-,-,-,205,1
-Sub Total,,"496,023,805",-,"59,285,499",-,12.0,-,205,1
+Development Management","1,522,000",-,-,-,-,-,205,0
+Sub Total,,"496,023,805",-,"59,285,499",-,12.0,-,205,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,206,0
 Finance and Economic Planning,,,,,,,,206,0
 "Public Finance
@@ -205,3 +205,21 @@ Development of Human
 Settlements","420,000",-,-,-,-,-,208,0
 Sub Total,,"33,968,028","56,433,333","1,465,731",-,4.3,-,208,0
 Transport and Infrastructure,,,,,,,,208,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,209,0
+Transport Management,"020301 General
+Administration and
+Planning","61,511,285",-,"8,123,727",-,13.2,-,209,0
+Disaster Management,"020401 Fire Fighting and
+Emergency Services","2,222,083",-,"1,313,400",-,59.1,-,209,0
+"Roads Development
+Maintenance and
+Management","020601 Construction and
+Maintenance of Roads and
+Bridges","1,300,000","348,422,832",-,"46,701,674",-,13.4,209,0
+"Infrastructure
+Development,
+Maintenance and
+Management","020801 Infrastructure
+Development Services","9,700,000",-,-,-,-,-,209,0
+Sub Total,,"74,733,368","348,422,832","9,437,127","46,701,674",12.6,13.4,209,0
+Grand Total,,"4,791,443,225","2,449,104,181","826,380,755","158,617,852",17.2,6.5,209,0

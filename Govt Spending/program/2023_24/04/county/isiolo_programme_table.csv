@@ -7,28 +7,28 @@ Expenditure","Recurrent
 Expenditure","Development
 Expenditure","Recurrent
 Expenditure","Development
-Expenditure",148,1
-County Assembly,,,,,,,,148,1
+Expenditure",148,0
+County Assembly,,,,,,,,148,0
 "Legislative
-service",Legislative service,"539,252,680",-,"494,994,495",-,91.8,-,148,1
+service",Legislative service,"539,252,680",-,"494,994,495",-,91.8,-,148,0
 "Infrastructure
-support",Infrastructure support,-,"40,000,000",-,"19,770,941",,49.4,148,1
-,Sub - Total,"539,252,680","40,000,000","494,994,495","19,770,941",91.8,49.4,148,1
-County Executive Sector,,,,,,,,148,1
+support",Infrastructure support,-,"40,000,000",-,"19,770,941",,49.4,148,0
+,Sub - Total,"539,252,680","40,000,000","494,994,495","19,770,941",91.8,49.4,148,0
+County Executive Sector,,,,,,,,148,0
 "County
 Governance and
 Coordination
-Affairs",County Governance,"88,730,784",-,"45,799,541",-,51.6,-,148,1
+Affairs",County Governance,"88,730,784",-,"45,799,541",-,51.6,-,148,0
 ,"General Administration Planning
-& Support Services","123,748,054",-,"110,222,529",-,89.1,-,148,1
+& Support Services","123,748,054",-,"110,222,529",-,89.1,-,148,0
 "Human
 Resources Mgt &
 Deployment","General Administration Planning
-& Support Services","31,647,996",-,"31,647,995",-,100.0,-,148,1
+& Support Services","31,647,996",-,"31,647,995",-,100.0,-,148,0
 ,"Human Resource Planning &
-Development","9,800,000",-,"4,727,400",-,48.2,-,148,1
-,Board Operation & Management,"13,539,000",-,"3,981,560",-,29.4,-,148,1
-,Board Operation & Management,"900,000",-,"577,200",-,64.1,-,148,1
+Development","9,800,000",-,"4,727,400",-,48.2,-,148,0
+,Board Operation & Management,"13,539,000",-,"3,981,560",-,29.4,-,148,0
+,Board Operation & Management,"900,000",-,"577,200",-,64.1,-,148,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -253,3 +253,48 @@ Services","36,000",-,"12,000",-,33.3,-,151,0
 ,"Sustainable Natural Resources
 Exploitation","2,020,000",-,"589,900",-,29.2,-,151,0
 ,Environmental Conservation,"550,000",-,"150,000",-,27.3,-,151,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure",152,0
+Energy services,"General Administration &
+Support Services","135,000",-,"65,000",-,48.1,-,152,0
+,Green Energy Promotion,"3,790,000",-,"710,300",-,18.7,-,152,0
+,Renewable Energy Technologies,,"4,000,000",,-,-,-,152,0
+,Total,"72,288,699","279,687,052","34,509,576","36,958,000",47.7,13.2,152,0
+Health Services,,,,,,,,152,0
+"Health Curative
+Services",Administration Support Services,-,-,-,-,-,-,152,0
+,Human Resource Management,"933,411,501",-,"811,768,112",-,87.0,-,152,0
+,Monitoring & Evaluation,"4,071,674",-,"1,129,788",-,27.7,-,152,0
+,Quality Assurance & Standards,"4,402,000",-,"832,200",-,18.9,-,152,0
+,"Curative and Rehabilitative
+Health Services","38,248,592","39,476,986","13,228,256",-,34.6,-,152,0
+,"Pharmaceutical &
+Pharmaceutical Commodities","178,417,960",-,"70,350,799",-,39.4,-,152,0
+"Health Preventive
+and Promotive
+Services","Preventive and Promotive Health
+Services",-,-,-,-,-,-,152,0
+,Human Resource Management,"119,568,341",-,"118,485,727",-,99.1,-,152,0
+,Primary Health Care,"56,331,079","57,399,145","22,878,663","14,672,852",40.6,25.6,152,0
+,Nutrition,"2,502,646",-,"659,200",-,26.3,-,152,0
+,Community Health Services,"31,000,000",-,"15,688,800",-,50.6,-,152,0
+,Communicable Diseases Control,"5,252,900",-,"3,030,700",-,57.7,-,152,0
+,"Public Health Emergency
+Coordination","13,796,400","16,231,500","2,970,412",-,21.5,-,152,0
+,Total,"1,387,003,093","113,107,631","1,061,022,657","14,672,852",76.5,13.0,152,0
+Municipal Administration,,,,,,,,152,0
+"Municipal
+Administration","General Administration and
+Planning","29,335,321",-,"16,167,661",-,55.1,-,152,0
+,Infrastructural Development,"7,500,000","27,824,769","3,500,000","6,150,155",46.7,22.1,152,0
+,Municipality Amenities,"5,212,200","102,352,127","2,978,400","67,931,410",57.1,66.4,152,0
+,Municipal Disaster Management,"2,300,000","8,327,500","394,000","3,327,500",17.1,40.0,152,0
+,"Municipal Transport Services &
+Management","5,418,161",-,"1,850,000",-,34.1,-,152,0
+,Sub-Total,"49,765,682","138,504,396","24,890,061","77,409,065",50.0,55.9,152,0
+,Grand Total,"3,951,590,408","1,767,219,971","3,136,285,842","980,536,771",79.4,55.5,152,0

@@ -3,23 +3,23 @@ get (Kshs.)","Actual Pay-
 ments (Kshs.)","Va r i a n c e
 (Kshs.)","Absorption
 (%)",page_number,table_index
-"Department Of Agriculture, Livestock And Fisheries",,,,,,64,1
+"Department Of Agriculture, Livestock And Fisheries",,,,,,64,0
 "Cp1: General Adminis-
 tration And Support Ser-
-vices",Administrative Support Services,"222,815,995","215,663,706","7,152,289",96.8,64,1
+vices",Administrative Support Services,"222,815,995","215,663,706","7,152,289",96.8,64,0
 "Cp2: Crop Production
-And Management",Csp 3.1 Input Support Services,"27,000,000","27,000,000",-,100.0,64,1
-,Csp 3.2: Crop Development,"6,422,190","6,169,545","252,645",96.1,64,1
-,Csp 3.3: Crop Protection,"3,010,000","999,900","2,010,100",33.2,64,1
+And Management",Csp 3.1 Input Support Services,"27,000,000","27,000,000",-,100.0,64,0
+,Csp 3.2: Crop Development,"6,422,190","6,169,545","252,645",96.1,64,0
+,Csp 3.3: Crop Protection,"3,010,000","999,900","2,010,100",33.2,64,0
 "Cp3: Land Use And
-Management",Csp 2.1: Agricultural Mechanization,"9,300,000",-,"9,300,000",0.0,64,1
+Management",Csp 2.1: Agricultural Mechanization,"9,300,000",-,"9,300,000",0.0,64,0
 "Cp4: Agricultural Train-
 ing And Extension Ser-
-vices",Csp 4.1: Agriculture Extension Services,"2,500,000","1,372,180","1,127,820",54.9,64,1
-,Csp 4.2: Agricultural Training Services,"364,243,690","122,179,901","242,063,789",33.5,64,1
+vices",Csp 4.1: Agriculture Extension Services,"2,500,000","1,372,180","1,127,820",54.9,64,0
+,Csp 4.2: Agricultural Training Services,"364,243,690","122,179,901","242,063,789",33.5,64,0
 "Cp 5: Agribusiness And
 Agricultural Value Chain
-Development",Csp 5.1: Value Addition,-,,-,-,64,1
+Development",Csp 5.1: Value Addition,-,,-,-,64,0
 "Cp 6: Agricultural Finan-
 cial Support Services","Csp 6.1: Agricultural Credit Support Ser-
 vices","8,000,000","4,175,000","3,825,000",52.2,65,0
@@ -191,3 +191,39 @@ Services",Csp 54.1: Administrative Support Service,"1,818,232,118","1,806,315,91
 "Cp 55: Curative Health
 Services",Csp 55.1: Infrastructure Development,"406,622,903","188,120,174","218,502,729",46.3,67,0
 ,Csp 55.2: Hospital Equipment,"25,957,238","8,815,517","17,141,721",34.0,67,0
+"Cp 56: Preventive And
+Promotive Health Ser-
+vices",Csp 56.1: Infrastructure Development,"30,292,666","2,131,897","28,160,769",7.0,68,0
+,Csp 56.2: Lower Level Hospital Equipment,"7,152,402",-,"7,152,402",0.0,68,0
+,Csp 56.3:Preventive Services,"5,740,733",-,"5,740,733",0.0,68,0
+,Csp 56.4: Health Promotion Unit,"163,106,526","52,540,289","110,566,237",32.2,68,0
+"Cp 57: Other Develop-
+ment Projects",Csp 57.1: Other Development Projects,"119,953,713","37,816,788","82,136,925",31.5,68,0
+Sub Totals,,"2,577,058,299","2,095,740,581","481,317,718",81.3,68,0
+County Public Service Board,,,,,,68,0
+"Cp 58: General Admin-
+istration And Support
+Services","Cp 58: General Administration And Sup-
+port Services","74,290,079","57,506,457","16,783,622",77.4,68,0
+Sub Totals,,"74,290,079","57,506,457","16,783,622",77.4,68,0
+Office Of The Governor,,,,,,68,0
+"Cp 59: General Admin-
+istration And Support
+Services",Csp 59.1: Administrative Support Service,"436,005,887","397,181,859","38,824,028",91.1,68,0
+"Cp 60: Disaster Risk
+Management",Csp 60.1: Disaster Preparedness,-,-,-,-,68,0
+"Cp 61: Information Dis-
+semination And Knowl-
+edge Management",Csp 60.1: Communication Services,"10,000,000","7,338,589","2,661,411",73.4,68,0
+"Cp 62: Other Develop-
+ment Projects",Csp 62.1: Other Development Projects,-,-,-,-,68,0
+Sub Totals,,"446,005,887","404,520,448","41,485,439",90.7,68,0
+County Assembly,,,,,,68,0
+"Cp 63: General Admin-
+istration And Support
+Services","Cp 63: General Administration And Support
+Services","738,972,660","736,069,447","2,903,213",99.6,68,0
+"Cp 64:Infrastructure
+Development",Cp 64:Infrastructure Development,"104,769,135","104,741,428","27,707",99.9,68,0
+Sub Totals,,"843,741,795","840,810,875","2,930,920",99.6,68,0
+Grand Total,,"9,275,982,340","6,751,248,722","2,524,733,618",39.0,68,0

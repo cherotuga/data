@@ -3,14 +3,14 @@ Program,Sub Program,"Approved Budget
 ments (Kshs.)","Variance
 (Kshs.)","Absorp-
 tion %",page_number,table_index
-County Assembly,,,,,,81,1
-"General Administration, Planning and Support Services",,"229,847,901","229,488,773","359,128",99.8,81,1
+County Assembly,,,,,,81,0
+"General Administration, Planning and Support Services",,"229,847,901","229,488,773","359,128",99.8,81,0
 ,"General administration, planning and
-support services","229,847,901","229,488,773","359,128",99.8,81,1
-Legislation and Representation,,"298,701,094","298,591,945","109,149",100.0,81,1
-,Legislation and representation,"298,701,094","298,591,945","109,149",100.0,81,1
-Legislative Oversight,,"59,679,404","59,679,300",104,100.0,81,1
-,Legislative oversight,"59,679,404","59,679,300",104,100.0,81,1
+support services","229,847,901","229,488,773","359,128",99.8,81,0
+Legislation and Representation,,"298,701,094","298,591,945","109,149",100.0,81,0
+,Legislation and representation,"298,701,094","298,591,945","109,149",100.0,81,0
+Legislative Oversight,,"59,679,404","59,679,300",104,100.0,81,0
+,Legislative oversight,"59,679,404","59,679,300",104,100.0,81,0
 Sub-Total,,"588,228,399","587,760,018","468,381",99.9,82,0
 Office of the Governor,,,,,,82,0
 General Administration and Support Services,,"122,014,510","121,943,941","70,569",99.9,82,0
@@ -115,3 +115,39 @@ General administration and support services,,"52,522,775","48,467,416","4,055,35
 vices","52,522,775","48,467,416","4,055,359",92.3,83,0
 Sports Development,,"31,954,650","15,688,128","16,266,522",49.1,83,0
 ,Sports Infrastructure Development,"13,027,800","8,895,986","4,131,814",68.3,83,0
+,Sports Talent Development,"18,926,850","6,792,142","12,134,708",35.9,84,0
+Social Empowerment,,"62,458,483","31,033,318","31,425,166",49.7,84,0
+,Social Empowerment,"62,458,483","31,033,318","31,425,166",49.7,84,0
+ICT Services,,"7,190,436","7,037,357","153,079",97.9,84,0
+,ICT Services,"7,190,436","7,037,357","153,079",97.9,84,0
+,Sub-Total,"154,126,344","102,226,218","51,900,126",66.3,84,0
+Public Service Management and County Administration,,,,,,84,0
+General administration and support services,,"125,492,385.00","97,096,051","28,396,334",77.4,84,0
+,"General administration and support ser-
+vices","125,492,385.00","97,096,051","28,396,334",77.4,84,0
+Public Service Management,,"28,978,819.00","18,430,670","10,548,149",63.6,84,0
+,,"1,560,080.00",1560080,0,100.0,84,0
+,Coordination of government functions,"26,643,739.00","16,870,590","9,773,149",63.3,84,0
+,"Citizen participation and Civic Educa-
+tion","775,000.00",0,"775,000",0.0,84,0
+Sub-Total,,"154,471,204","115,526,721","38,944,483",74.8,84,0
+County Public Service Board,,,,,,84,0
+General administration and support services,,"46,892,282","41,804,039","5,088,243",89.1,84,0
+,"General administration and support ser-
+vices","46,892,283","41,804,039","5,088,243",89.1,84,0
+Sub-Total,,"46,892,282","41,804,039","5,088,243",89.1,84,0
+"Livestock Production, Fisheries and Cooperative Development",,,,,,84,0
+General administration and support services,,"98,056,162","95,652,748","2,403,414",97.5,84,0
+,"General administration and support ser-
+vices","98,056,162","95,652,748","2,403,414",97.5,84,0
+Livestock Development,,"60,853,661","35,506,614","25,347,047",58.3,84,0
+,Livestock Production,"53,822,329","34,771,614","19,050,715",64.6,84,0
+,"Livestock Extension and Training Ser-
+vices","7,031,332","735,000","6,296,332",10.5,84,0
+Cooperative Development,,"8,179,272","6,332,126","1,847,146",77.4,84,0
+,Cooperatives development,"8,179,272","6,332,126","1,847,146",77.4,84,0
+Veterinary Services,,"38,265,070","26,251,370","12,013,700",68.6,84,0
+,Disease Surveillance and control,"25,642,170","17,586,810","8,055,360",68.6,84,0
+,A I Services,"12,622,900","8,664,560","3,958,340",68.6,84,0
+Sub-Total,,"205,354,165","163,742,858","41,611,307",79.7,84,0
+Grand Total,,"5,951,738,490","4,764,442,587","1,187,295,898",80.1,84,0

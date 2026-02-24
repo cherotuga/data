@@ -1,31 +1,31 @@
 Programme,Sub- Programme,"Approved Budget
 (Ksh)","Actual Payments
 (Ksh)",Variance,Absorption (%),page_number,table_index
-THE EXECUTIVE OFFICE,,,,,,369,1
+THE EXECUTIVE OFFICE,,,,,,369,0
 0701003360 P1 County Executive Services,"0701003360 P1 County
-Executive Services","444,277,059","136,682,432","307,594,627",30.8,369,1
-,Sub total,"444,277,059","136,682,432","307,594,627",30.8,369,1
-THE COUNTY ASSEMBLY,,,,,,369,1
+Executive Services","444,277,059","136,682,432","307,594,627",30.8,369,0
+,Sub total,"444,277,059","136,682,432","307,594,627",30.8,369,0
+THE COUNTY ASSEMBLY,,,,,,369,0
 "General admin & support servic-
 es(0701003710)","0715003360 P15 County
-Legislative Services","760,194,403","173,000,000","587,194,403",22.8,369,1
-,Sub total,"760,194,403","173,000,000","587,194,403",22.8,369,1
+Legislative Services","760,194,403","173,000,000","587,194,403",22.8,369,0
+,Sub total,"760,194,403","173,000,000","587,194,403",22.8,369,0
 "FINANCE AND ECONOMIC PLAN-
-NING",,,,,,369,1
+NING",,,,,,369,0
 "0701003360 P1Kenya Devolution Support
 programme","0701003360 P1Kenya
 Devolution Support pro-
-gramme","142,000,000",,"142,000,000",-,369,1
+gramme","142,000,000",,"142,000,000",-,369,0
 "0707003360 P7 Public Finance Manage-
 ment","0707003360 P7 Public
-Finance Management","26,428,123",,"26,428,123",-,369,1
+Finance Management","26,428,123",,"26,428,123",-,369,0
 "0708003360 P8 Economic Planning Ser-
 vices","0708003360 P8 Economic
-Planning Services","14,455,600",,"14,455,600",-,369,1
+Planning Services","14,455,600",,"14,455,600",-,369,0
 "0717003360 P17 General Administration
 and Support Services","0717003360 P17 General
 Administration and Sup-
-port Services","511,617,221","63,999,730","447,617,491",12.5,369,1
+port Services","511,617,221","63,999,730","447,617,491",12.5,369,0
 ,Sub total,"694,500,944","63,999,730","630,501,214",9.2,370,0
 "ROADS TRANSPORT AND PUBLIC
 WORKS",,,,,,370,0
@@ -166,3 +166,35 @@ Services","43,249,700",,,,371,0
 0304003360 P4 Co-operatives Services,"0304003360 P4 Co-opera-
 tives Services","22,846,000",,,,371,0
 ,Sub total,"298,866,082","27,725,460","271,140,622",9.3,371,0
+"PUBLIC WORK ,LAND AND HOUSING",,,,,,372,0
+"0101003360 P1 General Administration
+and Support Services","0101003360 P1 General
+Administration and Sup-
+port Services","64,796,826","12,083,615","52,713,211",18.6,372,0
+Government Building Services,"0109003360 P9 Govern-
+ment Building Services","922,400",,,,372,0
+Land Policy and Physical Planning,"0111003360 P11 Land
+Policy and Physical
+Planning","118,796,000",,,,372,0
+"0202003360 P2 Public Works and Transport
+Services","0202003360 P2 Public
+Works and Transport
+Services","19,728,100",,,,372,0
+,Sub total,"204,243,326","12,083,615","192,159,711",5.9,372,0
+WAJWASCO,,,,,,372,0
+1003003360 P3 WAJWASCO,"1003003360 P3 WA-
+JWASCO","416,327,493","8,572,868.50","407,754,625",2.1,372,0
+,Sub total,"416,327,493","8,572,869","407,754,625",,372,0
+COUNTY PUBLIC SERVICE BOARD,,,,,,372,0
+"0718003360 P18 County Public Service
+Board Services","0718003360 P18 County
+Public Service Board
+Services","67,259,465",,,,372,0
+,Sub total,"67,259,465","11,740,662","55,518,803",17.5,372,0
+MUNICIPALITY,,,,,,372,0
+"0719003360 P19 Urban Development
+Services","0719003360 P19 Urban
+Development Services","466,609,262",,,,372,0
+,Sub total,"466,609,262","27,120,000","439,489,262",5.8,372,0
+,,,,,,372,0
+Grand Total,,"9,666,416,132","1,100,399,679","8,445,315,715",11.4,372,0

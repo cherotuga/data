@@ -1,12 +1,62 @@
 Program,Sub Program,Approved Budget,Actual Payments,Variance,"Absorption
 (%)",page_number,table_index
 ,"Lands, Energy, Housing and
-Urban Areas Management",,,,-,333,1
+Urban Areas Management",,,,-,333,0
 "General Adminis-
 tration and support
-services",,"223,875,952","4,991,306","218,884,646",2.2,333,1
+services",,"223,875,952","4,991,306","218,884,646",2.2,333,0
 Program,Sub Program,Approved Budget,Actual Payments,Variance,"Absorption
-(%)",333,1
+(%)",333,0
+"Urban Areas Manage-
+ment",,"33,928,561","262,200","33,666,361",0.8,334,0
+,Waste Management,"10,000,000",-,"10,000,000",-,334,0
+,"Establishment of safe transport
+parks, bus stops and car parks","8,000,000",-,"8,000,000",-,334,0
+,Management of urban centers,"2,300,000",-,"2,300,000",-,334,0
+,"Lodwar Municipality including
+phase 2 upgrade of Carlifornia
+Market","13,628,561","262,200","13,366,361",1.9,334,0
+"County Housing Pro-
+gramme",,"14,400,000",-,"14,400,000",-,334,0
+,Housing,"14,400,000",-,"14,400,000",-,334,0
+"Energy Development
+Programme",,"83,000,000",-,"83,000,000",-,334,0
+,"Renewable Energy Development (
+Standalone systems)","30,000,000",-,"30,000,000",-,334,0
+,Rural Street Lighting,"46,000,000",-,"46,000,000",-,334,0
+,"Energy Efficiency and Conserva-
+tion","7,000,000",-,"7,000,000",-,334,0
+"Devolved Land Gov-
+ernance, Management
+and Administration",,"6,917,191","353,760","6,563,431",5.1,334,0
+,"Land Policies Formulation and
+Governance","6,917,191","353,760","6,563,431",5.1,334,0
+"Physical Planning
+Services",,"30,000,000",-,"30,000,000",-,334,0
+,Land Development,"30,000,000",-,"30,000,000",-,334,0
+"Kenya Urban Support
+Programme",,"103,823,200",-,"103,823,200",-,334,0
+,Urban Development Grant,"95,023,200",-,"95,023,200",-,334,0
+,Urban Institutional Grant,"8,800,000",-,"8,800,000",-,334,0
+,"Agriculture, Pastoral Economy
+and Fisheries",,,,-,334,0
+"Irrigation and Land
+Reclamation Pro-
+gramme",,"241,334,972",-,"241,334,972",-,334,0
+,"Rehabilitation and Expansion of
+existing Irrigation Schemes","56,334,972",-,"56,334,972",-,334,0
+,Promotion of drip irrigation,"12,000,000",-,"12,000,000",-,334,0
+,"Protection of irrigation infrastruc-
+ture","77,000,000",-,"77,000,000",-,334,0
+,Spate Irrigation Technology,"60,000,000",-,"60,000,000",-,334,0
+,Rehabilitation of degraded lands,"7,000,000",-,"7,000,000",-,334,0
+,Soil & Water Conservation,"29,000,000",-,"29,000,000",-,334,0
+Fisheries,,"31,850,497",-,"31,850,497",-,334,0
+,Fish value addition,"1,200,000",-,"1,200,000",-,334,0
+,Fisheries livelihood support,"19,200,000",-,"19,200,000",-,334,0
+,Fisheries Extension Services,"2,500,000",-,"2,500,000",-,334,0
+,Fisheries resource management,"2,960,524",-,"2,960,524",-,334,0
+,Fish market infrastructure,"1,770,000",-,"1,770,000",-,334,0
 ,Fisheries policies and regulations,"2,893,623",-,"2,893,623",-,335,0
 ,Fish Farming & Aquaculture,"1,326,350",-,"1,326,350",-,335,0
 Veterinary Services,,"68,730,989",-,"68,730,989",-,335,0
@@ -640,3 +690,19 @@ Conservation","2,453,404",-,"2,453,404",-,347,0
 "Mineral Resource
 Mapping and Manage-
 ment",,"8,754,218",-,"8,754,218",-,347,0
+,SP 6.1 Mineral Resource Mapping,"3,053,404",-,"3,053,404",-,348,0
+,"SP 6.2 Management of Mining and
+Quarrying Activities","600,000",-,"600,000",-,348,0
+,"SP 6.3 Capacity Building in Ex-
+ploitation of Mineral Resources","810,329",-,"810,329",-,348,0
+,Artisanal Mining Equipment,"2,000,000",-,"2,000,000",-,348,0
+,Extractive Bills & Policies,"2,290,485",-,"2,290,485",-,348,0
+"General Administra-
+tion and Support
+Services",,"374,484,328","60,136,631","314,347,697",16.1,348,0
+,"General Administration and Sup-
+port Services","374,484,328","60,136,631","314,347,697",16.1,348,0
+Petroleum,,"10,527,465",-,"10,527,465",-,348,0
+,Oil & gas,"7,227,465",-,"7,227,465",-,348,0
+,Extractive Regulations & Strategies,"3,300,000",-,"3,300,000",-,348,0
+Total,,"14,143,727,727","1,229,780,135","12,913,947,592",8.7,348,0

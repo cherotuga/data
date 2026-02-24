@@ -1,104 +1,125 @@
-Programme,Sub-Programme,"Approved Budget
+Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
-(Kshs)",Variance (Kshs.),"Absorption
-(%)",page_number,table_index,Sub- Programme,"Variance
-(Kshs.)",Absorption (%)
-902004810,,"10,000,000",-,"10,000,000",-,118,0,,,
-,Culture and Heritage Conservation,"10,000,000",-,"10,000,000",-,118,0,,,
-903004810,,"468,000,000","274,993,628","193,006,372",58.8,118,0,,,
-,Development of Sports facilities,"450,000,000","259,993,628","190,006,372",57.8,118,0,,,
-,Promotion and Development of Sports and Talent,"18,000,000","15,000,000","3,000,000",83.3,118,0,,,
-904004810,,"29,000,000",-,"29,000,000",-,118,0,,,
-,Youth Disability and Gender Empowerment,"29,000,000",-,"29,000,000",-,118,0,,,
-906004810,,"62,000,000","20,740,860","41,259,140",33.5,118,0,,,
-,Social Development and Protection,"62,000,000","20,740,860","41,259,140",33.5,118,0,,,
-,Child welfare Services,0,0,0,-,118,0,,,
-1005004810,,"83,632,067",-,"83,632,067",-,118,0,,,
-,Farm Forest Resource Management,"47,632,067",-,"47,632,067",-,118,0,,,
-,Mineral Resource Management,"36,000,000",-,"36,000,000",-,118,0,,,
-1006004810,,"377,182,180","193,910,196","183,271,984",51.4,118,0,,,
-,Water Resource Supply and management,"377,182,180","193,910,196","183,271,984",51.4,118,0,,,
-1007004810,,"10,000,000","3,107,845","6,892,155",31.1,118,0,,,
-,Environmental Protection,"10,000,000","3,107,845","6,892,155",31.1,118,0,,,
-Grand Total,,"7,461,205,379","3,021,130,341","4,440,075,038",40.5,118,0,,,
-DEPARTMENT: OFFICE OF THE GOVERNOR,,,,,,123,2,,,
+(Kshs)","Variance
+(Kshs.)",Absorption (%),page_number,table_index
+DEPARTMENT: OFFICE OF THE GOVERNOR,,,,,,123,0
 "County Coordination Ser-
-vices",,"98,301,145","73,593,789",,,123,2,County Coordination Services,"24,707,356",74.87
+vices",County Coordination Services,"98,301,145","73,593,789","24,707,356",74.87,123,0
 "Public sector advisory ser-
-vices",,"2,765,000",-,,,124,0,Economic and Social Advisory Service,"2,765,000",-
-,,"101,066,145","73,593,789",,,124,0,,"27,472,356",72.82
-DEPARTMENT: FINANCE AND ECONOMIC PLANNING,,,,,,124,0,,,
+vices",Economic and Social Advisory Service,"2,765,000",-,"2,765,000",-,124,0
+,,"101,066,145","73,593,789","27,472,356",72.82,124,0
+DEPARTMENT: FINANCE AND ECONOMIC PLANNING,,,,,,124,0
 "Administration, Planning
-and Support Services.",,"358,493,218","57,268,362",,,124,0,Administration Services.,"301,224,856",15.97
+and Support Services.",Administration Services.,"358,493,218","57,268,362","301,224,856",15.97,124,0
 "Administration, Planning
-and Support Services.",,"12,461,851","12,456,219",,,124,0,"Monitoring Budget Implementation and
-Reporting","5,632",99.95
+and Support Services.","Monitoring Budget Implementation and
+Reporting","12,461,851","12,456,219","5,632",99.95,124,0
 "Public Finance Manage-
-ment",,"129,142,332","67,696,302",,,124,0,"Budget Formulation co-ordination and
-management","61,446,030",52.42
-Audit Services,,"2,866,483","2,852,268",,,124,0,County Audit,"14,215",99.50
-,,"502,963,884","140,273,151",,,124,0,,"362,690,733",27.89
-"DEPARTMENT: AGRICULTURE, LIVESTOCK AND FISHERIES",,,,,,124,0,,,
+ment","Budget Formulation co-ordination and
+management","129,142,332","67,696,302","61,446,030",52.42,124,0
+Audit Services,County Audit,"2,866,483","2,852,268","14,215",99.50,124,0
+,,"502,963,884","140,273,151","362,690,733",27.89,124,0
+"DEPARTMENT: AGRICULTURE, LIVESTOCK AND FISHERIES",,,,,,124,0
 "Policy, Strategy and Man-
-agement of Agriculture",,"29,037,959","3,409,830",,,124,0,"Development of Agricultural Policy, Le-
-gal & Regulatory framework.","25,628,129",11.74
+agement of Agriculture","Development of Agricultural Policy, Le-
+gal & Regulatory framework.","29,037,959","3,409,830","25,628,129",11.74,124,0
 "Crop Development and
-Management",,"420,071,834","58,784,412",,,124,0,Agriculture Extension Services,"361,287,422",13.99
+Management",Agriculture Extension Services,"420,071,834","58,784,412","361,287,422",13.99,124,0
 "Livestock Resource Man-
-agement and Development",,"10,760,397","1,977,235",,,124,0,"Livestock Disease Management and
-Control.","8,783,162",18.38
+agement and Development","Livestock Disease Management and
+Control.","10,760,397","1,977,235","8,783,162",18.38,124,0
 "Livestock Resource Man-
-agement and Development",,"65,095,995","40,902,321",,,124,0,"Livestock Production and Extension
-Services","24,193,674",62.83
-Fisheries development,,"7,595,177","500,820",,,124,0,"Management and Development of Cap-
-ture Fisheries","7,094,357",6.59
-,,"532,561,362","105,574,617",,,124,0,,"426,986,745",19.82
-"DEPARTMENT: WATER, ENERGY, NATURAL RESOURCES AND ENVIRONMENT",,,,,,124,0,,,
+agement and Development","Livestock Production and Extension
+Services","65,095,995","40,902,321","24,193,674",62.83,124,0
+Fisheries development,"Management and Development of Cap-
+ture Fisheries","7,595,177","500,820","7,094,357",6.59,124,0
+,,"532,561,362","105,574,617","426,986,745",19.82,124,0
+"DEPARTMENT: WATER, ENERGY, NATURAL RESOURCES AND ENVIRONMENT",,,,,,124,0
 "Environment policy devel-
-opment and coordination",,"113,073,653","92,684,807",,,124,0,"Planning Coordination Policy and Ad-
-ministrative Services","20,388,846",81.97
-Water supply services,,"437,426,643","56,950,135.47",,,124,0,Rural Water Supply,"380,476,508",13.02
-,,"550,500,296","149,634,943",,,124,0,,"400,865,353",27.18
-"DEPARTMENT: EDUCATION, YOUTH AFFAIRS, CULTURE AND SOCIAL SERVICES",,,,,,124,0,,,
+opment and coordination","Planning Coordination Policy and Ad-
+ministrative Services","113,073,653","92,684,807","20,388,846",81.97,124,0
+Water supply services,Rural Water Supply,"437,426,643","56,950,135.47","380,476,508",13.02,124,0
+,,"550,500,296","149,634,943","400,865,353",27.18,124,0
+"DEPARTMENT: EDUCATION, YOUTH AFFAIRS, CULTURE AND SOCIAL SERVICES",,,,,,124,0
 "General Administration &
-planning services.",,"274,980,529","149,709,127",,,124,0,Policy Development and Administration,"125,271,402",54.44
-Basic Education,,"272,491,184","63,431,998",,,124,0,"Early Childhood Development Educa-
-tion","209,059,186",23.28
+planning services.",Policy Development and Administration,"274,980,529","149,709,127","125,271,402",54.44,124,0
+Basic Education,"Early Childhood Development Educa-
+tion","272,491,184","63,431,998","209,059,186",23.28,124,0
 "Gender and Social Devel-
-opment",,"24,899,378","3,757,494",,,124,0,"Social Welfare Services/Social Infra-
-structure Development","21,141,884",15.09
+opment","Social Welfare Services/Social Infra-
+structure Development","24,899,378","3,757,494","21,141,884",15.09,124,0
 "Youth development and
-empowerment services",,"56,907,040","483,005",,,124,0,Youth development (YP) Training,"56,424,035",0.85
-,,"629,278,131","217,381,625",,,124,0,,"411,896,506",34.54
-DEPARTMENT: HEALTH SERVICES,,,,,,124,0,,,
-Curative Health,,"1,213,146,245","644,383,492",,,124,0,Administration and Planning,"568,762,753",53.12
-Curative Health,,-,-,,,124,0,Hospital(curative)Services,-,-
+empowerment services",Youth development (YP) Training,"56,907,040","483,005","56,424,035",0.85,124,0
+,,"629,278,131","217,381,625","411,896,506",34.54,124,0
+DEPARTMENT: HEALTH SERVICES,,,,,,124,0
+Curative Health,Administration and Planning,"1,213,146,245","644,383,492","568,762,753",53.12,124,0
+Curative Health,Hospital(curative)Services,-,-,-,-,124,0
 "Preventive and Promotive
-Health",,"1,281,534,216","809,128,696",,,124,0,"Preventive Medicine and Promotive
-Health","472,405,520",63.14
-,,"2,494,680,461","1,453,512,188",,,124,0,,"1,041,168,273",58.26
-"DEPARTMENT: LANDS, HOUSING AND PHYSICAL PLANNING",,,,,,124,0,,,
+Health","Preventive Medicine and Promotive
+Health","1,281,534,216","809,128,696","472,405,520",63.14,124,0
+,,"2,494,680,461","1,453,512,188","1,041,168,273",58.26,124,0
+"DEPARTMENT: LANDS, HOUSING AND PHYSICAL PLANNING",,,,,,124,0
 "Administration and sup-
-port services",,"61,128,784","19,789,947",,,124,0,General Administration and Planning,"41,338,837",32.37
+port services",General Administration and Planning,"61,128,784","19,789,947","41,338,837",32.37,124,0
 "Housing Development and
-Human Resource",,"50,808,299","7,947,726",,,124,0,Housing Development,"42,860,573",15.64
-Land policy and planning,,"172,021,347","95,765,957",,,124,0,"Development Planning and Land Re-
-forms","76,255,390",55.67
-Land policy and planning,,"6,352,443","142,400",,,124,0,Land Use Planning,"6,210,043",2.24
-,,"290,310,873","123,646,030",,,124,0,,"166,664,843",42.59
-"DEPARTMENT: PUBLIC WORKS, ROADS AND TRANSPORT",,,,,,124,0,,,
+Human Resource",Housing Development,"50,808,299","7,947,726","42,860,573",15.64,124,0
+Land policy and planning,"Development Planning and Land Re-
+forms","172,021,347","95,765,957","76,255,390",55.67,124,0
+Land policy and planning,Land Use Planning,"6,352,443","142,400","6,210,043",2.24,124,0
+,,"290,310,873","123,646,030","166,664,843",42.59,124,0
+"DEPARTMENT: PUBLIC WORKS, ROADS AND TRANSPORT",,,,,,124,0
 "Transport Management
-and safety",,"78,843,520","34,045,004",,,124,0,"General Administration Planning and
-Support Services","44,798,516",43.18
+and safety","General Administration Planning and
+Support Services","78,843,520","34,045,004","44,798,516",43.18,124,0
 "Infrastructure, Roads and
-Transport",,"1,262,094,286","419,194,962",,,124,0,Rehabilitation of Road,"842,899,324",33.21
+Transport",Rehabilitation of Road,"1,262,094,286","419,194,962","842,899,324",33.21,124,0
 "Infrastructure, Roads and
-Transport",,"16,330,335","67,271",,,124,0,"Maintenance of Roads and Bridges/Peri-
-odic Maintenance","16,263,064",0.41
-,,"1,357,268,141","453,307,237",,,124,0,,"903,960,904",33.40
-"DEPARTMENT: TRADE, INDUSTRIALISATION, TOURISM, WILDLIFE AND COOPERATIVE MANAGEMENT",,,,,,124,0,,,
+Transport","Maintenance of Roads and Bridges/Peri-
+odic Maintenance","16,330,335","67,271","16,263,064",0.41,124,0
+,,"1,357,268,141","453,307,237","903,960,904",33.40,124,0
+"DEPARTMENT: TRADE, INDUSTRIALISATION, TOURISM, WILDLIFE AND COOPERATIVE MANAGEMENT",,,,,,124,0
 "Trade development and in-
-vestment",,"40,283,406","23,244,187",,,124,0,"Fair trade Practices and Consumer
-Protection (weight & measures)","17,039,219",57.70
+vestment","Fair trade Practices and Consumer
+Protection (weight & measures)","40,283,406","23,244,187","17,039,219",57.70,124,0
 "Trade development and in-
-vestment",,"8,840,976","1,192,812",,,124,0,Administrative and Support Services.,"7,648,164",13.49
+vestment",Administrative and Support Services.,"8,840,976","1,192,812","7,648,164",13.49,124,0
+"Cooperative development
+and management","Cooperative Advisory & Extension
+Services.","20,574,770","10,772,784","9,801,986",52.36,125,0
+"Tourism development and
+marketing",Local Tourism Development.,-,-,-,0.00,125,0
+,,"69,699,152","35,209,783","34,489,369",50.52,125,0
+DEPARTMENT: ICT AND E-GOVERNMENT,,,,,,125,0
+"Information & Communi-
+cation Service",News and Information Services,"71,791,149","27,983,213","43,807,936",38.98,125,0
+"Information & Communi-
+cation Service",ICT and BPO development services,"15,432,683","7,512,362","7,920,321",48.68,125,0
+,,"87,223,832","35,495,575","51,728,258",40.69,125,0
+DEPARTMENT: COUNTY PUBLIC SERVICE BOARD,,,,,,125,0
+"Administration of Human
+Resources and Public Ser-
+vice","Establishment, Appointment, Disci-
+pline and Board Management.","54,200,321","21,311,776","32,888,545",39.32,125,0
+,,"54,200,321","21,311,776","32,888,545",39.32,125,0
+DEPARTMENT: PUBLIC SERVICE MANAGEMENT,,,,,,125,0
+"Administration of Human
+Resources and Public Ser-
+vice","General Administration, Planning and
+Support Services","253,093,364","167,893,625","85,199,739",66.34,125,0
+"Administration of Human
+Resources and Public Ser-
+vice",Human Resource Development,"95,747,770","22,336,403","73,411,367",23.33,125,0
+,,"348,841,134","190,230,027","158,611,107",54.53,125,0
+DEPARTMENT: ASSEMBLY,,,,,,125,0
+"Administration of Human
+Resources and Public Ser-
+vice","General Administration, Planning and
+Support Services","354,511,272","274,057,214","80,454,058",77.31,125,0
+Legislative Services,,"275,170,145","137,977,805","137,192,340",50.14,125,0
+"Administration of Human
+Resources and Public Ser-
+vice","Establishment, Appointment, Disci-
+pline and Board Management.","12,322,996","6,264,017",,,125,0
+,,"642,004,413","418,299,036","217,646,398",65.16,125,0
+"County Executive Grand Total -Excluding Conditional
+Grants(Transfers)",,"7,657,833,145","3,833,891,839","3,344,485,763",43.67,125,0

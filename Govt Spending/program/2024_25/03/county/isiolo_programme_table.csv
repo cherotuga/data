@@ -2,35 +2,35 @@ Programme,Sub-Programme,"Revised Gross Approved Estimates
 (Kshs.)",col_3,"Actual Expenditure
 (Kshs.)",col_5,"Absorption Rate
 (%)",col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,166,1
-County Assembly,,,,,,,,166,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,166,0
+County Assembly,,,,,,,,166,0
 "Legislative
-service",Legislative service,"556,240,773",-,"356,977,854",-,64.2,∞,166,1
+service",Legislative service,"556,240,773",-,"356,977,854",-,64.2,∞,166,0
 "Infrastructure
-support",Infrastructure support,0,"70,000,000",0,"39,999,999",∞,57.1,166,1
-County Assembly Total,,"556,240,773",-,"356,977,854",,64.2,∞,166,1
-County Executive Sector,,,,,,,,166,1
+support",Infrastructure support,0,"70,000,000",0,"39,999,999",∞,57.1,166,0
+County Assembly Total,,"556,240,773",-,"356,977,854",,64.2,∞,166,0
+County Executive Sector,,,,,,,,166,0
 "County Gov-
 ernance and
 Coordination
-Affairs",County Governance,"76,081,860",,"24,444,647",,32.1,∞,166,1
+Affairs",County Governance,"76,081,860",,"24,444,647",,32.1,∞,166,0
 ,"General Administration
 Planning & Support
-Services","232,572,763",,"156,749,546",,67.4,∞,166,1
-,Sub-Total,"308,654,623",-,"181,194,193",,58.7,∞,166,1
+Services","232,572,763",,"156,749,546",,67.4,∞,166,0
+,Sub-Total,"308,654,623",-,"181,194,193",,58.7,∞,166,0
 "Human
 Resources
 Management &
 Deployment","General Administration
 Planning & Support
-Services","30,541,500",,"15,186,668",,49.7,∞,166,1
+Services","30,541,500",,"15,186,668",,49.7,∞,166,0
 ,"Human Resource Plan-
-ning & Development","8,645,000",,"2,242,600",,25.9,∞,166,1
+ning & Development","8,645,000",,"2,242,600",,25.9,∞,166,0
 ,"Board Operation &
-Management","10,255,000",,"133,600",,1.3,∞,166,1
+Management","10,255,000",,"133,600",,1.3,∞,166,0
 ,"Board Operation &
-Management","5,100,000",,0,,0,∞,166,1
-,Sub-Total,"54,541,500",,"17,562,868",,32.2,∞,166,1
+Management","5,100,000",,0,,0,∞,166,0
+,Sub-Total,"54,541,500",,"17,562,868",,32.2,∞,166,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,167,0
 "Prudent Use
 of Financial
@@ -352,3 +352,18 @@ cy Coordination","20,000,000",-,"8,788,000",-,43.9,∞,171,0
 FIF,FIF,"100,000,000",-,,,-,∞,171,0
 Health Services Total,,"1,494,579,207","111,752,500","973,263,551","10,021,780",65.1,9.0,171,0
 Town Administration,,,,,,,,171,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,172,0
+"Municipal Ad-
+ministration","General Administration
+and Planning","71,328,500",,"16,752,724",,23.5,∞,172,0
+,"Infrastructural Devel-
+opment",0,"63,661,198",0,-,∞,-,172,0
+,Municipality Amenities,"8,200,000","104,000,000","7,200,000",-,87.8,-,172,0
+,"Municipal Disaster
+Management","6,390,161",-,"3,917,895",-,61.3,∞,172,0
+,"Municipal Transport
+Services & Manage-
+ment",0,"85,374,590",0,"3,876,273",∞,4.5,172,0
+,"Town Administration
+Total","85,918,661","253,035,788","27,870,619","3,876,273",32.4,1.5,172,0
+Grand Total,,"3,864,878,721","2,342,429,542","2,308,854,499","735,524,962",59.7,31.4,172,0

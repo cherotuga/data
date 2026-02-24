@@ -1,23 +1,23 @@
 Programme,Sub- Programme,Approved Budget (Kshs),Actual Payments (Kshs),Variance,Absorption (%),page_number,table_index
-County Assembly,Office of the speaker,"38,389,787","3,796,735","34,593,052",10,146,1
+County Assembly,Office of the speaker,"38,389,787","3,796,735","34,593,052",10,146,0
 ,"Representation, legislative
-and oversight services","545,993,330","72,505,356","473,487,974",13,146,1
+and oversight services","545,993,330","72,505,356","473,487,974",13,146,0
 ,"County assembly service
-board","553,767,588","48,093,884","505,673,704",9,146,1
-,Sub total,"1,138,150,705","124,395,975","1,013,754,730",11,146,1
+board","553,767,588","48,093,884","505,673,704",9,146,0
+,Sub total,"1,138,150,705","124,395,975","1,013,754,730",11,146,0
 County Executive,"Administration, planning and
-support services","417,407,288","34,198,109","383,209,179",8,146,1
-,Office of the county secretary,"36,100,000","172,300","35,927,700",0,146,1
-,Legal Services,"20,700,000","150,000","20,550,000",1,146,1
-,Communication services,"24,250,000","462,400","23,787,600",2,146,1
-,Special programmes,"6,850,000","1,387,370","5,462,630",20,146,1
-,Public private partnership,"2,500,000",-,"2,500,000",-,146,1
-,Advisory services,"3,350,000",-,"3,350,000",-,146,1
-,County public service board,"34,096,000","3,265,040","30,830,960",10,146,1
-,Sub total,"545,253,288","39,635,219","505,618,069",7,146,1
+support services","417,407,288","34,198,109","383,209,179",8,146,0
+,Office of the county secretary,"36,100,000","172,300","35,927,700",0,146,0
+,Legal Services,"20,700,000","150,000","20,550,000",1,146,0
+,Communication services,"24,250,000","462,400","23,787,600",2,146,0
+,Special programmes,"6,850,000","1,387,370","5,462,630",20,146,0
+,Public private partnership,"2,500,000",-,"2,500,000",-,146,0
+,Advisory services,"3,350,000",-,"3,350,000",-,146,0
+,County public service board,"34,096,000","3,265,040","30,830,960",10,146,0
+,Sub total,"545,253,288","39,635,219","505,618,069",7,146,0
 ,"Administration, planning and
-support services","567,711,999","145,582,648","422,129,351",26,146,1
-,Devolved units services,"59,464,165","74,800","59,389,365",0,146,1
+support services","567,711,999","145,582,648","422,129,351",26,146,0
+,Devolved units services,"59,464,165","74,800","59,389,365",0,146,0
 "Administration,
 cooperate services
 and stakeholder
@@ -90,3 +90,19 @@ and housing",Public works,"69,590,000","507,531","69,082,469",1,147,0
 ,"Administration and planning
 services","204,322,306",,"204,322,306",,147,0
 ,Tourism services,"8,357,000","1,223,695","7,133,305",1,147,0
+"Trade , tourism
+and industry",Weights and measures,"2,550,000","94,890","2,455,110",1,148,0
+,Liquor licensing,"2,450,000",-,"2,450,000",-,148,0
+,Betting and gaming,"8,550,000",-,"8,550,000",-,148,0
+,Sub total,"226,229,306","1,318,585","224,910,721",1,148,0
+,"Administration and planning
+services","52,165,252","3,086,162","49,079,090",6,148,0
+,Sports development,"79,835,603","7,935,000","71,900,603",10,148,0
+"Culture and social
+services",Cultural services,"34,650,000",-,"34,650,000",-,148,0
+,Social development,"6,700,000",-,"6,700,000",-,148,0
+,Sub total,"173,350,855","11,021,162","162,329,693",6,148,0
+,"General administration,
+planning and support services","139,174,275","9,447,551","129,726,724",7,148,0
+,Infrastructure development,"286,748,163",-,"286,748,163",-,148,0
+Grand Total,,"12,238,790,961","1,158,394,781","11,080,396,180",9.5,148,0

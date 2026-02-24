@@ -1,6 +1,6 @@
 Programme,Description,Final Budget (Kshs.),Expenditure (Kshs.),"Absorption Rate
 (%)",page_number,table_index
-COUNTY EXECUTIVE RECURRENT PROGRAMMES,,,,,129,1
+COUNTY EXECUTIVE RECURRENT PROGRAMMES,,,,,129,0
 ,"General Administration, Planning and Support
 Services","141,286,749","107,872,901",76.4,130,0
 101024660,General Administration and Support Services,"141,286,749","107,872,901",76.4,130,0
@@ -142,3 +142,34 @@ agement and Development","39,000,000",-,-,132,0
 ,Environment Management,"35,000,000",-,-,132,0
 109014660,Environmental Protection,"35,000,000",-,-,132,0
 110014660,Urban Development,"25,000,000",-,-,132,0
+,"General Administration, Planning and Support
+Services","426,442,860",-,-,133,0
+201024660,Roads,"426,442,860",-,-,133,0
+304024660,Trade Development,"53,000,000",-,-,133,0
+,"General Administration, Planning and Support
+Services","101,165,781",-,-,133,0
+401024660,General Administration and Support Services,"101,165,781",-,-,133,0
+,"General Administration, Planning and Support
+Services","12,500,000",-,-,133,0
+501014660,Headquarters Administrative Services,"12,500,000",-,-,133,0
+,"Social Protection, Culture and Recreation","20,500,000",-,-,133,0
+503024660,Control of Drugs and Pornography,"20,500,000",-,-,133,0
+,Education Support,"155,154,894",-,-,133,0
+504014660,Pre-Primary Education,"126,650,000",-,-,133,0
+504024660,Home Craft Centres,"28,504,894",-,-,133,0
+,"General Administration and Policy Coordina-
+tion","512,398,817","508,650,175",99.3,133,0
+701014660,Headquarters Administrative Services,"512,398,817","508,650,175",99.3,133,0
+,Public Financial Management,"12,248,103",-,-,133,0
+705114660,Revenue Collection,"12,248,103",-,-,133,0
+,"ICT, Special Programmes and Service Delivery","5,000,000",-,-,133,0
+710014660,"Information, Communication and Technology","5,000,000",-,-,133,0
+,,"2,000,000",-,-,133,0
+903024660,Sports Training and Competitions,"2,000,000",-,-,133,0
+1003014660,Water,"121,300,000",-,-,133,0
+,Sub Total,"1,760,950,484","508,650,175",28.9,133,0
+COUNTY ASSEMBLY PROGRAMMES,,,,,133,0
+,"Legislation, Representation and Oversight","293,475,734","146,597,262",50.0,133,0
+,"General administration, policy and coordina-
+tion","471,928,789","178,106,892",37.7,133,0
+,Total,"5,680,389,522","3,520,488,347",62.0,133,0

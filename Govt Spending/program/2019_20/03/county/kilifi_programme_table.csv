@@ -2,25 +2,25 @@ Programme,Sub- Programme,"Approved Budget
 (Ksh)","Actual Payments
 (Ksh)",Variance (Kshs.),Absorption (%),page_number,table_index
 County Attorney,"Administration Planning And
-Support Services","102,575,000","61,319,120",-,59.8,135,1
-,Sub total,"102,575,000","61,319,120",-,59.8,135,1
+Support Services","102,575,000","61,319,120",-,59.8,135,0
+,Sub total,"102,575,000","61,319,120",-,59.8,135,0
 Agriculture,"Administration, Planning and
-Support services","628,693,052","67,247,193","561,445,859",10.7,135,1
-,Food Sufficiency Initiatives,"55,747,191","24,091,888","31,655,303",43.2,135,1
+Support services","628,693,052","67,247,193","561,445,859",10.7,135,0
+,Food Sufficiency Initiatives,"55,747,191","24,091,888","31,655,303",43.2,135,0
 ,"Agribusiness and Information
-Management","38,207,963","3,174,014","35,033,949",8.3,135,1
+Management","38,207,963","3,174,014","35,033,949",8.3,135,0
 ,"Irrigation and Drainage Infra-
-structure","108,034,622","58,314,599","49,720,023",54.0,135,1
-,Sub total,"830,682,828","152,827,693","677,855,135",18.4,135,1
+structure","108,034,622","58,314,599","49,720,023",54.0,135,0
+,Sub total,"830,682,828","152,827,693","677,855,135",18.4,135,0
 "Devolution, Public service
 and Disaster management","disaster management & risk
-management","150,205,500","129,930,515",-,86.5,135,1
-,Public participation,"8,316,7000","1,338,735",-,16.1,135,1
+management","150,205,500","129,930,515",-,86.5,135,0
+,Public participation,"8,316,7000","1,338,735",-,16.1,135,0
 ,"sub county and ward administra-
-tion services","17,020,025","3,846,125",-,22.6,135,1
+tion services","17,020,025","3,846,125",-,22.6,135,0
 ,"Administration, Planning and
-Support Services","34,507,700","10,758,905",-,31.2,135,1
-,Development,"42,644,351","8,015,686",-,18.8,135,1
+Support Services","34,507,700","10,758,905",-,31.2,135,0
+,Development,"42,644,351","8,015,686",-,18.8,135,0
 Education,Sub total,"252,694,276","153,889,966",-,60.9,136,0
 ,"General administration, plan-
 ning and support services","565,857,547","377,613,197",-,66.7,136,0
@@ -130,3 +130,19 @@ man Settlement","2,200,000","1,019,600",-,46.3,137,0
 ,Government Buildings,"4,476,595","50,000",-,1.1,137,0
 ,Development,"95,869,941",-,-,-,137,0
 ,Sub total,"176,945,536","45,411,282.",-,25.7,137,0
+Fisheries,"Fisheries Policy and Capacity
+Development","16,398,710","6,537,745","9,860,965",39.9,138,0
+,"Sustainable Fisheries Production
+and Management","3,294,250","115,400","3,178,850",3.5,138,0
+,"Assurance of Fish Safety, Value
+Addition and Marketing","73,247,250","5,770,855","67,476,395",7.9,138,0
+,"Marine Fisheries Production &
+blue economy","45,500,000","4,874,670","40,625,330",10.7,138,0
+,Sub total,"138,440,210","17,298,670","121,141,540",12.5,138,0
+ICT,ICT Support services,"69,826,139",-,-,-,138,0
+,Sub total,"69,826,139",-,-,-,138,0
+Kilifi Municipality,ICT Support services,"116,193,668",-,-,-,138,0
+,Sub total,"116,193,668",-,-,-,138,0
+Malindi Municipality,ICT Support services,"252,745,048",-,-,-,138,0
+,Sub total,"252,745,048",-,-,-,138,0
+Grand Total,,"14,723,636,043","6,077,925,286","2,789,916,789",41.3,138,0

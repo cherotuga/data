@@ -3,46 +3,46 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs.)","Variance
 (Kshs.)","Absorption
 (%)",page_number,table_index
-Agriculture,,,,,,64,1
+Agriculture,,,,,,64,0
 "CP 1: General Administration
-And Support Services",Administrative support service,"224,770,355","98,779,688","125,990,667",43.9,64,1
+And Support Services",Administrative support service,"224,770,355","98,779,688","125,990,667",43.9,64,0
 "CP 2: Crop Production And
-Management",CSP 3.1 Input support services,-,-,-,-,64,1
-,CSP 3.2: Crop development,-,-,-,-,64,1
-,CSP 3.3: Crop protection,-,-,-,-,64,1
+Management",CSP 3.1 Input support services,-,-,-,-,64,0
+,CSP 3.2: Crop development,-,-,-,-,64,0
+,CSP 3.3: Crop protection,-,-,-,-,64,0
 "CP 3:Land Use And Manage-
-ment",CSP 2.1: Agricultural mechanization,"3,300,000",-,"3,300,000",-,64,1
+ment",CSP 2.1: Agricultural mechanization,"3,300,000",-,"3,300,000",-,64,0
 "CP 4: Agricultural Training And
 Extension Services","CSP 4.1: Agriculture extension ser-
-vices",-,-,-,-,64,1
+vices",-,-,-,-,64,0
 ,"CSP 4.2: Agricultural Training ser-
-vices","6,704,970","2,673,673","4,031,297",39.9,64,1
+vices","6,704,970","2,673,673","4,031,297",39.9,64,0
 "CP 5:Agribusiness And Agricul-
-tural Value Chain Development",CSP 5.1: Value addition,"15,400,000","6,476,245","8,923,755",42.1,64,1
+tural Value Chain Development",CSP 5.1: Value addition,"15,400,000","6,476,245","8,923,755",42.1,64,0
 "CP 6: Agricultural Financial
 Support Services","CSP 6.1: Agricultural credit support
-services","7,700,000",-,"7,700,000",-,64,1
+services","7,700,000",-,"7,700,000",-,64,0
 "Cp 7: Kenya Climate Smart Ag-
-riculture Programme",CSP 7.1: Kenya Climate SMART,"320,226,100","34,672,081","285,554,019",10.8,64,1
+riculture Programme",CSP 7.1: Kenya Climate SMART,"320,226,100","34,672,081","285,554,019",10.8,64,0
 "CP 8: Fisheries And Aquacul-
-ture Resources Development",CSP 8.1: Aquaculture development,"15,000,000","8,997,580","6,002,420",60.0,64,1
+ture Resources Development",CSP 8.1: Aquaculture development,"15,000,000","8,997,580","6,002,420",60.0,64,0
 ,"CSP 8.2: Fisheries training infrastruc-
-ture development","2,000,000",-,"2,000,000",-,64,1
+ture development","2,000,000",-,"2,000,000",-,64,0
 ,"CSP 8.3: Fish value addition and mar-
-keting",-,-,-,-,64,1
-,CSP 8.4: Lake based aquaculture parks,-,-,-,-,64,1
-Cp 9: Veterinary Health Services,CSP 10.1: Veterinary Disease control,"4,201,841",-,"4,201,841",-,64,1
-,CSP 10.2:AI services,-,-,-,-,64,1
-,CSP 10.3 Meat inspection services,-,-,-,-,64,1
-,CSP 10.4 Veterinary Extension,"2,000,000",-,"2,000,000",-,64,1
+keting",-,-,-,-,64,0
+,CSP 8.4: Lake based aquaculture parks,-,-,-,-,64,0
+Cp 9: Veterinary Health Services,CSP 10.1: Veterinary Disease control,"4,201,841",-,"4,201,841",-,64,0
+,CSP 10.2:AI services,-,-,-,-,64,0
+,CSP 10.3 Meat inspection services,-,-,-,-,64,0
+,CSP 10.4 Veterinary Extension,"2,000,000",-,"2,000,000",-,64,0
 "CP 10: Livestock Production&
 Development","CSP 9.1: Livestock production im-
-provement",-,-,-,-,64,1
-,CSP 9.2: Livestock Extension,-,-,-,-,64,1
+provement",-,-,-,-,64,0
+,CSP 9.2: Livestock Extension,-,-,-,-,64,0
 "Cp 11: Other Development Proj-
-ects",CSP 11.1: Other Development projects,"126,350,000","38,971,941","87,378,059",30.8,64,1
-Total For Vote,,"727,653,266","190,571,208","537,082,058",26.2,64,1
-Trade,,,,,,64,1
+ects",CSP 11.1: Other Development projects,"126,350,000","38,971,941","87,378,059",30.8,64,0
+Total For Vote,,"727,653,266","190,571,208","537,082,058",26.2,64,0
+Trade,,,,,,64,0
 "CP 12: General Administration
 And Support Services","CSP 12.1: Administrative support ser-
 vice","52,301,463","2,077,050","50,224,413",4.0,65,0
@@ -184,3 +184,33 @@ and Support Services","CSP 54.1: Administrative support ser-
 vice","1,804,975,637","950,826,962","854,148,675",52.7,66,0
 Cp 55: Curative Health Services,CSP 55.1: Infrastructure development,"52,600,000",-,"52,600,000",,66,0
 ,CSP 55.2: Hospital equipment,"32,775,000",-,"32,775,000",-,66,0
+"CP 56: Preventive And Promo-
+tive Health Services",CSP 56.1: Infrastructure development,"14,000,000",-,"14,000,000",-,67,0
+,"CSP 56.2: Lower level hospital equip-
+ment","1,000,000",-,"1,000,000",-,67,0
+,CSP 56.3:Preventive Services,"9,000,000",-,"9,000,000",-,67,0
+,CSP 56.4: Health promotion unit,"72,434,085","24,031,638","48,402,447",33.2,67,0
+"Cp 57: Other Development Proj-
+ects",CSP 57.1: Other Development projects,"50,200,000","3,258,030","46,941,970",6.5,67,0
+Total For Vote,,"2,036,984,722","978,116,630","1,058,868,092",48.0,67,0
+Governors,,,,,,67,0
+"CP 59: General Administration
+And Support Services","CSP 59.1: Administrative support ser-
+vice","326,138,441","183,715,051","142,423,390",56.3,67,0
+"Cp 60: Disaster Risk Manage-
+ment",CSP 60.1: Disaster preparedness,"67,940,000",-,"67,940,000",-,67,0
+"CP 61: Information Dissemina-
+tion and Knowledge Manage-
+ment",CSP 60.1: Communication Services,"9,160,000",-,"9,160,000",-,67,0
+"Cp 62: Other Development Proj-
+ects",CSP 62.1: Other Development projects,"2,000,000",-,"2,000,000",-,67,0
+Total,,"405,238,441","183,715,051","221,523,390",45.3,67,0
+The County Assembly,,,,,,67,0
+"CP 63: Administrative Support
+Service","CSP 63.1:Administrative support ser-
+vice","738,972,659","342,377,079","396,595,580",46.3,67,0
+"Cp 64: County Assembly Infra-
+structural Development","ICSP 64.1: Infrastructural Develop-
+ment","66,000,000",-,"66,000,000",-,67,0
+Sub-Totals,,"804,972,659","342,377,079","462,595,580",42.5,67,0
+GRAND TOTAL,,"7,348,593,861","2,715,640,656","4,632,953,205",37.0,67,0

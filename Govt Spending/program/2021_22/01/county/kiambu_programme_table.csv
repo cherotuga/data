@@ -3,32 +3,32 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)",Variance (Kshs),"Absorp-
 tion Rate
 (%)",page_number,table_index
-County Assembly,,,,,,131,1
+County Assembly,,,,,,131,0
 "Legislation and Oversight
-of County Government",,"670,400,000","184,739,735","485,660,265",27.6,131,1
-,Legislation and Oversight services,"670,400,000","184,739,735","485,660,265",27.6,131,1
-Representation services,,"152,250,000","31,216,077","121,033,923",20.5,131,1
-,Representation services,"152,250,000","31,216,077","121,033,923",20.5,131,1
+of County Government",,"670,400,000","184,739,735","485,660,265",27.6,131,0
+,Legislation and Oversight services,"670,400,000","184,739,735","485,660,265",27.6,131,0
+Representation services,,"152,250,000","31,216,077","121,033,923",20.5,131,0
+,Representation services,"152,250,000","31,216,077","121,033,923",20.5,131,0
 "General Administration
-and support services",,"523,530,907","81,046,494","442,484,413",15.5,131,1
+and support services",,"523,530,907","81,046,494","442,484,413",15.5,131,0
 ,"General Administration and support
-services","523,530,907","81,046,494","442,484,413",15.5,131,1
-,Sub-Total,"1,346,180,907","297,002,306","1,049,178,601",63.5,131,1
-County Executive,,,,,,131,1
+services","523,530,907","81,046,494","442,484,413",15.5,131,0
+,Sub-Total,"1,346,180,907","297,002,306","1,049,178,601",63.5,131,0
+County Executive,,,,,,131,0
 "General Administration
-and Support Services",,"282,967,486","75,287,996","207,679,490",53.2,131,1
-,Administration,"282,967,486","75,287,996","207,679,490",53.2,131,1
-,,"58,613,506","5,711,287","52,902,219",19.5,131,1
-,County attorney,"58,613,506","5,711,287","52,902,219",19.5,131,1
-,Sub-Total,"341,580,992","71,129,702","270,451,290",20.8,131,1
-County Public Service Board,,,,,,131,1
+and Support Services",,"282,967,486","75,287,996","207,679,490",53.2,131,0
+,Administration,"282,967,486","75,287,996","207,679,490",53.2,131,0
+,,"58,613,506","5,711,287","52,902,219",19.5,131,0
+,County attorney,"58,613,506","5,711,287","52,902,219",19.5,131,0
+,Sub-Total,"341,580,992","71,129,702","270,451,290",20.8,131,0
+County Public Service Board,,,,,,131,0
 "Leadership and Admin of
 HR management and dev
-in County Public Service",,"62,096,211","9,138,549","52,957,662",14.7,131,1
+in County Public Service",,"62,096,211","9,138,549","52,957,662",14.7,131,0
 ,"Human Resource development and
-management services","62,096,211","9,138,549","52,957,662",14.7,131,1
-,Sub-Total,"62,096,211","9,138,549","52,957,662",14.7,131,1
-Finance & Economic Planning & ICT,,,,,,131,1
+management services","62,096,211","9,138,549","52,957,662",14.7,131,0
+,Sub-Total,"62,096,211","9,138,549","52,957,662",14.7,131,0
+Finance & Economic Planning & ICT,,,,,,131,0
 "Public Finance Manage-
 ment, Economic Policy,
 and Strategy",,"1,615,986,168","295,800,540","1,320,185,628",18.3,132,0
@@ -147,3 +147,30 @@ ban Development","22,589,438",-,"22,589,438",-,133,0
 ,Sub-Total,"494,659,654","40,882,572","453,777,082",8.3,133,0
 "Trade, Tourism, Industry & Co-Operative",,,,,,133,0
 112,,,,,,133,0
+"Industrial, Investments,
+Tourism, Trade and Coop-
+erative Development",,"531,600,912","41,857,934","489,742,978",7.9,134,0
+,"General administration and support
+services",-,-,-,-,134,0
+,"Trade, Industrial Development and
+Investments","393,553,578","39,609,784","353,943,794",10.1,134,0
+,"Tourism Development and Promo-
+tion","16,500,000",-,"16,500,000",-,134,0
+,"Cooperative Development and pro-
+motion","86,547,334","2,248,150","84,299,184",2.6,134,0
+,Enterprise Development,"35,000,000",-,"35,000,000",-,134,0
+,Sub-Total,"531,600,912","41,857,934","489,742,978",7.9,134,0
+"Roads, Transport & Public Works",,,,,,134,0
+"Maintenance of Roads,
+Bridges, Land Transport,
+Construction & Mainte-
+nance",,"1,439,374,561","15,187,903","1,424,186,658",1.1,134,0
+,"General administration and support
+services",-,-,-,-,134,0
+,Construction of road and civil works,"1,439,374,561","15,187,903","1,424,186,658",1.1,134,0
+"Administration, planning
+& support",,"394,755,348","52,111,241","342,644,107",13.2,134,0
+,"General Administration and Support
+services","394,755,348","52,111,241","342,644,107",13.2,134,0
+,Sub-Total,"1,834,129,909","67,299,144","1,766,830,765",3.7,134,0
+,Grand-Total,"16,216,468,857","2,507,314,848","13,709,154,009",15.5,134,0

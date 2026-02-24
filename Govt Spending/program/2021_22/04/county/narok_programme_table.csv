@@ -3,29 +3,29 @@ get(Kshs.)","Actual Payments
 (Kshs.)","Variance
 (Kshs.)","Absorp-
 tion (%)",page_number,table_index
-4610,,Default - Non-Programmatic,-,-,-,0,363,1
-,0,Default - Non-Programmatic,-,-,-,0,363,1
-101000000,,Land Policy and Planning,-,-,-,0,363,1
+4610,,Default - Non-Programmatic,-,-,-,0,363,0
+,0,Default - Non-Programmatic,-,-,-,0,363,0
+101000000,,Land Policy and Planning,-,-,-,0,363,0
 ,101029999,"Land Information Manage-
-ment",-,-,-,0,363,1
+ment",-,-,-,0,363,0
 102000000,,"Housing Development and
-Human Settlement",-,-,-,0,363,1
-,102019999,Housing Development,-,-,-,0,363,1
+Human Settlement",-,-,-,0,363,0
+,102019999,Housing Development,-,-,-,0,363,0
 102004610,,"Crop Development and Man-
-agement","601,988,764","63,939,234","538,049,530",11,363,1
+agement","601,988,764","63,939,234","538,049,530",11,363,0
 ,102024610,"Crop Productivity Improve-
-ment","601,988,764","63,939,234","538,049,530",11,363,1
+ment","601,988,764","63,939,234","538,049,530",11,363,0
 103004610,,"Livestock Resources manage-
-ment and development","132,347,982",-,"132,347,982",0,363,1
+ment and development","132,347,982",-,"132,347,982",0,363,0
 ,103014610,"Livestock Pests & Disease
-Management & Control","61,596,366",-,"61,596,366",0,363,1
+Management & Control","61,596,366",-,"61,596,366",0,363,0
 ,103074610,"Livestock Information Man-
-agement","70,751,616",-,"70,751,616",0,363,1
+agement","70,751,616",-,"70,751,616",0,363,0
 104004610,,"Fisheries development and
-Management","29,678,706",-,"29,678,706",0,363,1
-,104014610,Fish Products Production,"29,678,706",-,"29,678,706",0,363,1
+Management","29,678,706",-,"29,678,706",0,363,0
+,104014610,Fish Products Production,"29,678,706",-,"29,678,706",0,363,0
 105000000,,"Urban and Metropolitan De-
-velopment",-,-,-,0,363,1
+velopment",-,-,-,0,363,0
 105004610,,Land Policy and Planning,"173,262,143","165,000,000","8,262,143",95,364,0
 ,105014610,"Development Planning and
 Land Reforms","173,262,143","165,000,000","8,262,143",95,364,0
@@ -189,3 +189,8 @@ agement",-,-,-,0,366,0
 and Protection","400,226,420","390,226,420","10,000,000",98,366,0
 ,1002014610,"Forests Conservation and
 Management","400,226,420","390,226,420","10,000,000",98,366,0
+1003000000,,"Natural Resources Conserva-
+tion and Management",-,-,-,0,367,0
+,1003039999,"Wildlife Conservation and Se-
+curity",-,-,-,0,367,0
+,,Grand Total,"13,352,112,889","10,613,053,616","2,739,059,273",79,367,0

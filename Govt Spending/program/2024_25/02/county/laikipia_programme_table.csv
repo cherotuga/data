@@ -1,20 +1,20 @@
 Programme,Sub-Programme,"Gross Approved Estimates FY
 2024/25 (Kshs.Millions)",col_3,"Actual Expenditure Jul 2024 -
 December 2024 (Kshs.Millions)",col_5,Absorption Rate (%),col_7,page_number,table_index
-,,Rec,Dev,Rec,Dev,Rec,Dev,331,1
-"DEPARTMENT: COORDINATION, ADMINISTRATION, ICT AND PUBLIC SERVICE",,,,,,,,331,1
+,,Rec,Dev,Rec,Dev,Rec,Dev,331,0
+"DEPARTMENT: COORDINATION, ADMINISTRATION, ICT AND PUBLIC SERVICE",,,,,,,,331,0
 "P3 General Ad-
 ministration and
 Planning","Headquarter Admin-
 istration Services -
-0103014510",16.10,-,5.36,-,33,0,331,1
+0103014510",16.10,-,5.36,-,33,0,331,0
 ,"ICT Infrastructure
 and Connectivity -
-0505014510",1.30,2.00,0.10,-,7,0,331,1
+0505014510",1.30,2.00,0.10,-,7,0,331,0
 ,"Administration - Laikip-
-ia East- 0701034510",0.85,-,-,-,0,0,331,1
+ia East- 0701034510",0.85,-,-,-,0,0,331,0
 ,"Administration - Laikip-
-ia North - 0701044510",1.30,-,-,-,0,0,331,1
+ia North - 0701044510",1.30,-,-,-,0,0,331,0
 ,,Rec,Dev,Rec,Dev,Rec,Dev,332,0
 ,"Grants and Transfers to
 Government entities -
@@ -403,3 +403,31 @@ Network improvement",-,5.00,-,2.50,0,50,337,0
 TOTAL RUMURUTI MUNICIPALITY,,2.00,5.00,2.00,2.50,100,50,337,0
 "DEPARTMENT:
 ASSEMBLY",,,,,,0,0,337,0
+,,Rec,Dev,Rec,Dev,Rec,Dev,338,0
+"General admin-
+istration support
+services","Compensation of em-
+ployees/MCAs",281.60,-,117.59,,42,0,338,0
+,"Other recurrent expen-
+diture",47.63,,40.92,,86,0,338,0
+,"Assembly Staff Car &
+Mortgage Scheme",-,,-,,0,0,338,0
+,Training of staff,,,,,0,0,338,0
+,Subtotal,329.23,,158.51,,48,0,338,0
+"Legislative and
+oversight","Other recurrent expen-
+diture",204.64,,102.99,,50,0,338,0
+,Training,9.78,,1.43,,15,0,338,0
+,Public participation,5.07,,1.25,,25,0,338,0
+,Subtotal,219.49,,105.67,,48,0,338,0
+"Assembly infra-
+structure services","PURCHASE OF MOTOR
+VEHICLES",,10.37,,,0,0,338,0
+,"REFURBISHMENT OF
+NON -RESIDENTIAL
+BUILDING-",,34.52,,0.29,0,1,338,0
+,"HOUSING LOANS TO
+PUBLIC SERVANTS",,33.06,,16.50,0,50,338,0
+,Subtotal,,77.95,,26.52,0,34,338,0
+Sub-Total,,548.72,77.95,264.18,26.52,48,34,338,0
+TOTAL,,"4,892.50","3,150.76","2,214.55",460.64,45,15,338,0

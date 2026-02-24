@@ -2,24 +2,24 @@ Programme,Sub- Programme,"Approved Budget
 (Kshs)","Actual Payments
 (Kshs)",Variance (Kshs.),Absorption (%),page_number,table_index
 Governors Office,"General administration support
-services","284,470,188","183,791,935","100,678,253",64.6,285,1
+services","284,470,188","183,791,935","100,678,253",64.6,285,0
 ,"Policy development and support
-services","202,058,499","174,064,105","27,994,394",86.1,285,1
-,,"486,528,687","357,856,040","128,672,647",73.6,285,1
+services","202,058,499","174,064,105","27,994,394",86.1,285,0
+,,"486,528,687","357,856,040","128,672,647",73.6,285,0
 "Finance and Economic
 Planning","Information and communication
-services","10,000,000",,"- 10,000,000",-,285,1
-,ICT infrastructural services,"45,257,817","13,755,000","31,502,817",30.4,285,1
+services","10,000,000",,"- 10,000,000",-,285,0
+,ICT infrastructural services,"45,257,817","13,755,000","31,502,817",30.4,285,0
 ,"General administration support
-services","313,642,323","258,268,310","55,374,013",82.3,285,1
+services","313,642,323","258,268,310","55,374,013",82.3,285,0
 ,"Policy development and support
-services","4,740,150","3,170,500","1,569,650",66.9,285,1
-,Supply chain management,"12,785,600","5,951,950","6,833,650",46.6,285,1
+services","4,740,150","3,170,500","1,569,650",66.9,285,0
+,Supply chain management,"12,785,600","5,951,950","6,833,650",46.6,285,0
 ,"Economic planning and coordi-
-nation","69,203,440","27,537,120","41,666,320",39.8,285,1
+nation","69,203,440","27,537,120","41,666,320",39.8,285,0
 ,"Budget formulation and manage-
-ment","85,393,000","26,325,350","59,067,650",30.8,285,1
-,Audit services,"9,071,280","5,463,400","3,607,880",60.2,285,1
+ment","85,393,000","26,325,350","59,067,650",30.8,285,0
+,Audit services,"9,071,280","5,463,400","3,607,880",60.2,285,0
 ,Sub Total,"558,617,632","347,159,124","211,458,508",62.1,286,0
 "Agriculture, Livestock
 and Fisheries","General administration and sup-
@@ -106,3 +106,16 @@ port services","542,819,942","411,458,423","131,361,519",75.8,287,0
 ,"Field coordination and adminis-
 tration","4,335,000","1,310,308","3,024,692",30.2,287,0
 ,Strategy and Advisory Services,"1,200,000","498,816","701,184",41.6,287,0
+,Human resource development,"4,151,936","54,000","4,097,936",1.3,288,0
+,Sub Total,"576,801,478","425,832,933","150,968,545",73.8,288,0
+Municipality,"General administration and sup-
+port services","291,149,600","8,410,900","282,738,700",2.9,288,0
+,Sub Total,"291,149,600","8,410,900","282,738,700",2.9,288,0
+County Assembly,"'Policy planning, general admin-
+istration and support services","270,657,583","172,421,220","98,236,363",63.7,288,0
+,"General administration and sup-
+port services","78,199,598","70,269,111","7,930,487",89.9,288,0
+,"Monitoring and evaluation ser-
+vices(Oversight)","334,961,329","150,649,642","184,311,687",45.0,288,0
+,Sub Total,"683,818,510","393,339,973","290,478,537",57.5,288,0
+Grand Total,,"7,266,835,430","4,008,407,728","3,258,427,702",55.2,288,0

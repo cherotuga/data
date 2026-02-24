@@ -4,13 +4,13 @@ diture Q1 FY
 2022/23 (Kshs.)","Variance
 (Kshs.)","Absorption
 Rate (%)",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,436,1
-County Assembly,,,,,,436,1
+,,A,B,C=A-B,D=B/A*100,436,0
+County Assembly,,,,,,436,0
 "General administration, Finance
-and Planning",Finance Management Services,"83,114,618","183,000","82,931,618",0.22,436,1
+and Planning",Finance Management Services,"83,114,618","183,000","82,931,618",0.22,436,0
 ,"Management of County As-
-sembly Affairs","202,761,563","39,914,656","162,846,907",19.69,436,1
-,Administrative Services,"6,467,500",-,"6,467,500",0.00,436,1
+sembly Affairs","202,761,563","39,914,656","162,846,907",19.69,436,0
+,Administrative Services,"6,467,500",-,"6,467,500",0.00,436,0
 ,,A,B,C=A-B,D=B/A*100,437,0
 "County legislation and oversight
 services",County Assembly Legislation,"152,079,602","16,885,048","135,194,554",11.10,437,0
@@ -195,3 +195,13 @@ ing","1,386,490",-,"1,386,490",0.00,439,0
 ,,,,-,,439,0
 "Livestock, Veterinary and
 Fisheries Development",,,,,,439,0
+,,A,B,C=A-B,D=B/A*100,440,0
+"Livestock and Fisheries Resource
+Management and Development","Fisheries Development and
+Promotion","20,566,316",-,"20,566,316",0.00,440,0
+,"Livestock Policy Development
+and Capacity Building","81,875,598","22,910,488","58,965,110",27.98,440,0
+,"Veterinary Services and Dis-
+ease Prevention","29,631,180","39,850","29,591,330",0.13,440,0
+,,"132,073,094","22,950,338","109,122,756",17.38,440,0
+,,"5,489,983,322.86","927,325,976.17","4,562,657,347",16.89,440,0

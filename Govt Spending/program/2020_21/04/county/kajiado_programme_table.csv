@@ -4,25 +4,25 @@ Programme,Sub-programme,"Approved estimates
 Status (%)",page_number,table_index
 "General Administration,
 Planning and Support Ser-
-vices",,"5,130,879,058","3,681,624,647",71.8,129,1
-Devolution Services,Coordination of Devolution services,"21,266,000","7,036,050",33.1,129,1
-,County Executive committee,"12,440,000","7,410,665",59.6,129,1
-,Intergovernmental relations,"12,488,000","3,307,167",26.5,129,1
-,County Government Advisory,"9,530,000","3,579,908",37.6,129,1
-,Special programs,"11,113,600","5,651,990",50.9,129,1
-,Sub total,"66,837,600","26,985,780",40.4,129,1
-Curative and Rehabilitative,Medical Services,"316,340,196","199,925,758",63.2,129,1
-,Ambulance Services,"7,940,000","7,588,477",95.6,129,1
-,Sub total,"324,280,196","207,514,235",64.0,129,1
-Public Health and Sanitation,Promotive and preventive,"221,577,149","220,163,601",99.4,129,1
-,Mobile clinics,"3,650,000","3,209,614",87.9,129,1
-,Licensing and control undertaking,"8,015,000","4,628,470",57.7,129,1
-,Sanitation,"4,627,920","3,167,254",68.4,129,1
-,Sub total,"237,870,069","231,168,939",97.2,129,1
-Water Services and Irrigation,Water services,"341,910,000","26,367,275",7.7,129,1
-,Storm water management,"7,596,709","1,647,896",21.7,129,1
-,Irrigation,"29,282,360","5,856,812",20.0,129,1
-,Sub total,"378,789,069","33,871,983",8.9,129,1
+vices",,"5,130,879,058","3,681,624,647",71.8,129,0
+Devolution Services,Coordination of Devolution services,"21,266,000","7,036,050",33.1,129,0
+,County Executive committee,"12,440,000","7,410,665",59.6,129,0
+,Intergovernmental relations,"12,488,000","3,307,167",26.5,129,0
+,County Government Advisory,"9,530,000","3,579,908",37.6,129,0
+,Special programs,"11,113,600","5,651,990",50.9,129,0
+,Sub total,"66,837,600","26,985,780",40.4,129,0
+Curative and Rehabilitative,Medical Services,"316,340,196","199,925,758",63.2,129,0
+,Ambulance Services,"7,940,000","7,588,477",95.6,129,0
+,Sub total,"324,280,196","207,514,235",64.0,129,0
+Public Health and Sanitation,Promotive and preventive,"221,577,149","220,163,601",99.4,129,0
+,Mobile clinics,"3,650,000","3,209,614",87.9,129,0
+,Licensing and control undertaking,"8,015,000","4,628,470",57.7,129,0
+,Sanitation,"4,627,920","3,167,254",68.4,129,0
+,Sub total,"237,870,069","231,168,939",97.2,129,0
+Water Services and Irrigation,Water services,"341,910,000","26,367,275",7.7,129,0
+,Storm water management,"7,596,709","1,647,896",21.7,129,0
+,Irrigation,"29,282,360","5,856,812",20.0,129,0
+,Sub total,"378,789,069","33,871,983",8.9,129,0
 "Environment & Natural Re-
 source Protection",Environmental protection,"117,918,231","14,751,499",12.5,130,0
 ,Noise pollution,"2,600,000","1,246,200",47.9,130,0
@@ -74,3 +74,31 @@ Youth and Sports,Sports training and competitions,"18,854,980","10,413,985",55.2
 ,Control of drugs and pornography,"3,000,000","1,794,000",59.8,130,0
 ,Liquor licensing,"3,000,000","1,530,350",51.0,130,0
 ,Betting and Casinos,"1,500,000","757,600",50.5,130,0
+"Cultural Services & Tourism
+Promotion",Museums,"1,300,000","183,000",14.1,131,0
+,Cultural activities,"18,265,262","5,005,912",27.4,131,0
+,County parks,"500,000","98,000",19.6,131,0
+,"Local tourism promotion & wildlife
+management","2,563,644","1,119,400",43.7,131,0
+,Sub total,"22,628,906","6,406,312",28.3,131,0
+"Animal Husbandry, Livestock
+Resource management and
+Development",Animal husbandry,"22,214,079","2,670,664",12.0,131,0
+,County abattoirs development,"1,223,171","284,870",23.3,131,0
+,Animal disease control,"47,575,889","5,626,937",11.8,131,0
+,Livestock market,"732,426","36,461",5.0,131,0
+,Veterinary services,"2,821,682","908,406",32.2,131,0
+,Demonstration farm Kajiado,"622,144","133,252",21.4,131,0
+,Sub total,"75,189,391","9,660,590",12.8,131,0
+Agricultural Development,Crop husbandry,"25,577,143","880,983",3.4,131,0
+,Plant disease control,"3,100,018","422,417",13.6,131,0
+,Agricultural mechanization services,"4,433,658","933,771",21.1,131,0
+,Agricultural training college,"937,622","21,274",2.3,131,0
+,Sub total,"34,048,441","2,258,445",6.6,131,0
+Fisheries,Fisheries development,"2,145,714","170,543",7.9,131,0
+Trade Development,Trade licensing,"6,802,400","4,432,575",65.2,131,0
+,Trade development,"130,168,234","3,876,848",3.0,131,0
+,Industrialization,"3,294,901","2,383,000",72.3,131,0
+,Sub total,"142,411,249","10,862,966",7.6,131,0
+Cooperative Development,,"23,532,866","9,059,945",38.5,131,0
+Total,,"8,335,903,167","5,661,054,900",67.9,131,0

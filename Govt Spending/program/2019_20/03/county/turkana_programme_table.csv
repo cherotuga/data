@@ -1,21 +1,21 @@
 Programme,Sub- Programme,Approved Budget (Kshs),Actual Payments (Kshs),Absorption (%),page_number,table_index
 ,"Formulation of community land policy and reg-
-ulations","13,298,561","976,940",7.3,354,1
-104074110,Urban Centre Mgt,"1,000,000",-,-,354,1
-104084110,Municipality Upgrade,"12,298,561","976,940",7.9,354,1
-,Compulsory land acquisition for public utilities,"14,400,000",-,-,354,1
-105014110,Land acquisition for public utilities,"14,400,000",-,-,354,1
+ulations","13,298,561","976,940",7.3,354,0
+104074110,Urban Centre Mgt,"1,000,000",-,-,354,0
+104084110,Municipality Upgrade,"12,298,561","976,940",7.9,354,0
+,Compulsory land acquisition for public utilities,"14,400,000",-,-,354,0
+105014110,Land acquisition for public utilities,"14,400,000",-,-,354,0
 ,"Establishment and rehabilitation of public util-
-ities in Lodwar","24,000,000",-,-,354,1
-109024110,completion of recreational park,"17,000,000",-,-,354,1
-109034110,setting up of dumping site in Lodwar,"7,000,000",-,-,354,1
-,Revival of Turkana Fishermen Co-op. society,"7,000,000",-,-,354,1
-110094110,Soil & Water Conservation,"7,000,000",-,-,354,1
-,Fish market infrastructure/ fish value addition,"30,080,497","3,196,135",10.6,354,1
-111014110,Fish market infrastructure/ fish value addition,"1,200,000",-,-,354,1
-111024110,Fisheries livelihood support,"20,293,623","715,655",3.5,354,1
-111034110,Fisheries Extension Services,"2,500,000","514,700",20.6,354,1
-111044110,Fisheries resource management,"3,960,524","1,952,490",49.3,354,1
+ities in Lodwar","24,000,000",-,-,354,0
+109024110,completion of recreational park,"17,000,000",-,-,354,0
+109034110,setting up of dumping site in Lodwar,"7,000,000",-,-,354,0
+,Revival of Turkana Fishermen Co-op. society,"7,000,000",-,-,354,0
+110094110,Soil & Water Conservation,"7,000,000",-,-,354,0
+,Fish market infrastructure/ fish value addition,"30,080,497","3,196,135",10.6,354,0
+111014110,Fish market infrastructure/ fish value addition,"1,200,000",-,-,354,0
+111024110,Fisheries livelihood support,"20,293,623","715,655",3.5,354,0
+111034110,Fisheries Extension Services,"2,500,000","514,700",20.6,354,0
+111044110,Fisheries resource management,"3,960,524","1,952,490",49.3,354,0
 111064110,Fisheries resource management,"800,000",-,-,355,0
 111084110,Fish Farming & Aquaculture,"1,326,350","13,290",1.0,355,0
 ,Sustainable management of fisheries resources,"52,830,989","41,777,624",79.1,355,0
@@ -446,3 +446,5 @@ micro catchment","3,053,404","278,200",9.1,363,0
 ,General Administration and Support,"439,341,305",,-,363,0
 1012014110,General Administration and Support,"439,341,305",,-,363,0
 ,,"18,257,465","992,000",5.4,363,0
+1013024110,Extractive Regulations & Strategies,"2,900,000","247,200",8.5,364,0
+Grand Total,,"14,772,601,660","5,896,161,163",39.9,364,0

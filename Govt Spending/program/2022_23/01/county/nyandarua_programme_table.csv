@@ -5,31 +5,31 @@ penditure Q1
 FY 2022/23
 (Kshs.)",Variance (Kshs.),"Absorption
 Rate (%)",page_number,table_index
-,,A,B,C=A-B,D=B/A*100,381,1
-Governance,Service Delivery Unit,"18,000,000","480,000","17,520,000",2.7,381,1
+,,A,B,C=A-B,D=B/A*100,381,0
+Governance,Service Delivery Unit,"18,000,000","480,000","17,520,000",2.7,381,0
 ,"Governor's Office & Investment Promo-
-tion","54,000,000","8,309,337","45,690,663",15.4,381,1
-,Liaison and Intergovernmental Relations,"20,000,000","520,000","19,480,000",2.6,381,1
-,Civic Education and Public Participation,"12,229,680","446,270","11,783,410",3.6,381,1
-Sub Total,,"104,229,680","9,755,607","94,474,073",9.4,381,1
-County Secretary,County Secretary-Administration,"77,000,000","6,607,064","70,392,936",8.6,381,1
-,Cabinet Affairs,"1,970,000",-,"1,970,000",0.0,381,1
+tion","54,000,000","8,309,337","45,690,663",15.4,381,0
+,Liaison and Intergovernmental Relations,"20,000,000","520,000","19,480,000",2.6,381,0
+,Civic Education and Public Participation,"12,229,680","446,270","11,783,410",3.6,381,0
+Sub Total,,"104,229,680","9,755,607","94,474,073",9.4,381,0
+County Secretary,County Secretary-Administration,"77,000,000","6,607,064","70,392,936",8.6,381,0
+,Cabinet Affairs,"1,970,000",-,"1,970,000",0.0,381,0
 "Human Resource
 Management","Payroll (Including Compensation to em-
-ployees)","2,147,500,000","533,345,283","1,614,154,717",24.8,381,1
+ployees)","2,147,500,000","533,345,283","1,614,154,717",24.8,381,0
 ,"Human Resource Management (Includ-
 ing employee gratuity, pension and med-
-ical insurance)","194,000,000","75,125,950","118,874,050",38.7,381,1
-Sub Total,,"2,420,470,000","615,078,297","1,805,391,703",25.4,381,1
-County Attorney Services,legal and public affairs,"43,796,494","159,000","43,637,494",0.4,381,1
-Sub Total,,"43,796,494","159,000","43,637,494",0.4,381,1
-Public administration,Public Administration,"8,255,000","261,760","7,993,240",3.2,381,1
-,sub-county and ward administration,"19,745,000","1,611,565","18,133,435",8.2,381,1
-,Communication and Public Relations,"4,500,000",-,"4,500,000",0.0,381,1
-,Enforcement and Compliance,"9,750,000","170,000","9,580,000",1.7,381,1
+ical insurance)","194,000,000","75,125,950","118,874,050",38.7,381,0
+Sub Total,,"2,420,470,000","615,078,297","1,805,391,703",25.4,381,0
+County Attorney Services,legal and public affairs,"43,796,494","159,000","43,637,494",0.4,381,0
+Sub Total,,"43,796,494","159,000","43,637,494",0.4,381,0
+Public administration,Public Administration,"8,255,000","261,760","7,993,240",3.2,381,0
+,sub-county and ward administration,"19,745,000","1,611,565","18,133,435",8.2,381,0
+,Communication and Public Relations,"4,500,000",-,"4,500,000",0.0,381,0
+,Enforcement and Compliance,"9,750,000","170,000","9,580,000",1.7,381,0
 "ICT and E-government
-Services",ICT and E-government Services,"12,700,000","160,000","12,540,000",1.3,381,1
-Sub Total,,"54,950,000","2,203,325","52,746,675",4.0,381,1
+Services",ICT and E-government Services,"12,700,000","160,000","12,540,000",1.3,381,0
+Sub Total,,"54,950,000","2,203,325","52,746,675",4.0,381,0
 ,,A,B,C=A-B,D=B/A*100,382,0
 County Public Service Board,County Public Service Board,"25,000,000","2,999,853","22,000,147",12.0,382,0
 Sub Total,,"25,000,000","2,999,853","22,000,147",12.0,382,0
@@ -128,3 +128,6 @@ Services","10,362,303",-,"10,362,303",0.0,383,0
 ,Subsidized Artificial Insemination,"11,345,000",-,"11,345,000",0.0,383,0
 Sub Total,,"504,960,090","3,910,415","501,049,675",0.8,383,0
 County Assembly,"legislative, oversight and representation","830,444,228",,"830,444,228",0.0,383,0
+,,A,B,C=A-B,D=B/A*100,384,0
+Sub Total,,"830,444,228","91,640,961.91","830,444,228",0.0,384,0
+Grand Total,,"7,001,987,080","937,685,758","6,064,301,322",12.1,384,0

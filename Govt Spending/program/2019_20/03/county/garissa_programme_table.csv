@@ -1,39 +1,39 @@
 Programme,Sub- Programme,Budget (Kshs),Payments (Kshs),Variance (Kshs),"Absorption
 (%)",page_number,table_index
-AGRICULTURE,Agriculture Department,"1,200,000","600,000","600,000",50.0,82,1
-,Crop Production and Irrigation services,"1,200,000","600,000","600,000",50.0,82,1
-,Administrative and support services,-,-,-,-,82,1
-,Administrative and support services,-,-,-,-,82,1
-,Livestock Department,"83,645,730","7,615,139","76,030,591",9.1,82,1
-,Livestock production services,"83,645,730","7,615,139","76,030,591",9.1,82,1
-,Irrigation Department,-,-,-,-,82,1
-,Crop Production and Irrigation services,-,-,-,-,82,1
-,Fisheries Department,"200,000",0,"200,000",-,82,1
-,0 Fisheries production services,"200,000",0,"200,000",-,82,1
-,,"355,481,104","72,425,386","283,055,718",20.4,82,1
-,Administrative and support services,"355,481,104","72,425,386","283,055,718",20.4,82,1
-,,"600,000",-,"600,000",-,82,1
-,Administrative and support services,"600,000",-,"600,000",-,82,1
+AGRICULTURE,Agriculture Department,"1,200,000","600,000","600,000",50.0,82,0
+,Crop Production and Irrigation services,"1,200,000","600,000","600,000",50.0,82,0
+,Administrative and support services,-,-,-,-,82,0
+,Administrative and support services,-,-,-,-,82,0
+,Livestock Department,"83,645,730","7,615,139","76,030,591",9.1,82,0
+,Livestock production services,"83,645,730","7,615,139","76,030,591",9.1,82,0
+,Irrigation Department,-,-,-,-,82,0
+,Crop Production and Irrigation services,-,-,-,-,82,0
+,Fisheries Department,"200,000",0,"200,000",-,82,0
+,0 Fisheries production services,"200,000",0,"200,000",-,82,0
+,,"355,481,104","72,425,386","283,055,718",20.4,82,0
+,Administrative and support services,"355,481,104","72,425,386","283,055,718",20.4,82,0
+,,"600,000",-,"600,000",-,82,0
+,Administrative and support services,"600,000",-,"600,000",-,82,0
 ,"Environment and Natural Resource Manage-
-ment",,,,,82,1
-ENVIRONMENT,Environment and Forestry Department,"1,100,000","396,300","703,700",36.0,82,1
-,"Forest, Wildlife and Tourism","1,100,000","396,300","703,700",36.0,82,1
-,Natural Resources Department,"1,600,000","310,000","1,290,000",19.4,82,1
+ment",,,,,82,0
+ENVIRONMENT,Environment and Forestry Department,"1,100,000","396,300","703,700",36.0,82,0
+,"Forest, Wildlife and Tourism","1,100,000","396,300","703,700",36.0,82,0
+,Natural Resources Department,"1,600,000","310,000","1,290,000",19.4,82,0
 ,"Environment and Natural Resource Manage-
-ment","1,600,000","310,000","1,290,000",19.4,82,1
-,Tourism Departments,-,-,-,-,82,1
-,"Forest, Wildlife and Tourism",-,-,-,-,82,1
-,Animal Disease Control,"119,243,025","11,973,532","107,269,493",10.0,82,1
-,Administration and Support Services,"119,243,025","11,973,532","107,269,493",10.0,82,1
-ROADS,Roads,"466,571,746","201,290,728","265,281,018",43.1,82,1
-,Roads network and Transport services,"2,417,200","468,900","1,948,300",19.4,82,1
+ment","1,600,000","310,000","1,290,000",19.4,82,0
+,Tourism Departments,-,-,-,-,82,0
+,"Forest, Wildlife and Tourism",-,-,-,-,82,0
+,Animal Disease Control,"119,243,025","11,973,532","107,269,493",10.0,82,0
+,Administration and Support Services,"119,243,025","11,973,532","107,269,493",10.0,82,0
+ROADS,Roads,"466,571,746","201,290,728","265,281,018",43.1,82,0
+,Roads network and Transport services,"2,417,200","468,900","1,948,300",19.4,82,0
 ,"General Administration and Support Ser-
-vices",-,-,-,-,82,1
-,Roads Development Program,"464,154,546","200,821,828","263,332,718",43.3,82,1
-,Administration Department,"37,906,400","4,029,600","33,876,800",10.6,82,1
+vices",-,-,-,-,82,0
+,Roads Development Program,"464,154,546","200,821,828","263,332,718",43.3,82,0
+,Administration Department,"37,906,400","4,029,600","33,876,800",10.6,82,0
 ,"General Administration and Support Ser-
-vices","37,906,400","4,029,600","33,876,800",10.6,82,1
-,Lands Department,,,,,82,1
+vices","37,906,400","4,029,600","33,876,800",10.6,82,0
+,Lands Department,,,,,82,0
 TRADE,Cooperative Development,,,,,83,0
 ,"Trade And Co-Operative Development Pro-
 gram",,,,,83,0
@@ -125,3 +125,50 @@ FINANCE,Accounting Department,"3,713,739","2,604,000","1,109,739",70.1,84,0
 ,Administration and construction works,"431,420,628","281,679,050","149,741,578",65.3,84,0
 ,,"16,780,548","7,901,169","8,879,380",47.1,84,0
 ,Administration and construction works,"16,780,548","7,901,169","8,879,380",47.1,84,0
+CULTURE,Culture and Heritage Department,-,-,-,-,85,0
+,Cultural activities,"86,411,832","13,616,968","72,794,864",15.8,85,0
+,,-,-,-,-,85,0
+,"Administration Support Services and con-
+struction works","86,411,832","13,616,968","72,794,864",15.8,85,0
+,Public Entertainment,"1,025,000","185,000","840,000",18.0,85,0
+,,"1,025,000","185,000","840,000",18.0,85,0
+,Liquor Licensing,-,-,-,-,85,0
+,,-,-,-,-,85,0
+,Cinemas,"153,763,600","150,489,774","3,273,826",97.9,85,0
+,"Administration Support Services and con-
+struction works","150,000,000","149,971,574","28,426",100.0,85,0
+,"General Administration and Support Ser-
+vices","3,763,600","518,200","3,245,400",13.8,85,0
+WATER,Administration Department,"628,556,361","300,949,984","327,606,377",47.9,85,0
+,Water Services,"628,556,361","300,949,984","327,606,377",47.9,85,0
+,Administration and Support Services,-,-,-,-,85,0
+,Water Supply Services,"1,466,000,000","287,909,407","1,178,090,593",19.6,85,0
+,Water Services,"1,466,000,000","287,909,407","1,178,090,593",19.6,85,0
+,,-,-,-,-,85,0
+,,"55,000,000","62,918,217","-7,918,217",114.4,85,0
+,Crop Production and Irrigation services,"5,000,000","388,876","4,611,124",7.8,85,0
+,Water Services,"50,000,000","62,529,341","-12,529,341",125.1,85,0
+"URBAN PLAN-
+NING",Urban Sanitation and Development,"900,000","336,880","563,120",37.4,85,0
+,Town Management Services,"900,000","336,880","563,120",37.4,85,0
+,Urban Planning and Disaster Management,"235,120,626","3,500,700","231,619,926",1.5,85,0
+,Lands And Physical Planning Program,"233,506,000","2,999,800","230,506,200",1.3,85,0
+,Town Management Services,"1,614,626","500,900","1,113,726",31.0,85,0
+,Administration and Services,"289,700,000","171,916,797","117,783,204",59.3,85,0
+,Town Management Services,"289,700,000","171,916,797","117,783,204",59.3,85,0
+,Town Management Services,-,-,-,-,85,0
+,,"8,000,000","3,197,300","4,802,700",40.0,85,0
+,Lands And Physical Planning Program,-,-,-,-,85,0
+,Town Management Services,-,-,-,-,85,0
+,Land Policy and Physical Planning Plans,"8,000,000","3,197,300","4,802,700",40.0,85,0
+,,"129,616,390","55,433,732","74,182,658",42.8,85,0
+,Public Works and Housing Program,"129,616,390","55,433,732","74,182,658",42.8,85,0
+,Town Management Services,-,-,-,-,85,0
+CPSB,,"37,072,000","-228,050","37,300,050",-0.6,85,0
+,"General Administration and Support Ser-
+vices","37,072,000","-228,050","37,300,050",-0.6,85,0
+MUNICIPALITY,Town Management Boards,"314,306,000",-,"314,306,000",-,85,0
+,"Administration and Support Services and
+Development works","72,000,000",-,"72,000,000",-,85,0
+,Lands And Physical Planning Program,"242,306,000",,"242,306,000",-,85,0
+,Grand Total,"10,930,462,277","5,550,556,495","5,379,905,782",50.8,85,0

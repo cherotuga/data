@@ -6,18 +6,18 @@ Expenditure","Recurrent
 Expenditure","Development
 Expenditure","Recurrent
 Expenditure","Development
-Expenditure",347,1
-County Assembly,,,,,,,,347,1
+Expenditure",347,0
+County Assembly,,,,,,,,347,0
 "1: General
 Administration
 Support
 Services","SP 1.1 salaries
 and allowances
 for employees and
-M.C.As","252,669,199",-,"251,669,199",-,99.6,-,347,1
+M.C.As","252,669,199",-,"251,669,199",-,99.6,-,347,0
 ,"SP 1.2 Employer
 Contribution to
-Pension","9,550,000",-,"9,550,000",-,100.0,-,347,1
+Pension","9,550,000",-,"9,550,000",-,100.0,-,347,0
 ,,"Recurrent
 Expenditure","Development
 Expenditure","Recurrent
@@ -324,3 +324,39 @@ Development","Roads
 Infrastructure
 Development",-,"236,461,902",-,"226,984,471",-,96.0,351,0
 ,Sub-Total,"104,364,487","236,461,902","82,836,206","226,984,471",79.4,96.0,351,0
+,,"Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure","Recurrent
+Expenditure","Development
+Expenditure",352,0
+"Energy, Lands & Urban Development",,,,,,,,352,0
+"Urban
+Development
+Services","Solid Waste
+Management",-,"134,394,560",-,"84,207,701",-,62.7,352,0
+"General
+administration
+planning
+and Support
+Services","Administration and
+Support services","134,975,359",-,"128,329,685",-,95.1,-,352,0
+,Sub-Total,"134,975,359","134,394,560","128,329,685","84,207,701",95.1,62.7,352,0
+Office of the County Secretary,,,,,,,,352,0
+"General
+administration,
+planning and
+support services","General
+Administration
+Services","11,000,000",-,"2,351,300",-,21.4,-,352,0
+,Sub-Total,"11,000,000",-,"2,351,300",-,21.4,,352,0
+Office of the County Attorney,,,,,,,,352,0
+"General
+administration,
+planning and
+support services","General
+Administration
+Services","14,500,000",-,"1,859,500",-,12.8,-,352,0
+,Sub-Total,"14,500,000",-,"1,859,500",-,12.8,-,352,0
+Grand Total,,"5,101,813,443","4,324,337,004","4,697,518,387","2,952,175,689",92.1,68.3,352,0
