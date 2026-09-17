@@ -191,10 +191,17 @@ class DepartmentExtractor:
             return False
 
         # Step 2: Combine only header rows (max first 3 rows) to avoid data contamination
+        # Normalize whitespace within each cell before joining: the source PDF's own
+        # text wrapping sometimes puts a newline where a space should be between two
+        # words of the same header phrase (e.g. "Exchequer\nIssues" instead of
+        # "Exchequer Issues\n(Kshs. Million)"), which would otherwise break the
+        # exact-substring checks below even though the phrase is genuinely present.
+        # Confirmed on 2022_23 (Samburu) and 2024_25 (Baringo, and generally) - see
+        # Phase 3 in TODO.md.
         header_text = ""
         for row in table[:3]:  # Only examine potential header rows
             if row and self.is_likely_header_row(row):
-                row_text = ' '.join([str(cell).lower() if cell else '' for cell in row])
+                row_text = ' '.join([re.sub(r'\s+', ' ', str(cell)).strip().lower() if cell else '' for cell in row])
                 header_text += " " + row_text
 
         # Step 3: Look for EXACT column header patterns (covering all columns)

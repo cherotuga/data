@@ -1,6 +1,6 @@
 # Department Extraction - Status & Roadmap
 
-_Last updated: 2026-09-17 (Phase 3 closed)_
+_Last updated: 2026-09-17 (Phase 4 in progress — 4a fixed, scope corrected)_
 
 ## Scope
 
@@ -174,6 +174,39 @@ the Phase 1 commit `ae945ca`); `conftest.py`, `pytest.ini`, and
 untracked" as this file previously claimed. Nothing from this session has
 been committed yet — that's a decision being surfaced to the user, not made
 here (see Phase 6).
+
+---
+
+## Bug Tracker
+
+Scannable status for every concrete bug/data-quality issue found so far.
+Each line is deliberately short — the narrative section it points to has
+the full "why" and how it was confirmed; don't duplicate that here, and
+don't check something off without updating (or already having) that
+narrative entry, per this file's own process note above (a checkbox with
+no backing evidence is exactly how the 2014_15 scope claim went wrong).
+
+### Fixed
+- [x] `clean_numeric()` dropped rows on spaces-in-numbers / double periods — fixed 2026-09-16 (Phase 1 item 1, Resolved)
+- [x] Nandi phantom total-row double-counted as a 14th department — fixed 2026-09-16 (Resolved)
+- [x] Turkana comma-used-as-decimal-point parsed as thousands separator — fixed 2026-09-16 (Resolved)
+- [x] Validation tolerance too tight for ratios in the hundreds/thousands of percent — fixed 2026-09-16 (Phase 1 item 3, Resolved)
+- [x] Stale `nairobi` vs `nairobi_city` reference in tests — fixed 2026-09-16 (Resolved)
+- [x] cwd/path inconsistency across scripts and README — fixed 2026-09-16 (Phase 1 item 5)
+- [x] `taita_taveta` county heading not detected (source PDF omits "County") — fixed 2026-09-17 (Phase 1 item 6, Resolved)
+- [x] Department-name hyphenation corruption from line-wrapped cells — fixed 2026-09-17 (Resolved)
+- [x] `is_department_table_header()` substring checks broken by in-cell newlines (e.g. "Exchequer\nIssues") — fixed 2026-09-17 (Phase 4a) — recovered 1 county in 2022_23 Q1, 4 in 2024_25 Q1
+
+### Open
+- [ ] Marsabit-style header text with an inserted word ("Budget **Estimates** Allocation") breaks exact substring match — found 2026-09-17 (Phase 3, 2022_23 era)
+- [ ] `current_county` tracking in `find_department_tables()` has no page-distance limit — a county's table can silently get attributed to the *next* county if that county's heading appears before the table does — found 2026-09-17 (Phase 4, "New bug found while verifying 4a"). Corrupts data silently, not just misses it — likely highest priority open item.
+- [ ] Units mismatch: 2024_25 headers read "(Kshs.)" (plain shillings) vs "(Kshs. Million)" elsewhere; no scaling logic exists at all currently — found 2026-09-17 (Phase 3, Phase 4b)
+- [ ] 2016_17-era county heading uses a table-caption pattern (`"Table 3.3: Baringo County, ..."`), not `"County Government of X"` — no second detection path exists yet — found 2026-09-17 (Phase 3, Phase 4c). 4 counties (Elgeyo-Marakwet, Garissa, Kwale, Mandera) didn't match even the exploratory caption-pattern scan — cause not yet identified.
+- [ ] 2019_20-era: programme/sub-programme tables (4-column) get misclassified as department tables (11-column), plus county names aren't reliably co-located with the real table at all — found 2026-09-17 (Phase 3, Phase 4d)
+- [ ] 2015_16-era: same broken-attribution symptom as 2019_20 (`Counties: 1`, everything "Unknown"), but not yet confirmed which specific heading pattern (or lack of one) causes it — found 2026-09-17 (Phase 4 scope check)
+- [ ] 2014_15 Q2: department names missing their first letter (e.g. "Ducation..." for "Education...", "Ocational" for "Vocational") — found 2026-09-17 (Phase 4 scope check), not yet root-caused
+- [ ] 2014_15 Q3: only 13 records extracted (vs. ~600-700 typical) — likely a different/smaller table shape this quarter, not yet inspected — found 2026-09-17 (Phase 4 scope check)
+- [ ] Per-era "new (unexplained)" validation issue counts from Phase 3 sampling not yet investigated: 2016_17 (7), 2019_20 (26), 2022_23 (55, pre-4a-fix), 2024_25 (40, post-4a-fix) — unknown how many are genuine source errors (like the 2020_21 baseline's 64, already in `KNOWN_SOURCE_ISSUES.csv`) vs. real extraction bugs
 
 ---
 
@@ -433,17 +466,157 @@ Five eras sampled (2013_14, 2016_17, 2019_20, 2022_23, 2024_25) against the
 5. **2024_25 also changes units** ("Kshs." vs "Kshs. Million") — unconfirmed
    how far this extends, needs checking separately.
 
-Not sampled: 2014_15, 2015_16, 2017_18, 2018_19, 2020_21 Q1/Q2/Q4,
-2021_22, 2023_24, or any quarter other than Q1/Q3 — Phase 4's per-PDF
-rollout is where those get exercised for real, not further one-off
-sampling.
+Not sampled: 2017_18, 2018_19, 2020_21 Q1/Q2/Q4, 2021_22, 2023_24, or any
+quarter other than Q1/Q3 — Phase 4's per-PDF rollout is where those get
+exercised for real, not further one-off sampling.
 
-### Phase 4 — Roll out across the full 46-PDF corpus
+**Scope boundary check (2014_15, 2015_16) — checked 2026-09-17, before
+starting Phase 4:** user asked to confirm exactly where department-level
+data starts, rather than assuming it from 2013_14 alone.
+- `2013_14` — **all 4 quarters checked, 0 department tables in every one.**
+  Genuinely out of scope, not a Q1-only artifact.
+- `2014_15` Q1: **0 department tables**, same shape as 2013_14 (county-level
+  summary tables + narrative prose only).
+- **Correction (same day):** the first pass of this check only ran
+  2014_15 Q1 and concluded the whole *year* was out of scope from that one
+  quarter — the user caught this from memory ("2014_15 did have some
+  department tables") and asked for a recheck. That conclusion was wrong.
+  Checking all 4 quarters of 2014_15 individually:
+  - Q1: 0 tables (as above)
+  - Q2: **152 records**, `Counties: 2` (broken attribution). Also a new,
+    not-yet-investigated corruption pattern: department names are missing
+    their first letter (e.g. "Ducation, Sports and Ocational Training"
+    instead of "Education, Sports and Vocational Training" — note the V
+    is dropped too, so it's not simply "first character of the string",
+    more likely a font/extraction artifact specific to this PDF).
+  - Q3: only **13 records total**, `Counties: 1` — far below the ~600-700
+    record scale seen elsewhere; report likely has a different, much
+    smaller table shape this quarter, not diagnosed further yet.
+  - Q4: **622 records**, `Counties: 1`, closer to full corpus scale.
+  So **2014_15 is in scope for Q2-Q4**, out of scope only for Q1 — the
+  per-quarter, not per-year, granularity matters here. `2013_14` remains
+  fully out of scope (confirmed across all 4 quarters, not just Q1).
+
+**Process lesson, on top of the one already in this file:** don't
+generalize a whole year's scope from one quarter, even when Phase 3's own
+per-era sampling method (one Q1 per era) was deliberate and worked fine
+for *diagnosing report-shape drift*. Report shape drifts by era, but
+whether department tables exist at all can apparently change
+quarter-to-quarter within a single year — a different question that needs
+per-quarter, not per-era, checking. Applies to Phase 4e's full rollout:
+track per-PDF, not per-year.
+
+- `2015_16` Q1 (not re-verified across other quarters yet — flagged for
+  Phase 4e): department tables **do** exist (380 records, 232 unique
+  department labels across all counties combined) — first year with any
+  quarter confirmed to have them via Q1. County attribution is completely
+  broken, same failure class as 2016_17/2019_20: every table logged "for
+  county: Unknown" / "for None", final result `Counties: 1`. Also 8 new
+  (unexplained) total-row mismatches. Not the same heading style as
+  2016_17's `"Table 3.3: Baringo County, ..."` caption pattern (not
+  confirmed by direct inspection yet, only inferred from 0 heading matches)
+  — may be a sixth distinct report shape, or a variant of one already
+  found. Not diagnosed further here; Phase 4c/4d territory.
+
+**Conclusion: 2013_14 is confirmed fully out of scope (all 4 quarters).
+2014_15 Q1 is out of scope; Q2-Q4 are in scope** (department tables exist,
+with their own quality issues to fix). 2015_16 onward is in scope, starting
+from a broken-attribution state consistent with the rest of the
+pre-2020ish corpus. The 46-PDF corpus count in Scope above is a *file*
+count (PDFs that exist on disk) and doesn't change — but of those 46, 5 are
+now confirmed to have **no department-level data extractable at all**
+(2013_14 all 4 quarters + 2014_15 Q1), leaving 41 realistically in scope
+for this pipeline. Worth a per-PDF scope pass in Phase 4e rather than
+assuming every remaining PDF has extractable data just because it's not
+2013_14/2014_15-Q1.
+
+### Phase 4 — Roll out across the full 46-PDF corpus (opened 2026-09-17)
 - Run extraction per-PDF (not blind `--all`) so failures are attributable to
   a specific year/quarter
 - Track per-year: table count vs. 47 expected, county coverage, record
   counts (mirror OSR's per-year/value-consistency tests)
 - Fix fallout year-by-year rather than trying to handle all years upfront
+
+**4a. Whitespace-tolerant header matching — done and verified 2026-09-17.**
+`is_department_table_header()` built `header_text` via `' '.join(cell for
+cell in row)` but never normalized whitespace *inside* a cell, so a PDF
+line-wrap like `"Exchequer\nIssues"` (single cell, embedded newline) failed
+the `'exchequer issues'` substring check even though the phrase was
+genuinely present — exactly the Phase 3 root cause for 2022_23/2024_25's
+missing counties. Fix: `re.sub(r'\s+', ' ', cell).strip()` on each cell
+before joining. `has_recurrent_development_structure()` checks single
+words (`'rec'`/`'dev'`) so wasn't affected and needed no change.
+Verified: `pytest department/ -m "not integration"` still 34/34 green;
+re-ran both previously-sampled eras:
+- 2022_23 Q1: 43/47 → **44/47** counties (627 → 638 records). Recovered:
+  samburu (confirmed root cause in Phase 3 was exactly this newline-wrap).
+- 2024_25 Q1: 41/47 → **45/47** counties (642 → 702 records). Recovered 4
+  counties.
+
+**New bug found while verifying 4a: heading-to-table page-gap
+misattribution (found 2026-09-17, not yet fixed).** The 3 counties still
+missing from 2022_23 (marsabit, tana_river, wajir) and 2 from 2024_25
+(kiambu, laikipia) are **not** all the same failure as the ones the
+whitespace fix addressed. Root-caused via direct page inspection:
+- **marsabit**: different bug, not a whitespace issue — header literally
+  reads "Budget **Estimates** Allocation" (extra inserted word breaks the
+  `'budget allocation'` substring check). Already noted in Phase 3.
+- **tana_river / wajir (2022_23)**: `find_department_tables()`
+  (extract_departments.py:747) tracks `current_county` as "last heading
+  seen anywhere on any prior page," with no distance limit. In this PDF,
+  a county's own department table can appear **several pages after** its
+  section heading (interleaved with OSR/revenue tables, figures, and
+  narrative prose) — e.g. Tana River's heading is at page 427, but its
+  actual 11-column department table isn't until page 434. If a
+  *subsequent* county's heading appears anywhere in that gap — here,
+  Tharaka Nithi's heading at page 430 — `current_county` silently flips
+  before the real table is reached, so **Tana River's table gets
+  attributed to Tharaka Nithi instead of dropped**. Confirmed identically
+  for Wajir (heading page 495, its own table page 504, West Pokot's
+  heading intervenes at page 498, table misattributed to West Pokot).
+  This means the "44/47" and "45/47" counts above likely include a few
+  counties silently carrying an extra, wrongly-attributed table merged in
+  with their own — not just missing counties, corrupted-by-omission ones
+  too. Not yet checked in 2024_25 whether kiambu/laikipia are the same
+  page-gap class (heading pages found — kiambu: 3 [likely a false-positive
+  TOC/early match] and 190; laikipia: 3 and 280 — but the intervening
+  heading and true table page weren't traced the way tana_river/wajir
+  were).
+- This is a **different, harder bug** than 4a's — not a substring-matching
+  tolerance fix, but a structural flaw in how table-to-county association
+  works. A fix needs to associate a table with the heading whose page is
+  *closest* (or use a bounded lookback window), and — more importantly —
+  detect when a table was skipped for a county entirely (heading seen, no
+  table found before the next heading) rather than silently letting the
+  next county absorb it. Likely also explains part of 2019_20's Phase 3
+  chaos (nyandarua fill-forward bleeding into unrelated counties was the
+  same "no page-gap limit" root cause, just worse because that era's
+  co-location is unreliable to begin with). Deferred — not fixed in this
+  pass; flagging as the next concrete Phase 4 task, likely higher priority
+  than 4c/4d below since it silently corrupts already-passing counties'
+  data, not just misses new ones.
+
+**4b. Units normalization (2024_25 "Kshs." vs "Kshs. Million") — not yet
+implemented.** Confirmed via grep: no unit-scaling logic exists anywhere in
+`extract_departments.py` — the docstring just assumes millions everywhere.
+Need to detect the actual unit string from the header row and scale by
+1e-6 when it reads plain "Kshs." Still needed before 2024_25 (and
+whichever later years share this) can be trusted numerically.
+
+**4c. Second heading-detection path for 2016_17-era caption style — not
+yet implemented.** See Phase 3 finding above (`"Table 3.3: Baringo
+County, ..."` pattern, county name first). Also still open: 4 counties
+(Elgeyo-Marakwet, Garissa, Kwale, Mandera) that didn't match Phase 3's
+exploratory regex scan for this pattern.
+
+**4d. 2019_20/2015_16-era: table-shape filter + attribution strategy —
+not yet implemented, hardest remaining problem.** Both eras have
+programme/sub-programme tables getting misclassified as department
+tables, plus unreliable-to-nonexistent county co-location. 2015_16 (see
+scope-boundary check above) is now confirmed to belong to this same messy
+category, not automatically the 2016_17 caption style. Deferred until
+4a/4b/4c (and the new page-gap misattribution bug) are resolved on the
+easier eras.
 
 ### Phase 5 — Validation baseline & documentation
 - Document a validation baseline (expected record counts per year, known
