@@ -1,6 +1,6 @@
 # Department Extraction - Status & Roadmap
 
-_Last updated: 2026-09-17 (Phase 2 closed)_
+_Last updated: 2026-09-17 (Phase 3 closed)_
 
 ## Scope
 
@@ -154,8 +154,11 @@ PDF:
   `test_validate_department_data.py`.
 - ✅ Path/cwd inconsistency fixed 2026-09-16: all scripts and the README now
   assume cwd = `Govt Spending/`
-- ⚠️ 0 of 46 PDFs beyond 2020_21 Q3 have been tried — cross-year format drift
-  is unknown, not "probably fine"
+- ⚠️ 5 of 46 PDFs sampled beyond 2020_21 Q3 (Phase 3, 2026-09-17: one Q1 per
+  era — 2013_14, 2016_17, 2019_20, 2022_23, 2024_25). Cross-year format
+  drift is real and confirmed, not "probably fine" — see Phase 3 summary
+  below for the full breakdown. The other 41 PDFs are still untried; Phase
+  4 is where they get exercised.
 
 **Process note:** two claims in this file were wrong earlier today (county
 detection "solved" after checking only 1 PDF; then "47/47 confirmed, no
@@ -224,13 +227,216 @@ Final verification for this phase:
 collection errors; `pytest department/ -m integration` → all integration
 tests green against the real 2020_21 Q3 PDF.
 
-### Phase 3 — Sample and diagnose format drift across years
+### Phase 3 — Sample and diagnose format drift across years ✅ closed 2026-09-17
 - Manually check one PDF per "era" (e.g. 2013_14, 2016_17, 2019_20, 2022_23,
   2024_25): does the `County Government of X` heading pattern hold? Same
   11-column rec/dev structure? Same font-size threshold? Same Total-row
   convention?
 - Expect to hit the same class of problem OSR did — budget real fix cycles,
   not a pass/fail check
+- **Run one PDF at a time, sequentially, with a check-in between each** — an
+  earlier attempt at this (before this note existed) is believed to have
+  crashed the machine, most likely from running extraction across many/all
+  PDFs at once rather than one at a time. `extract_departments.py --year Y
+  --quarter Q` runs exactly one PDF; never pass `--all` here.
+
+**2013_14 Q1 (80 pages, smallest in corpus) — checked 2026-09-17:**
+`extract_departments.py --year 2013_14 --quarter 01` ran cleanly (~17s) and
+found **0 department tables** — not a bug, a genuine format difference.
+Verified via `pdfplumber.find_tables()` across all 80 pages: this report has
+no per-department breakdown at all. It contains only county-level summary
+tables (one row per county — e.g. PE budget, O&M breakdown, absorption
+rate by county) plus narrative prose paragraphs per county (e.g. "Garissa
+County / The County approved a budget of Kshs. 4.85 billion..."). There is
+no `County Government of X` heading followed by a department-level
+rec/dev table anywhere in the document — the report shape this pipeline
+targets (per the 2020_21 Q3 baseline) doesn't exist yet this early in the
+corpus. This is a scope question, not an extraction bug: **it may not be
+possible to get department-level granularity for 2013_14** (and possibly
+several years after) from this report series at all, regardless of how the
+extraction code is tuned. Needs the same check on later eras before
+concluding where department-level tables start appearing — next candidate
+is 2016_17.
+
+**2016_17 Q1 — checked 2026-09-17:**
+`extract_departments.py --year 2016_17 --quarter 01` ran cleanly and fast
+(<1s of actual work). Good news: department-level tables do exist this
+era, unlike 2013_14 — 19 tables detected, 246 records, 164 unique
+departments. But the heading format is completely different from the
+2020_21 Q3 baseline's `County Government of X` section heading:
+`detect_county_heading()` matched 0 of them, so every detected table logged
+"for None" and the run reported `Counties: 1` — a silent misattribution,
+not a crash, so this would have looked like "it ran successfully" without
+inspecting the log closely. Root cause found via direct page inspection:
+this era's county name appears only inside a table caption, e.g. "Table
+3.3: Baringo County, Budget Performance by Department for the First Quarter
+of FY 2016/17" — county name first, then the word "County" (reverse order
+from "County Government of Baringo"), and it's a numbered table caption
+(`Table 3.X`), not a page section heading. A regex scan for this caption
+pattern across the full 400-page PDF found 43 of 47 counties (pages 44-336,
+sequential table numbers 3.3 through the high 3.4x range); Elgeyo-Marakwet,
+Garissa, Kwale, and Mandera did not match — not yet investigated whether
+they use a further-different phrasing or the regex was just too strict.
+New quality mismatches also appeared here unrelated to county detection (3
+expenditure-ratio mismatches, 4 total-row mismatches, all currently
+unexplained — `new_issue_count: 7`, since `KNOWN_SOURCE_ISSUES.csv` only
+has 2020_21 Q3 entries so far). Conclusion so far: county-heading detection
+needs a second, era-specific pattern (table-caption based) to handle
+pre-2020ish PDFs at all — this isn't a tolerance/tuning fix like the OSR
+fallout passes, it's a second code path. Not yet fixed — Phase 3 is
+diagnose-only; implementation is Phase 4 (or a new phase, since two
+structurally different heading strategies may be needed depending on how
+many more eras use each style). Next candidates to check: 2019_20 (does it
+use the 2020_21 style or the 2016_17 style?), then 2022_23 and 2024_25.
+
+**2019_20 Q1 — checked 2026-09-17:**
+`extract_departments.py --year 2019_20 --quarter 01` ran cleanly and fast,
+no crash. Result: 559 records, but `Counties: 2` — pages 52 through 268
+(most of the document) were all attributed to `None`, then at page 278 it
+locked onto `nyandarua` and every table for the rest of the document
+(through page 376, i.e. many different real counties) was also labeled
+`nyandarua`. This is a *third*, and messier, report structure than either
+prior era checked:
+- Some of the "department tables" being matched here are actually a
+  different table type entirely — e.g. page 52's `"Table 3.12: Bungoma
+  County, Budget Execution by Programmes and Sub-Programmes"` is a
+  Programme/Sub-Programme breakdown (columns: Approved Budget, Actual
+  Payments, Absorption Rate, Variance — 4 columns), not the 11-column
+  Department Rec/Dev structure the pipeline targets. `find_department_tables()`
+  is apparently matching on table shape loosely enough to pick these up too.
+- The genuine department rec/dev tables (e.g. page 277, same
+  Rec/Dev/Budget/Exchequer/Expenditure/Absorption-rate column shape as the
+  2020_21 baseline) exist here, but aren't co-located with a clean
+  county-identifying heading on the same page. The nearest county
+  reference to page 277's table is scattered across earlier pages in
+  narrative prose (page 275: "...Nyandarua County Treasury") and a
+  same-topic-but-different-numbered chart caption ("Figure 3.102: Nyandarua
+  County, Operations and Maintenance Expenditure...", page 276) — not a
+  table caption or section heading adjacent to the actual data table. The
+  `nyandarua` label that did get applied was luck — a fill-forward from
+  that figure caption bleeding into the next real table — not a genuine
+  per-page detection, and it then got wrongly inherited by every
+  subsequent county's table too, since none of them matched either.
+- Also produced 26 new (unexplained) validation issues (18 absorption-rate,
+  4 expenditure-ratio, 4 total-row), on top of the county-attribution
+  problem — not yet investigated, may or may not be genuine source errors
+  like the 2020_21 baseline's 64.
+
+Conclusion: 2019_20 needs (a) a stricter table-shape filter so
+programme/sub-programme tables aren't picked up as department tables, and
+(b) a fundamentally different county-attribution strategy than either
+2016_17's caption-based or 2020_21's section-heading-based approach, since
+this era doesn't reliably put the county name next to the data table at
+all. Three structurally different report eras confirmed so far
+(2013_14: no department tables; 2016_17: caption-based, mostly reliable;
+2019_20: mixed table types, unreliable county co-location). Not yet fixed —
+Phase 3 remains diagnose-only. Next candidates: 2022_23 and 2024_25, to see
+if the corpus converges back toward the 2020_21 baseline style or drifts
+further.
+
+**2022_23 Q1 — checked 2026-09-17:**
+`extract_departments.py --year 2022_23 --quarter 01` ran cleanly, no crash.
+Good news: this era **converges back toward the 2020_21 baseline style** —
+43/47 counties correctly attributed via the same `"County Government of X"`
+section heading, 627 records, no `None`/bleed-forward attribution failures
+like 2016_17/2019_20. Best result of any non-baseline era checked so far.
+
+4 counties missing (Marsabit, Samburu, Tana River, Wajir) — root-caused,
+not just noted. Both have real department tables in the PDF (confirmed via
+direct page inspection) that get silently rejected by
+`is_department_table_header()`'s exact-substring header matching, for two
+different reasons depending on the county:
+- **Marsabit** (page 275-276): header literally reads "Budget **Estimates**
+  Allocation" instead of "Budget Allocation" — the inserted word breaks the
+  `'budget allocation'` substring check.
+- **Samburu** (page 398-399): header reads `'Exchequer\nIssues (Kshs.\n
+  Million)'` — the line wraps with a newline *between* "Exchequer" and
+  "Issues" (no space), instead of `'Exchequer Issues\n(Kshs. Million)'`
+  (space between the words, newline after) used elsewhere in the same PDF.
+  Breaks the `'exchequer issues'` and `'expenditure to exchequer'`
+  substring checks the same way. This is the same underlying failure mode
+  already fixed once for department *names* (`clean_department_name()`'s
+  dehyphenation regex, see Resolved) — a newline landing where a space
+  should be — but here it's hitting the **header-matching regex** in
+  `is_department_table_header()` instead, a different function that would
+  need its own equivalent fix (normalize whitespace/newlines before the
+  substring checks). Tana River and Wajir not individually confirmed yet
+  but are presumed the same class of issue (same page-gap signature).
+
+Unlike the 2013_14 (no department data) and 2019_20 (mixed table types,
+unreliable co-location) findings, **this one looks like a narrow, well-
+isolated, cheap fix** — not a scope question or a second code path, just
+making the header-text substring checks whitespace/newline-tolerant. Left
+unfixed for now since Phase 3 is diagnose-only; worth prioritizing first in
+Phase 4 given how contained it is. Also produced 55 new (unexplained)
+validation issues (12 absorption-rate, 21 expenditure-ratio, 22 total-row)
+— not yet investigated.
+
+**2024_25 Q1 — checked 2026-09-17 (largest PDF in the corpus, 642 pages):**
+`extract_departments.py --year 2024_25 --quarter 01` ran cleanly, no crash
+(note: a second, redundant background run of the same command was
+accidentally started while investigating and was stopped immediately via
+`TaskStop` before it did real work — avoided running two heavy 642-page
+parses concurrently, per the earlier crash concern). Result: 642 records,
+**41/47 counties** attributed — same "converges toward the 2020_21 style"
+pattern as 2022_23, and the best count yet.
+
+6 counties missing this time (Baringo, Elgeyo-Marakwet, Kiambu, Laikipia,
+Nairobi City, Tana River) — a different set than 2022_23's 4, confirming
+this era's header-wrap quirk isn't tied to specific counties, it's
+essentially random depending on how each county's own table happens to
+wrap. Root-caused for Baringo (page 40) as representative: heading
+correctly detected at page 34 ("baringo"), but the actual department table
+at page 40 is rejected by `is_department_table_header()` — header reads
+`'Exchequer\nIssues (Kshs. )'`, same newline-between-words bug as
+Samburu's in 2022_23. Confirms this is a recurring, general problem in this
+era's PDFs, not a one-off.
+
+New observation: this era's column headers read `"(Kshs.)"` (plain
+shillings) instead of `"(Kshs. Million)"` used in every other era checked
+— the raw numbers here are ~1,000,000x larger. Not yet confirmed how far
+back this units change goes or whether `extract_departments.py` handles it
+correctly (values would silently be off by a factor of a million if the
+extraction assumes Kshs. Million everywhere) — needs checking before
+Phase 4 rollout reaches this era.
+
+Also noticed one spurious county-heading match at page 4 ("meru") before
+the real content starts (page 34's genuine "baringo" heading overwrites it
+harmlessly here) — worth being aware of as a false-positive risk in
+`detect_county_heading()`, though it didn't cause a wrong attribution in
+this run since a correct heading followed immediately after.
+
+### Phase 3 summary (closed 2026-09-17)
+
+Five eras sampled (2013_14, 2016_17, 2019_20, 2022_23, 2024_25) against the
+2020_21 Q3 baseline. Findings, from most to least severe:
+
+1. **2013_14 (and possibly nearby years): no department-level data exists
+   at all.** Scope question for the user/stakeholders, not a code fix —
+   see that era's entry above.
+2. **2019_20: mixed table types + unreliable county co-location.** Needs a
+   stricter table-shape filter and a fundamentally different
+   county-attribution strategy. The hardest remaining problem.
+3. **2016_17: different heading style (table-caption-based, county name
+   first).** Needs a second, era-specific detection pattern — a genuine
+   second code path, not a tuning fix. ~43/47 counties reachable once
+   built.
+4. **2022_23 and 2024_25: same report shape as the 2020_21 baseline**, but
+   both lose several counties (4 and 6 respectively, different counties
+   each time) to the same narrow bug: `is_department_table_header()`'s
+   exact-substring matching breaks when the source PDF's own text wrapping
+   puts a newline where a space should be between two required words
+   (e.g. "Exchequer" / "Issues"). This is the cheapest fix of everything
+   found in Phase 3 — normalize whitespace before the substring checks —
+   and would likely recover most or all of the missing counties in both
+   eras immediately.
+5. **2024_25 also changes units** ("Kshs." vs "Kshs. Million") — unconfirmed
+   how far this extends, needs checking separately.
+
+Not sampled: 2014_15, 2015_16, 2017_18, 2018_19, 2020_21 Q1/Q2/Q4,
+2021_22, 2023_24, or any quarter other than Q1/Q3 — Phase 4's per-PDF
+rollout is where those get exercised for real, not further one-off
+sampling.
 
 ### Phase 4 — Roll out across the full 46-PDF corpus
 - Run extraction per-PDF (not blind `--all`) so failures are attributable to
