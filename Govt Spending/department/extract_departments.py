@@ -1,0 +1,1147 @@
+#!/usr/bin/env python3
+"""
+Department Data Extraction Pipeline
+
+Extracts departmental budget tables from Kenyan government county quarterly reports
+and creates a consolidated CSV dataset with built-in validation.
+
+Based on discovered structure:
+- Department names (multi-row)
+- Budget Allocation, Exchequer Issues, Expenditure, Ratios
+- Recurrent/Development splits for each metric
+- Absorption rates and expenditure ratios for validation
+
+Usage:
+    python extract_departments.py --year 2020_21 --quarter 03
+    python extract_departments.py --all
+"""
+
+import pdfplumber
+import pandas as pd
+from pathlib import Path
+import re
+import logging
+import argparse
+import warnings
+from typing import List, Dict, Tuple, Optional
+
+# Debug toggles to control verbose output
+DEBUG_COUNTY = False  # Set True to see detailed county extraction debug info
+DEBUG_TABLE = True   # Set True to see detailed table detection debug info
+
+# Simple sequential county pattern (only one needed for sequential approach)
+COUNTY_GOVERNMENT_PATTERN = r'County\s+Government\s+of\s+([^:\n\r]+)'
+
+# Import county logic from program.py
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+
+# Import county functions from program.py
+try:
+    from program import normalize_county_name, fuzzy_match_county, COUNTIES, NORMALIZED_COUNTY_MAP
+except ImportError:
+    # Fallback if import fails - define locally
+    from fuzzywuzzy import process
+
+    COUNTIES = [
+        "baringo", "bomet", "bungoma", "busia", "elgeyo marakwet", "embu", "garissa", "homa bay",
+        "isiolo", "kajiado", "kakamega", "kericho", "kiambu", "kilifi", "kirinyaga", "kisii",
+        "kisumu", "kitui", "kwale", "laikipia", "lamu", "machakos", "makueni", "mandera",
+        "marsabit", "meru", "migori", "mombasa", "muranga", "nairobi city", "nakuru", "nandi",
+        "narok", "nyamira", "nyandarua", "nyeri", "samburu", "siaya", "taita taveta", "tana river",
+        "tharaka nithi", "trans nzoia", "turkana", "uasin gishu", "vihiga", "wajir", "west pokot"
+    ]
+
+    def normalize_county_name(name):
+        if not name:
+            return ""
+        normalized = re.sub(r"[^\w\s]", "", str(name).lower())
+        normalized = re.sub(r"\s+", " ", normalized).strip()
+        return normalized
+
+    NORMALIZED_COUNTY_MAP = {normalize_county_name(c): c for c in COUNTIES}
+
+    def fuzzy_match_county(name, counties, threshold=70):
+        normalized = normalize_county_name(name)
+        match = process.extractOne(normalized, counties, score_cutoff=threshold)
+        if not match:
+            # Don't log warnings for every failed match - too noisy
+            return None
+        return match[0]
+
+# Suppress warnings for clean output
+warnings.filterwarnings("ignore", module="pdfplumber.*")
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+
+# Department table column structure (based on actual discovered format)
+DEPARTMENT_HEADERS = {
+    'main_headers': [
+        'department',
+        'budget_allocation_kshs_million',
+        'exchequer_issues_kshs_million',
+        'expenditure_kshs_million',
+        'expenditure_to_exchequer_issues_percent',
+        'absorption_rate_percent'
+    ],
+    'sub_headers': ['', 'rec', 'dev', 'rec', 'dev', 'rec', 'dev', 'rec', 'dev', 'rec', 'dev'],
+    'final_columns': [
+        'department',
+        'budget_rec', 'budget_dev',
+        'exchequer_rec', 'exchequer_dev',
+        'expenditure_rec', 'expenditure_dev',
+        'expenditure_to_exchequer_rec', 'expenditure_to_exchequer_dev',
+        'absorption_rate_rec', 'absorption_rate_dev'
+    ]
+}
+
+
+def clean_numeric(val) -> Optional[float]:
+    """
+    Parse a raw table cell into a float, or None if it represents "no data".
+
+    Handles PDF-extraction artifacts seen in this report series:
+    - thousands separators: '1,234.56'
+    - a lone '-' or blank cell meaning "no data"
+    - stray internal whitespace: '66 .21' -> '66.21'
+    - doubled decimal points: '3..11' -> '3.11'
+    - comma used as a decimal point instead of a thousands separator:
+      '48,75' -> '48.75' (seen in Turkana's raw table). A genuine thousands
+      separator always groups in exactly 3 digits, so a comma followed by
+      only 1-2 digits (and no other period) can only be a decimal point.
+    """
+    if not val or val == '-' or str(val).strip() == '':
+        return None
+    stripped = str(val).strip()
+    if '.' not in stripped and re.match(r'^-?\d+,\d{1,2}$', stripped):
+        stripped = stripped.replace(',', '.')
+    clean_val = stripped.replace(',', '').replace('-', '0')
+    clean_val = re.sub(r'\s+', '', clean_val)
+    clean_val = re.sub(r'\.{2,}', '.', clean_val)
+    if clean_val == '':
+        return None
+    try:
+        return float(clean_val)
+    except ValueError:
+        return None
+
+
+class DepartmentExtractor:
+    """Extracts Department budget tables from county budget PDFs"""
+
+    def __init__(self, pdf_path: str, year: str, quarter: str):
+        """
+        Initialize the department extractor
+
+        Args:
+            pdf_path: Path to the PDF file
+            year: Financial year (e.g., "2020_21")
+            quarter: Quarter number (e.g., "03")
+        """
+        self.pdf_path = Path(pdf_path)
+        self.year = year
+        self.quarter = quarter
+        self.department_data = []
+
+        if not self.pdf_path.exists():
+            raise FileNotFoundError(f"PDF not found: {pdf_path}")
+
+    def is_department_table_header(self, table: List[List[str]]) -> bool:
+        """
+        Check if table matches department table pattern using exact column header matching
+        Only examines header rows (first 2-3 rows), not data rows
+
+        Expected structure:
+        Row 0: Department | Budget Allocation | Exchequer Issues | Expenditure | Expenditure to Exchequer | Absorption rate
+        Row 1: (fragments) | (Kshs. Million) | (Kshs. Million) | (Kshs. Million) | Issues (%) | (%)
+        Row 2: | Rec | Dev | Rec | Dev | Rec | Dev | Rec | Dev | Rec | Dev
+        """
+        if not table or len(table) < 2:
+            return False
+
+        # Step 1: Column count validation - should have ~11 columns
+        expected_col_count_range = (9, 13)  # Allow some variation for formatting
+        if table[0] and len(table[0]) not in range(*expected_col_count_range):
+            logging.debug(f"Column count validation failed: {len(table[0])} columns (expected {expected_col_count_range})")
+            return False
+
+        # Step 2: Combine only header rows (max first 3 rows) to avoid data contamination
+        header_text = ""
+        for row in table[:3]:  # Only examine potential header rows
+            if row and self.is_likely_header_row(row):
+                row_text = ' '.join([str(cell).lower() if cell else '' for cell in row])
+                header_text += " " + row_text
+
+        # Step 3: Look for EXACT column header patterns (covering all columns)
+        exact_patterns = [
+            'department',                           # Column 0
+            'budget allocation',                    # Columns 1-2
+            'exchequer issues',                    # Columns 3-4
+            'expenditure',                         # Columns 5-6 (appears twice)
+            'expenditure to exchequer',            # Columns 7-8 (you're right!)
+            'absorption',                          # Columns 9-10
+        ]
+
+        # Require most exact patterns to match
+        pattern_matches = sum(1 for pattern in exact_patterns if pattern in header_text)
+
+        # Step 4: Rec/Dev structure validation
+        has_rec_dev = self.has_recurrent_development_structure(table)
+
+        logging.debug(f"Header validation: {pattern_matches}/{len(exact_patterns)} exact patterns, Rec/Dev: {has_rec_dev}")
+
+        # Require at least 5/6 exact patterns AND Rec/Dev structure
+        return pattern_matches >= 5 and has_rec_dev
+
+    def is_recurrent_development_subheader(self, headers: List[str]) -> bool:
+        """
+        Check if this is the Rec/Dev subheader row
+        """
+        if not headers:
+            return False
+
+        header_text = ' '.join([str(h).lower() if h else '' for h in headers])
+        return 'rec' in header_text and 'dev' in header_text
+
+    def is_likely_header_row(self, row: List[str]) -> bool:
+        """
+        Check if a row is likely a header row (not data)
+
+        Header rows contain text like "Department", "Budget", "Allocation", "Rec", "Dev"
+        Data rows contain department names and numbers
+        """
+        if not row:
+            return False
+
+        # Count text vs numeric cells
+        text_cells = 0
+        numeric_cells = 0
+
+        for cell in row:
+            if not cell:
+                continue
+
+            cell_str = str(cell).strip().replace(',', '').replace('-', '')
+
+            # Check if it's numeric data
+            if cell_str.replace('.', '').isdigit():
+                numeric_cells += 1
+            # Check if it's header-like text (budget keywords)
+            elif any(keyword in cell_str.lower() for keyword in
+                    ['department', 'budget', 'allocation', 'exchequer', 'expenditure',
+                     'absorption', 'million', 'kshs', 'rec', 'dev', '%']):
+                text_cells += 1
+
+        # Header rows have more header keywords than numeric data
+        return text_cells > numeric_cells
+
+    def has_recurrent_development_structure(self, table: List[List[str]]) -> bool:
+        """
+        Check if table has the expected Rec/Dev column structure
+
+        Should find a row with alternating Rec/Dev pattern
+        """
+        if not table or len(table) < 2:
+            return False
+
+        # Look for Rec/Dev pattern in first few rows
+        for row in table[:4]:
+            if not row:
+                continue
+
+            # Convert row to text and look for Rec/Dev pattern
+            row_text = ' '.join([str(cell).lower() if cell else '' for cell in row])
+
+            # Check for both Rec and Dev
+            has_rec = 'rec' in row_text
+            has_dev = 'dev' in row_text
+
+            if has_rec and has_dev:
+                # Check if they appear multiple times (indicating column headers)
+                rec_count = row_text.count('rec')
+                dev_count = row_text.count('dev')
+
+                # Should have multiple Rec/Dev pairs for the different metrics
+                if rec_count >= 3 and dev_count >= 3:
+                    logging.debug(f"Found Rec/Dev structure: {rec_count} Rec, {dev_count} Dev")
+                    return True
+
+        return False
+
+    def find_data_start_row(self, table_data: List[List[str]]) -> int:
+        """
+        Find the row where actual data starts (after all header rows)
+        """
+        for i, row in enumerate(table_data):
+            if not row:
+                continue
+
+            first_cell = str(row[0]).strip().lower() if row[0] else ""
+
+            # Skip obvious header rows
+            if not first_cell or first_cell in ['None', ''] or \
+               any(keyword in first_cell for keyword in ['department', 'rec', 'dev']):
+                continue
+
+            # Check if this row has a department name and numeric data
+            if first_cell and len(row) > 5:
+                # Look for numeric data in subsequent columns
+                has_numeric = False
+                for cell in row[1:6]:
+                    if cell and str(cell).replace(',', '').replace('.', '').replace('-', '').isdigit():
+                        has_numeric = True
+                        break
+
+                if has_numeric:
+                    logging.debug(f"Data starts at row {i}, department: {first_cell}")
+                    return i
+
+        # Default: start after first 3 rows (assume 3 header rows)
+        return 3
+
+    def extract_text_with_font_sizes(self, page) -> List[Tuple[str, float]]:
+        """
+        Extract text lines with font size information from a page
+
+        Returns:
+            List of (text, font_size) tuples
+        """
+        text_lines = []
+
+        if hasattr(page, 'chars'):
+            current_line = []
+            font_sizes = []
+            prev_y = None
+
+            for char in page.chars:
+                y = char['y0']
+                font_size = char.get('size', 10)
+
+                # New line detected by Y position change
+                if prev_y is not None and abs(y - prev_y) > 5:
+                    if current_line:
+                        line_text = ''.join(current_line)
+                        # Use mode of font sizes for the line
+                        try:
+                            from statistics import mode
+                            line_font_size = mode([fs for fs in font_sizes if fs > 0]) if any(fs > 0 for fs in font_sizes) else max(font_sizes, default=10)
+                        except:
+                            line_font_size = max(font_sizes, default=10)
+                        text_lines.append((line_text, line_font_size))
+                    current_line = [char['text']]
+                    font_sizes = [font_size]
+                else:
+                    current_line.append(char['text'])
+                    font_sizes.append(font_size)
+                prev_y = y
+
+            # Don't forget the last line
+            if current_line:
+                line_text = ''.join(current_line)
+                try:
+                    from statistics import mode
+                    line_font_size = mode([fs for fs in font_sizes if fs > 0]) if any(fs > 0 for fs in font_sizes) else max(font_sizes, default=10)
+                except:
+                    line_font_size = max(font_sizes, default=10)
+                text_lines.append((line_text, line_font_size))
+
+        return text_lines
+
+    def detect_county_heading(self, text_lines: List[Tuple[str, float]]) -> Optional[str]:
+        """
+        Detect county headings using font size + simple pattern
+
+        Args:
+            text_lines: List of (text, font_size) tuples
+
+        Returns:
+            County name if found, None otherwise
+        """
+        # Simple pattern: "County Government of [County]". "County" is
+        # optional: Taita Taveta's own section heading in the 2020_21 Q3
+        # PDF reads "3.40 Government of Taita Taveta", genuinely missing the
+        # word "County" that every other county's heading has at the same
+        # font size (confirmed by inspecting that page's words directly -
+        # not a pdfplumber extraction artifact). Confirmed safe: no other
+        # "Government of X" heading in this PDF omits "County".
+        county_pattern = r"(?:County\s+)?Government\s+of\s+([A-Za-z\s'''\u2019-]+)"
+
+        for line_text, font_size in text_lines:
+            # Only consider lines with larger font sizes (headings)
+            if font_size >= 11:  # Threshold for headings
+                match = re.search(county_pattern, line_text, re.IGNORECASE)
+                if match:
+                    county_raw = match.group(1).strip()
+                    # Clean up common suffixes
+                    county_clean = re.sub(r'\s+(County|Government)$', '', county_raw, flags=re.IGNORECASE)
+
+                    # Use fuzzy matching to map to official county
+                    county = fuzzy_match_county(county_clean, NORMALIZED_COUNTY_MAP)
+                    if county:
+                        if DEBUG_COUNTY:
+                            print(f"🎯 COUNTY HEADING DETECTED: '{line_text.strip()}' → '{county}' (font: {font_size})")
+                        return county
+
+        return None
+
+    def extract_county_name(self, text: str) -> Optional[str]:
+        """
+        Extract county name from page text using improved logic from program.py
+
+        Uses multiple patterns and fuzzy matching against official counties list
+        """
+        if not text:
+            return None
+
+        # Use module-level county patterns
+
+        if DEBUG_COUNTY:
+            print(f"🔍 EXTRACT_COUNTY_NAME: Processing text ({len(text)} chars)")
+            print(f"   First 100 chars: '{text[:100]}...'")
+
+        # Try each pattern
+        for i, pattern in enumerate(COUNTY_PATTERNS):
+            if DEBUG_COUNTY:
+                print(f"   Pattern {i+1}: {pattern}")
+
+            matches = re.finditer(pattern, text, re.IGNORECASE)
+            match_count = 0
+            for match in matches:
+                match_count += 1
+                if DEBUG_COUNTY:
+                    print(f"     MATCH #{match_count}:")
+                    print(f"       Full match: '{match.group(0)}'")
+                    print(f"       Position: {match.start()}-{match.end()}")
+                    print(f"       Groups: {match.groups()}")
+
+                county_raw = match.group(1).strip()
+
+                if DEBUG_COUNTY:
+                    print(f"       Group 1 raw: '{match.group(1)}'")
+                    print(f"       After strip(): '{county_raw}'")
+
+                # Clean up common prefixes/suffixes
+                county_before_clean = county_raw
+                county_clean = re.sub(r'^(County\s+Government\s+of\s+|The\s+)', '', county_raw, flags=re.IGNORECASE)
+                county_clean = re.sub(r'\s+(County|Government)$', '', county_clean, flags=re.IGNORECASE)
+
+                if DEBUG_COUNTY:
+                    print(f"       Before cleaning: '{county_before_clean}'")
+                    print(f"       After cleaning: '{county_clean}'")
+
+                # Skip obviously wrong matches
+                if len(county_clean.split()) > 4:  # Too many words
+                    if DEBUG_COUNTY:
+                        print(f"     SKIP: Too many words ({len(county_clean.split())})")
+                    continue
+                if county_clean.lower() in ['the', 'county', 'government', 'budget', 'implementation']:
+                    if DEBUG_COUNTY:
+                        print(f"     SKIP: Invalid county name")
+                    continue
+
+                # Use fuzzy matching against official counties
+                matched_county = fuzzy_match_county(county_clean, NORMALIZED_COUNTY_MAP)
+                if matched_county:
+                    if DEBUG_COUNTY:
+                        print(f"     ✅ FUZZY MATCH: '{county_clean}' → '{matched_county}'")
+                        print(f"     🎯 RETURNING: '{matched_county}'")
+                    logging.debug(f"County extracted: '{county_raw}' → '{county_clean}' → '{matched_county}'")
+                    return matched_county
+                else:
+                    if DEBUG_COUNTY:
+                        print(f"     ❌ NO FUZZY MATCH for '{county_clean}'")
+
+        if DEBUG_COUNTY:
+            print(f"   🚨 NO PATTERNS MATCHED - returning None")
+
+        # If no regex patterns match, return None (no fallback search)
+        return None
+
+
+
+
+    def is_continuation_table(self, table1: List[List[str]], table2: List[List[str]],
+                             county1: str, county2: str) -> bool:
+        """
+        Determine if table2 is a continuation of table1 (same logical table split across pages)
+
+        Criteria:
+        1. Same county name
+        2. Similar header structure
+        3. No department overlap
+        4. Table1 incomplete (no "Total"), Table2 complete (has "Total")
+        """
+        if not table1 or not table2:
+            return False
+
+        # Criteria 1: Must be same county
+        if county1.lower() != county2.lower():
+            if DEBUG_TABLE:
+                logging.info(f"Different counties: {county1} vs {county2}")
+            return False
+
+        # Criteria 2: Similar header structure (same column count)
+        if len(table1[0]) != len(table2[0]):
+            if DEBUG_TABLE:
+                logging.info(f"Different column counts: {len(table1[0])} vs {len(table2[0])}")
+            return False
+
+        # Expected: both should be 11-column department tables
+        if len(table1[0]) != 11 or len(table2[0]) != 11:
+            if DEBUG_TABLE:
+                logging.info(f"Not standard department tables: {len(table1[0])} and {len(table2[0])} columns")
+            return False
+
+        # Criteria 3: Extract department names and check for overlap
+        dept_names1 = self._extract_department_names(table1)
+        dept_names2 = self._extract_department_names(table2)
+
+        overlap = set(dept_names1) & set(dept_names2)
+        if len(overlap) > 0:
+            if DEBUG_TABLE:
+                logging.info(f"Department overlap found: {overlap}")
+            return False
+
+        # Criteria 4: Table1 should be incomplete (no total row)
+        has_total_table1 = self.has_total_row(table1)
+        has_total_table2 = self.has_total_row(table2)
+
+        # Table1 should NOT have total (incomplete table)
+        if has_total_table1:
+            if DEBUG_TABLE:
+                logging.info("Table1 has 'Total' row - not a continuation pattern")
+            return False
+
+        # SIMPLIFIED LOGIC: All core criteria met = continuation
+        # No size restrictions needed since we have proper total detection
+
+        if DEBUG_TABLE:
+            logging.info(f"Continuation confirmed: {len(dept_names1)} + {len(dept_names2)} departments, Table2 complete: {has_total_table2}")
+
+        return True
+
+    def _extract_department_names(self, table: List[List[str]]) -> List[str]:
+        """
+        Extract clean department names from table (helper for continuation detection)
+        """
+        dept_names = []
+
+        # Skip header rows (first 2-3 rows typically)
+        data_start = 0
+        for i, row in enumerate(table[:4]):
+            if row and self.is_likely_header_row(row):
+                data_start = i + 1
+            else:
+                break
+
+        # Extract department names from data rows
+        for row in table[data_start:]:
+            if row and row[0] and str(row[0]).strip():
+                dept_name = str(row[0]).strip()
+                # Clean and filter valid department names
+                if (dept_name.lower() not in ['', 'department', 'rec', 'dev'] and
+                    len(dept_name) > 2):
+                    dept_names.append(dept_name)
+
+        return dept_names
+
+    def has_total_row(self, table: List[List[str]]) -> bool:
+        """
+        Detect if table has a total row (either text-based or numeric-only)
+
+        Patterns:
+        1. Text-based: First column contains "total", "sub-total", etc.
+        2. Numeric-only: First column empty but row contains summary numbers
+
+        Returns True if any total row is found
+        """
+        if not table:
+            return False
+
+        # Extract department names to check for text-based totals
+        dept_names = self._extract_department_names(table)
+        has_text_total = any('total' in dept.lower() for dept in dept_names)
+
+        if has_text_total:
+            if DEBUG_TABLE:
+                logging.info("Found text-based total row")
+            return True
+
+        # Check for numeric-only total rows
+        # Look for rows with empty/minimal first column but numeric data
+        data_start = 0
+        for i, row in enumerate(table[:4]):
+            if row and self.is_likely_header_row(row):
+                data_start = i + 1
+            else:
+                break
+
+        # Check rows after headers
+        for row in table[data_start:]:
+            if not row or len(row) < 4:
+                continue
+
+            first_col = str(row[0]).strip() if row[0] else ""
+
+            # Potential numeric total: empty/short first column
+            if len(first_col) <= 2:  # Empty or very short (like "")
+
+                # Check if row contains numeric data (potential totals)
+                numeric_count = 0
+                for cell in row[1:6]:  # Check first few data columns
+                    if cell:
+                        cell_str = str(cell).replace(',', '').replace('-', '0').strip()
+                        # Check if it looks like a number (including decimals)
+                        if cell_str.replace('.', '').isdigit() and len(cell_str) > 2:
+                            numeric_count += 1
+
+                # If row has multiple numeric values, likely a total row
+                if numeric_count >= 3:  # At least 3 numeric columns
+                    if DEBUG_TABLE:
+                        logging.info(f"Found numeric-only total row: {row[:4]}")
+                    return True
+
+        return False
+
+    def find_total_row(self, table: List[List[str]]) -> Optional[List[str]]:
+        """
+        Locate the raw Total row within a department table (text-based or
+        numeric-only), for cross-validation against the summed department rows.
+        Returns the row, or None if no total row is found.
+        """
+        if not table:
+            return None
+
+        data_start = 0
+        for i, row in enumerate(table[:4]):
+            if row and self.is_likely_header_row(row):
+                data_start = i + 1
+            else:
+                break
+
+        # Text-based total (first column contains "total")
+        for row in table[data_start:]:
+            if row and row[0] and 'total' in str(row[0]).strip().lower():
+                return row
+
+        # Numeric-only total (empty first column, several numeric fields)
+        for row in table[data_start:]:
+            if not row or len(row) < 4:
+                continue
+
+            first_col = str(row[0]).strip() if row[0] else ""
+            if len(first_col) <= 2:
+                numeric_count = 0
+                for cell in row[1:6]:
+                    if cell:
+                        cell_str = str(cell).replace(',', '').replace('-', '0').strip()
+                        if cell_str.replace('.', '').isdigit() and len(cell_str) > 2:
+                            numeric_count += 1
+
+                if numeric_count >= 3:
+                    return row
+
+        return None
+
+    def validate_totals(self, dept_records: List[Dict], total_row: Optional[List[str]]) -> List[str]:
+        """
+        Cross-check summed department-level figures against the table's Total
+        row. Only the additive columns (budget/exchequer/expenditure) are
+        checked - the ratio/rate columns are percentages and don't sum.
+        """
+        if not total_row or not dept_records:
+            return []
+
+        # (field name, column index in the raw table row)
+        additive_fields = [
+            ('budget_rec', 1), ('budget_dev', 2),
+            ('exchequer_rec', 3), ('exchequer_dev', 4),
+            ('expenditure_rec', 5), ('expenditure_dev', 6),
+        ]
+
+        county = dept_records[0]['county']
+        issues = []
+
+        for field, col_idx in additive_fields:
+            if col_idx >= len(total_row):
+                continue
+            reported_total = clean_numeric(total_row[col_idx])
+            if reported_total is None:
+                continue
+
+            summed = sum(r[field] for r in dept_records if r.get(field) is not None)
+
+            if reported_total == 0:
+                continue
+            relative_diff = abs(summed - reported_total) / abs(reported_total)
+            if relative_diff > 0.02:  # 2% tolerance
+                issues.append(
+                    f"{county}: {field} sum mismatch "
+                    f"(departments sum: {summed:.1f}, reported total: {reported_total:.1f})"
+                )
+
+        return issues
+
+    def find_department_tables(self) -> List[Tuple[int, List[List[str]], str]]:
+        """
+        Find all department tables in the PDF with continuation merging
+
+        Returns:
+            List of (page_num, table_data, county_name) tuples for all 47 counties
+
+        Process:
+        1. Find all individual department tables
+        2. Detect consecutive continuation pairs
+        3. Merge continuation pairs into single logical tables
+        4. Return merged results (47 tables instead of 62)
+        """
+
+        # Step 1: Find all individual department tables using sequential county detection
+        raw_department_tables = []
+
+        with pdfplumber.open(self.pdf_path) as pdf:
+            current_county = None  # Track county state sequentially
+
+            for page_num in range(len(pdf.pages)):
+                page = pdf.pages[page_num]
+
+                # Sequential county detection: Look for county headings
+                text_lines = self.extract_text_with_font_sizes(page)
+                new_county = self.detect_county_heading(text_lines)
+                if new_county:
+                    current_county = new_county
+                    if DEBUG_COUNTY:
+                        print(f"📄 Page {page_num + 1}: County changed to '{current_county}'")
+
+                # Department table detection (unchanged logic)
+                tables = page.extract_tables()
+
+                for table in tables:
+                    if not table or len(table) < 3:
+                        continue
+
+                    # Check if this table has department headers (same logic as before)
+                    if self.is_department_table_header(table):
+                        logging.info(f"🏛️  Found department table on page {page_num + 1} for county: {current_county or 'Unknown'}")
+                        raw_department_tables.append((page_num, table, current_county))
+
+        if DEBUG_TABLE:
+            logging.info(f"Step 1: Found {len(raw_department_tables)} raw department tables")
+
+        # Step 2: Merge consecutive continuation pairs
+        merged_tables = self._merge_consecutive_continuations(raw_department_tables)
+
+        if DEBUG_TABLE:
+            logging.info(f"Step 2: After merging continuations: {len(merged_tables)} final tables")
+
+        return merged_tables
+
+    def _merge_consecutive_continuations(self, raw_tables: List[Tuple[int, List[List[str]], str]]) -> List[Tuple[int, List[List[str]], str]]:
+        """
+        Detect and merge consecutive continuation table pairs
+
+        Returns list with continuation pairs merged into single logical tables
+        """
+        if not raw_tables:
+            return raw_tables
+
+        merged_tables = []
+        skip_next = False
+
+        for i in range(len(raw_tables)):
+            if skip_next:
+                skip_next = False
+                continue
+
+            current_page, current_table, current_county = raw_tables[i]
+
+            # Check if there's a next table that could be a continuation
+            if i + 1 < len(raw_tables):
+                next_page, next_table, next_county = raw_tables[i + 1]
+
+                # Check if tables are consecutive and continuations
+                if (next_page - current_page == 1 and  # Consecutive pages
+                    self.is_continuation_table(current_table, next_table, current_county or "", next_county or "")):
+
+                    # Merge the tables
+                    merged_table = self.merge_consecutive_department_tables(current_table, next_table)
+                    merged_tables.append((current_page, merged_table, current_county))
+
+                    if DEBUG_TABLE:
+                        logging.info(f"Merged continuation: {current_county} pages {current_page + 1}+{next_page + 1} → {len(merged_table)} rows")
+
+                    skip_next = True  # Skip the next table since we merged it
+                    continue
+
+            # No continuation found, keep table as-is
+            merged_tables.append((current_page, current_table, current_county))
+
+        return merged_tables
+
+    def merge_consecutive_department_tables(self, table1: List[List[str]], table2: List[List[str]]) -> List[List[str]]:
+        """
+        Merge two consecutive department tables that are splits of the same logical table
+
+        Strategy:
+        1. Keep headers from table1 (preserve structure)
+        2. Extract data rows from both tables (skip headers)
+        3. Concatenate data rows
+        4. Return: headers + merged_data_rows
+        """
+        if not table1 or not table2:
+            logging.warning("Cannot merge: one or both tables are empty")
+            return table1 or table2 or []
+
+        if DEBUG_TABLE:
+            logging.info(f"Merging consecutive tables: {len(table1)}×{len(table1[0]) if table1 else 0} + {len(table2)}×{len(table2[0]) if table2 else 0}")
+
+        # Step 1: Extract headers from table1 (usually first 2-3 rows)
+        headers = []
+        data1_start = 0
+
+        for i, row in enumerate(table1):
+            if row and self.is_likely_header_row(row):
+                headers.append(row)
+                data1_start = i + 1
+            else:
+                break
+
+        # Ensure we have at least basic headers
+        if not headers:
+            headers = table1[:2] if len(table1) >= 2 else table1[:1]
+            data1_start = len(headers)
+
+        if DEBUG_TABLE:
+            logging.info(f"Headers extracted: {len(headers)} rows, data starts at row {data1_start}")
+
+        # Step 2: Extract data rows from table1 (after headers)
+        data_rows1 = table1[data1_start:] if data1_start < len(table1) else []
+
+        # Step 3: Extract data rows from table2 (skip its headers)
+        data2_start = 0
+        for i, row in enumerate(table2):
+            if row and self.is_likely_header_row(row):
+                data2_start = i + 1
+            else:
+                break
+
+        data_rows2 = table2[data2_start:] if data2_start < len(table2) else []
+
+        if DEBUG_TABLE:
+            logging.info(f"Data rows: table1={len(data_rows1)}, table2={len(data_rows2)}")
+
+        # Step 4: Combine headers + all data rows
+        merged_table = headers + data_rows1 + data_rows2
+
+        if DEBUG_TABLE:
+            logging.info(f"Merged result: {len(merged_table)} total rows")
+
+        return merged_table
+
+    def process_department_table(self, table_data: List[List[str]], county_name: str) -> List[Dict]:
+        """
+        Process a single department table into structured data
+        """
+        if not table_data or len(table_data) < 3:
+            return []
+
+        logging.debug(f"Processing table with {len(table_data)} rows, {len(table_data[0]) if table_data else 0} columns")
+
+        # Find where actual data starts (skip all header rows)
+        data_start_row = self.find_data_start_row(table_data)
+        logging.debug(f"Data starts at row {data_start_row}")
+
+        if data_start_row >= len(table_data):
+            logging.warning("No data rows found after headers")
+            return []
+
+        # Get data rows
+        data_rows = table_data[data_start_row:]
+        logging.debug(f"Processing: {len(data_rows)} department rows")
+
+        processed_data = []
+
+        for i, row in enumerate(data_rows):
+            logging.debug(f"Processing row {i}: {row[:3]}...")  # Show first 3 columns
+
+            if not row or len(row) < 11:  # Need at least 11 columns (dept + 10 data cols)
+                logging.debug(f"Skipping row {i}: insufficient columns ({len(row)})")
+                continue
+
+            department_name = str(row[0]).strip() if row[0] else ""
+
+            # Skip totals and empty rows. Substring match (not exact) because
+            # total rows are labeled inconsistently across counties/years:
+            # 'Total', 'TOTAL', 'Sub-Total', 'Grand Total' have all been seen.
+            # An exact-match check let 'Grand Total' rows through as phantom
+            # department records, doubling that county's summed totals.
+            if not department_name or 'total' in department_name.lower():
+                logging.debug(f"Skipping row {i}: empty or total row")
+                continue
+
+            # Clean department name
+            department_name = self.clean_department_name(department_name)
+
+            try:
+                dept_record = {
+                    'county': county_name or 'unknown',
+                    'year': self.year,
+                    'quarter': self.quarter,
+                    'department': department_name,
+                    'budget_rec': clean_numeric(row[1]),
+                    'budget_dev': clean_numeric(row[2]),
+                    'exchequer_rec': clean_numeric(row[3]),
+                    'exchequer_dev': clean_numeric(row[4]),
+                    'expenditure_rec': clean_numeric(row[5]),
+                    'expenditure_dev': clean_numeric(row[6]),
+                    'expenditure_to_exchequer_rec': clean_numeric(row[7]),
+                    'expenditure_to_exchequer_dev': clean_numeric(row[8]),
+                    'absorption_rate_rec': clean_numeric(row[9]),
+                    'absorption_rate_dev': clean_numeric(row[10])
+                }
+
+                processed_data.append(dept_record)
+                logging.debug(f"Successfully processed: {department_name}")
+
+            except (ValueError, IndexError) as e:
+                logging.warning(f"Error processing row {i} for {department_name}: {e}")
+                logging.debug(f"Row data: {row}")
+                continue
+
+        return processed_data
+
+    def clean_department_name(self, name: str) -> str:
+        """Clean and standardize department names"""
+        if not name:
+            return ""
+
+        # Basic cleaning
+        cleaned = re.sub(r'\s+', ' ', name.strip())
+        cleaned = re.sub(r'[^\w\s&,-]', ' ', cleaned)  # Remove special chars except &,-
+        cleaned = ' '.join(cleaned.split())  # Normalize spaces
+
+        # Title case with proper handling of acronyms
+        words = cleaned.split()
+        title_words = []
+
+        for word in words:
+            if word.upper() in ['ICT', 'PSB', 'CPSB', 'MCA']:
+                title_words.append(word.upper())
+            elif word.lower() in ['and', 'or', 'of', 'the', 'to', '&']:
+                title_words.append(word.lower())
+            else:
+                title_words.append(word.title())
+
+        return ' '.join(title_words)
+
+    def validate_department_data(self, data: List[Dict], total_row_issues: Optional[List[str]] = None) -> Dict:
+        """
+        Validate extracted department data using absorption rates, expenditure
+        ratios, and (if provided) department-sum-vs-total-row cross-checks.
+        """
+        total_row_issues = total_row_issues or []
+
+        validation_results = {
+            'total_records': len(data),
+            'counties_processed': len(set(d['county'] for d in data)),
+            'departments_found': len(set(d['department'] for d in data)),
+            'absorption_rate_mismatches': 0,
+            'expenditure_ratio_mismatches': 0,
+            'total_row_mismatches': len(total_row_issues),
+            'data_quality_issues': list(total_row_issues)
+        }
+
+        for record in data:
+            county = record['county']
+            dept = record['department']
+
+            # Validate absorption rates (calculated vs reported)
+            for budget_type in ['rec', 'dev']:
+                budget = record.get(f'budget_{budget_type}')
+                expenditure = record.get(f'expenditure_{budget_type}')
+                reported_rate = record.get(f'absorption_rate_{budget_type}')
+
+                if budget and expenditure and reported_rate:
+                    calculated_rate = (expenditure / budget) * 100
+                    # Tolerance is the larger of 1.0 percentage point or 2% of
+                    # the reported value. A fixed 1.0pp tolerance falsely
+                    # flags counties whose ratios run into the hundreds or
+                    # thousands of percent (e.g. reported 5785.4% vs
+                    # calculated 5700.0%, a 1.5% relative difference from
+                    # ordinary rounding in the underlying budget figures, but
+                    # an 85pp absolute difference).
+                    tolerance = max(1.0, 0.02 * abs(reported_rate))
+                    if abs(calculated_rate - reported_rate) > tolerance:
+                        validation_results['absorption_rate_mismatches'] += 1
+                        validation_results['data_quality_issues'].append(
+                            f"{county}-{dept}: {budget_type} absorption rate mismatch "
+                            f"(calculated: {calculated_rate:.1f}%, reported: {reported_rate:.1f}%)"
+                        )
+
+            # Validate expenditure to exchequer ratios
+            for budget_type in ['rec', 'dev']:
+                exchequer = record.get(f'exchequer_{budget_type}')
+                expenditure = record.get(f'expenditure_{budget_type}')
+                reported_ratio = record.get(f'expenditure_to_exchequer_{budget_type}')
+
+                if exchequer and expenditure and reported_ratio and exchequer > 0:
+                    calculated_ratio = (expenditure / exchequer) * 100
+                    # Same relative-or-1pp tolerance as the absorption check
+                    # above, for the same reason (ratios here also run into
+                    # the hundreds/thousands of percent for some counties).
+                    tolerance = max(1.0, 0.02 * abs(reported_ratio))
+                    if abs(calculated_ratio - reported_ratio) > tolerance:
+                        validation_results['expenditure_ratio_mismatches'] += 1
+                        validation_results['data_quality_issues'].append(
+                            f"{county}-{dept}: {budget_type} expenditure ratio mismatch "
+                            f"(calculated: {calculated_ratio:.1f}%, reported: {reported_ratio:.1f}%)"
+                        )
+
+        return validation_results
+
+    def extract_all_departments(self) -> pd.DataFrame:
+        """
+        Extract all department data from the PDF
+        """
+        logging.info(f"Processing {self.pdf_path} for {self.year} Q{self.quarter}")
+
+        # Find all department tables
+        department_tables = self.find_department_tables()
+
+        if not department_tables:
+            logging.warning("No department tables found!")
+            return pd.DataFrame()
+
+        # Process each table
+        all_department_data = []
+        all_total_row_issues = []
+        for page_num, table_data, county_name in department_tables:
+            logging.info(f"Processing department table on page {page_num + 1} for {county_name}")
+            dept_records = self.process_department_table(table_data, county_name)
+            all_department_data.extend(dept_records)
+
+            total_row = self.find_total_row(table_data)
+            all_total_row_issues.extend(self.validate_totals(dept_records, total_row))
+
+        if not all_department_data:
+            logging.warning("No department data extracted!")
+            return pd.DataFrame()
+
+        # Create DataFrame
+        df = pd.DataFrame(all_department_data)
+
+        # Validate data
+        validation_results = self.validate_department_data(all_department_data, all_total_row_issues)
+
+        # Log validation results
+        logging.info(f"✅ Validation Results:")
+        logging.info(f"   Total records: {validation_results['total_records']}")
+        logging.info(f"   Counties: {validation_results['counties_processed']}")
+        logging.info(f"   Departments: {validation_results['departments_found']}")
+        logging.info(f"   Absorption rate mismatches: {validation_results['absorption_rate_mismatches']}")
+        logging.info(f"   Expenditure ratio mismatches: {validation_results['expenditure_ratio_mismatches']}")
+        logging.info(f"   Total row mismatches: {validation_results['total_row_mismatches']}")
+
+        if validation_results['data_quality_issues']:
+            logging.warning("Data quality issues found:")
+            for issue in validation_results['data_quality_issues'][:5]:  # Show first 5
+                logging.warning(f"   {issue}")
+
+        return df
+
+
+def process_multiple_pdfs(pdf_patterns: List[str], output_file: str = "department/department_data.csv"):
+    """
+    Process multiple PDFs and create consolidated department dataset
+    """
+    all_data = []
+
+    for pdf_pattern in pdf_patterns:
+        pdf_files = list(Path('.').glob(pdf_pattern))
+
+        for pdf_file in pdf_files:
+            try:
+                # Extract year and quarter from filename
+                match = re.search(r'(\d{4}_\d{2})_(\d{2})_county', str(pdf_file))
+                if not match:
+                    logging.warning(f"Cannot parse year/quarter from {pdf_file}")
+                    continue
+
+                year, quarter = match.groups()
+
+                # Extract department data
+                extractor = DepartmentExtractor(str(pdf_file), year, quarter)
+                df = extractor.extract_all_departments()
+
+                if not df.empty:
+                    all_data.append(df)
+                    logging.info(f"✅ Processed {pdf_file}: {len(df)} department records")
+                else:
+                    logging.warning(f"❌ No data extracted from {pdf_file}")
+
+            except Exception as e:
+                logging.error(f"Error processing {pdf_file}: {e}")
+                continue
+
+    if not all_data:
+        logging.error("No data extracted from any PDFs!")
+        return
+
+    # Consolidate all data
+    consolidated_df = pd.concat(all_data, ignore_index=True)
+
+    # Save consolidated data
+    output_path = Path(output_file)
+    output_path.parent.mkdir(exist_ok=True)
+    consolidated_df.to_csv(output_path, index=False)
+
+    logging.info(f"🎉 Consolidated dataset saved: {output_file}")
+    logging.info(f"   Total records: {len(consolidated_df)}")
+    logging.info(f"   Counties: {consolidated_df['county'].nunique()}")
+    logging.info(f"   Years: {sorted(consolidated_df['year'].unique())}")
+    logging.info(f"   Quarters: {sorted(consolidated_df['quarter'].unique())}")
+    logging.info(f"   Departments: {consolidated_df['department'].nunique()}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Extract department data from OCOB PDFs")
+    parser.add_argument("--year", help="Financial year (e.g., 2020_21)")
+    parser.add_argument("--quarter", help="Quarter (e.g., 03)")
+    parser.add_argument("--all", action="store_true", help="Process all available PDFs")
+    parser.add_argument("--output", default="department/department_data.csv", help="Output CSV file")
+
+    args = parser.parse_args()
+
+    if args.all:
+        # Process all available county PDFs
+        pdf_patterns = [
+            "*/*/county/*_county.pdf",  # All county PDFs
+        ]
+        process_multiple_pdfs(pdf_patterns, args.output)
+
+    elif args.year and args.quarter:
+        # Process specific year/quarter
+        pdf_pattern = f"{args.year}/{args.quarter}/county/{args.year}_{args.quarter}_county.pdf"
+        pdf_files = list(Path('.').glob(pdf_pattern))
+
+        if pdf_files:
+            process_multiple_pdfs([pdf_pattern], args.output)
+        else:
+            logging.error(f"No PDF found matching pattern: {pdf_pattern}")
+
+    else:
+        # Test with single PDF
+        test_pdf = "./2020_21/03/county/2020_21_03_county.pdf"
+        if Path(test_pdf).exists():
+            extractor = DepartmentExtractor(test_pdf, "2020_21", "03")
+            df = extractor.extract_all_departments()
+
+            if not df.empty:
+                output_file = "department/test_department_data.csv"
+                df.to_csv(output_file, index=False)
+                logging.info(f"Test extraction complete: {output_file}")
+            else:
+                logging.error("Test extraction failed - no data found")
+        else:
+            logging.error(f"Test PDF not found: {test_pdf}")
+            parser.print_help()
