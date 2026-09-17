@@ -23,6 +23,7 @@ import re
 import logging
 import argparse
 import warnings
+from functools import lru_cache
 from typing import List, Dict, Tuple, Optional
 
 # Debug toggles to control verbose output
@@ -94,6 +95,30 @@ DEPARTMENT_HEADERS = {
         'absorption_rate_rec', 'absorption_rate_dev'
     ]
 }
+
+
+KNOWN_SOURCE_ISSUES_PATH = Path(__file__).parent / "KNOWN_SOURCE_ISSUES.csv"
+
+
+@lru_cache(maxsize=None)
+def _load_known_issue_keys(year: str, quarter: str) -> frozenset:
+    """
+    (county, department, field) keys already root-caused as source-data
+    errors for this year/quarter in KNOWN_SOURCE_ISSUES.csv (see Phase 1 of
+    TODO.md) - so validation can distinguish "known, already-explained" from
+    "new, needs investigation". Missing CSV just means nothing is known yet,
+    not a fatal error, since the calling code (validation) must still work
+    on checkouts/tests that don't carry this file.
+    """
+    if not KNOWN_SOURCE_ISSUES_PATH.exists():
+        return frozenset()
+
+    df = pd.read_csv(KNOWN_SOURCE_ISSUES_PATH, dtype=str)
+    df = df[(df['year'] == year) & (df['quarter'] == quarter)]
+    return frozenset(
+        (row['county'].strip().lower(), row['department'].strip(), row['field'].strip())
+        for _, row in df.iterrows()
+    )
 
 
 def clean_numeric(val) -> Optional[float]:
@@ -643,11 +668,15 @@ class DepartmentExtractor:
 
         return None
 
-    def validate_totals(self, dept_records: List[Dict], total_row: Optional[List[str]]) -> List[str]:
+    def validate_totals(self, dept_records: List[Dict], total_row: Optional[List[str]]) -> List[Dict]:
         """
         Cross-check summed department-level figures against the table's Total
         row. Only the additive columns (budget/exchequer/expenditure) are
         checked - the ratio/rate columns are percentages and don't sum.
+
+        Returns structured issue records (not just formatted strings) so
+        callers can classify them against KNOWN_SOURCE_ISSUES.csv - see
+        validate_department_data().
         """
         if not total_row or not dept_records:
             return []
@@ -675,10 +704,18 @@ class DepartmentExtractor:
                 continue
             relative_diff = abs(summed - reported_total) / abs(reported_total)
             if relative_diff > 0.02:  # 2% tolerance
-                issues.append(
-                    f"{county}: {field} sum mismatch "
-                    f"(departments sum: {summed:.1f}, reported total: {reported_total:.1f})"
-                )
+                issues.append({
+                    'county': county,
+                    'department': '(TOTAL ROW)',
+                    'field': field,
+                    'mismatch_type': 'total_row_sum',
+                    'calculated_or_summed': summed,
+                    'reported': reported_total,
+                    'message': (
+                        f"{county}: {field} sum mismatch "
+                        f"(departments sum: {summed:.1f}, reported total: {reported_total:.1f})"
+                    ),
+                })
 
         return issues
 
@@ -920,6 +957,16 @@ class DepartmentExtractor:
         cleaned = re.sub(r'[^\w\s&,-]', ' ', cleaned)  # Remove special chars except &,-
         cleaned = ' '.join(cleaned.split())  # Normalize spaces
 
+        # Rejoin words broken across a line-wrap with a hyphen, e.g. a source
+        # cell wrapped as "Devel-\nopment" becomes "Devel- opment" after the
+        # newline collapses to a space above. A hyphen immediately followed
+        # by whitespace can only be this line-wrap artifact - a genuine
+        # mid-word compound like "Co-Operative" never has a space after the
+        # hyphen, so it's untouched. Must run before the per-word title-case
+        # below, which would otherwise capitalize each fragment separately
+        # (e.g. "Devel-" + "Opment").
+        cleaned = re.sub(r'(\w+)-\s+(\w+)', r'\1\2', cleaned)
+
         # Title case with proper handling of acronyms
         words = cleaned.split()
         title_words = []
@@ -934,22 +981,19 @@ class DepartmentExtractor:
 
         return ' '.join(title_words)
 
-    def validate_department_data(self, data: List[Dict], total_row_issues: Optional[List[str]] = None) -> Dict:
+    def validate_department_data(self, data: List[Dict], total_row_issues: Optional[List[Dict]] = None) -> Dict:
         """
         Validate extracted department data using absorption rates, expenditure
         ratios, and (if provided) department-sum-vs-total-row cross-checks.
+
+        Every mismatch is classified as "known" (already root-caused as a
+        source-data error in KNOWN_SOURCE_ISSUES.csv for this year/quarter -
+        see Phase 1 of TODO.md) or "new" (needs investigation), so future
+        runs on new PDFs surface only what's actually unexplained.
         """
         total_row_issues = total_row_issues or []
 
-        validation_results = {
-            'total_records': len(data),
-            'counties_processed': len(set(d['county'] for d in data)),
-            'departments_found': len(set(d['department'] for d in data)),
-            'absorption_rate_mismatches': 0,
-            'expenditure_ratio_mismatches': 0,
-            'total_row_mismatches': len(total_row_issues),
-            'data_quality_issues': list(total_row_issues)
-        }
+        issues: List[Dict] = list(total_row_issues)
 
         for record in data:
             county = record['county']
@@ -972,11 +1016,19 @@ class DepartmentExtractor:
                     # an 85pp absolute difference).
                     tolerance = max(1.0, 0.02 * abs(reported_rate))
                     if abs(calculated_rate - reported_rate) > tolerance:
-                        validation_results['absorption_rate_mismatches'] += 1
-                        validation_results['data_quality_issues'].append(
-                            f"{county}-{dept}: {budget_type} absorption rate mismatch "
-                            f"(calculated: {calculated_rate:.1f}%, reported: {reported_rate:.1f}%)"
-                        )
+                        field = f'absorption_rate_{budget_type}'
+                        issues.append({
+                            'county': county,
+                            'department': dept,
+                            'field': field,
+                            'mismatch_type': 'absorption_rate',
+                            'calculated_or_summed': calculated_rate,
+                            'reported': reported_rate,
+                            'message': (
+                                f"{county}-{dept}: {budget_type} absorption rate mismatch "
+                                f"(calculated: {calculated_rate:.1f}%, reported: {reported_rate:.1f}%)"
+                            ),
+                        })
 
             # Validate expenditure to exchequer ratios
             for budget_type in ['rec', 'dev']:
@@ -991,13 +1043,41 @@ class DepartmentExtractor:
                     # the hundreds/thousands of percent for some counties).
                     tolerance = max(1.0, 0.02 * abs(reported_ratio))
                     if abs(calculated_ratio - reported_ratio) > tolerance:
-                        validation_results['expenditure_ratio_mismatches'] += 1
-                        validation_results['data_quality_issues'].append(
-                            f"{county}-{dept}: {budget_type} expenditure ratio mismatch "
-                            f"(calculated: {calculated_ratio:.1f}%, reported: {reported_ratio:.1f}%)"
-                        )
+                        field = f'expenditure_to_exchequer_{budget_type}'
+                        issues.append({
+                            'county': county,
+                            'department': dept,
+                            'field': field,
+                            'mismatch_type': 'expenditure_ratio',
+                            'calculated_or_summed': calculated_ratio,
+                            'reported': reported_ratio,
+                            'message': (
+                                f"{county}-{dept}: {budget_type} expenditure ratio mismatch "
+                                f"(calculated: {calculated_ratio:.1f}%, reported: {reported_ratio:.1f}%)"
+                            ),
+                        })
 
-        return validation_results
+        known_keys = _load_known_issue_keys(self.year, self.quarter)
+        known_issues, new_issues = [], []
+        for issue in issues:
+            key = (issue['county'].strip().lower(), issue['department'].strip(), issue['field'].strip())
+            (known_issues if key in known_keys else new_issues).append(issue)
+
+        absorption_rate_mismatches = sum(1 for i in issues if i['mismatch_type'] == 'absorption_rate')
+        expenditure_ratio_mismatches = sum(1 for i in issues if i['mismatch_type'] == 'expenditure_ratio')
+
+        return {
+            'total_records': len(data),
+            'counties_processed': len(set(d['county'] for d in data)),
+            'departments_found': len(set(d['department'] for d in data)),
+            'absorption_rate_mismatches': absorption_rate_mismatches,
+            'expenditure_ratio_mismatches': expenditure_ratio_mismatches,
+            'total_row_mismatches': len(total_row_issues),
+            'known_issue_count': len(known_issues),
+            'new_issue_count': len(new_issues),
+            'data_quality_issues': [i['message'] for i in issues],
+            'new_data_quality_issues': [i['message'] for i in new_issues],
+        }
 
     def extract_all_departments(self) -> pd.DataFrame:
         """
@@ -1041,10 +1121,12 @@ class DepartmentExtractor:
         logging.info(f"   Absorption rate mismatches: {validation_results['absorption_rate_mismatches']}")
         logging.info(f"   Expenditure ratio mismatches: {validation_results['expenditure_ratio_mismatches']}")
         logging.info(f"   Total row mismatches: {validation_results['total_row_mismatches']}")
+        logging.info(f"   Known issues (see KNOWN_SOURCE_ISSUES.csv): {validation_results['known_issue_count']}")
+        logging.info(f"   New issues (need investigation): {validation_results['new_issue_count']}")
 
-        if validation_results['data_quality_issues']:
-            logging.warning("Data quality issues found:")
-            for issue in validation_results['data_quality_issues'][:5]:  # Show first 5
+        if validation_results['new_data_quality_issues']:
+            logging.warning("New (unexplained) data quality issues found:")
+            for issue in validation_results['new_data_quality_issues'][:5]:  # Show first 5
                 logging.warning(f"   {issue}")
 
         return df

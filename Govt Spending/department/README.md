@@ -24,13 +24,15 @@ python department/extract_departments.py
 - Processes the 2020_21 Q3 county PDF
 - Extracts department tables for all 47 counties
 
-### Test County Identification
+### Run Tests
 ```bash
-python test_county_identification.py
+pytest department/ -m "not integration"   # fast, no real PDF needed (~1s)
+pytest department/ -m integration         # slower, needs the real 2020_21 Q3 PDF
 ```
-- TDD tests for county name extraction
-- Tests specific pages (38=baringo, 47=bomet, 249=muranga, 388=west pokot)
-- Debug toggles available
+- `test_county_identification.py` was deleted (2026-09-17): it tested
+  `extract_county_name()`/`COUNTY_PATTERNS`, which are dead code never
+  called from the actual extraction path (`find_department_tables()` uses
+  `detect_county_heading()` instead) — see `TODO.md`'s Resolved section.
 
 ### Audit All Counties
 ```bash
@@ -61,6 +63,5 @@ python debug_all_counties.py
 
 ## Debug Process
 
-1. Use test_county_identification.py for specific page debugging
-2. Enable DEBUG_COUNTY = True for detailed extraction traces
-3. Use debug_all_counties.py for comprehensive pattern analysis
+1. Enable DEBUG_COUNTY = True for detailed extraction traces
+2. Use debug_all_counties.py for comprehensive pattern analysis

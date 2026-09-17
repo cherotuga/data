@@ -5,11 +5,10 @@ Test Sequential County Detection - TDD Approach
 Test the new sequential county detection logic before running on full PDF.
 """
 
-import pdfplumber
-from pathlib import Path
+import pytest
 from extract_departments import DepartmentExtractor
 
-def test_county_government_pattern():
+def test_county_government_pattern(placeholder_pdf_path):
     """
     Test 1: Simple "County Government of X" pattern matching
 
@@ -21,10 +20,7 @@ def test_county_government_pattern():
 
     print("🧪 Test 1: County Government Pattern Matching")
 
-    pdf_file = "./2020_21/03/county/2020_21_03_county.pdf"
-    assert Path(pdf_file).exists(), f"Test PDF not found: {pdf_file}"
-
-    extractor = DepartmentExtractor(pdf_file, "2020_21", "03")
+    extractor = DepartmentExtractor(placeholder_pdf_path, "2020_21", "03")
 
     # Test cases: (text, font_size, expected_county)
     test_cases = [
@@ -63,7 +59,7 @@ def test_county_government_pattern():
 
     print("✅ Test 1 passed: Pattern matching works correctly\n")
 
-def test_sequential_state_persistence():
+def test_sequential_state_persistence(placeholder_pdf_path):
     """
     Test 2: County state should persist across pages
 
@@ -76,8 +72,7 @@ def test_sequential_state_persistence():
 
     print("🧪 Test 2: Sequential State Persistence")
 
-    pdf_file = "./2020_21/03/county/2020_21_03_county.pdf"
-    extractor = DepartmentExtractor(pdf_file, "2020_21", "03")
+    extractor = DepartmentExtractor(placeholder_pdf_path, "2020_21", "03")
 
     # Simulate sequential page processing
     mock_pages = [
@@ -108,7 +103,8 @@ def test_sequential_state_persistence():
 
     print("✅ Test 2 passed: Sequential state persistence works\n")
 
-def test_actual_pdf_sequential_processing():
+@pytest.mark.integration
+def test_actual_pdf_sequential_processing(real_pdf_path):
     """
     Test 3: Run sequential detection on actual PDF
 
@@ -121,8 +117,7 @@ def test_actual_pdf_sequential_processing():
 
     print("🧪 Test 3: Actual PDF Sequential Processing")
 
-    pdf_file = "./2020_21/03/county/2020_21_03_county.pdf"
-    extractor = DepartmentExtractor(pdf_file, "2020_21", "03")
+    extractor = DepartmentExtractor(real_pdf_path, "2020_21", "03")
 
     # Run the actual sequential detection
     print("   🔄 Running find_department_tables() with sequential logic...")
@@ -156,7 +151,7 @@ def test_actual_pdf_sequential_processing():
 
     print("✅ Test 3 passed: Sequential processing works on actual PDF\n")
 
-def test_no_false_positives():
+def test_no_false_positives(placeholder_pdf_path):
     """
     Test 4: Should NOT match non-county headings
 
@@ -168,8 +163,7 @@ def test_no_false_positives():
 
     print("🧪 Test 4: Reject False Positives")
 
-    pdf_file = "./2020_21/03/county/2020_21_03_county.pdf"
-    extractor = DepartmentExtractor(pdf_file, "2020_21", "03")
+    extractor = DepartmentExtractor(placeholder_pdf_path, "2020_21", "03")
 
     false_positive_cases = [
         ("Budget Performance by Department", 12),
@@ -191,20 +185,3 @@ def test_no_false_positives():
             assert result is None, f"Should not match '{text}'"
 
     print("✅ Test 4 passed: False positives correctly rejected\n")
-
-if __name__ == "__main__":
-    print("🧪 Running Sequential County Detection Tests (TDD)\n")
-
-    try:
-        test_county_government_pattern()
-        test_sequential_state_persistence()
-        test_no_false_positives()
-        test_actual_pdf_sequential_processing()
-
-        print("🏁 All tests passed! Sequential county detection is working correctly.")
-
-    except Exception as e:
-        print(f"❌ Test failed: {e}")
-        print("📋 This tells us what to fix in the implementation.")
-        import traceback
-        traceback.print_exc()

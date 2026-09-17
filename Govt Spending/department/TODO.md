@@ -1,6 +1,6 @@
 # Department Extraction - Status & Roadmap
 
-_Last updated: 2026-09-17_
+_Last updated: 2026-09-17 (Phase 2 closed)_
 
 ## Scope
 
@@ -87,22 +87,71 @@ PDF:
   gishu), 2 turkana total-row rounding-accumulation gaps, 1 trans nzoia
   duplicate-value row, 1 west pokot total-row-doesn't-match-its-own-rows
   error.
-- ⚠️ `test_county_identification.py` has 2 pre-existing failures
-  (`test_county_extraction_from_specific_pages`,
-  `test_actual_extraction_with_debug`) — both exercise
-  `extract_county_name()`, which is dead code: it's never called from
-  `find_department_tables()` (the only method actually wired into
-  extraction uses `detect_county_heading()` instead), and it references a
-  module-level `COUNTY_PATTERNS` name that isn't defined, so it can't even
-  run. Unrelated to the taita_taveta fix — confirmed pre-existing since
-  that method wasn't touched. Not fixed yet; low priority since the dead
-  code isn't on the extraction path. The other 6 tests in that file pass.
-- ❌ Test suite is mostly `__main__`-driven debug scripts with print
-  statements, not isolated pytest assertions (`test_clean_numeric.py` is the
-  first properly isolated test in this directory)
-- ❌ Full-pipeline tests still hit the live 400-page PDF directly (table
-  detection test alone takes ~3 minutes) — no fixture decoupling like OSR
-  has yet, beyond the one function pulled out for `test_clean_numeric.py`
+- ✅ **`test_county_identification.py` deleted (2026-09-17), not just left
+  failing.** Re-verified independently before deleting (user explicitly
+  asked for this rather than trusting this file's own prior claim):
+  (1) `grep -rn "extract_county_name"` across `Govt Spending/` showed zero
+  callers outside that test file; (2) `grep -rn "COUNTY_PATTERNS"` found
+  zero matches anywhere, including inside `extract_county_name()` itself
+  (the name it references at the old line 403); (3) actually running the
+  file reproduced `NameError: name 'COUNTY_PATTERNS' is not defined` in
+  exactly the 2 tests already flagged here as pre-existing failures. The
+  other 6 "passing" tests in that file passed vacuously — zero `assert`
+  statements (pure prints) or empty TODO-stub placeholders. Dead code,
+  confirmed three independent ways, then removed.
+- ✅ **Test suite converted to real, decoupled pytest tests (Phase 2,
+  2026-09-17).** All `department/*.py` test files now use real `assert`s
+  (no more `return True`/`return False`, which pytest doesn't fail on) and
+  a shared `conftest.py` (`placeholder_pdf_path` / `real_pdf_path`
+  fixtures, same fix OSR applied in
+  `revenue-extraction/test_extract_revenue.py`, commit `b4eee89`) so tests
+  that only exercise pure logic on synthetic data don't need the real
+  ~400-page PDF corpus at all. `pytest.ini` registers an `integration`
+  marker for the tests that do need it, so
+  `pytest department/ -m "not integration"` runs in ~5s and
+  `pytest department/ -m integration` (real PDF, ~10 min total) is a
+  separate, explicit pass. `test_process_department_debug.py` and
+  `test_department_extraction.py`'s investigative/debug-only functions
+  (`debug_show_all_detected_tables`, `debug_merge_effectiveness`,
+  `test_consecutive_page_hypothesis`) were deleted as superseded — their
+  conclusions are implemented in `find_department_tables()` and covered by
+  `test_department_table_detection`'s 47-unique/0-duplicate assertions.
+- ✅ **New bug found and fixed this pass: department-name hyphenation
+  corruption (2026-09-17).** `clean_department_name()`'s whitespace
+  collapse turned a line-wrapped cell's embedded newline (e.g. `"Devel-
+  \nopment"`, already merged into one string by pdfplumber) into a plain
+  space, and nothing rejoined the hyphen before the per-word `.title()`
+  step title-cased both fragments separately — e.g. `"Lands, Housing &
+  Urban Devel- Opment"` instead of `"...Development"`. Affected **177 of
+  678 records (26%)** in the pre-fix `test_department_data.csv`. Fix: one
+  regex before the title-case step,
+  `re.sub(r'(\w+)-\s+(\w+)', r'\1\2', cleaned)` — a hyphen immediately
+  followed by whitespace can only be this artifact, since a genuine
+  mid-word compound like "Co-Operative" never has a space after the
+  hyphen. Verified against all 177 real corrupted names plus the
+  "Co-Operative" negative case. `test_department_data.csv` and the 6
+  affected rows in `KNOWN_SOURCE_ISSUES.csv` (`department` values, e.g.
+  "Trade, Tourism and Enter- Prise" → "Trade, Tourism and Enterprise") were
+  regenerated/corrected accordingly. Regression-covered in
+  `test_department_data_structure.py`'s Test 5.
+- ✅ **`KNOWN_SOURCE_ISSUES.csv` wired into validation output (2026-09-17).**
+  Added `year`/`quarter` columns (backfilled `2020_21`/`03` for all 64
+  existing rows — quote quarter as `03`, not `3`, when editing this file by
+  hand or via pandas without `dtype=str`, or the leading zero silently gets
+  dropped on the next read/write round-trip). `validate_totals()` and
+  `validate_department_data()` now build structured issue records
+  (`county`, `department`, `field`, `mismatch_type`, `calculated_or_summed`,
+  `reported`) instead of only formatted strings, and classify each one as
+  known (matches a `(year, quarter, county, department, field)` row in the
+  CSV) or new. `validate_department_data()`'s returned dict now also
+  exposes `known_issue_count`, `new_issue_count`, and
+  `new_data_quality_issues` (just the unexplained ones — what Phase 3/4
+  rollout should actually look at) alongside the existing
+  `data_quality_issues` (all of them). Re-running extraction on the
+  2020_21 Q3 baseline confirms exactly `64 known / 0 new` — i.e. every
+  mismatch Phase 1 root-caused is still recognized as known, and nothing
+  new has regressed in. Regression-covered in
+  `test_validate_department_data.py`.
 - ✅ Path/cwd inconsistency fixed 2026-09-16: all scripts and the README now
   assume cwd = `Govt Spending/`
 - ⚠️ 0 of 46 PDFs beyond 2020_21 Q3 have been tried — cross-year format drift
@@ -115,8 +164,13 @@ Going forward: don't mark something verified unless the specific assertion
 that checks it actually executed and passed — a script printing "PASSED" for
 an earlier line doesn't mean a later assertion in the same function ran.
 
-Everything in `department/` is currently **untracked in git** (not yet
-committed).
+`extract_departments.py`, `test_sequential_county.py`, and
+`test_validate_department_data.py` are already tracked/modified in git (from
+the Phase 1 commit `ae945ca`); `conftest.py`, `pytest.ini`, and
+`test_department_data_structure.py` are new/untracked. Not "everything
+untracked" as this file previously claimed. Nothing from this session has
+been committed yet — that's a decision being surfaced to the user, not made
+here (see Phase 6).
 
 ---
 
@@ -150,18 +204,25 @@ committed).
    marking Phase 1 "done" unilaterally here since that call was made
    deliberately and should be revisited on purpose, not by drift.
 
-### Phase 2 — Build a real regression suite
-- Convert debug/`__main__` scripts into pytest tests with real assertions
-- Decouple fixtures from the live PDF corpus (like OSR's
+### Phase 2 — Build a real regression suite ✅ closed 2026-09-17
+- ✅ Convert debug/`__main__` scripts into pytest tests with real assertions
+  — done across all 5 test files (see Current Status above)
+- ✅ Decouple fixtures from the live PDF corpus (like OSR's
   "Decouple OSR test fixtures from the real PDF corpus") so tests run fast
-  and deterministically
-- Implement TDD Tests 2–6 below, which currently only exist as descriptions
-- Wire `KNOWN_SOURCE_ISSUES.csv` into the validation/diagnostic output so a
+  and deterministically — `conftest.py` + `pytest.ini`, `not integration`
+  subset runs in ~5s
+- ✅ Implement TDD Tests 2–6 below — done in
+  `test_department_data_structure.py`, 12/12 passing (11 fast + 1
+  integration, see TDD Test Plan below)
+- ✅ Wire `KNOWN_SOURCE_ISSUES.csv` into the validation/diagnostic output so a
   future run distinguishes "known, already-explained source error" from
-  "new, needs investigation." Worth doing before Phase 3/4: on this one
-  PDF, real code bugs were rare (3) versus confirmed source-document noise
-  (64 items across 7 counties) — that ratio means treating every validator
-  flag as "go investigate" won't scale to 46 PDFs.
+  "new, needs investigation." Confirmed `64 known / 0 new` on the 2020_21 Q3
+  baseline (see Current Status above).
+
+Final verification for this phase:
+`pytest department/ -m "not integration"` → all fast tests green, zero
+collection errors; `pytest department/ -m integration` → all integration
+tests green against the real 2020_21 Q3 PDF.
 
 ### Phase 3 — Sample and diagnose format drift across years
 - Manually check one PDF per "era" (e.g. 2013_14, 2016_17, 2019_20, 2022_23,
@@ -186,23 +247,33 @@ committed).
   this rewrite happened is that the previous version had gone stale
 
 ### Phase 6 — Commit
-`department/` is untracked. Commit once Phase 1–2 land so history starts
-from a correct, tested baseline rather than debug-script state.
+Phase 1 already landed in commit `ae945ca`. Phase 2 work (this session) is
+uncommitted — surfaced to the user rather than committed unilaterally, per
+this file's own original intent that history should start from a correct,
+tested baseline rather than debug-script state.
 
 ---
 
-## TDD Test Plan (Tests 2–6, not yet implemented)
+## TDD Test Plan (Tests 2–6, implemented 2026-09-17)
 
-### 🔄 Test 2: `test_department_data_structure()`
-Validate structure using known CSV data as ground truth: 11 columns
-(department + 10 data columns), department names in first column, numeric
-budget data in the rest, Rec/Dev subheader structure present, no header-row
-contamination.
+All 5 tests now live in `test_department_data_structure.py` — 12/12 passing
+(11 in the fast `not integration` run, 1 integration test against the real
+PDF, 100s).
 
-### 🔄 Test 3: `test_column_mapping()`
-Verify extracted data maps to correct column names: budget/exchequer/
-expenditure Rec/Dev columns, absorption rate columns in 0–200% range,
-expenditure-to-exchequer ratios reasonable.
+### ✅ Test 2: `test_department_data_structure()`
+Validates the 14-column structure against `test_department_data.csv` as
+ground truth: department names present and non-contaminated (no literal
+"Department" header leaking through, no blank/whitespace-only names),
+Rec/Dev pairing present for every metric, numeric dtypes on all data
+columns.
+
+### ✅ Test 3: `test_column_mapping()`
+Verifies the exact expected column list, plus range checks. Deviated from
+this section's original "0–200%" absorption-rate spec: Phase 1 root-caused
+confirmed-genuine values as high as 5785.4% (see `KNOWN_SOURCE_ISSUES.csv`),
+so a hard 200% cap would fail against data already confirmed correct.
+Implemented as "positive, no upper cap" instead, plus a finite/non-negative
+check on expenditure-to-exchequer ratios.
 ```python
 expected_columns = [
     'county', 'year', 'quarter', 'department',
@@ -212,28 +283,50 @@ expected_columns = [
 ]
 ```
 
-### 🔄 Test 4: `test_dual_validation()`
-Validate using both absorption rates AND exchequer-to-expenditure ratios,
-±1% tolerance, across all 47 counties. Example (Baringo County Assembly):
-budget_rec=687.93, expenditure_rec=459.45 → absorption ≈ 66.8%;
-exchequer_rec=475.72 → ratio ≈ 96.6%.
+### ✅ Test 4: `test_dual_validation()`
+Two tests: `test_dual_validation_baringo_county_assembly_example` reproduces
+this section's own literal worked example (budget_rec=687.93,
+expenditure_rec=459.45 → absorption ≈ 66.8%; exchequer_rec=475.72 → ratio
+≈ 96.6%) and confirms `validate_department_data()` reports zero mismatches
+on it. `test_dual_validation_across_real_data` runs the same validation
+across the full real 677-record dataset and asserts `new_issue_count == 0`
+— every mismatch present is already accounted for in
+`KNOWN_SOURCE_ISSUES.csv`.
 
-### 🔄 Test 5: `test_multi_row_department_merging()`
-Department names spanning multiple rows should merge correctly, e.g.
-"Governor/County Executive" + "Services" → "Governor/County Executive
-Services"; "Lands, Housing & Urban Devel-" + "opment" → "Lands, Housing &
-Urban Development". Numeric data must not be lost or corrupted during
-merging.
+### ✅ Test 5: `test_multi_row_department_merging()`
+Parametrized regression test using 6 real hyphen-corrupted department names
+pulled from this corpus (not invented), e.g. `"Lands, Housing & Urban
+Devel- Opment"` → `"Lands, Housing & Urban Development"`, confirming
+`clean_department_name()`'s dehyphenation fix (see Current Status above).
+Plus a negative case confirming a genuine mid-word compound
+("Co-Operative") survives unchanged.
 
-### 🔄 Test 6: `test_integration_47_counties()`
-End-to-end: process a complete PDF, get all 47 counties with valid data, at
-least 8 departments per county, consolidated CSV output with expected
-structure, within reasonable time.
+### ✅ Test 6: `test_integration_47_counties()`
+`@pytest.mark.integration`, real PDF: runs `extract_all_departments()`
+end-to-end, asserts 47 unique counties, the exact 14-column structure, and
+≥8 departments per county (empirically verified minimum on this PDF is 9,
+at laikipia). Passes in ~100s.
 
 ---
 
 ## Resolved
 
+- **TDD Tests 2–6 implemented (2026-09-17)**: see TDD Test Plan above and
+  `test_department_data_structure.py`. 12/12 passing.
+- **`KNOWN_SOURCE_ISSUES.csv` wired into validation output (2026-09-17)**:
+  see Current Status above. `validate_department_data()` now classifies
+  mismatches as known/new; confirmed `64 known / 0 new` on the 2020_21 Q3
+  baseline.
+- **Department-name hyphenation corruption (2026-09-17)**: see Current
+  Status above. Affected 177/678 records (26%); fixed via one regex in
+  `clean_department_name()`; `test_department_data.csv` and
+  `KNOWN_SOURCE_ISSUES.csv` regenerated/corrected.
+- **Test suite converted to real pytest tests, dead code removed
+  (2026-09-17)**: see Current Status above. `test_county_identification.py`
+  deleted (verified dead code); `return True/False` patterns replaced with
+  real `assert`s across `test_department_extraction.py` and
+  `test_process_department_debug.py`; fixtures decoupled from the real PDF
+  via new `conftest.py`/`pytest.ini`.
 - **taita_taveta county-heading detection bug (2026-09-17)**: see Current
   Status above and Phase 1 item 6. Source PDF's own heading for section
   3.40 genuinely omits the word "County" ("Government of Taita Taveta"
