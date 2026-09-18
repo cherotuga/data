@@ -1,6 +1,6 @@
 # Department Extraction - Status & Roadmap
 
-_Last updated: 2026-09-17 (Phase 4 in progress — 4a fixed, scope corrected)_
+_Last updated: 2026-09-17 (Phase 4 in progress — 4a and 4a-2 fixed, misattribution theory investigated and disproven, cross-PDF regression tripwire added)_
 
 ## Scope
 
@@ -196,10 +196,10 @@ no backing evidence is exactly how the 2014_15 scope claim went wrong).
 - [x] `taita_taveta` county heading not detected (source PDF omits "County") — fixed 2026-09-17 (Phase 1 item 6, Resolved)
 - [x] Department-name hyphenation corruption from line-wrapped cells — fixed 2026-09-17 (Resolved)
 - [x] `is_department_table_header()` substring checks broken by in-cell newlines (e.g. "Exchequer\nIssues") — fixed 2026-09-17 (Phase 4a) — recovered 1 county in 2022_23 Q1, 4 in 2024_25 Q1
+- [x] `is_department_table_header()` substring checks broken by mid-word hyphen line-wraps (e.g. "Expen-\nditure", "Absorp-\ntion") — fixed 2026-09-17 (Phase 4, see "4a-2" below) — recovered 1 more county in 2022_23 Q1 (44→45/47) and 2 more in 2024_25 Q1 (45→47/47, full coverage)
 
 ### Open
-- [ ] Marsabit-style header text with an inserted word ("Budget **Estimates** Allocation") breaks exact substring match — found 2026-09-17 (Phase 3, 2022_23 era)
-- [ ] `current_county` tracking in `find_department_tables()` has no page-distance limit — a county's table can silently get attributed to the *next* county if that county's heading appears before the table does — found 2026-09-17 (Phase 4, "New bug found while verifying 4a"). Corrupts data silently, not just misses it — likely highest priority open item.
+- [ ] Marsabit-style header text with an inserted word ("Budget **Estimates** Allocation") breaks the `'budget allocation'` exact-substring check — found 2026-09-17 (Phase 3, 2022_23 era). No longer blocking Marsabit's detection in practice (the 4a-2 dehyphenation fix independently pushed it over the 5/6-pattern threshold via its other columns), but the underlying substring-match fragility is still unfixed and could resurface elsewhere.
 - [ ] Units mismatch: 2024_25 headers read "(Kshs.)" (plain shillings) vs "(Kshs. Million)" elsewhere; no scaling logic exists at all currently — found 2026-09-17 (Phase 3, Phase 4b)
 - [ ] 2016_17-era county heading uses a table-caption pattern (`"Table 3.3: Baringo County, ..."`), not `"County Government of X"` — no second detection path exists yet — found 2026-09-17 (Phase 3, Phase 4c). 4 counties (Elgeyo-Marakwet, Garissa, Kwale, Mandera) didn't match even the exploratory caption-pattern scan — cause not yet identified.
 - [ ] 2019_20-era: programme/sub-programme tables (4-column) get misclassified as department tables (11-column), plus county names aren't reliably co-located with the real table at all — found 2026-09-17 (Phase 3, Phase 4d)
@@ -553,48 +553,106 @@ re-ran both previously-sampled eras:
 - 2024_25 Q1: 41/47 → **45/47** counties (642 → 702 records). Recovered 4
   counties.
 
-**New bug found while verifying 4a: heading-to-table page-gap
-misattribution (found 2026-09-17, not yet fixed).** The 3 counties still
-missing from 2022_23 (marsabit, tana_river, wajir) and 2 from 2024_25
-(kiambu, laikipia) are **not** all the same failure as the ones the
-whitespace fix addressed. Root-caused via direct page inspection:
-- **marsabit**: different bug, not a whitespace issue — header literally
-  reads "Budget **Estimates** Allocation" (extra inserted word breaks the
-  `'budget allocation'` substring check). Already noted in Phase 3.
-- **tana_river / wajir (2022_23)**: `find_department_tables()`
-  (extract_departments.py:747) tracks `current_county` as "last heading
-  seen anywhere on any prior page," with no distance limit. In this PDF,
-  a county's own department table can appear **several pages after** its
-  section heading (interleaved with OSR/revenue tables, figures, and
-  narrative prose) — e.g. Tana River's heading is at page 427, but its
-  actual 11-column department table isn't until page 434. If a
-  *subsequent* county's heading appears anywhere in that gap — here,
-  Tharaka Nithi's heading at page 430 — `current_county` silently flips
-  before the real table is reached, so **Tana River's table gets
-  attributed to Tharaka Nithi instead of dropped**. Confirmed identically
-  for Wajir (heading page 495, its own table page 504, West Pokot's
-  heading intervenes at page 498, table misattributed to West Pokot).
-  This means the "44/47" and "45/47" counts above likely include a few
-  counties silently carrying an extra, wrongly-attributed table merged in
-  with their own — not just missing counties, corrupted-by-omission ones
-  too. Not yet checked in 2024_25 whether kiambu/laikipia are the same
-  page-gap class (heading pages found — kiambu: 3 [likely a false-positive
-  TOC/early match] and 190; laikipia: 3 and 280 — but the intervening
-  heading and true table page weren't traced the way tana_river/wajir
-  were).
-- This is a **different, harder bug** than 4a's — not a substring-matching
-  tolerance fix, but a structural flaw in how table-to-county association
-  works. A fix needs to associate a table with the heading whose page is
-  *closest* (or use a bounded lookback window), and — more importantly —
-  detect when a table was skipped for a county entirely (heading seen, no
-  table found before the next heading) rather than silently letting the
-  next county absorb it. Likely also explains part of 2019_20's Phase 3
-  chaos (nyandarua fill-forward bleeding into unrelated counties was the
-  same "no page-gap limit" root cause, just worse because that era's
-  co-location is unreliable to begin with). Deferred — not fixed in this
-  pass; flagging as the next concrete Phase 4 task, likely higher priority
-  than 4c/4d below since it silently corrupts already-passing counties'
-  data, not just misses new ones.
+**Bug initially suspected while verifying 4a — heading-to-table page-gap
+misattribution — investigated 2026-09-17 and disproven for these cases.**
+The 3 counties still missing from 2022_23 (marsabit, tana_river, wajir) and
+2 from 2024_25 (kiambu, laikipia) were initially hypothesized to be a
+`current_county`-tracking bug: `find_department_tables()`
+(extract_departments.py:747) tracks `current_county` as "last heading seen
+anywhere on any prior page," with no distance limit, so if a *subsequent*
+county's heading appears in the gap between one county's heading and its
+own (much later) table, the table could in principle get silently
+attributed to the wrong county instead of the right one.
+
+**Direct page-content verification (not just re-running the extractor)
+shows this is not what's happening for any of these 5 counties**, in
+either PDF:
+- **2022_23 tana_river/tharaka_nithi**: the table at pages 435-436 (the one
+  hypothesized to be Tana River's, stolen by Tharaka Nithi) is genuinely
+  Tharaka Nithi's own table — its own figure caption on page 435 literally
+  reads "Tharaka Nithi County, Operations and Maintenance Expenditure," and
+  the narrative section numbering (3.42.3) confirms it. Tana River's own
+  section (pages 428-434, heading "3.41 County Government of Tana River")
+  contains only revenue/exchequer/public-funds tables — no 11-column
+  department table candidate at all, not even one that fails the header
+  check. Same finding for **wajir/west_pokot**: page 505's table caption
+  literally reads "Table 3-222: West Pokot County, Budget Allocation and
+  Absorption Rate by Department" — genuinely West Pokot's, not stolen from
+  Wajir, whose own section (pages 496-504) has no department-table
+  candidate either.
+- Scanned all 44 correctly-attributed tables in the 2022_23 PDF against
+  page-local county name mentions (captions/narrative) as an independent
+  ground truth: zero real mismatches (2 initial hits were false positives
+  from a prior-page text-bleed artifact in the check script itself, not
+  the extractor).
+- **2024_25 kiambu/laikipia**: even more conclusively rules out
+  misattribution — there is **no intervening county heading at all**
+  between kiambu's heading (page 191) and the next county's (kilifi, page
+  202), or between laikipia's (page 281) and lamu's (page 295). A table
+  can't get "stolen" by a heading that never appears in the gap. Instead, a
+  genuine 11-column department table candidate exists in both gaps (Kiambu
+  page 197, Laikipia page 287) and was being rejected by
+  `is_department_table_header()` for an unrelated reason — see the
+  dehyphenation fix below ("4a-2").
+
+**Conclusion: tana_river and wajir (both PDFs sampled) genuinely have no
+department-level table in the source document this quarter** — a
+data-availability gap in the same class as 2013_14/2014_15 Q1's scope
+question, not an extraction bug. Nothing to fix in code for these two;
+worth a future per-PDF scope note if the pattern holds across other
+quarters. The `current_county`-has-no-page-distance-limit code path is
+still a latent structural risk worth hardening eventually (a future PDF
+layout could trigger it for real), but it is **not** the cause of any bug
+observed so far and is downgraded from "next priority" accordingly.
+
+**4a-2. Header dehyphenation fix (2026-09-17) — this is what actually
+explains kiambu/laikipia (and, as a side effect, most of marsabit's
+issue).** Real cause: `is_department_table_header()`'s whitespace
+normalization (4a) collapses newlines to spaces but does nothing about a
+header that wraps *mid-word* with a hyphen, e.g. Kiambu's own header (page
+197) reads `"Expen-\nditure to\nExchequer\nIssues (%)"` and
+`"Absorp-\ntion rate\n(%)"` — after 4a's whitespace collapse these become
+`"expen- diture to exchequer issues"` and `"absorp- tion rate"`, still two
+unmatched fragments, breaking the `'expenditure to exchequer'` and
+`'absorption'` substring checks. This is the identical artifact already
+fixed once for department *names* in `clean_department_name()` (see
+Resolved) — a hyphen immediately followed by whitespace is always a
+line-wrap artifact, never a genuine compound (which never has a space after
+the hyphen) — just hitting a second function. Fix: extracted the
+dehyphenation regex into a shared module-level `dehyphenate()` function (no
+longer duplicated inline in `clean_department_name()`) and applied it in
+`is_department_table_header()`'s header-text normalization too. Verified:
+`pytest department/ -m "not integration"` 36/36 green (2 new regression
+tests added, real header rows pulled from Samburu (whitespace-wrap, 4a) and
+Kiambu (hyphen-wrap, 4a-2)); full re-run recovers 1 more county in 2022_23
+Q1 (44→45/47 — marsabit, via its other columns crossing the 5/6-pattern
+threshold even without fixing its own separate inserted-word issue) and 2
+more in 2024_25 Q1 (45→47/47 — **full coverage**, kiambu and laikipia both
+recovered). Only tana_river and wajir remain missing in 2022_23 (confirmed
+above to be a genuine no-table-in-source scope gap, not a code bug).
+
+**4a-3. Cross-PDF regression tripwire (2026-09-17) — answers "how do we know
+bug-hunting across eras doesn't quietly regress a PDF we already fixed."**
+Before this, only the 2020_21 Q3 baseline had a pinned integration assertion
+(`test_integration_47_counties`); the improved 2022_23/2024_25 counts from
+4a/4a-2 existed only as prose above, not as anything pytest checked. A future
+fix aimed at, say, 4c's caption-heading problem could have silently dropped
+2024_25 back below 47/47 and nothing would have caught it short of manually
+rerunning that specific PDF. Added `test_department_regression.py`: a
+`@pytest.mark.integration` test parametrized over
+`REGRESSION_BASELINES = [(year, quarter, min_counties, min_records), ...]`,
+currently covering the three PDFs already brought to a known-good state this
+phase (2020_21/03, 2022_23/01, 2024_25/01). These are floors, not exact pins
+— landing above is fine, landing below fails the suite. Verified passing
+2026-09-17: `pytest department/test_department_regression.py -m integration -v`
+→ all 3 green (`2020_21-03-47-677`, `2022_23-01-45-651`, `2024_25-01-47-728`,
+352s). Rule going forward: whenever a fix improves a PDF already in this
+list, bump its floor upward (only after re-verifying the new count, never
+just to make a test pass); whenever a fix touches a *new* PDF for the first
+time, add it as a new row once its current count is confirmed. Also added
+`test_dehyphenate.py` (9 cases, fast) as direct unit coverage for the new
+`dehyphenate()` helper itself, addressing the same "are new functions
+tested" gap at the function level rather than only the corpus level.
 
 **4b. Units normalization (2024_25 "Kshs." vs "Kshs. Million") — not yet
 implemented.** Confirmed via grep: no unit-scaling logic exists anywhere in

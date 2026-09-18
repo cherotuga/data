@@ -151,6 +151,24 @@ def clean_numeric(val) -> Optional[float]:
         return None
 
 
+def dehyphenate(text: str) -> str:
+    """
+    Rejoin words broken across a source PDF line-wrap with a hyphen, e.g. a
+    cell wrapped as "Devel-\nopment" or "Expen-\nditure" reads as
+    "Devel- opment" / "Expen- diture" once whitespace is collapsed to single
+    spaces. A hyphen immediately followed by whitespace can only be this
+    line-wrap artifact - a genuine mid-word compound like "Co-Operative"
+    never has a space after the hyphen, so it's left untouched. Must run
+    before any per-word processing (title-casing, substring matching) that
+    would otherwise treat the two fragments as separate words. Originally
+    fixed only in clean_department_name() (department-name corruption,
+    TODO.md Phase 4); the identical artifact also breaks
+    is_department_table_header()'s exact-substring header matching (e.g.
+    "Absorp-\ntion rate" failing the 'absorption' check) - see TODO.md.
+    """
+    return re.sub(r'(\w+)-\s+(\w+)', r'\1\2', text)
+
+
 class DepartmentExtractor:
     """Extracts Department budget tables from county budget PDFs"""
 
@@ -197,11 +215,14 @@ class DepartmentExtractor:
         # "Exchequer Issues\n(Kshs. Million)"), which would otherwise break the
         # exact-substring checks below even though the phrase is genuinely present.
         # Confirmed on 2022_23 (Samburu) and 2024_25 (Baringo, and generally) - see
-        # Phase 3 in TODO.md.
+        # Phase 3 in TODO.md. Also dehyphenate: some headers wrap mid-word with a
+        # hyphen (e.g. "Expen-\nditure to\nExchequer\nIssues (%)", "Absorp-\ntion
+        # rate (%)" - confirmed on 2024_25 Kiambu/Laikipia), which otherwise splits
+        # "expenditure"/"absorption" into two unmatched fragments - see dehyphenate().
         header_text = ""
         for row in table[:3]:  # Only examine potential header rows
             if row and self.is_likely_header_row(row):
-                row_text = ' '.join([re.sub(r'\s+', ' ', str(cell)).strip().lower() if cell else '' for cell in row])
+                row_text = ' '.join([dehyphenate(re.sub(r'\s+', ' ', str(cell)).strip().lower()) if cell else '' for cell in row])
                 header_text += " " + row_text
 
         # Step 3: Look for EXACT column header patterns (covering all columns)
@@ -964,15 +985,11 @@ class DepartmentExtractor:
         cleaned = re.sub(r'[^\w\s&,-]', ' ', cleaned)  # Remove special chars except &,-
         cleaned = ' '.join(cleaned.split())  # Normalize spaces
 
-        # Rejoin words broken across a line-wrap with a hyphen, e.g. a source
-        # cell wrapped as "Devel-\nopment" becomes "Devel- opment" after the
-        # newline collapses to a space above. A hyphen immediately followed
-        # by whitespace can only be this line-wrap artifact - a genuine
-        # mid-word compound like "Co-Operative" never has a space after the
-        # hyphen, so it's untouched. Must run before the per-word title-case
+        # Rejoin words broken across a line-wrap with a hyphen (e.g. "Devel-
+        # opment" -> "Development"). Must run before the per-word title-case
         # below, which would otherwise capitalize each fragment separately
-        # (e.g. "Devel-" + "Opment").
-        cleaned = re.sub(r'(\w+)-\s+(\w+)', r'\1\2', cleaned)
+        # (e.g. "Devel-" + "Opment"). See dehyphenate().
+        cleaned = dehyphenate(cleaned)
 
         # Title case with proper handling of acronyms
         words = cleaned.split()

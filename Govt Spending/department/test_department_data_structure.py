@@ -150,6 +150,37 @@ def test_multi_row_merging_preserves_genuine_hyphenated_compounds(placeholder_pd
     ) == "Agriculture, Livestock, Fisheries and Co-Operative Development"
 
 
+# --- is_department_table_header(): whitespace/hyphenation-tolerant matching -
+
+# Real header rows pulled from the corpus (not invented) - see TODO.md Phase 4
+# Bug Tracker. Samburu (2022_23 Q1, page 399): a line-wrap puts a newline
+# *between* "Exchequer" and "Issues" with no space, breaking the
+# 'exchequer issues' substring check until whitespace got normalized (4a).
+SAMBURU_WHITESPACE_WRAPPED_HEADER = [
+    ['Department', 'Budget Allocation\n(Kshs.Million)', None,
+     'Exchequer\nIssues (Kshs.\nMillion)', None, 'Expenditure\n(Kshs.Million)', None,
+     'Expenditure\nto Exchequer\nIssues (%)', None, 'Absorption\nrate (%)', None],
+    [None, 'Rec', 'Dev', 'Rec', 'Dev', 'Rec', 'Dev', 'Rec', 'Dev', 'Rec', 'Dev'],
+]
+
+# Kiambu (2024_25 Q1, page 197): the header wraps mid-word with a hyphen
+# ("Expen-\nditure to\nExchequer\nIssues (%)", "Absorp-\ntion rate (%)"),
+# which whitespace-normalizing alone turns into "expen- diture" / "absorp-
+# tion" - still two unmatched fragments - until dehyphenate() rejoins them.
+KIAMBU_HYPHEN_WRAPPED_HEADER = [
+    ['Department', 'Budget Allocation\n(Kshs.)', None, 'Exchequer Issues\n(Kshs. )', None,
+     'Expenditure\n(Kshs.)', None, 'Expen-\nditure to\nExchequer\nIssues (%)', None,
+     'Absorp-\ntion rate\n(%)', None],
+    [None, 'Rec', 'Dev', 'Rec', 'Dev', 'Rec', 'Dev', 'Rec', 'Dev', 'Rec', 'Dev'],
+]
+
+
+@pytest.mark.parametrize("table", [SAMBURU_WHITESPACE_WRAPPED_HEADER, KIAMBU_HYPHEN_WRAPPED_HEADER])
+def test_is_department_table_header_tolerates_wrapped_headers(placeholder_pdf_path, table):
+    extractor = make_extractor(placeholder_pdf_path)
+    assert extractor.is_department_table_header(table)
+
+
 # --- Test 6: test_integration_47_counties ------------------------------------
 
 @pytest.mark.integration
