@@ -684,10 +684,11 @@ easier eras.
   this rewrite happened is that the previous version had gone stale
 
 ### Phase 6 — Commit
-Phase 1 already landed in commit `ae945ca`. Phase 2 work (this session) is
-uncommitted — surfaced to the user rather than committed unilaterally, per
-this file's own original intent that history should start from a correct,
-tested baseline rather than debug-script state.
+Phase 1 landed in `ae945ca`, Phase 2 in `a333f17`, Phase 3 diagnosis in
+`a329956`, and the 2014_15 scope fix + bug tracker in `2341e48`. Phase 4a
+(whitespace/hyphen header-matching fix, regression tripwire) landed in
+`9176ad8` — verified against the fast suite (45/45) and all 3 regression
+baselines (47/677, 45/651, 47/728) immediately before committing.
 
 ---
 
