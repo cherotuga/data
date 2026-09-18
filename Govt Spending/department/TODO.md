@@ -1,6 +1,6 @@
 # Department Extraction - Status & Roadmap
 
-_Last updated: 2026-09-17 (Phase 4 in progress — 4a and 4a-2 fixed, misattribution theory investigated and disproven, cross-PDF regression tripwire added)_
+_Last updated: 2026-09-18 (Phase 4 in progress — 4a, 4a-2, and 4b fixed, misattribution theory investigated and disproven, cross-PDF regression tripwire added)_
 
 ## Scope
 
@@ -197,10 +197,11 @@ no backing evidence is exactly how the 2014_15 scope claim went wrong).
 - [x] Department-name hyphenation corruption from line-wrapped cells — fixed 2026-09-17 (Resolved)
 - [x] `is_department_table_header()` substring checks broken by in-cell newlines (e.g. "Exchequer\nIssues") — fixed 2026-09-17 (Phase 4a) — recovered 1 county in 2022_23 Q1, 4 in 2024_25 Q1
 - [x] `is_department_table_header()` substring checks broken by mid-word hyphen line-wraps (e.g. "Expen-\nditure", "Absorp-\ntion") — fixed 2026-09-17 (Phase 4, see "4a-2" below) — recovered 1 more county in 2022_23 Q1 (44→45/47) and 2 more in 2024_25 Q1 (45→47/47, full coverage)
+- [x] Units mismatch: 2024_25 headers read "(Kshs.)" (plain shillings) vs "(Kshs. Million)" elsewhere, no scaling logic existed — fixed 2026-09-18 (Phase 4b, see below)
 
 ### Open
 - [ ] Marsabit-style header text with an inserted word ("Budget **Estimates** Allocation") breaks the `'budget allocation'` exact-substring check — found 2026-09-17 (Phase 3, 2022_23 era). No longer blocking Marsabit's detection in practice (the 4a-2 dehyphenation fix independently pushed it over the 5/6-pattern threshold via its other columns), but the underlying substring-match fragility is still unfixed and could resurface elsewhere.
-- [ ] Units mismatch: 2024_25 headers read "(Kshs.)" (plain shillings) vs "(Kshs. Million)" elsewhere; no scaling logic exists at all currently — found 2026-09-17 (Phase 3, Phase 4b)
+- [ ] bungoma (2024_25 Q1): 5 of 6 monetary total-row fields mismatch by ~3.6% — found 2026-09-18 while verifying Phase 4b, confirmed scale-invariant (not a unit-scaling artifact), not yet root-caused
 - [ ] 2016_17-era county heading uses a table-caption pattern (`"Table 3.3: Baringo County, ..."`), not `"County Government of X"` — no second detection path exists yet — found 2026-09-17 (Phase 3, Phase 4c). 4 counties (Elgeyo-Marakwet, Garissa, Kwale, Mandera) didn't match even the exploratory caption-pattern scan — cause not yet identified.
 - [ ] 2019_20-era: programme/sub-programme tables (4-column) get misclassified as department tables (11-column), plus county names aren't reliably co-located with the real table at all — found 2026-09-17 (Phase 3, Phase 4d)
 - [ ] 2015_16-era: same broken-attribution symptom as 2019_20 (`Counties: 1`, everything "Unknown"), but not yet confirmed which specific heading pattern (or lack of one) causes it — found 2026-09-17 (Phase 4 scope check)
@@ -654,12 +655,52 @@ time, add it as a new row once its current count is confirmed. Also added
 `dehyphenate()` helper itself, addressing the same "are new functions
 tested" gap at the function level rather than only the corpus level.
 
-**4b. Units normalization (2024_25 "Kshs." vs "Kshs. Million") — not yet
-implemented.** Confirmed via grep: no unit-scaling logic exists anywhere in
-`extract_departments.py` — the docstring just assumes millions everywhere.
-Need to detect the actual unit string from the header row and scale by
-1e-6 when it reads plain "Kshs." Still needed before 2024_25 (and
-whichever later years share this) can be trusted numerically.
+**4b. Units normalization (2024_25 "Kshs." vs "Kshs. Million") — done and
+verified 2026-09-18.** Added module-level `detect_unit_scale()`: scans a
+table's header rows for "million" vs. a bare "kshs" (order matters —
+"kshs. million" contains "kshs." as a substring) and returns 1.0 or 1e-6.
+Wired into two places, both of which needed it independently:
+- `process_department_table()` — scales `budget_rec/dev`,
+  `exchequer_rec/dev`, `expenditure_rec/dev` (the 6 monetary columns) by
+  the detected factor. `expenditure_to_exchequer_*` and
+  `absorption_rate_*` are percentages, not amounts, so they're
+  deliberately left unscaled.
+- `validate_totals()` (new `unit_scale` param, default `1.0`) —
+  `find_total_row()` reads the Total row fresh from the raw table, in the
+  table's original unit, so it needs the identical scaling
+  `process_department_table()` already applied to `dept_records` or every
+  plain-Kshs. era would spuriously fail the sum-mismatch check by 1e6.
+  Missing this on the first pass caused widespread false-positive
+  mismatches across 2024_25 Q1 (e.g. baringo, bungoma, every county) —
+  caught by re-running the real PDF after the first fix, not by the fast
+  suite (which uses synthetic tables and wouldn't have caught a
+  real-table-shape interaction). Fixed by computing `unit_scale` once in
+  `extract_all_departments()` and passing it through.
+
+Verified against the real 2024_25 Q1 PDF (Baringo, County Assembly,
+page 41): raw header reads "Budget Allocation\n(Kshs.)" / "Exchequer\nIssues
+(Kshs. )" / "Expenditure\n(Kshs.)" — confirmed plain Kshs., not Million, by
+direct pdfplumber inspection. Raw `budget_rec=880.13` correctly scales to
+`0.00088013`; `expenditure_to_exchequer_rec=100.0` and
+`absorption_rate_rec=10.0` correctly pass through unscaled. Record/county
+counts unaffected (728/47, same as pre-fix) — scaling only changes
+magnitude, not which rows get extracted, which the
+`test_department_regression.py` floor confirms
+(`2024_25-01-47-728` still passes, 241s). New unit tests in
+`test_detect_unit_scale.py` (3 cases: Million header → 1.0, plain-Kshs
+header → 1e-6, no-unit-string header → 1.0 + warning), fast suite now
+48/48.
+
+One remaining total-row mismatch surfaced post-fix — **bungoma** (5 of 6
+monetary fields, ~3.6% relative diff, e.g. departments sum to 0.0102375
+vs. reported total 0.0106211, both in Kshs. Million after scaling).
+Confirmed this is *not* a unit-scaling artifact: the relative-diff check
+is scale-invariant (both sides get the same 1e-6 factor), so this
+mismatch would show up identically whether or not 4b's fix existed. It's
+the same class of genuine small source-data/extraction discrepancy as the
+2020_21 baseline's 64 `KNOWN_SOURCE_ISSUES.csv` entries — not
+root-caused yet, folded into the existing "40 new (unexplained) issues in
+2024_25" backlog item below rather than Phase 4b's scope.
 
 **4c. Second heading-detection path for 2016_17-era caption style — not
 yet implemented.** See Phase 3 finding above (`"Table 3.3: Baringo

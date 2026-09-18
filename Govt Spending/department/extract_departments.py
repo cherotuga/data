@@ -169,6 +169,44 @@ def dehyphenate(text: str) -> str:
     return re.sub(r'(\w+)-\s+(\w+)', r'\1\2', text)
 
 
+def detect_unit_scale(table: List[List[str]]) -> float:
+    """
+    Detect the monetary unit a department table's header declares, and
+    return the multiplier needed to normalize its budget/exchequer/
+    expenditure columns to Kshs. Million - the convention every other
+    field in a dept_record assumes (see process_department_table).
+
+    Most of the corpus prints "(Kshs. Million)" in the header. 2024_25-era
+    PDFs instead print plain "(Kshs.)" - same numbers, but denominated in
+    absolute shillings, a million times larger (confirmed directly against
+    the source PDF, e.g. 2024_25 Q1 page 41: "Budget Allocation\n(Kshs.)").
+    Before this fix no unit-scaling logic existed at all - see TODO.md
+    Phase 4b - so every plain-Kshs. era was silently off by 1e6.
+
+    Must check for "million" before a bare "kshs" substring check, since
+    "kshs. million" itself contains "kshs.".
+    """
+    header_text = ""
+    for row in table[:3]:
+        if row:
+            row_text = ' '.join(
+                re.sub(r'\s+', ' ', str(cell)).strip().lower() if cell else ''
+                for cell in row
+            )
+            header_text += " " + row_text
+
+    if 'million' in header_text:
+        return 1.0
+    if 'kshs' in header_text:
+        return 1e-6
+
+    logging.warning(
+        "Could not detect monetary unit (Kshs./Kshs. Million) in table "
+        "header; assuming Kshs. Million"
+    )
+    return 1.0
+
+
 class DepartmentExtractor:
     """Extracts Department budget tables from county budget PDFs"""
 
@@ -696,11 +734,18 @@ class DepartmentExtractor:
 
         return None
 
-    def validate_totals(self, dept_records: List[Dict], total_row: Optional[List[str]]) -> List[Dict]:
+    def validate_totals(self, dept_records: List[Dict], total_row: Optional[List[str]], unit_scale: float = 1.0) -> List[Dict]:
         """
         Cross-check summed department-level figures against the table's Total
         row. Only the additive columns (budget/exchequer/expenditure) are
         checked - the ratio/rate columns are percentages and don't sum.
+
+        unit_scale must match whatever process_department_table applied to
+        dept_records (see detect_unit_scale): the Total row is read fresh
+        from the raw table here, in the table's original declared unit, so
+        it needs the same scaling dept_records already got or every
+        plain-Kshs. era (2024_25+) would spuriously fail this check by a
+        factor of 1e6 - see TODO.md Phase 4b.
 
         Returns structured issue records (not just formatted strings) so
         callers can classify them against KNOWN_SOURCE_ISSUES.csv - see
@@ -725,6 +770,7 @@ class DepartmentExtractor:
             reported_total = clean_numeric(total_row[col_idx])
             if reported_total is None:
                 continue
+            reported_total *= unit_scale
 
             summed = sum(r[field] for r in dept_records if r.get(field) is not None)
 
@@ -912,6 +958,12 @@ class DepartmentExtractor:
 
         logging.debug(f"Processing table with {len(table_data)} rows, {len(table_data[0]) if table_data else 0} columns")
 
+        # Detect this table's declared monetary unit and the scale factor
+        # needed to normalize it to Kshs. Million (see detect_unit_scale).
+        unit_scale = detect_unit_scale(table_data)
+        if unit_scale != 1.0:
+            logging.info(f"Table declares plain Kshs. (not Kshs. Million) - scaling monetary columns by {unit_scale}")
+
         # Find where actual data starts (skip all header rows)
         data_start_row = self.find_data_start_row(table_data)
         logging.debug(f"Data starts at row {data_start_row}")
@@ -948,17 +1000,35 @@ class DepartmentExtractor:
             department_name = self.clean_department_name(department_name)
 
             try:
+                # Monetary columns only - expenditure_to_exchequer and
+                # absorption_rate are ratios/percentages, not amounts, so
+                # they're unaffected by the unit and must not be scaled.
+                budget_rec = clean_numeric(row[1])
+                budget_dev = clean_numeric(row[2])
+                exchequer_rec = clean_numeric(row[3])
+                exchequer_dev = clean_numeric(row[4])
+                expenditure_rec = clean_numeric(row[5])
+                expenditure_dev = clean_numeric(row[6])
+
+                if unit_scale != 1.0:
+                    budget_rec = budget_rec * unit_scale if budget_rec is not None else None
+                    budget_dev = budget_dev * unit_scale if budget_dev is not None else None
+                    exchequer_rec = exchequer_rec * unit_scale if exchequer_rec is not None else None
+                    exchequer_dev = exchequer_dev * unit_scale if exchequer_dev is not None else None
+                    expenditure_rec = expenditure_rec * unit_scale if expenditure_rec is not None else None
+                    expenditure_dev = expenditure_dev * unit_scale if expenditure_dev is not None else None
+
                 dept_record = {
                     'county': county_name or 'unknown',
                     'year': self.year,
                     'quarter': self.quarter,
                     'department': department_name,
-                    'budget_rec': clean_numeric(row[1]),
-                    'budget_dev': clean_numeric(row[2]),
-                    'exchequer_rec': clean_numeric(row[3]),
-                    'exchequer_dev': clean_numeric(row[4]),
-                    'expenditure_rec': clean_numeric(row[5]),
-                    'expenditure_dev': clean_numeric(row[6]),
+                    'budget_rec': budget_rec,
+                    'budget_dev': budget_dev,
+                    'exchequer_rec': exchequer_rec,
+                    'exchequer_dev': exchequer_dev,
+                    'expenditure_rec': expenditure_rec,
+                    'expenditure_dev': expenditure_dev,
                     'expenditure_to_exchequer_rec': clean_numeric(row[7]),
                     'expenditure_to_exchequer_dev': clean_numeric(row[8]),
                     'absorption_rate_rec': clean_numeric(row[9]),
@@ -1125,7 +1195,8 @@ class DepartmentExtractor:
             all_department_data.extend(dept_records)
 
             total_row = self.find_total_row(table_data)
-            all_total_row_issues.extend(self.validate_totals(dept_records, total_row))
+            unit_scale = detect_unit_scale(table_data)
+            all_total_row_issues.extend(self.validate_totals(dept_records, total_row, unit_scale))
 
         if not all_department_data:
             logging.warning("No department data extracted!")
