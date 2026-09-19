@@ -108,6 +108,105 @@ def test_caption_based_county_pattern(placeholder_pdf_path):
 
     print("✅ Test 1b passed: Caption-based fallback works correctly\n")
 
+def test_caption_based_county_pattern_2015_16(placeholder_pdf_path):
+    """
+    Test 1c: Caption-based fallback, 2015_16-era variants (Phase 4d).
+
+    2015_16 Q1 confirmed two further source-document quirks beyond the
+    2016_17-era ones covered by test_caption_based_county_pattern, root-
+    caused by direct inspection of extract_text_with_font_sizes() output
+    for each affected county's page (not invented):
+
+    1. The caption line-wraps mid-phrase, splitting "budget" (line N) from
+       "performance"/"department" (line N+1) - handled by checking a 2-line
+       sliding window rather than each line in isolation.
+    2. Typos in "performance" - "Perfomance" (Kilifi, Trans Nzoia),
+       "Peformance" (Mombasa) - and Nandi's caption, which never says
+       "performance" at all ("Annual Budget and Expenditure by Department")
+       - handled by relaxing the content check to require "budget" AND
+       ("performance" OR "department") instead of requiring both literal
+       words.
+
+    Kajiado combines both: a "perfomance" typo AND a line-wrap, needing
+    both the window and the OR-relaxation together.
+    """
+
+    print("🧪 Test 1c: Caption-Based County Pattern Matching (2015_16 era)")
+
+    extractor = DepartmentExtractor(placeholder_pdf_path, "2015_16", "01")
+
+    test_cases = [
+        # Line-wrap only: "budget" ends one line, "Performance by
+        # Department" starts the next.
+        (
+            [
+                ("Table 3.6:  Embu County, Annual Budget and First Quarter of FY 2015/16 Budget   ", 12),
+                ("  Performance  by Department ", 12),
+            ],
+            "embu",
+        ),
+        (
+            [
+                ("Table 3.23:  Machakos County, FY 2015/16 Annual Budget and First Quarter of  FY 2015/16  ", 12),
+                ("  budget performance by Department", 12),
+            ],
+            "machakos",
+        ),
+        (
+            [
+                ("Table 3.38:  Samburu County, FY 2015/16 Annual Budget and First Quarter of     ", 12),
+                ("  FY 2015/16 budget performance by Department", 12),
+            ],
+            "samburu",
+        ),
+        (
+            [
+                ("Table 3.12:  Kericho County, Annual Budget and First Quarter of FY 2015/16 Budget   ", 12),
+                ("  Performance  by Department", 12),
+            ],
+            "kericho",
+        ),
+        # Typo in "performance", no line-wrap - "Department" on the same
+        # line is enough once the OR-relaxation is in place.
+        (
+            [("Table 3.14:  Kilifi County, Annual Budget and Budget Perfomance by Department for the First  ", 12)],
+            "kilifi",
+        ),
+        (
+            [("Table 3.29:  Mombasa County, Annual Budget and Budget Peformance by Department for First   ", 12)],
+            "mombasa",
+        ),
+        (
+            [("Table 3.43:  Trans Nzoia County, Annual Budget and Budget Perfomance by Department    ", 12)],
+            "trans nzoia",
+        ),
+        # Different wording entirely - never says "performance".
+        (
+            [("Table 3.33:  Nandi County, Annual Budget and Expenditure by Department for the First   ", 12)],
+            "nandi",
+        ),
+        # Typo AND line-wrap together.
+        (
+            [
+                ("Table 3.10:  Kajiado County, FY 2015/16 Annual Budget and Budget perfomance by   ", 12),
+                ("  Department for First Quarter of FY 2015/16", 12),
+            ],
+            "kajiado",
+        ),
+    ]
+
+    for text_lines, expected in test_cases:
+        result = extractor.detect_county_heading(text_lines)
+        label = text_lines[0][0]
+
+        if result == expected:
+            print(f"   ✅ '{label}' → '{result}' ✓")
+        else:
+            print(f"   ❌ '{label}' → expected '{expected}', got '{result}'")
+            assert result == expected, f"2015_16 caption pattern test failed for '{label}'"
+
+    print("✅ Test 1c passed: 2015_16-era caption variants work correctly\n")
+
 def test_sequential_state_persistence(placeholder_pdf_path):
     """
     Test 2: County state should persist across pages

@@ -36,11 +36,19 @@ from extract_departments import DepartmentExtractor
 #     quarter's source PDF at all (see TODO.md) - not a code bug, so 45 is
 #     the correct ceiling here, not just today's floor.
 #   2024_25/01 - Phase 3/4a/4a-2: 41 -> 45 (4a) -> 47/47 (4a-2, full coverage)
+#   2019_20/01 - Phase 4d: 44/47, verified via direct page inspection that
+#     kisumu/mandera/taita_taveta genuinely have no department table in this
+#     quarter's source PDF - a data-availability gap (like tana_river/wajir
+#     above), not a code bug, so 44 is the correct ceiling here.
+#   2015_16/01 - Phase 4d: 38 -> 47/47 (2-line caption window + budget-AND-
+#     (performance-OR-department) content check, see TODO.md)
 REGRESSION_BASELINES = [
     ("2020_21", "03", 47, 677),
     ("2022_23", "01", 45, 651),
     ("2024_25", "01", 47, 728),
     ("2016_17", "01", 47, 611),
+    ("2019_20", "01", 44, 619),
+    ("2015_16", "01", 47, 605),
 ]
 
 

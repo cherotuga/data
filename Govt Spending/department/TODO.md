@@ -1,6 +1,6 @@
 # Department Extraction - Status & Roadmap
 
-_Last updated: 2026-09-19 (Phase 4 in progress — 4a, 4a-2, 4b, and 4c fixed, misattribution theory investigated and disproven, cross-PDF regression tripwire added)_
+_Last updated: 2026-09-19 (Phase 4 in progress — 4a, 4a-2, 4b, 4c, and 4d fixed, misattribution theory investigated and disproven, cross-PDF regression tripwire added)_
 
 ## Scope
 
@@ -199,15 +199,18 @@ no backing evidence is exactly how the 2014_15 scope claim went wrong).
 - [x] `is_department_table_header()` substring checks broken by mid-word hyphen line-wraps (e.g. "Expen-\nditure", "Absorp-\ntion") — fixed 2026-09-17 (Phase 4, see "4a-2" below) — recovered 1 more county in 2022_23 Q1 (44→45/47) and 2 more in 2024_25 Q1 (45→47/47, full coverage)
 - [x] Units mismatch: 2024_25 headers read "(Kshs.)" (plain shillings) vs "(Kshs. Million)" elsewhere, no scaling logic existed — fixed 2026-09-18 (Phase 4b, see below)
 - [x] 2016_17-era county heading uses a table-caption pattern (`"Table 3.3: Baringo County, ..."`), not `"County Government of X"` — no second detection path existed — fixed 2026-09-19 (Phase 4c, see below). Recovered all 47/47 counties, including the 4 (Elgeyo-Marakwet, Garissa, Kwale, Mandera) that didn't match Phase 3's exploratory scan.
+- [x] 2015_16-era caption fallback missed 9 counties: caption line-wraps splitting "budget" from "performance"/"department" across two extracted lines (embu, machakos, samburu, kericho), plus typos/wording variants of "performance" (kilifi, trans nzoia, mombasa, nandi, kajiado) — fixed 2026-09-19 (Phase 4d, see below). Recovered all 47/47 counties, including embu, which was previously silently mislabeled as elgeyo marakwet.
+- [x] 2019_20-era "misclassified as department tables" / "unreliable county co-location" claim (Phase 3) re-investigated against the current (4a/4b/4c-included) codebase — did not reproduce. 44/47 counties already correctly attributed with zero false positives; the 3 missing counties confirmed to be a genuine data-availability gap, not a bug — closed 2026-09-19 (Phase 4d, see below).
 
 ### Open
 - [ ] Marsabit-style header text with an inserted word ("Budget **Estimates** Allocation") breaks the `'budget allocation'` exact-substring check — found 2026-09-17 (Phase 3, 2022_23 era). No longer blocking Marsabit's detection in practice (the 4a-2 dehyphenation fix independently pushed it over the 5/6-pattern threshold via its other columns), but the underlying substring-match fragility is still unfixed and could resurface elsewhere.
 - [ ] bungoma (2024_25 Q1): 5 of 6 monetary total-row fields mismatch by ~3.6% — found 2026-09-18 while verifying Phase 4b, confirmed scale-invariant (not a unit-scaling artifact), not yet root-caused
-- [ ] 2019_20-era: programme/sub-programme tables (4-column) get misclassified as department tables (11-column), plus county names aren't reliably co-located with the real table at all — found 2026-09-17 (Phase 3, Phase 4d)
-- [ ] 2015_16-era: same broken-attribution symptom as 2019_20 (`Counties: 1`, everything "Unknown"), but not yet confirmed which specific heading pattern (or lack of one) causes it — found 2026-09-17 (Phase 4 scope check)
 - [ ] 2014_15 Q2: department names missing their first letter (e.g. "Ducation..." for "Education...", "Ocational" for "Vocational") — found 2026-09-17 (Phase 4 scope check), not yet root-caused
 - [ ] 2014_15 Q3: only 13 records extracted (vs. ~600-700 typical) — likely a different/smaller table shape this quarter, not yet inspected — found 2026-09-17 (Phase 4 scope check)
-- [ ] Per-era "new (unexplained)" validation issue counts from Phase 3/4 sampling not yet investigated: 2016_17 (75, post-4c-fix), 2019_20 (26), 2022_23 (55, pre-4a-fix), 2024_25 (40, post-4a-fix) — unknown how many are genuine source errors (like the 2020_21 baseline's 64, already in `KNOWN_SOURCE_ISSUES.csv`) vs. real extraction bugs
+- [ ] Per-era "new (unexplained)" validation issue counts from Phase 3/4 sampling not yet investigated: 2016_17 (75, post-4c-fix), 2019_20 (26), 2022_23 (55, pre-4a-fix), 2024_25 (40, post-4a-fix), 2015_16 (32, post-4d-fix) — unknown how many are genuine source errors (like the 2020_21 baseline's 64, already in `KNOWN_SOURCE_ISSUES.csv`) vs. real extraction bugs. Three specific ones pulled out of this pile and given a first look in the 4d addendum below:
+- [ ] Laikipia (2019_20 Q1): `expenditure_rec` for "County Health & Sanitation Services" reads `'14,658,73'` in the raw table, likely a dropped trailing digit in the source PDF (should be ~`14,658,730` ≈ 14.66M) — found 2026-09-19 (Phase 4d addendum), inferred from surrounding budget/exchequer/absorption figures, not yet confirmed via page-image rendering
+- [ ] Nairobi City / Homa Bay (2019_20 Q1): `absorption_rate_rec` column looks row-shifted by one — each row's reported value matches the row *above* it's correctly-calculated value — found 2026-09-19 (Phase 4d addendum), possible pdfplumber row-alignment artifact from multi-line department-name cells, not yet confirmed via page-image rendering; worth checking whether other PDFs have the same issue before Phase 4e's full rollout
+- [ ] Tana River (2015_16 Q1): 10 `rec`-column absorption/expenditure-ratio mismatches, some rows reconcile against their own budget/exchequer figures and some don't, no clean pattern found by hand — found 2026-09-19 (Phase 4d addendum), not yet inspected via page-image rendering
 
 ---
 
@@ -747,14 +750,143 @@ quirks) holds across 2016_17's other 3 quarters, or other pre-2020 years
 using this report style — Phase 4e's full rollout is where that gets
 exercised, not further one-off sampling here.
 
-**4d. 2019_20/2015_16-era: table-shape filter + attribution strategy —
-not yet implemented, hardest remaining problem.** Both eras have
-programme/sub-programme tables getting misclassified as department
-tables, plus unreliable-to-nonexistent county co-location. 2015_16 (see
-scope-boundary check above) is now confirmed to belong to this same messy
-category, not automatically the 2016_17 caption style. Deferred until
-4a/4b/4c (and the new page-gap misattribution bug) are resolved on the
-easier eras.
+**4d. 2019_20/2015_16-era attribution — done and verified 2026-09-19.**
+Re-investigated from scratch against the *current* codebase (which already
+includes 4a/4b/4c) rather than trusting Phase 3's original pre-4c
+diagnosis, which turned out to be stale for both eras.
+
+**2019_20 Q1 needed no code change at all.** A full page-by-page scan (not
+just re-running the extractor and trusting the summary line) showed **44/47
+counties correctly attributed, 619 records, 399 departments, zero
+misattribution, and zero false-positive matches on Programme/Sub-Programme
+tables** — the existing column-count filter in `is_department_table_header()`
+(9–13 columns) already excludes those 4-6-column tables; Phase 3's "gets
+misclassified as department tables" claim did not reproduce. The 3 missing
+counties — kisumu, mandera, taita_taveta — were each individually confirmed
+via direct page inspection to have no 11-column department table anywhere in
+this quarter's source PDF: the same class of genuine data-availability gap
+already established for tana_river/wajir in 4a, not an extraction bug. Added
+as a new regression floor: `2019_20-01-44-619` (a ceiling, not just today's
+floor — see reasoning in `test_department_regression.py`).
+
+**2015_16 Q1 had a real bug, root-caused to two distinct sub-causes, both
+in `_detect_county_from_caption()`.** Before any fix, the current codebase
+(4c's caption fallback included) already reached 38/47 counties — much
+better than Phase 3's original "Counties: 1" — but 9 were missing (embu,
+kajiado, kericho, kilifi, machakos, mombasa, nandi, samburu, trans nzoia),
+and unlike 2019_20 this included a genuine misattribution: Embu's real
+table (page 77, its own caption literally reads "Table 3.6: Embu County,
+...") was silently mislabeled as "elgeyo marakwet" (stale `current_county`
+carried over from the prior county) because Embu's own heading was never
+detected. Direct inspection of `extract_text_with_font_sizes()` output for
+all 9 pages found every case fell into one of two causes, never anything
+unexplained:
+
+1. **Caption line-wrap.** The caption itself splits across two extracted
+   lines, separating "budget" from "performance"/"department" — e.g. Embu's
+   `"Table 3.6:  Embu County, ... FY 2015/16 Budget"` / `"  Performance  by
+   Department"` (confirmed for embu, machakos, samburu, kericho). The old
+   single-line-only check could never see both halves at once.
+2. **Typo or wording variant of "performance."** `"Perfomance"` (kilifi,
+   trans nzoia), `"Peformance"` (mombasa) — both missing an 'r' — and
+   nandi's caption, which never says "performance" at all
+   (`"Annual Budget and Expenditure by Department"`). kajiado combines a
+   `"perfomance"` typo *and* a line-wrap, needing both fixes together.
+
+No Programme/Sub-Programme-shaped false positives turned up in this era's
+scan either (every matched table was 11 columns) — like 2019_20, the
+"table-shape filter" half of this phase's originally-scoped work needed no
+change; only the attribution strategy did.
+
+Fix, in `_detect_county_from_caption()`: (1) build a 2-line sliding window
+(current line joined with the next) instead of checking each line in
+isolation, for both the `Table\s+3\.\d+...County\b` regex and the content
+precondition; (2) relax the content check from requiring literal `"budget"`
+AND `"performance"` to `"budget"` AND (`"performance"` OR `"department"`).
+Verified the OR-relaxation doesn't reopen a false positive on 4c's own
+Meru/Taita Taveta cases (2016_17), whose captions have "performance" but
+never "department" on the caption line, per 4c's existing note — those
+still gate correctly on "performance" alone.
+
+Verified against the real 2015_16 Q1 PDF: county attribution went from
+38/47 to **47/47**, 605 records, 343 departments; Embu's table is no longer
+mislabeled as elgeyo marakwet. All 4 pre-existing regression baselines
+(2020_21/03, 2022_23/01, 2024_25/01, 2016_17/01) re-ran clean afterward —
+no regression from widening the caption fallback. 2015_16/01 added as a new
+floor (`2015_16-01-47-605`). 9 new unit cases added to
+`test_sequential_county.py::test_caption_based_county_pattern_2015_16`,
+using the exact real caption strings above (not invented); fast suite now
+50/50.
+
+Produced 32 new (unexplained) validation issues (6 absorption-rate, 10
+expenditure-ratio, 16 total-row) — not yet investigated, folded into the
+existing per-era backlog item below rather than this phase's scope.
+
+**4d addendum — first pass at the 2015_16/2019_20 "new (unexplained)
+issues" backlog (2026-09-19).** `validate_department_data()`'s log line
+only prints the first 5 issues (`extract_departments.py:1299`), so the 32
+(2015_16) and 26 (2019_20) counts reported above were never actually
+inspected in full until now. Pulled the complete lists directly (not from
+the truncated log) and cross-checked the more extreme ones against each
+table's raw `page.extract_tables()` output. Two concrete findings, one
+confirmed pattern still open:
+
+- **Laikipia 2019_20 Q1 — likely a single garbled source cell, not yet
+  fully confirmed.** `expenditure_rec` for "County Health & Sanitation
+  Services" (page 170) reads literally `'14,658,73'` in the raw table —
+  one fewer digit than a normal thousands-grouped Kshs figure. Given
+  budget=82.05M, exchequer=28.09M, and the *reported* absorption rate of
+  17.9%, the expected expenditure is ~14.66M, and `14,658,73` parses as
+  the right leading digits for `14,658,730` (i.e. Kshs 14,658,730 ≈
+  14.66M) — so the most likely explanation is a dropped trailing digit in
+  the source PDF's own printed table, not an extraction bug. This is
+  inference from the surrounding numbers, not confirmed against the
+  rendered page image the way `KNOWN_SOURCE_ISSUES.csv` entries normally
+  are — flagged here rather than added to that CSV. This single cell
+  explains both of Laikipia's wild-looking symptoms: the county-level
+  `expenditure_rec` sum mismatch (departments summing to 1,466,550.3
+  against a reported total of 692.0) and the nonsensical 1,786,560.6%
+  calculated absorption rate for that one department.
+  - **Idea for later, not scoped/implemented now:** a general
+    "best-guess correction" registry (distinct from
+    `KNOWN_SOURCE_ISSUES.csv`, which only *labels* a mismatch as known —
+    this would *substitute* an inferred corrected value, e.g. via a
+    digit-count/magnitude sanity check against the row's own
+    budget/exchequer figures) could catch this class of error
+    automatically instead of one-off manual notes. Worth scoping as its
+    own phase once there's a second or third example to generalize from —
+    one instance isn't enough to design the rule around yet.
+- **Nairobi City / Homa Bay 2019_20 Q1 — probable row-shifted
+  `absorption_rate_rec` column, needs page-image confirmation before
+  trusting it.** In Nairobi City's raw table (page 238), the *reported*
+  absorption rate on almost every row exactly equals the *correctly
+  calculated* absorption rate of the row above it (e.g. County Public
+  Service Board's own calculated absorption is 11.2%, budget/exchequer
+  figures confirm it, but the raw table prints "11.2" next to the next
+  row, Office of Governor, instead — and this cascades through most of
+  the table). Homa Bay's 3 flagged rows show the identical signature.
+  Consistent with a pdfplumber row-alignment artifact triggered by
+  multi-line department-name cells shifting a column's apparent row
+  boundary, but this is only checked against `extract_tables()` output so
+  far — per this project's usual root-causing standard, it needs a
+  `page.to_image()` rendering of the actual page before treating it as
+  confirmed (could still be a genuine source-document misprint instead).
+- **Tana River 2015_16 Q1 — messier, not explained.** 10 of the 32
+  issues are Tana River `rec`-column absorption/ratio mismatches (page
+  265). Several rows reconcile fine against their own budget/exchequer
+  numbers (Executive, Finance, Cohesion, Agriculture, Trade), but several
+  others (Health, Education, Gender, Environment, County Public Service
+  Board, County Assembly) don't — and unlike Nairobi City, the mismatches
+  don't cleanly resolve to a simple one-row shift when checked by hand.
+  Needs page-image inspection, not yet attempted.
+
+Not folding these into `KNOWN_SOURCE_ISSUES.csv` yet — that file is
+reserved for issues confirmed via rendered-page-image inspection (see
+Phase 1), and only the Laikipia case has strong circumstantial evidence;
+the other two are still open questions. Revisit with page rendering before
+Phase 4e's full 46-PDF rollout, since a real row-alignment bug (if that's
+what Nairobi City/Homa Bay turns out to be) could be silently corrupting
+other PDFs too, not just these two.
 
 ### Phase 5 — Validation baseline & documentation
 - Document a validation baseline (expected record counts per year, known

@@ -500,23 +500,43 @@ class DepartmentExtractor:
         on this line at all - "Budget and Budget Performance Analysis by "
         (Meru) and "Budget Performance by  2016/17" (Taita Taveta), both
         confirmed genuine in the source PDF, not an extraction artifact.
-        Requiring only "budget" and "performance" (rather than the full
-        "budget performance by department" phrase) still safely excludes
-        this report's other Table 3.X captions (revenue, conditional
-        grants), which contain neither word.
+        Requiring only "budget" and ("performance" or "department")
+        (rather than the full "budget performance by department" phrase)
+        still safely excludes this report's other Table 3.X captions
+        (revenue, conditional grants), which contain none of those words.
+
+        The OR-relaxation to "department" (added for 2015_16 Q1) handles
+        two further source-document variants confirmed by direct page
+        inspection: captions with a typo in "performance" - "Perfomance"
+        (Kilifi, Trans Nzoia), "Peformance" (Mombasa) - and Nandi's caption,
+        which uses different wording entirely ("Annual Budget and
+        Expenditure by Department", no "performance" anywhere).
+
+        A 2-line sliding window (current line joined with the next) is also
+        checked, since 2015_16 Q1 confirmed the caption itself sometimes
+        line-wraps mid-phrase - e.g. Embu's "Table 3.6: Embu County, ...
+        Budget" / "Performance by Department" - splitting the word
+        "performance" (or "department") from the rest of the caption
+        across two extracted lines. Checking each line alone would miss
+        these; the window catches them without breaking single-line
+        captions, which remain a superset match either way.
         """
-        for line_text, _font_size in text_lines:
+        for i, (line_text, _font_size) in enumerate(text_lines):
             # Skip table-of-contents entries: same caption text, but always
             # followed by a dot-leader ("....") and a page number.
             if re.search(r'\.{3,}', line_text):
                 continue
-            lowered = line_text.lower()
-            if 'budget' not in lowered or 'performance' not in lowered:
+
+            next_line_text = text_lines[i + 1][0] if i + 1 < len(text_lines) else ''
+            windowed_text = f"{line_text} {next_line_text}".strip()
+
+            lowered = windowed_text.lower()
+            if 'budget' not in lowered or ('performance' not in lowered and 'department' not in lowered):
                 continue
 
             match = re.search(
                 r"Table\s+3\.\d+:?\s*([A-Za-z][A-Za-z\s.’'-]*?)\s+County\b",
-                line_text, re.IGNORECASE
+                windowed_text, re.IGNORECASE
             )
             if not match:
                 continue
@@ -525,7 +545,7 @@ class DepartmentExtractor:
             county = fuzzy_match_county(county_clean, NORMALIZED_COUNTY_MAP)
             if county:
                 if DEBUG_COUNTY:
-                    print(f"🎯 COUNTY CAPTION DETECTED: '{line_text.strip()}' → '{county}'")
+                    print(f"🎯 COUNTY CAPTION DETECTED: '{windowed_text.strip()}' → '{county}'")
                 return county
 
         return None
