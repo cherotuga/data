@@ -473,6 +473,61 @@ class DepartmentExtractor:
                             print(f"🎯 COUNTY HEADING DETECTED: '{line_text.strip()}' → '{county}' (font: {font_size})")
                         return county
 
+        # Fallback: pre-~2020 reports (e.g. 2016_17) don't use a
+        # "County Government of X" section heading at all - the only
+        # per-page county signal is a numbered table caption like
+        # "Table 3.3: Baringo County, Budget Performance by Department for
+        # the First Quarter of FY 2016/17". Only tried when the primary
+        # pattern above finds nothing, since this caption also appears
+        # (with dot-leader page numbers) in the report's table of contents,
+        # which must not be mistaken for the real per-page heading.
+        county = self._detect_county_from_caption(text_lines)
+        if county:
+            return county
+
+        return None
+
+    def _detect_county_from_caption(self, text_lines: List[Tuple[str, float]]) -> Optional[str]:
+        """
+        Detect a county from a "Table 3.X: <County> County ... Budget
+        Performance by Department" caption. Handles source-document
+        inconsistencies confirmed across the 2016_17 Q1 corpus: missing
+        colon after the table number ("Table 3.54 Kwale County, ..."), no
+        space after the colon ("Table 3.102:Nyandarua County, ..."), "County
+        of Budget Performance..." instead of "County, Budget
+        Performance..." (Elgeyo Marakwet, Garissa, Mandera), and two
+        one-off garbled captions where "Department" itself doesn't appear
+        on this line at all - "Budget and Budget Performance Analysis by "
+        (Meru) and "Budget Performance by  2016/17" (Taita Taveta), both
+        confirmed genuine in the source PDF, not an extraction artifact.
+        Requiring only "budget" and "performance" (rather than the full
+        "budget performance by department" phrase) still safely excludes
+        this report's other Table 3.X captions (revenue, conditional
+        grants), which contain neither word.
+        """
+        for line_text, _font_size in text_lines:
+            # Skip table-of-contents entries: same caption text, but always
+            # followed by a dot-leader ("....") and a page number.
+            if re.search(r'\.{3,}', line_text):
+                continue
+            lowered = line_text.lower()
+            if 'budget' not in lowered or 'performance' not in lowered:
+                continue
+
+            match = re.search(
+                r"Table\s+3\.\d+:?\s*([A-Za-z][A-Za-z\s.’'-]*?)\s+County\b",
+                line_text, re.IGNORECASE
+            )
+            if not match:
+                continue
+
+            county_clean = match.group(1).strip()
+            county = fuzzy_match_county(county_clean, NORMALIZED_COUNTY_MAP)
+            if county:
+                if DEBUG_COUNTY:
+                    print(f"🎯 COUNTY CAPTION DETECTED: '{line_text.strip()}' → '{county}'")
+                return county
+
         return None
 
     def extract_county_name(self, text: str) -> Optional[str]:

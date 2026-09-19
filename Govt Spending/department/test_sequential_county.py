@@ -59,6 +59,55 @@ def test_county_government_pattern(placeholder_pdf_path):
 
     print("✅ Test 1 passed: Pattern matching works correctly\n")
 
+def test_caption_based_county_pattern(placeholder_pdf_path):
+    """
+    Test 1b: Fallback caption-based county detection (Phase 4c).
+
+    Pre-~2020 reports (e.g. 2016_17) don't use a "County Government of X"
+    section heading at all - the only per-page county signal is a numbered
+    table caption like "Table 3.3: Baringo County, Budget Performance by
+    Department for the First Quarter of FY 2016/17". These lines, and the
+    quirky variants below, are pulled directly from the real 2016_17 Q1
+    PDF (confirmed via direct page inspection, not invented) - each one
+    genuinely fails to match the primary "County Government of X" pattern.
+    """
+
+    print("🧪 Test 1b: Caption-Based County Pattern Matching")
+
+    extractor = DepartmentExtractor(placeholder_pdf_path, "2016_17", "01")
+
+    test_cases = [
+        # Standard caption shape.
+        ("Table 3.3: Baringo County, Budget Performance by Department for the First Quarter of FY 2016/17", 11, "baringo"),
+        # Missing colon after the table number.
+        ("Table 3.54 Kwale County, Budget Performance by Department in the First Quarter of FY 2016/17", 11, "kwale"),
+        # No space after the colon.
+        ("Table 3.102:Nyandarua County, First Quarter of FY 2016/17 Budget Performance by Department", 11, "nyandarua"),
+        # "County of Budget Performance..." instead of "County, Budget Performance...".
+        ("Table 3.19: Garissa County of Budget Performance by Department in the First Quarter of FY 2016/17", 11, "garissa"),
+        # Garbled caption where the word "Department" itself doesn't appear on this line.
+        ("Table 3.75: Meru County, First Quarter of FY 2016/17 Budget and Budget Performance Analysis by ", 11, "meru"),
+        ("Table 3.114: Taita Taveta County, First Quarter of FY 2016/17 Budget Performance by  2016/17", 11, "taita taveta"),
+        # Table-of-contents entry: same caption text, but must NOT be
+        # mistaken for the real per-page heading - it's a dot-leader page
+        # reference that could appear many pages before the real content.
+        ("Table 3.3: Baringo County, Budget Performance by Department for the First Quarter of FY 2016/17 ......................................................................23", 11, None),
+        # A Table 3.X caption for an unrelated table type (no "budget"/"performance").
+        ("Table 3.1: Baringo County Analysis of Revenue Collected by Stream in the First Quarter of FY", 11, None),
+    ]
+
+    for text, font_size, expected in test_cases:
+        text_lines = [(text, font_size)]
+        result = extractor.detect_county_heading(text_lines)
+
+        if result == expected:
+            print(f"   ✅ '{text}' → '{result}' ✓")
+        else:
+            print(f"   ❌ '{text}' → expected '{expected}', got '{result}'")
+            assert result == expected, f"Caption pattern test failed for '{text}'"
+
+    print("✅ Test 1b passed: Caption-based fallback works correctly\n")
+
 def test_sequential_state_persistence(placeholder_pdf_path):
     """
     Test 2: County state should persist across pages

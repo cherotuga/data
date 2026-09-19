@@ -1,6 +1,6 @@
 # Department Extraction - Status & Roadmap
 
-_Last updated: 2026-09-18 (Phase 4 in progress — 4a, 4a-2, and 4b fixed, misattribution theory investigated and disproven, cross-PDF regression tripwire added)_
+_Last updated: 2026-09-19 (Phase 4 in progress — 4a, 4a-2, 4b, and 4c fixed, misattribution theory investigated and disproven, cross-PDF regression tripwire added)_
 
 ## Scope
 
@@ -198,16 +198,16 @@ no backing evidence is exactly how the 2014_15 scope claim went wrong).
 - [x] `is_department_table_header()` substring checks broken by in-cell newlines (e.g. "Exchequer\nIssues") — fixed 2026-09-17 (Phase 4a) — recovered 1 county in 2022_23 Q1, 4 in 2024_25 Q1
 - [x] `is_department_table_header()` substring checks broken by mid-word hyphen line-wraps (e.g. "Expen-\nditure", "Absorp-\ntion") — fixed 2026-09-17 (Phase 4, see "4a-2" below) — recovered 1 more county in 2022_23 Q1 (44→45/47) and 2 more in 2024_25 Q1 (45→47/47, full coverage)
 - [x] Units mismatch: 2024_25 headers read "(Kshs.)" (plain shillings) vs "(Kshs. Million)" elsewhere, no scaling logic existed — fixed 2026-09-18 (Phase 4b, see below)
+- [x] 2016_17-era county heading uses a table-caption pattern (`"Table 3.3: Baringo County, ..."`), not `"County Government of X"` — no second detection path existed — fixed 2026-09-19 (Phase 4c, see below). Recovered all 47/47 counties, including the 4 (Elgeyo-Marakwet, Garissa, Kwale, Mandera) that didn't match Phase 3's exploratory scan.
 
 ### Open
 - [ ] Marsabit-style header text with an inserted word ("Budget **Estimates** Allocation") breaks the `'budget allocation'` exact-substring check — found 2026-09-17 (Phase 3, 2022_23 era). No longer blocking Marsabit's detection in practice (the 4a-2 dehyphenation fix independently pushed it over the 5/6-pattern threshold via its other columns), but the underlying substring-match fragility is still unfixed and could resurface elsewhere.
 - [ ] bungoma (2024_25 Q1): 5 of 6 monetary total-row fields mismatch by ~3.6% — found 2026-09-18 while verifying Phase 4b, confirmed scale-invariant (not a unit-scaling artifact), not yet root-caused
-- [ ] 2016_17-era county heading uses a table-caption pattern (`"Table 3.3: Baringo County, ..."`), not `"County Government of X"` — no second detection path exists yet — found 2026-09-17 (Phase 3, Phase 4c). 4 counties (Elgeyo-Marakwet, Garissa, Kwale, Mandera) didn't match even the exploratory caption-pattern scan — cause not yet identified.
 - [ ] 2019_20-era: programme/sub-programme tables (4-column) get misclassified as department tables (11-column), plus county names aren't reliably co-located with the real table at all — found 2026-09-17 (Phase 3, Phase 4d)
 - [ ] 2015_16-era: same broken-attribution symptom as 2019_20 (`Counties: 1`, everything "Unknown"), but not yet confirmed which specific heading pattern (or lack of one) causes it — found 2026-09-17 (Phase 4 scope check)
 - [ ] 2014_15 Q2: department names missing their first letter (e.g. "Ducation..." for "Education...", "Ocational" for "Vocational") — found 2026-09-17 (Phase 4 scope check), not yet root-caused
 - [ ] 2014_15 Q3: only 13 records extracted (vs. ~600-700 typical) — likely a different/smaller table shape this quarter, not yet inspected — found 2026-09-17 (Phase 4 scope check)
-- [ ] Per-era "new (unexplained)" validation issue counts from Phase 3 sampling not yet investigated: 2016_17 (7), 2019_20 (26), 2022_23 (55, pre-4a-fix), 2024_25 (40, post-4a-fix) — unknown how many are genuine source errors (like the 2020_21 baseline's 64, already in `KNOWN_SOURCE_ISSUES.csv`) vs. real extraction bugs
+- [ ] Per-era "new (unexplained)" validation issue counts from Phase 3/4 sampling not yet investigated: 2016_17 (75, post-4c-fix), 2019_20 (26), 2022_23 (55, pre-4a-fix), 2024_25 (40, post-4a-fix) — unknown how many are genuine source errors (like the 2020_21 baseline's 64, already in `KNOWN_SOURCE_ISSUES.csv`) vs. real extraction bugs
 
 ---
 
@@ -702,11 +702,50 @@ the same class of genuine small source-data/extraction discrepancy as the
 root-caused yet, folded into the existing "40 new (unexplained) issues in
 2024_25" backlog item below rather than Phase 4b's scope.
 
-**4c. Second heading-detection path for 2016_17-era caption style — not
-yet implemented.** See Phase 3 finding above (`"Table 3.3: Baringo
-County, ..."` pattern, county name first). Also still open: 4 counties
-(Elgeyo-Marakwet, Garissa, Kwale, Mandera) that didn't match Phase 3's
-exploratory regex scan for this pattern.
+**4c. Second heading-detection path for 2016_17-era caption style — done
+and verified 2026-09-19.** Added `_detect_county_from_caption()`, tried by
+`detect_county_heading()` only as a fallback when the primary "County
+Government of X" pattern finds nothing on the page (so it can't interfere
+with eras where that pattern already works). Matches `"Table 3.X: <County>
+County ... Budget Performance by Department"`, tolerating source-document
+inconsistencies confirmed by direct inspection of the 2016_17 Q1 PDF:
+missing colon after the table number (`"Table 3.54 Kwale County, ..."`),
+no space after the colon (`"Table 3.102:Nyandarua County, ..."`), and
+`"County of Budget Performance..."` instead of `"County, Budget
+Performance..."` (Elgeyo Marakwet, Garissa, Mandera — these are exactly
+the 4 counties Phase 3's exploratory regex scan couldn't place, now
+resolved). Also required loosening the caption-content check from an
+exact `"budget performance by department"` substring down to just
+`"budget"` + `"performance"` both present (still safely excludes this
+report's other Table 3.X captions, e.g. revenue/conditional-grants tables,
+which contain neither word) — two more real counties, Meru and Taita
+Taveta, have their own one-off garbled captions
+(`"Budget and Budget Performance Analysis by "` /
+`"Budget Performance by  2016/17"`, both confirmed genuine in the source
+PDF) where the word "Department" itself never appears on the caption line
+at all. Table-of-contents entries (same caption text, pages 12-14) are
+excluded by skipping any line containing a `\.{3,}` dot-leader, which
+every TOC entry has and no real-page caption does.
+
+Verified against the real 2016_17 Q1 PDF: county attribution went from
+`Counties: 1` (broken, see Phase 3) to **47/47**, 611 records. All 3
+previously-verified regression baselines (2020_21/03, 2022_23/01,
+2024_25/01) re-ran clean afterward — no regression from adding the
+fallback path. 2016_17/01 added as a new floor to
+`test_department_regression.py` (`min_counties=47, min_records=611`) and
+passes on its own (44s). 8 new unit cases added to
+`test_sequential_county.py::test_caption_based_county_pattern`, using the
+exact real caption strings above (not invented) plus a TOC-entry negative
+case and an unrelated-Table-3.X negative case; fast suite now 49/49.
+Produced 75 new (unexplained) validation issues (25 absorption-rate, 34
+expenditure-ratio, 16 total-row, incl. kitui and laikipia sum mismatches)
+— not yet investigated, folded into the existing per-era backlog item
+below rather than this phase's scope.
+
+Not yet checked: whether this same caption pattern (with the same
+quirks) holds across 2016_17's other 3 quarters, or other pre-2020 years
+using this report style — Phase 4e's full rollout is where that gets
+exercised, not further one-off sampling here.
 
 **4d. 2019_20/2015_16-era: table-shape filter + attribution strategy —
 not yet implemented, hardest remaining problem.** Both eras have
