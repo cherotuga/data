@@ -79,6 +79,46 @@ from extract_departments import DepartmentExtractor
 # 681->697 records). All other 36 floored PDFs re-ran with zero
 # regressions (see test_rec_dev_column_mapping.py for the fix's unit
 # tests).
+#
+# Phase 4g fix cycle 2 (2026-09-25): tolerant caption regex in
+# _detect_county_from_caption() - Phase 4f bug class #2 (caption-regex
+# gluing variants: dot-glued "Table.N:", fully-glued "TableN:",
+# space-before-colon, missing space before/after "County", accented
+# characters). Verified via a full parallel re-run of all 41 currently-
+# floored/crashing PDFs (multiprocessing.Pool(processes=5),
+# run_corpus_sweep.py, scratch-only) - zero regressions; every floored PDF
+# landed at or above its existing floor, and 2020_21/01 still crashes with
+# the same pre-existing pdfminer exception (unrelated, still unfloored).
+# Floors bumped for the 8 PDFs the caption fix directly targets - in every
+# case the record count is unchanged and only the county count rises,
+# confirming the fix un-merges a fill-forward-misattributed table rather
+# than recovering new rows: 2015_16/03 (42->46 counties, 585 records),
+# 2015_16/04 (45->47 counties, 604 records), 2016_17/02 (44->46 counties,
+# 597 records), 2016_17/04 (30->46 counties, 371 records - the largest
+# single-PDF gain this phase, 16 dot/fully-glued captions in one corpus
+# PDF), 2017_18/04 (46->47 counties, 631 records - Kitui's own fully-glued
+# caption, on top of cycle 1's column-range fix for the same table),
+# 2018_19/01 (44->46 counties, 641 records), 2018_19/04 (46->47 counties,
+# 646 records), 2019_20/02 (43->47 counties, 658 records).
+#
+# This same full re-run also caught four more floor bumps that are NOT
+# caused by cycle 2's caption fix - they're cycle 1's own subheader-
+# relative column-mapping fix (bug #1), belatedly confirmed here because
+# cycle 1's own regression sweep (an earlier, sequential run that was
+# killed mid-flight for being redundant with this parallel approach - see
+# TODO.md's Phase 4g narrative) never produced a complete, trustworthy
+# result set to bump every eligible floor from. Recorded here rather than
+# left stale, per this file's own "floors on current reality" rule:
+# 2023_24/02 (46->47 counties, 684->703 records - nairobi's 14-column
+# table, whose Bug Tracker entry was already marked Fixed under cycle 1's
+# bug #1, is now confirmed recovered as a genuinely new county rather than
+# zero records), 2014_15/02 (2 counties unchanged, 267->276 records),
+# 2014_15/03 (1 county unchanged, 13->27 records), 2023_24/01 (45 counties
+# unchanged, 673->674 records). The 2014_15/02 and 2014_15/03 rows stay at
+# their visibly-wrong 2/1-county floor - that's the still-uncataloged-era
+# caption bug (#9, no "3.N" section-number prefix this era uses at all),
+# out of scope for cycle 2's fix, which only tolerates gluing/spacing/
+# accent variants around the "Table 3.N:" pattern this era doesn't have.
 REGRESSION_BASELINES = [
     ("2020_21", "03", 47, 677),
     ("2022_23", "01", 45, 651),
@@ -87,23 +127,23 @@ REGRESSION_BASELINES = [
     ("2019_20", "01", 44, 619),
     ("2015_16", "01", 47, 605),
     # --- Phase 4g setup pass (2026-09-25), remaining 34 PDFs ---
-    ("2014_15", "02", 2, 267),
-    ("2014_15", "03", 1, 13),
+    ("2014_15", "02", 2, 276),
+    ("2014_15", "03", 1, 27),
     ("2014_15", "04", 1, 622),
     ("2015_16", "02", 46, 587),
-    ("2015_16", "03", 42, 585),
-    ("2015_16", "04", 45, 604),
-    ("2016_17", "02", 44, 597),
+    ("2015_16", "03", 46, 585),
+    ("2015_16", "04", 47, 604),
+    ("2016_17", "02", 46, 597),
     ("2016_17", "03", 46, 580),
-    ("2016_17", "04", 30, 371),
+    ("2016_17", "04", 46, 371),
     ("2017_18", "01", 44, 573),
     ("2017_18", "03", 1, 633),
-    ("2017_18", "04", 46, 631),
-    ("2018_19", "01", 44, 641),
+    ("2017_18", "04", 47, 631),
+    ("2018_19", "01", 46, 641),
     ("2018_19", "02", 47, 650),
     ("2018_19", "03", 47, 647),
-    ("2018_19", "04", 46, 646),
-    ("2019_20", "02", 43, 658),
+    ("2018_19", "04", 47, 646),
+    ("2019_20", "02", 47, 658),
     ("2019_20", "03", 1, 672),
     ("2019_20", "04", 47, 678),
     ("2020_21", "02", 47, 677),
@@ -115,8 +155,8 @@ REGRESSION_BASELINES = [
     ("2022_23", "02", 47, 678),
     ("2022_23", "03", 47, 697),
     ("2022_23", "04", 46, 658),
-    ("2023_24", "01", 45, 673),
-    ("2023_24", "02", 46, 684),
+    ("2023_24", "01", 45, 674),
+    ("2023_24", "02", 47, 703),
     ("2023_24", "03", 46, 703),
     ("2023_24", "04", 46, 701),
     ("2024_25", "02", 46, 706),

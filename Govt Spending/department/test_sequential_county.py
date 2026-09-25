@@ -207,6 +207,65 @@ def test_caption_based_county_pattern_2015_16(placeholder_pdf_path):
 
     print("✅ Test 1c passed: 2015_16-era caption variants work correctly\n")
 
+def test_caption_based_county_pattern_gluing_variants(placeholder_pdf_path):
+    """
+    Test 1d: Caption-based fallback, gluing variants (Phase 4g fix cycle 2,
+    catalog bug #2).
+
+    Each case below is a real caption pulled directly from the corpus
+    (confirmed via direct page inspection, not invented) that used to make
+    `_detect_county_from_caption()`'s regex fail to match at all - not just
+    miss a field, but fall through entirely, letting the real table get
+    silently fill-forward-misattributed onto whichever county the fallback
+    last set `current_county` to.
+    """
+
+    print("🧪 Test 1d: Caption-Based County Pattern Matching (gluing variants)")
+
+    extractor = DepartmentExtractor(placeholder_pdf_path, "2016_17", "04")
+
+    test_cases = [
+        # Dot-glued "Table.N:" - first seen 2015_16/03 (4 counties), then
+        # 2015_16/04, then 2016_17/04 at much larger scale (14 counties).
+        ("Table.3.9: Bungoma County, FY 2015/16 Budget Performance by Department", "bungoma"),
+        ("Table.3.69: Makueni County, FY 2015/16 Budget Performance by Department", "makueni"),
+        # Fully-glued "TableN:" - no separator at all between "Table" and
+        # the section number. First seen 2016_17/04 (Homa Bay, Migori),
+        # recurred in 2017_18/04 (Kitui) and 2018_19/04 (Samburu).
+        ("Table3.24: Homa Bay County, Budget Performance by Department in FY 2016/17", "homa bay"),
+        ("Table3.109: Samburu County, Budget Performance by Department in the FY 2018/2019", "samburu"),
+        # Space before the colon - first seen 2018_19/01, recurred 4x in
+        # 2019_20/02.
+        ("Table 3.16 : Kericho County, Budget Performance by Department", "kericho"),
+        # County name glued directly onto "County" with no space -
+        # 2015_16/04's Laikipia.
+        ("Table 3.60: LaikipiaCounty, FY 2015/16 Budget Performance by Department", "laikipia"),
+        # "County" glued onto the following word with no space - 2016_17/02's
+        # Tharaka Nithi (mirror image of the LaikipiaCounty case: missing
+        # space *after* "County" instead of before it).
+        ("Table 3.123: Tharaka Nithi CountyBudget Performance by Department for the First Half FY 2016/17", "tharaka nithi"),
+        # Accented character in the county name - 2016_17/02's Murang'a,
+        # rendered with an acute accent in the source PDF. The old
+        # ASCII-only character class couldn't span the "á" at all, so the
+        # match failed outright; fuzzy_match_county's normalization already
+        # tolerates the accent being stripped, so capturing "Murangá" (not
+        # a pre-cleaned "Muranga") is enough.
+        ("Table 3.87: Murangá County, First Half FY 2016/17 Budget Performance by Department", "muranga"),
+    ]
+
+    for text, expected in test_cases:
+        text_lines = [(text, 11)]
+        result = extractor.detect_county_heading(text_lines)
+
+        if result == expected:
+            print(f"   ✅ '{text}' → '{result}' ✓")
+        else:
+            print(f"   ❌ '{text}' → expected '{expected}', got '{result}'")
+            assert result == expected, f"Gluing-variant caption test failed for '{text}'"
+
+    print("✅ Test 1d passed: Caption gluing variants work correctly\n")
+
+
 def test_sequential_state_persistence(placeholder_pdf_path):
     """
     Test 2: County state should persist across pages

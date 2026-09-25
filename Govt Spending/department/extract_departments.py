@@ -588,6 +588,30 @@ class DepartmentExtractor:
         across two extracted lines. Checking each line alone would miss
         these; the window catches them without breaking single-line
         captions, which remain a superset match either way.
+
+        Phase 4g fix cycle 2 (catalog bug #2, "caption-regex gluing
+        variants"): the "Table 3.X" separator and the "County" boundary
+        each had further real gluing variants confirmed across 2015_16-
+        2019_20, each of which used to make the whole regex fail to match
+        - not just a missed field, but a silent fall-through to
+        fill-forward misattribution onto whichever county was detected on
+        a previous page. Confirmed variants, each pulled from a real page:
+        dot-glued "Table.3.9:" (2015_16/03 Bungoma, 2016_17/04 x14 more),
+        fully-glued "Table3.24:" with no separator at all (2016_17/04 Homa
+        Bay/Migori, 2017_18/04 Kitui, 2018_19/04 Samburu), a space before
+        the colon "Table 3.16 :" (2018_19/01, 2019_20/02 x4), the county
+        name glued directly onto "County" with no space ("LaikipiaCounty",
+        2015_16/04), "County" glued onto the next word with no space
+        ("Tharaka Nithi CountyBudget", 2016_17/02), and an accented
+        character in the county name ("Murangá", 2016_17/02) that the old
+        ASCII-only `[A-Za-z...]` character class couldn't span. Fixed via:
+        an optional `\\s+` OR `.` (not both) between "Table" and the
+        section number; optional whitespace before the colon; a Latin-1
+        accented-letter range added to the captured name's character
+        class; and dropping the `\\b` word boundary after "County" (the
+        boundary before it is already implied by the preceding `\\s*`, so
+        nothing upstream of "County" needs a boundary check, and nothing
+        downstream is ever inspected).
         """
         for i, (line_text, _font_size) in enumerate(text_lines):
             # Skip table-of-contents entries: same caption text, but always
@@ -603,7 +627,8 @@ class DepartmentExtractor:
                 continue
 
             match = re.search(
-                r"Table\s+3\.\d+:?\s*([A-Za-z][A-Za-z\s.’'-]*?)\s+County\b",
+                r"Table(?:\s+|\.)?3\.\d+\s*:?\s*"
+                r"([A-Za-zÀ-ÖØ-öø-ÿ][A-Za-zÀ-ÖØ-öø-ÿ\s.’'-]*?)\s*County",
                 windowed_text, re.IGNORECASE
             )
             if not match:
