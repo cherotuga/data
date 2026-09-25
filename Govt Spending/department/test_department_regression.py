@@ -63,6 +63,22 @@ from extract_departments import DepartmentExtractor
 #     the Phase 4f bug catalog; needs a fix (e.g. catching the pdfminer
 #     exception per-page and skipping the unparseable page) before this PDF
 #     can be given a floor.
+#
+# Phase 4g fix cycle 1 (2026-09-25): subheader-relative Rec/Dev column
+# mapping in process_department_table() (replacing fixed row[1..10]
+# indices) plus widening is_department_table_header()'s column-count gate
+# to (9, 16) - Phase 4f bug classes #1 (spurious-extra-column family) and
+# #8 (column-count gate too narrow), fixed together since #8 alone would
+# have let phantom-column-shifted rows through undetected. Floors bumped
+# for the four PDFs re-verified to legitimately improve (previously-
+# rejected or misread tables now recovered/corrected): 2015_16/03 (Trans
+# Nzoia, 41->42 counties, 574->585 records), 2017_18/04 (Kitui's 13-column
+# table now accepted, 616->631 records at the same county count),
+# 2021_22/03 (West Pokot, 45->46 counties, 647->661 records - Uasin Gishu
+# still missing, unrelated bug #11), 2022_23/03 (Turkana, 46->47 counties,
+# 681->697 records). All other 36 floored PDFs re-ran with zero
+# regressions (see test_rec_dev_column_mapping.py for the fix's unit
+# tests).
 REGRESSION_BASELINES = [
     ("2020_21", "03", 47, 677),
     ("2022_23", "01", 45, 651),
@@ -75,14 +91,14 @@ REGRESSION_BASELINES = [
     ("2014_15", "03", 1, 13),
     ("2014_15", "04", 1, 622),
     ("2015_16", "02", 46, 587),
-    ("2015_16", "03", 41, 574),
+    ("2015_16", "03", 42, 585),
     ("2015_16", "04", 45, 604),
     ("2016_17", "02", 44, 597),
     ("2016_17", "03", 46, 580),
     ("2016_17", "04", 30, 371),
     ("2017_18", "01", 44, 573),
     ("2017_18", "03", 1, 633),
-    ("2017_18", "04", 46, 616),
+    ("2017_18", "04", 46, 631),
     ("2018_19", "01", 44, 641),
     ("2018_19", "02", 47, 650),
     ("2018_19", "03", 47, 647),
@@ -94,10 +110,10 @@ REGRESSION_BASELINES = [
     ("2020_21", "04", 47, 671),
     ("2021_22", "01", 47, 683),
     ("2021_22", "02", 47, 689),
-    ("2021_22", "03", 45, 647),
+    ("2021_22", "03", 46, 661),
     ("2021_22", "04", 47, 659),
     ("2022_23", "02", 47, 678),
-    ("2022_23", "03", 46, 681),
+    ("2022_23", "03", 47, 697),
     ("2022_23", "04", 46, 658),
     ("2023_24", "01", 45, 673),
     ("2023_24", "02", 46, 684),

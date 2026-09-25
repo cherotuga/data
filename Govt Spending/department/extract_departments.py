@@ -33,6 +33,27 @@ DEBUG_TABLE = True   # Set True to see detailed table detection debug info
 # Simple sequential county pattern (only one needed for sequential approach)
 COUNTY_GOVERNMENT_PATTERN = r'County\s+Government\s+of\s+([^:\n\r]+)'
 
+# Department-table column-count pre-filter. A clean table is 11 columns
+# (department + 5 Rec/Dev metric pairs), but pdfplumber's grid sometimes
+# splices 1-4 spurious `None` columns into a header cell (splitting it into
+# 3-4 sub-columns instead of 2), confirmed up to 15 total columns (West
+# Pokot, 2021_22/03 - see Phase 4f bug classes #1/#8 in TODO.md). This range
+# is intentionally loose - the real correctness gate is the exact-substring
+# header-text check plus _build_rec_dev_column_map()'s requirement of
+# exactly 10 Rec/Dev labels in canonical order, both of which run downstream.
+DEPARTMENT_TABLE_COL_RANGE = (9, 16)
+
+# The 5 Rec/Dev metric pairs always appear in this fixed semantic order in
+# the source PDFs, even when phantom columns shift their position - see
+# _build_rec_dev_column_map().
+CANONICAL_REC_DEV_FIELDS = [
+    'budget_rec', 'budget_dev',
+    'exchequer_rec', 'exchequer_dev',
+    'expenditure_rec', 'expenditure_dev',
+    'expenditure_to_exchequer_rec', 'expenditure_to_exchequer_dev',
+    'absorption_rate_rec', 'absorption_rate_dev',
+]
+
 # Import county logic from program.py
 import sys
 import os
@@ -241,9 +262,8 @@ class DepartmentExtractor:
             return False
 
         # Step 1: Column count validation - should have ~11 columns
-        expected_col_count_range = (9, 13)  # Allow some variation for formatting
-        if table[0] and len(table[0]) not in range(*expected_col_count_range):
-            logging.debug(f"Column count validation failed: {len(table[0])} columns (expected {expected_col_count_range})")
+        if table[0] and len(table[0]) not in range(*DEPARTMENT_TABLE_COL_RANGE):
+            logging.debug(f"Column count validation failed: {len(table[0])} columns (expected {DEPARTMENT_TABLE_COL_RANGE})")
             return False
 
         # Step 2: Combine only header rows (max first 3 rows) to avoid data contamination
@@ -293,6 +313,54 @@ class DepartmentExtractor:
 
         header_text = ' '.join([str(h).lower() if h else '' for h in headers])
         return 'rec' in header_text and 'dev' in header_text
+
+    def _build_rec_dev_column_map(self, table_data: List[List[str]]) -> Optional[Dict[str, int]]:
+        """
+        Map each of the 5 canonical Rec/Dev metric pairs (CANONICAL_REC_DEV_FIELDS)
+        to its actual column index, using the table's own subheader row instead of
+        assuming they always sit at fixed indices 1-10.
+
+        pdfplumber's grid sometimes splices spurious `None` columns into the
+        real ones - e.g. splitting one header cell into 3-4 sub-columns
+        instead of 2 - shifting every fixed-index field downstream. Confirmed
+        on 2014_15/03 (Kwale, Lamu), 2015_16/03 (Trans Nzoia), 2017_18/04
+        (Kitui), 2021_22/03 (Mandera, West Pokot), 2021_22/04 (Machakos,
+        Wajir), 2022_23/03 (Turkana), 2023_24/01 (Nairobi City), 2023_24/02
+        (Isiolo, Nairobi), 2023_24/04 (Kajiado), 2024_25/02 (Marsabit,
+        Nairobi City, Nakuru) - see Phase 4f bug classes #1/#8 in TODO.md.
+        The 5 pairs always appear in the same semantic order regardless of
+        where the phantom columns land, so matching subheader cells in
+        reading order and assigning them sequentially recovers the correct
+        mapping.
+
+        Returns None (caller falls back to the original fixed-index layout)
+        unless exactly 10 Rec/Dev labels are found in the expected order -
+        i.e. this only engages for the 5-pair phantom-column cases above,
+        not genuinely-shorter tables (a separately-tracked bug class, #6).
+        """
+        subheader = None
+        for row in table_data[:3]:
+            if row and self.is_recurrent_development_subheader(row):
+                subheader = row
+                break
+
+        if subheader is None:
+            return None
+
+        positions = [
+            i for i, cell in enumerate(subheader)
+            if str(cell).strip().lower() in ('rec', 'dev')
+        ]
+
+        if len(positions) != len(CANONICAL_REC_DEV_FIELDS):
+            return None
+
+        expected_labels = ['rec', 'dev'] * (len(CANONICAL_REC_DEV_FIELDS) // 2)
+        actual_labels = [str(subheader[i]).strip().lower() for i in positions]
+        if actual_labels != expected_labels:
+            return None
+
+        return dict(zip(CANONICAL_REC_DEV_FIELDS, positions))
 
     def is_likely_header_row(self, row: List[str]) -> bool:
         """
@@ -652,8 +720,13 @@ class DepartmentExtractor:
                 logging.info(f"Different column counts: {len(table1[0])} vs {len(table2[0])}")
             return False
 
-        # Expected: both should be 11-column department tables
-        if len(table1[0]) != 11 or len(table2[0]) != 11:
+        # Expected: both should be department tables (allowing the same
+        # phantom-column variation is_department_table_header() tolerates -
+        # see DEPARTMENT_TABLE_COL_RANGE and Phase 4f bug class #1 in
+        # TODO.md; process_department_table()'s subheader-relative mapping
+        # handles the actual column positions once merged).
+        if len(table1[0]) not in range(*DEPARTMENT_TABLE_COL_RANGE) or \
+           len(table2[0]) not in range(*DEPARTMENT_TABLE_COL_RANGE):
             if DEBUG_TABLE:
                 logging.info(f"Not standard department tables: {len(table1[0])} and {len(table2[0])} columns")
             return False
@@ -1051,12 +1124,25 @@ class DepartmentExtractor:
         data_rows = table_data[data_start_row:]
         logging.debug(f"Processing: {len(data_rows)} department rows")
 
+        # Map each Rec/Dev metric field to its real column index. Defaults to
+        # the standard 11-column fixed layout unless the subheader reveals
+        # phantom columns shifting things around - see
+        # _build_rec_dev_column_map().
+        field_idx = self._build_rec_dev_column_map(table_data) or {
+            'budget_rec': 1, 'budget_dev': 2,
+            'exchequer_rec': 3, 'exchequer_dev': 4,
+            'expenditure_rec': 5, 'expenditure_dev': 6,
+            'expenditure_to_exchequer_rec': 7, 'expenditure_to_exchequer_dev': 8,
+            'absorption_rate_rec': 9, 'absorption_rate_dev': 10,
+        }
+        required_col_count = max(field_idx.values()) + 1
+
         processed_data = []
 
         for i, row in enumerate(data_rows):
             logging.debug(f"Processing row {i}: {row[:3]}...")  # Show first 3 columns
 
-            if not row or len(row) < 11:  # Need at least 11 columns (dept + 10 data cols)
+            if not row or len(row) < required_col_count:
                 logging.debug(f"Skipping row {i}: insufficient columns ({len(row)})")
                 continue
 
@@ -1078,12 +1164,12 @@ class DepartmentExtractor:
                 # Monetary columns only - expenditure_to_exchequer and
                 # absorption_rate are ratios/percentages, not amounts, so
                 # they're unaffected by the unit and must not be scaled.
-                budget_rec = clean_numeric(row[1])
-                budget_dev = clean_numeric(row[2])
-                exchequer_rec = clean_numeric(row[3])
-                exchequer_dev = clean_numeric(row[4])
-                expenditure_rec = clean_numeric(row[5])
-                expenditure_dev = clean_numeric(row[6])
+                budget_rec = clean_numeric(row[field_idx['budget_rec']])
+                budget_dev = clean_numeric(row[field_idx['budget_dev']])
+                exchequer_rec = clean_numeric(row[field_idx['exchequer_rec']])
+                exchequer_dev = clean_numeric(row[field_idx['exchequer_dev']])
+                expenditure_rec = clean_numeric(row[field_idx['expenditure_rec']])
+                expenditure_dev = clean_numeric(row[field_idx['expenditure_dev']])
 
                 if unit_scale != 1.0:
                     budget_rec = budget_rec * unit_scale if budget_rec is not None else None
@@ -1104,10 +1190,10 @@ class DepartmentExtractor:
                     'exchequer_dev': exchequer_dev,
                     'expenditure_rec': expenditure_rec,
                     'expenditure_dev': expenditure_dev,
-                    'expenditure_to_exchequer_rec': clean_numeric(row[7]),
-                    'expenditure_to_exchequer_dev': clean_numeric(row[8]),
-                    'absorption_rate_rec': clean_numeric(row[9]),
-                    'absorption_rate_dev': clean_numeric(row[10])
+                    'expenditure_to_exchequer_rec': clean_numeric(row[field_idx['expenditure_to_exchequer_rec']]),
+                    'expenditure_to_exchequer_dev': clean_numeric(row[field_idx['expenditure_to_exchequer_dev']]),
+                    'absorption_rate_rec': clean_numeric(row[field_idx['absorption_rate_rec']]),
+                    'absorption_rate_dev': clean_numeric(row[field_idx['absorption_rate_dev']])
                 }
 
                 processed_data.append(dept_record)
