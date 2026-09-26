@@ -1223,41 +1223,48 @@ class DepartmentExtractor:
         """
         Detect and merge consecutive continuation table pairs
 
-        Returns list with continuation pairs merged into single logical tables
+        Keeps merging into the accumulated table for as long as the next
+        raw table still looks like a continuation of it, instead of only
+        ever looking one table ahead - a genuine 3+-page department table
+        (Phase 4f bug class #7, e.g. tharaka nithi 2022_23/02 pages 512-514,
+        homa bay/turkana/uasin gishu 2022_23/04, kilifi 2023_24/04 pages
+        204-206) previously left every page past the second stranded as its
+        own standalone table, causing either a silently-dropped department
+        (if find_data_start_row() also misfired) or a validate_totals()
+        false positive (the stranded fragment's tiny department subset
+        checked against the whole table's real grand-total row).
+
+        Returns list with continuation runs merged into single logical tables
         """
         if not raw_tables:
             return raw_tables
 
         merged_tables = []
-        skip_next = False
+        i = 0
+        n = len(raw_tables)
 
-        for i in range(len(raw_tables)):
-            if skip_next:
-                skip_next = False
-                continue
+        while i < n:
+            start_page, merged_table, county = raw_tables[i]
+            last_page = start_page
+            j = i + 1
 
-            current_page, current_table, current_county = raw_tables[i]
+            while j < n:
+                next_page, next_table, next_county = raw_tables[j]
 
-            # Check if there's a next table that could be a continuation
-            if i + 1 < len(raw_tables):
-                next_page, next_table, next_county = raw_tables[i + 1]
+                if not (next_page - last_page == 1 and  # Consecutive pages
+                        self.is_continuation_table(merged_table, next_table, county or "", next_county or "")):
+                    break
 
-                # Check if tables are consecutive and continuations
-                if (next_page - current_page == 1 and  # Consecutive pages
-                    self.is_continuation_table(current_table, next_table, current_county or "", next_county or "")):
+                merged_table = self.merge_consecutive_department_tables(merged_table, next_table)
 
-                    # Merge the tables
-                    merged_table = self.merge_consecutive_department_tables(current_table, next_table)
-                    merged_tables.append((current_page, merged_table, current_county))
+                if DEBUG_TABLE:
+                    logging.info(f"Merged continuation: {county} pages {start_page + 1}+{next_page + 1} → {len(merged_table)} rows")
 
-                    if DEBUG_TABLE:
-                        logging.info(f"Merged continuation: {current_county} pages {current_page + 1}+{next_page + 1} → {len(merged_table)} rows")
+                last_page = next_page
+                j += 1
 
-                    skip_next = True  # Skip the next table since we merged it
-                    continue
-
-            # No continuation found, keep table as-is
-            merged_tables.append((current_page, current_table, current_county))
+            merged_tables.append((start_page, merged_table, county))
+            i = j
 
         return merged_tables
 
