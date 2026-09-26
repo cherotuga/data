@@ -362,6 +362,97 @@ class DepartmentExtractor:
 
         return dict(zip(CANONICAL_REC_DEV_FIELDS, positions))
 
+    def _build_partial_rec_dev_column_map(self, table_data: List[List[str]]) -> Optional[Dict[str, int]]:
+        """
+        Column mapper for genuinely-shorter department tables - the source
+        PDF itself omits one whole Rec/Dev metric-pair, or just one half of a
+        pair, rather than pdfplumber splicing in a phantom column (that case
+        is _build_rec_dev_column_map()'s territory, and it deliberately
+        returns None here instead of guessing - see its own docstring).
+        Phase 4f bug #6. Confirmed real-world shapes: Turkana 2015_16/03
+        (Absorption rate pair missing entirely, 9 columns), kakamega
+        2023_24/01 / nyandarua 2023_24/04 / west pokot 2024_25/02
+        (Expenditure-to-Exchequer pair missing entirely, 9 columns), and
+        Nairobi City 2016_17/03 / kisumu 2023_24/01 (only the Dev half of
+        Expenditure-to-Exchequer missing, 10 columns) - see TODO.md Phase 4f
+        bug #6.
+
+        Groups the subheader's Rec/Dev cells into per-metric slots (two
+        adjacent, differently-labeled cells form a full pair; an
+        unpaired 'rec' or 'dev' is a half-pair, its opposite genuinely
+        absent) and assigns them to CANONICAL_REC_DEV_FIELDS's 5 pairs in
+        their fixed semantic order. When exactly one whole pair is missing
+        (4 slots instead of 5), the main header row's own text is checked
+        for the "expenditure to exchequer"/"absorption" phrases to work out
+        *which* pair that is - both are also independently confirmed absent
+        from is_department_table_header()'s own pattern-count check on the
+        very same tables. Returns None for any other shape (caller falls
+        back to the full 11-column default layout) rather than guessing.
+        """
+        subheader = None
+        for row in table_data[:3]:
+            if row and self.is_recurrent_development_subheader(row):
+                subheader = row
+                break
+
+        if subheader is None:
+            return None
+
+        positions = [
+            (i, str(cell).strip().lower())
+            for i, cell in enumerate(subheader)
+            if str(cell).strip().lower() in ('rec', 'dev')
+        ]
+
+        if not (2 <= len(positions) < len(CANONICAL_REC_DEV_FIELDS)):
+            # 10+ positions is _build_rec_dev_column_map()'s territory.
+            return None
+
+        slots = []
+        i = 0
+        while i < len(positions):
+            idx, label = positions[i]
+            if i + 1 < len(positions) and positions[i + 1][1] != label:
+                nxt_idx, nxt_label = positions[i + 1]
+                slots.append({label: idx, nxt_label: nxt_idx})
+                i += 2
+            else:
+                slots.append({label: idx})
+                i += 1
+
+        pair_names = ['budget', 'exchequer', 'expenditure',
+                      'expenditure_to_exchequer', 'absorption_rate']
+
+        if len(slots) == len(pair_names):
+            present_pairs = pair_names
+        elif len(slots) == len(pair_names) - 1:
+            header_text = ""
+            for row in table_data[:3]:
+                if row and self.is_likely_header_row(row):
+                    header_text += " " + ' '.join(
+                        dehyphenate(re.sub(r'\s+', ' ', str(cell)).strip().lower()) if cell else ''
+                        for cell in row
+                    )
+            pair_signatures = {
+                'expenditure_to_exchequer': 'expenditure to exchequer',
+                'absorption_rate': 'absorption',
+            }
+            missing = [name for name, phrase in pair_signatures.items() if phrase not in header_text]
+            if len(missing) != 1:
+                return None
+            present_pairs = [name for name in pair_names if name != missing[0]]
+        else:
+            return None
+
+        field_idx = {}
+        for name, slot in zip(present_pairs, slots):
+            if 'rec' in slot:
+                field_idx[f'{name}_rec'] = slot['rec']
+            if 'dev' in slot:
+                field_idx[f'{name}_dev'] = slot['dev']
+
+        return field_idx
+
     def is_likely_header_row(self, row: List[str]) -> bool:
         """
         Check if a row is likely a header row (not data)
@@ -1259,15 +1350,22 @@ class DepartmentExtractor:
 
         # Map each Rec/Dev metric field to its real column index. Defaults to
         # the standard 11-column fixed layout unless the subheader reveals
-        # phantom columns shifting things around - see
-        # _build_rec_dev_column_map().
-        field_idx = self._build_rec_dev_column_map(table_data) or {
-            'budget_rec': 1, 'budget_dev': 2,
-            'exchequer_rec': 3, 'exchequer_dev': 4,
-            'expenditure_rec': 5, 'expenditure_dev': 6,
-            'expenditure_to_exchequer_rec': 7, 'expenditure_to_exchequer_dev': 8,
-            'absorption_rate_rec': 9, 'absorption_rate_dev': 10,
-        }
+        # phantom columns shifting things around (_build_rec_dev_column_map())
+        # or the table is genuinely missing a metric pair or half-pair
+        # (_build_partial_rec_dev_column_map(), Phase 4f bug #6) - in the
+        # latter case field_idx may not have all 10 canonical keys, so every
+        # lookup below must go through .get() rather than direct indexing.
+        field_idx = (
+            self._build_rec_dev_column_map(table_data)
+            or self._build_partial_rec_dev_column_map(table_data)
+            or {
+                'budget_rec': 1, 'budget_dev': 2,
+                'exchequer_rec': 3, 'exchequer_dev': 4,
+                'expenditure_rec': 5, 'expenditure_dev': 6,
+                'expenditure_to_exchequer_rec': 7, 'expenditure_to_exchequer_dev': 8,
+                'absorption_rate_rec': 9, 'absorption_rate_dev': 10,
+            }
+        )
         required_col_count = max(field_idx.values()) + 1
 
         processed_data = []
@@ -1293,16 +1391,25 @@ class DepartmentExtractor:
             # Clean department name
             department_name = self.clean_department_name(department_name)
 
+            # A partial mapping (Phase 4f bug #6: a genuinely-shorter table
+            # missing a whole metric pair or half-pair) may not have every
+            # canonical key - .get() reads as a genuinely-absent-from-source
+            # column, not a parse failure, so it becomes None rather than
+            # raising a KeyError that would abort the whole table.
+            def field_value(key):
+                idx = field_idx.get(key)
+                return row[idx] if idx is not None else None
+
             try:
                 # Monetary columns only - expenditure_to_exchequer and
                 # absorption_rate are ratios/percentages, not amounts, so
                 # they're unaffected by the unit and must not be scaled.
-                budget_rec = clean_numeric(row[field_idx['budget_rec']])
-                budget_dev = clean_numeric(row[field_idx['budget_dev']])
-                exchequer_rec = clean_numeric(row[field_idx['exchequer_rec']])
-                exchequer_dev = clean_numeric(row[field_idx['exchequer_dev']])
-                expenditure_rec = clean_numeric(row[field_idx['expenditure_rec']])
-                expenditure_dev = clean_numeric(row[field_idx['expenditure_dev']])
+                budget_rec = clean_numeric(field_value('budget_rec'))
+                budget_dev = clean_numeric(field_value('budget_dev'))
+                exchequer_rec = clean_numeric(field_value('exchequer_rec'))
+                exchequer_dev = clean_numeric(field_value('exchequer_dev'))
+                expenditure_rec = clean_numeric(field_value('expenditure_rec'))
+                expenditure_dev = clean_numeric(field_value('expenditure_dev'))
 
                 if unit_scale != 1.0:
                     budget_rec = budget_rec * unit_scale if budget_rec is not None else None
@@ -1323,10 +1430,10 @@ class DepartmentExtractor:
                     'exchequer_dev': exchequer_dev,
                     'expenditure_rec': expenditure_rec,
                     'expenditure_dev': expenditure_dev,
-                    'expenditure_to_exchequer_rec': clean_numeric(row[field_idx['expenditure_to_exchequer_rec']]),
-                    'expenditure_to_exchequer_dev': clean_numeric(row[field_idx['expenditure_to_exchequer_dev']]),
-                    'absorption_rate_rec': clean_numeric(row[field_idx['absorption_rate_rec']]),
-                    'absorption_rate_dev': clean_numeric(row[field_idx['absorption_rate_dev']])
+                    'expenditure_to_exchequer_rec': clean_numeric(field_value('expenditure_to_exchequer_rec')),
+                    'expenditure_to_exchequer_dev': clean_numeric(field_value('expenditure_to_exchequer_dev')),
+                    'absorption_rate_rec': clean_numeric(field_value('absorption_rate_rec')),
+                    'absorption_rate_dev': clean_numeric(field_value('absorption_rate_dev'))
                 }
 
                 processed_data.append(dept_record)
