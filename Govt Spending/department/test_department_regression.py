@@ -166,6 +166,41 @@ from extract_departments import DepartmentExtractor
 # (659->688), 2022_23/02 (678->690), 2022_23/03 (697->703), 2023_24/01
 # (674->695), 2023_24/02 (703->725), 2023_24/03 (703->712), 2023_24/04
 # (701->705), 2024_25/02 (706->726), 2024_25/03 (674->696).
+#
+# Phase 4g fix cycle 4 (2026-09-26): replace find_data_start_row()'s
+# first-cell substring check (`any(keyword in first_cell for keyword in
+# ['department', 'rec', 'dev'])`) with the existing is_likely_header_row()
+# whole-row heuristic - Phase 4f bug class #5. The substring check tripped
+# on any department name merely *containing* "dev"/"department" (e.g.
+# "Trade Development"), silently dropping that department as if it were a
+# header row; the whole-row heuristic instead weighs numeric-data cells
+# against header-keyword cells across the *entire* row, so a data row with
+# one such name cell but several numeric metric cells is correctly told
+# apart from a genuine header/subheader row. See
+# test_find_data_start_row.py for unit tests built from all 6 originally-
+# cataloged real-PDF instances.
+#
+# This surfaced a second, previously-latent bug in is_likely_header_row()
+# itself, exposed only because this is the first call site to invoke it
+# against a row shaped like 2014_15/02's data (percent-suffixed ratio
+# cells, e.g. "64%", alongside "-" placeholder cells): the percent sign
+# matched the function's own 'rate (%)' header keyword, so a row's
+# percent-formatted ratio cells were miscounted as header text rather than
+# numeric data, tipping a genuine data row (Ounty Assembly, page 80) into
+# being misclassified as a header and silently dropped - caught by the
+# initial full-corpus sweep (2014_15/02 regressed 276->275, the only
+# failure among 49 tests). Fixed by recognizing an "N%"-shaped cell as
+# numeric before falling through to the keyword/text branch; re-verified
+# 2014_15/02 restored to exactly 276 records via direct extraction, and
+# re-ran the full 46-PDF sweep clean (49 passed, 0 failed) before bumping
+# any floors.
+#
+# Floor bumps (county count unchanged for all 5): 2018_19/03 (kisii,
+# 647->651), 2022_23/02 (tharaka nithi, 690->692), 2022_23/03 (homa bay,
+# 703->705), 2022_23/04 (homa bay, 683->686), 2024_25/02 (bungoma/kisumu,
+# 726->730). 2014_15/02 stays at its existing 276 floor - the mid-cycle
+# 275 was this fix's own transient regression (see above), not a
+# legitimate new count to float the baseline from.
 REGRESSION_BASELINES = [
     ("2020_21", "03", 47, 678),
     ("2022_23", "01", 45, 656),
@@ -188,7 +223,7 @@ REGRESSION_BASELINES = [
     ("2017_18", "04", 47, 636),
     ("2018_19", "01", 46, 641),
     ("2018_19", "02", 47, 650),
-    ("2018_19", "03", 47, 647),
+    ("2018_19", "03", 47, 651),
     ("2018_19", "04", 47, 646),
     ("2019_20", "02", 47, 668),
     ("2019_20", "03", 1, 687),
@@ -199,14 +234,14 @@ REGRESSION_BASELINES = [
     ("2021_22", "02", 47, 689),
     ("2021_22", "03", 47, 684),
     ("2021_22", "04", 47, 688),
-    ("2022_23", "02", 47, 690),
-    ("2022_23", "03", 47, 703),
-    ("2022_23", "04", 47, 683),
+    ("2022_23", "02", 47, 692),
+    ("2022_23", "03", 47, 705),
+    ("2022_23", "04", 47, 686),
     ("2023_24", "01", 45, 695),
     ("2023_24", "02", 47, 725),
     ("2023_24", "03", 46, 712),
     ("2023_24", "04", 46, 705),
-    ("2024_25", "02", 46, 726),
+    ("2024_25", "02", 46, 730),
     ("2024_25", "03", 44, 696),
 ]
 

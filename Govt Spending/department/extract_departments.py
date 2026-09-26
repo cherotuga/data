@@ -382,8 +382,20 @@ class DepartmentExtractor:
 
             cell_str = str(cell).strip().replace(',', '').replace('-', '')
 
-            # Check if it's numeric data
-            if cell_str.replace('.', '').isdigit():
+            # Check if it's numeric data - including a percent-suffixed ratio
+            # value like "64%" (some eras, e.g. 2014_15, print ratio/absorption
+            # data cells with a literal "%" sign). Checked before the
+            # header-keyword match below, otherwise the "%" itself matches
+            # the 'rate (%)' header keyword and miscounts real percentage
+            # data as header text - confirmed on 2014_15/02's "ounty Assembly"
+            # row (['358.8', '-', '74.5', '-', '48.0', '-', '64%', '0%',
+            # '13%', '0%']), where its four "N%" cells outvoted its three
+            # plain-numeric cells and falsely flagged a genuine data row as
+            # a header, dropping it entirely (Phase 4g fix cycle 4 regression).
+            is_percent_numeric = (
+                cell_str.endswith('%') and cell_str[:-1].replace('.', '').isdigit()
+            )
+            if cell_str.replace('.', '').isdigit() or is_percent_numeric:
                 numeric_cells += 1
             # Check if it's header-like text (budget keywords)
             elif any(keyword in cell_str.lower() for keyword in
@@ -437,9 +449,15 @@ class DepartmentExtractor:
 
             first_cell = str(row[0]).strip().lower() if row[0] else ""
 
-            # Skip obvious header rows
-            if not first_cell or first_cell in ['None', ''] or \
-               any(keyword in first_cell for keyword in ['department', 'rec', 'dev']):
+            # Skip blank rows and genuine header/subheader rows. A real
+            # header row is identified by its whole-row shape
+            # (is_likely_header_row(): mostly label/keyword text cells, no
+            # numeric data), not by a first-cell substring match - a
+            # substring check false-positives on any department name that
+            # merely *contains* "dev"/"department" (e.g. "Trade
+            # Development", "County Department of Agriculture...";
+            # Phase 4f bug class #5).
+            if not first_cell or first_cell in ['None', ''] or self.is_likely_header_row(row):
                 continue
 
             # Check if this row has a department name and numeric data
