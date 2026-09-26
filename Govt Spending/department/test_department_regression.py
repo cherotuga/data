@@ -119,48 +119,95 @@ from extract_departments import DepartmentExtractor
 # caption bug (#9, no "3.N" section-number prefix this era uses at all),
 # out of scope for cycle 2's fix, which only tolerates gluing/spacing/
 # accent variants around the "Table 3.N:" pattern this era doesn't have.
+#
+# Phase 4g fix cycle 3 (2026-09-26): recover a department table's data-only
+# continuation fragment when the header row(s) and data rows land in two
+# separate pdfplumber table objects across a page boundary
+# (_recover_orphaned_continuation_fragments(), called as a new Step 1.5 in
+# find_department_tables()) - Phase 4f bug class #3 ("page-split family").
+# The orphaned fragment never matches is_department_table_header() itself
+# (no Rec/Dev subheader row of its own, whether headerless outright or with
+# only the column-label row repeated), so previously it never even entered
+# raw_department_tables for the existing merge logic to consider - the gap
+# was entirely in what got collected, not in how continuations are merged
+# once present. See test_page_split_continuation.py for unit tests built
+# from the 4 originally-cataloged real-PDF instances.
+#
+# Verified via a full parallel re-run of all 40 currently-floored PDFs
+# (multiprocessing.Pool(processes=5), run_corpus_sweep.py, scratch-only) -
+# zero regressions/crashes; 2020_21/01 still crashes with the same
+# pre-existing, unrelated pdfminer exception. The fix turned out to be far
+# more broadly applicable than the 4 manually-cataloged instances: 26 of the
+# 40 floored PDFs improved, confirming Phase 4e's manual survey (scope-only,
+# not exhaustive) caught only a sample of this bug class's real footprint.
+# Sanity-checked the largest and smallest deltas before trusting the sweep:
+# re-ran 2024_25/03 (674->696 records, no county-count change) as two fully
+# independent fresh-process extractions (isolated from any Python import-
+# caching risk in the comparison script itself) to confirm the count really
+# differs pre/post-fix, then confirmed the +22 records split evenly across
+# mandera (+11) and turkana (+11) with plausible, non-duplicated department
+# names in both. Also confirmed the "bungoma budget_rec/budget_dev/
+# exchequer_rec/exchequer_dev sum mismatch" warning the same run logs is
+# unrelated to this fix - bungoma's 17 records and every figure are
+# byte-identical pre- and post-fix, so it's a pre-existing, uncatalogued
+# source-data discrepancy for validate_department_data() to flag on its own
+# track, not something this fix introduced or worsened.
+#
+# Floor bumps (county count unchanged unless noted): 2016_17/04 (Busia,
+# 46->47 counties, 371->619 records - the largest single-PDF gain of any
+# cycle so far), 2020_21/04 (bungoma, 671->678), 2021_22/01 (kakamega,
+# 683->688), 2022_23/04 (Tana River, 46->47 counties, 658->683) - the 4
+# originally-cataloged instances - plus 22 more PDFs the same fix
+# incidentally recovers: 2020_21/03 (677->678), 2022_23/01 (651->656),
+# 2024_25/01 (728->742), 2019_20/01 (619->624), 2015_16/03 (585->587),
+# 2015_16/04 (604->608), 2016_17/02 (597->606), 2016_17/03 (580->607),
+# 2017_18/01 (573->579), 2017_18/04 (631->636), 2019_20/02 (658->668),
+# 2019_20/03 (672->687), 2021_22/03 (46->47 counties, 661->684), 2021_22/04
+# (659->688), 2022_23/02 (678->690), 2022_23/03 (697->703), 2023_24/01
+# (674->695), 2023_24/02 (703->725), 2023_24/03 (703->712), 2023_24/04
+# (701->705), 2024_25/02 (706->726), 2024_25/03 (674->696).
 REGRESSION_BASELINES = [
-    ("2020_21", "03", 47, 677),
-    ("2022_23", "01", 45, 651),
-    ("2024_25", "01", 47, 728),
+    ("2020_21", "03", 47, 678),
+    ("2022_23", "01", 45, 656),
+    ("2024_25", "01", 47, 742),
     ("2016_17", "01", 47, 611),
-    ("2019_20", "01", 44, 619),
+    ("2019_20", "01", 44, 624),
     ("2015_16", "01", 47, 605),
     # --- Phase 4g setup pass (2026-09-25), remaining 34 PDFs ---
     ("2014_15", "02", 2, 276),
     ("2014_15", "03", 1, 27),
     ("2014_15", "04", 1, 622),
     ("2015_16", "02", 46, 587),
-    ("2015_16", "03", 46, 585),
-    ("2015_16", "04", 47, 604),
-    ("2016_17", "02", 46, 597),
-    ("2016_17", "03", 46, 580),
-    ("2016_17", "04", 46, 371),
-    ("2017_18", "01", 44, 573),
+    ("2015_16", "03", 46, 587),
+    ("2015_16", "04", 47, 608),
+    ("2016_17", "02", 46, 606),
+    ("2016_17", "03", 46, 607),
+    ("2016_17", "04", 47, 619),
+    ("2017_18", "01", 44, 579),
     ("2017_18", "03", 1, 633),
-    ("2017_18", "04", 47, 631),
+    ("2017_18", "04", 47, 636),
     ("2018_19", "01", 46, 641),
     ("2018_19", "02", 47, 650),
     ("2018_19", "03", 47, 647),
     ("2018_19", "04", 47, 646),
-    ("2019_20", "02", 47, 658),
-    ("2019_20", "03", 1, 672),
+    ("2019_20", "02", 47, 668),
+    ("2019_20", "03", 1, 687),
     ("2019_20", "04", 47, 678),
     ("2020_21", "02", 47, 677),
-    ("2020_21", "04", 47, 671),
-    ("2021_22", "01", 47, 683),
+    ("2020_21", "04", 47, 678),
+    ("2021_22", "01", 47, 688),
     ("2021_22", "02", 47, 689),
-    ("2021_22", "03", 46, 661),
-    ("2021_22", "04", 47, 659),
-    ("2022_23", "02", 47, 678),
-    ("2022_23", "03", 47, 697),
-    ("2022_23", "04", 46, 658),
-    ("2023_24", "01", 45, 674),
-    ("2023_24", "02", 47, 703),
-    ("2023_24", "03", 46, 703),
-    ("2023_24", "04", 46, 701),
-    ("2024_25", "02", 46, 706),
-    ("2024_25", "03", 44, 674),
+    ("2021_22", "03", 47, 684),
+    ("2021_22", "04", 47, 688),
+    ("2022_23", "02", 47, 690),
+    ("2022_23", "03", 47, 703),
+    ("2022_23", "04", 47, 683),
+    ("2023_24", "01", 45, 695),
+    ("2023_24", "02", 47, 725),
+    ("2023_24", "03", 46, 712),
+    ("2023_24", "04", 46, 705),
+    ("2024_25", "02", 46, 726),
+    ("2024_25", "03", 44, 696),
 ]
 
 

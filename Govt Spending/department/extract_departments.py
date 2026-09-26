@@ -982,6 +982,7 @@ class DepartmentExtractor:
 
         # Step 1: Find all individual department tables using sequential county detection
         raw_department_tables = []
+        tables_by_page: Dict[int, List[List[List[str]]]] = {}
 
         with pdfplumber.open(self.pdf_path) as pdf:
             current_county = None  # Track county state sequentially
@@ -999,9 +1000,17 @@ class DepartmentExtractor:
 
                 # Department table detection (unchanged logic)
                 tables = page.extract_tables()
+                tables_by_page[page_num] = tables
 
                 for table in tables:
-                    if not table or len(table) < 3:
+                    # A genuine department table header can be as short as 2
+                    # rows (main label row + Rec/Dev subheader row, zero data
+                    # rows on this page) when the table's data is split onto
+                    # the next page - see _recover_orphaned_continuation_fragments().
+                    # The floor here only needs to match is_department_table_header()'s
+                    # own minimum (len(table) < 2), not assume a data row is
+                    # already present. Confirmed on 2016_17/04 (Busia).
+                    if not table or len(table) < 2:
                         continue
 
                     # Check if this table has department headers (same logic as before)
@@ -1012,6 +1021,18 @@ class DepartmentExtractor:
         if DEBUG_TABLE:
             logging.info(f"Step 1: Found {len(raw_department_tables)} raw department tables")
 
+        # Step 1.5: recover headerless (or header-without-Rec/Dev-row) data
+        # fragments of a table whose header and data rows landed in two
+        # separate pdfplumber table objects across a page boundary - Phase 4g
+        # bug class #3 in TODO.md. The data-only fragment never matches
+        # is_department_table_header() (no Rec/Dev row of its own) so it
+        # would otherwise never even become a merge candidate. Confirmed on
+        # 2016_17/04 (Busia), 2020_21/04 (bungoma), 2021_22/01 (kakamega),
+        # 2022_23/04 (Tana River).
+        raw_department_tables = self._recover_orphaned_continuation_fragments(
+            raw_department_tables, tables_by_page
+        )
+
         # Step 2: Merge consecutive continuation pairs
         merged_tables = self._merge_consecutive_continuations(raw_department_tables)
 
@@ -1019,6 +1040,75 @@ class DepartmentExtractor:
             logging.info(f"Step 2: After merging continuations: {len(merged_tables)} final tables")
 
         return merged_tables
+
+    def _recover_orphaned_continuation_fragments(
+        self,
+        raw_tables: List[Tuple[int, List[List[str]], str]],
+        tables_by_page: Dict[int, List[List[List[str]]]],
+    ) -> List[Tuple[int, List[List[str]], str]]:
+        """
+        Recover a department table's data-only continuation fragment when it
+        landed in its own pdfplumber table object on the next page and never
+        matched is_department_table_header() itself, so it never became a
+        raw_department_tables entry for _merge_consecutive_continuations() to
+        even consider (Phase 4f bug class #3, "page-split family").
+
+        Root cause: the split always happens so the continuation page's table
+        object is missing the Rec/Dev subheader row - either because it has
+        no header row at all (bungoma 2020_21/04, Busia's own data page in
+        2016_17/04), or because the column-label header row is repeated at
+        the top of the continuation page but the Rec/Dev row that normally
+        follows it is not (kakamega 2021_22/01, Tana River 2022_23/04) - so
+        has_recurrent_development_structure() always fails and
+        is_department_table_header() rejects it regardless of which variant.
+
+        Only tried for a raw entry that itself lacks a Total row (i.e. looks
+        incomplete) - the split table's header+partial-data fragment always
+        precedes its data+Total fragment, never the reverse, in every
+        confirmed instance. The candidate must independently fail
+        is_department_table_header() (otherwise it's a genuinely distinct,
+        already-recognized table - e.g. the next county's own table starting
+        on that page - not an orphan) and must yield at least one real
+        department name via _extract_department_names(), which already knows
+        how to skip a leading header-like row (repeated or not) to find where
+        the real data starts - reused here rather than duplicated.
+        """
+        if not raw_tables:
+            return raw_tables
+
+        augmented = list(raw_tables)
+        claimed_ids = set()
+
+        for page_num, table, county in raw_tables:
+            if self.has_total_row(table):
+                continue  # already complete, nothing missing on the next page
+
+            for candidate in tables_by_page.get(page_num + 1, []):
+                if not candidate or not candidate[0]:
+                    continue
+                if id(candidate) in claimed_ids:
+                    continue
+                if len(candidate[0]) not in range(*DEPARTMENT_TABLE_COL_RANGE):
+                    continue
+                if self.is_department_table_header(candidate):
+                    continue  # a separately-recognized table, not an orphan
+
+                dept_names = self._extract_department_names(candidate)
+                if not dept_names:
+                    continue
+
+                claimed_ids.add(id(candidate))
+                augmented.append((page_num + 1, candidate, county))
+                if DEBUG_TABLE:
+                    logging.info(
+                        f"Recovered orphaned headerless continuation fragment "
+                        f"on page {page_num + 2} for county: {county or 'Unknown'} "
+                        f"({len(dept_names)} departments)"
+                    )
+                break  # at most one orphan fragment per split
+
+        augmented.sort(key=lambda entry: entry[0])
+        return augmented
 
     def _merge_consecutive_continuations(self, raw_tables: List[Tuple[int, List[List[str]], str]]) -> List[Tuple[int, List[List[str]], str]]:
         """
