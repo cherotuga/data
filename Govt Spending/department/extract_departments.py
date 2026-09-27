@@ -223,6 +223,82 @@ def collapse_letter_spacing(text: str) -> str:
     return ' '.join(out)
 
 
+_VALUE_TOKEN_RE = re.compile(r'^-?[\d,]+\.?\d*%?$')
+
+
+def _is_value_token(token: str) -> bool:
+    return token == '-' or bool(_VALUE_TOKEN_RE.match(token))
+
+
+def repair_glued_numeric_cells(row: List[Optional[str]]) -> List[Optional[str]]:
+    """
+    Recover data rows where a page-specific pdfplumber grid glitch glues
+    2+ numeric cells' text onto an earlier cell (the department-name cell
+    or a value cell) while leaving the cell(s) that should hold them
+    `None` (Phase 4f bug #4, "pdfplumber cell-merging glues/drops numeric
+    columns"). Confirmed on kilifi (2015_16/04 p126: a value cell glues 2
+    numbers together, e.g. `'126.17 86.6'`, leaving the next cell `None`)
+    and taita taveta (2023_24/03 p529: the department-name cell glues 5
+    numbers, including one row where they're interleaved *inside* a
+    hyphenated line-wrapped name - `"...Deputy Gover-\n163.61 - 76.23 -
+    76.23\nnor's Office"` - leaving 5 consecutive value columns `None`).
+
+    Deliberately conservative: a cell's extra tokens are only
+    redistributed when their count exactly matches the length of the
+    contiguous run of `None` cells immediately following it. The same
+    source page also contains a second, more severe glitch shape (e.g.
+    `'100.0\\n100.0'` sitting in a cell whose neighbor already holds its
+    own distinct, non-`None` value) with no unambiguous destination to
+    redistribute into - left untouched rather than guessed at, so
+    `clean_numeric()`'s existing None-on-unparseable fallback still
+    applies there. A third, still more severe glitch (Uasin Gishu
+    2022_23/03's TOTAL row, whose digits are interleaved character-by-
+    character rather than glued as whole tokens, e.g. `'6,913631..1664'`)
+    produces single-token cells and is naturally left alone by the
+    multi-token check below - it needs its own, separately-scoped fix.
+    """
+    new_row = list(row)
+    n = len(new_row)
+
+    for i in range(n):
+        cell = new_row[i]
+        if cell is None:
+            continue
+        text = str(cell).strip()
+        if not text:
+            continue
+        tokens = text.split()
+        if len(tokens) <= 1:
+            continue
+
+        if i == 0:
+            # Department-name cell: keep the non-value tokens (in their
+            # original relative order, wherever they fall in the text) as
+            # the name, and set aside the value-shaped tokens as extras to
+            # redistribute forward.
+            name_tokens = [t for t in tokens if not _is_value_token(t)]
+            extra_tokens = [t for t in tokens if _is_value_token(t)]
+            if not extra_tokens or not name_tokens:
+                continue
+            own_value = ' '.join(name_tokens)
+        else:
+            if not all(_is_value_token(t) for t in tokens):
+                continue
+            own_value, extra_tokens = tokens[0], tokens[1:]
+
+        run_len = 0
+        while i + 1 + run_len < n and new_row[i + 1 + run_len] is None:
+            run_len += 1
+        if run_len != len(extra_tokens):
+            continue
+
+        new_row[i] = own_value
+        for offset, token in enumerate(extra_tokens, start=1):
+            new_row[i + offset] = token
+
+    return new_row
+
+
 def detect_unit_scale(table: List[List[str]]) -> float:
     """
     Detect the monetary unit a department table's header declares, and
@@ -603,9 +679,17 @@ class DepartmentExtractor:
 
             # Check if this row has a department name and numeric data
             if first_cell and len(row) > 5:
-                # Look for numeric data in subsequent columns
+                # Look for numeric data anywhere in the row's value columns,
+                # not just the first 5 (row[1:6]). A row whose Budget/
+                # Exchequer/Expenditure-Rec columns (idx 1-5) are glued away
+                # or genuinely blank - e.g. Taita Taveta 2023_24/03's
+                # "County Assembly" row, whose only untouched value is
+                # expenditure_dev at idx 6 - was otherwise
+                # indistinguishable from a header row here, misdirecting
+                # data_start_row past every real row all the way to the
+                # Total row and losing the whole county (Phase 4f bug #4).
                 has_numeric = False
-                for cell in row[1:6]:
+                for cell in row[1:]:
                     if cell and str(cell).replace(',', '').replace('.', '').replace('-', '').isdigit():
                         has_numeric = True
                         break
@@ -1428,6 +1512,8 @@ class DepartmentExtractor:
         processed_data = []
 
         for i, row in enumerate(data_rows):
+            if row:
+                row = repair_glued_numeric_cells(row)
             logging.debug(f"Processing row {i}: {row[:3]}...")  # Show first 3 columns
 
             if not row or len(row) < required_col_count:

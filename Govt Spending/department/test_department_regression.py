@@ -201,6 +201,48 @@ from extract_departments import DepartmentExtractor
 # 726->730). 2014_15/02 stays at its existing 276 floor - the mid-cycle
 # 275 was this fix's own transient regression (see above), not a
 # legitimate new count to float the baseline from.
+#
+# Phase 4g fix cycle 8 (2026-09-27): recover Phase 4f bug class #4
+# ("pdfplumber cell-merging glues/drops numeric columns") via two fixes
+# needed together. (1) repair_glued_numeric_cells(), called from
+# process_department_table()'s per-row loop: when a cell's text splits
+# into 2+ whitespace tokens and the count of "extra" value-shaped tokens
+# exactly matches the length of the contiguous None-cell run immediately
+# following it, the extras are redistributed forward - deliberately
+# conservative, so a glue/drop shape with no unambiguous matching None-run
+# is left untouched. (2) find_data_start_row()'s numeric-detection scan
+# widened from row[1:6] to row[1:] - taita taveta's gluing is severe
+# enough that every real data row's idx 1-5 are None/glued for the whole
+# table, so the old narrow scan found no numeric evidence anywhere except
+# the Total row, returning data_start_row=15 and dropping the whole county
+# regardless of fix (1), since repair_glued_numeric_cells() never got a
+# chance to run on any row. See test_repair_glued_numeric_cells.py for
+# unit tests built from both counties' real page.extract_tables() output.
+#
+# Verified via a full 46-PDF integration sweep (49 passed, 0 failed - zero
+# regressions from widening find_data_start_row()'s scan range corpus-
+# wide, not just for taita taveta). Isolated the change's effect further
+# with a pre/post diff of 2023_24/03's complete data-quality-issue list
+# (via git stash on extract_departments.py to get the pre-fix code path):
+# the *only* difference is 5 new taita taveta total-row sum mismatches
+# (budget_rec, budget_dev, exchequer_rec, exchequer_dev, expenditure_rec)
+# - the expected fingerprint of recovering 12 of taita taveta's 13
+# departments (the unrecovered 13th, "Public Service and Administration",
+# means the department-sum no longer matches the printed Total row) -
+# confirming no other county's extraction changed. Also re-verified Kilifi
+# (2015_16/04) directly: County Assembly's expenditure_rec/dev and ratios
+# match this file's own existing 47/608 floor exactly, unaffected by the
+# find_data_start_row widening (its data-start detection was never wrong
+# to begin with; only fix (1) applied there).
+#
+# Floor bumped for the 1 PDF that legitimately improved: 2023_24/03
+# (46->47 counties, 712->727 records). 2015_16/04 stays at its existing
+# 47/608 floor - unchanged by this cycle. Uasin Gishu's TOTAL-row
+# character-interleaving variant (2022_23/03) remains open - its digits
+# are interleaved character-by-character within single tokens (e.g.
+# '6,913631..1664'), not whitespace-glued whole tokens, so
+# repair_glued_numeric_cells()'s whitespace-split approach can't and
+# shouldn't touch it; 2022_23/03 stays at its existing 47/705 floor.
 REGRESSION_BASELINES = [
     ("2020_21", "03", 47, 678),
     ("2022_23", "01", 45, 656),
@@ -239,7 +281,7 @@ REGRESSION_BASELINES = [
     ("2022_23", "04", 47, 686),
     ("2023_24", "01", 47, 723),
     ("2023_24", "02", 47, 725),
-    ("2023_24", "03", 46, 712),
+    ("2023_24", "03", 47, 727),
     ("2023_24", "04", 47, 725),
     ("2024_25", "02", 47, 761),
     ("2024_25", "03", 46, 728),
