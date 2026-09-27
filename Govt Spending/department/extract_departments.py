@@ -190,6 +190,39 @@ def dehyphenate(text: str) -> str:
     return re.sub(r'(\w+)-\s+(\w+)', r'\1\2', text)
 
 
+def collapse_letter_spacing(text: str) -> str:
+    """
+    Rejoin a word whose letters were printed with a literal space between
+    each character, e.g. "e x p e n d i t u r e" -> "expenditure". Confirmed
+    on 2014_15/03's West Pokot page (p319), whose ratio-column headers
+    render this way in the source PDF (`"% o f E x p e n d i t u r e\nto
+    Exchequer\nIssues"`), which otherwise defeats
+    is_department_table_header()'s exact-substring matching even though the
+    real phrase is genuinely present (Phase 4f bug #12). Only merges runs of
+    3+ consecutive single-letter tokens - a genuine short word ("a", "of")
+    never triggers it alone, and a run this long practically never occurs by
+    coincidence in this corpus's header vocabulary.
+    """
+    tokens = text.split(' ')
+    out = []
+    i = 0
+    n = len(tokens)
+    while i < n:
+        if len(tokens[i]) == 1 and tokens[i].isalpha():
+            run_end = i
+            while run_end < n and len(tokens[run_end]) == 1 and tokens[run_end].isalpha():
+                run_end += 1
+            if run_end - i >= 3:
+                out.append(''.join(tokens[i:run_end]))
+            else:
+                out.extend(tokens[i:run_end])
+            i = run_end
+        else:
+            out.append(tokens[i])
+            i += 1
+    return ' '.join(out)
+
+
 def detect_unit_scale(table: List[List[str]]) -> float:
     """
     Detect the monetary unit a department table's header declares, and
@@ -277,24 +310,38 @@ class DepartmentExtractor:
         # hyphen (e.g. "Expen-\nditure to\nExchequer\nIssues (%)", "Absorp-\ntion
         # rate (%)" - confirmed on 2024_25 Kiambu/Laikipia), which otherwise splits
         # "expenditure"/"absorption" into two unmatched fragments - see dehyphenate().
+        # Also collapse_letter_spacing(): some headers render with a literal
+        # space between every character (2014_15/03's West Pokot) - see
+        # collapse_letter_spacing().
         header_text = ""
         for row in table[:3]:  # Only examine potential header rows
             if row and self.is_likely_header_row(row):
-                row_text = ' '.join([dehyphenate(re.sub(r'\s+', ' ', str(cell)).strip().lower()) if cell else '' for cell in row])
+                row_text = ' '.join([collapse_letter_spacing(dehyphenate(re.sub(r'\s+', ' ', str(cell)).strip().lower())) if cell else '' for cell in row])
                 header_text += " " + row_text
 
-        # Step 3: Look for EXACT column header patterns (covering all columns)
+        # Step 3: Look for EXACT column header patterns (covering all columns).
+        # Each canonical column is checked via a small set of regex
+        # alternatives rather than one rigid substring - real-world PDFs
+        # confirm several wording variants for the same column (Phase 4f
+        # bug #12): an inserted word ("Budget Estimates Allocation",
+        # Marsabit), a reworded synonym ("Exchequer Received," instead of
+        # "Exchequer Issues", 2024_25/03), a dropped word (kajiado's
+        # "Expenditure to (%)", taita taveta's "Expenditure Exchequer (%)",
+        # both 2024_25/03), or an entirely different but
+        # semantically-equivalent phrase (this era's "% of Expenditure to
+        # Budget Allocation" standing in for "Absorption rate (%)",
+        # 2014_15/03 era-wide).
         exact_patterns = [
-            'department',                           # Column 0
-            'budget allocation',                    # Columns 1-2
-            'exchequer issues',                    # Columns 3-4
-            'expenditure',                         # Columns 5-6 (appears twice)
-            'expenditure to exchequer',            # Columns 7-8 (you're right!)
-            'absorption',                          # Columns 9-10
+            r'department',                                        # Column 0
+            r'budget\s+(?:\w+\s+)?allocation',                    # Columns 1-2
+            r'exchequer\s+(?:issues|received)',                   # Columns 3-4
+            r'expenditure',                                       # Columns 5-6 (appears twice)
+            r'expenditure\s+to\s+exchequer|expenditure\s+exchequer|expenditure\s+to\s+\(%',  # Columns 7-8
+            r'absorption|expenditure\s+to\s+budget\s+allocation', # Columns 9-10
         ]
 
         # Require most exact patterns to match
-        pattern_matches = sum(1 for pattern in exact_patterns if pattern in header_text)
+        pattern_matches = sum(1 for pattern in exact_patterns if re.search(pattern, header_text))
 
         # Step 4: Rec/Dev structure validation
         has_rec_dev = self.has_recurrent_development_structure(table)
@@ -502,6 +549,15 @@ class DepartmentExtractor:
         Check if table has the expected Rec/Dev column structure
 
         Should find a row with alternating Rec/Dev pattern
+
+        Tolerates two real-world typo/abbreviation variants confirmed in
+        the corpus (Phase 4f bug #11): "Rev" printed in place of some "Rec"
+        cells (Vihiga, 2015_16/02 - 3 of 5 pairs) and "DVT." printed in
+        place of "DEV" (West Pokot 2014_15/03, Turkana 2016_17/02 - every
+        pair). Neither contains the literal 'rec'/'dev' substring this
+        check originally required, so a table that's otherwise a
+        genuine, well-formed 11-column department table was silently
+        rejected before county attribution was ever attempted.
         """
         if not table or len(table) < 2:
             return False
@@ -514,19 +570,13 @@ class DepartmentExtractor:
             # Convert row to text and look for Rec/Dev pattern
             row_text = ' '.join([str(cell).lower() if cell else '' for cell in row])
 
-            # Check for both Rec and Dev
-            has_rec = 'rec' in row_text
-            has_dev = 'dev' in row_text
+            rec_count = row_text.count('rec') + row_text.count('rev')
+            dev_count = row_text.count('dev') + row_text.count('dvt')
 
-            if has_rec and has_dev:
-                # Check if they appear multiple times (indicating column headers)
-                rec_count = row_text.count('rec')
-                dev_count = row_text.count('dev')
-
-                # Should have multiple Rec/Dev pairs for the different metrics
-                if rec_count >= 3 and dev_count >= 3:
-                    logging.debug(f"Found Rec/Dev structure: {rec_count} Rec, {dev_count} Dev")
-                    return True
+            # Should have multiple Rec/Dev pairs for the different metrics
+            if rec_count >= 3 and dev_count >= 3:
+                logging.debug(f"Found Rec/Dev structure: {rec_count} Rec, {dev_count} Dev")
+                return True
 
         return False
 
