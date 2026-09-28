@@ -212,11 +212,11 @@ no backing evidence is exactly how the 2014_15 scope claim went wrong).
 - [ ] Nairobi City / Homa Bay (2019_20 Q1): `absorption_rate_rec` column looks row-shifted by one — each row's reported value matches the row *above* it's correctly-calculated value — found 2026-09-19 (Phase 4d addendum), possible pdfplumber row-alignment artifact from multi-line department-name cells, not yet confirmed via page-image rendering; worth checking whether other PDFs have the same issue before Phase 4e's full rollout
 - [ ] Tana River (2015_16 Q1): 10 `rec`-column absorption/expenditure-ratio mismatches, some rows reconcile against their own budget/exchequer figures and some don't, no clean pattern found by hand — found 2026-09-19 (Phase 4d addendum), not yet inspected via page-image rendering
 - [ ] **2014_15/02 — false-positive county-heading match on narrative prose.** `detect_county_heading()`'s primary `Government of X` regex has no anchor beyond `font_size >= 11`; this era's body paragraphs are also 12pt, and the sentence "The County government of Kakamega inherited high number of staff..." (page 93) matches it and gets treated as a real section heading. Since it's the only `Government of X` occurrence anywhere in this 400+-page PDF, `current_county` silently stays "kakamega" from page 96 through page 283 (pages 81-91 before it are `None`) — every real county's table in that entire span gets mislabeled. Same failure family as the fill-forward misattribution risk already flagged in 4a-2, but the trigger is a pattern-specificity gap, not a page-distance gap. Found 2026-09-19 (Phase 4e scope pass); not fixed — see Phase 4e below.
-- [ ] **2014_15/02 — no caption-detection path for this era's plain `"Table N: X County FY 2014/15 Budget and Expenditure by Department"` captions.** The existing caption fallback (added in 4c/4d) hardcodes a `Table\s+3\.\d+` dotted-section-number prefix, which this era never uses (`"Table 14:"`, not `"Table 3.14:"`). Regex-confirmed to cover 43/47 counties once un-hardcoded; 4 more need their own variant: Kiambu's real caption is mislabeled `"Figure 58"` instead of `"Table"` (genuine in-source numbering slip), Elgeyo Marakwet's omits the word "County" (`"Elgeyo Marakwet FY 2014/15 Budget..."`), Murang'a's omits the word "Budget" (`"Murang'a County Expenditure by Departments"`), and Kisii/Mandera can't be caption-matched at all because of the mirrored-text bug below. Found 2026-09-19 (Phase 4e scope pass); not fixed — see Phase 4e below.
+- [x] **2014_15/02 — no caption-detection path for this era's plain `"Table N: X County FY 2014/15 Budget and Expenditure by Department"` captions.** The existing caption fallback (added in 4c/4d) hardcodes a `Table\s+3\.\d+` dotted-section-number prefix, which this era never uses (`"Table 14:"`, not `"Table 3.14:"`). Found 2026-09-19 (Phase 4e scope pass) — **Partially fixed 2026-09-27 (Phase 4g fix cycle 9, catalog bug #9): number segment widened to `\d+(?:\.\d+)?`, un-hardcoding the dotted-only assumption.** 2→32 counties recovered (re-verified via direct re-extraction), but the original estimate that this alone would cover 43/47 was wrong: 15 counties are still missing. Of those, 4 have a cataloged cause below — Kiambu (mislabeled `"Figure 58"` instead of `"Table"`), Elgeyo Marakwet (caption omits "County"), Murang'a (caption omits "Budget") — plus Kisii/Mandera's mirrored-text bug (5 counties total across these 3 bullets). The other 10 (embu, kwale, makueni, migori, nyeri, samburu, taita taveta, tharaka nithi, uasin gishu, wajir) are new, uninvestigated as of this cycle.
 - [ ] **2014_15/02 — `page.extract_tables()` clips the first character of every department-name cell**, confirmed on page 45 (Bomet): `page.extract_text()` correctly reads `"Health and Sanitation"` for the same row, but the table-cell extraction for that row reads `"ealth and Sanitation"`. Affects every row on that page (Health→ealth, Agri-Business→gri-Business, Water→ater, Education→ducation, Vocational→ocational, Road→oad, Works→orks, Lands→ands, Physical→hysical, Finance→inance, Culture→ulture, County→ounty ×2, Trade→rade, Energy→nergy). This is a table-cell-boundary bug in pdfplumber's grid detection for this era's table geometry — not the dehyphenation/whitespace-normalization issue `clean_department_name()` already handles. Explains the "2014_15 Q2: department names missing their first letter" item already in this list above (now root-caused, not just observed). Found 2026-09-19 (Phase 4e scope pass); not fixed — see Phase 4e below.
 - [ ] **2014_15/02 — Kisii and Mandera's department-table pages render with every text string character-reversed** (confirmed via `page.chars`, not an extraction artifact of ours): the header row extracts as `'TNEMTRAPED'` (`"DEPARTMENT"` reversed), a department column reads `'htlaeH'` (`"Health"` reversed), values like `'59.72'` are `'27.95'` reversed, and the header row itself is the *last* row in extraction order instead of the first. Consistent with the source PDF's content stream drawing this specific table mirrored/rotated 180° (page-level `/Rotate` is 0, so it's not a simple page-rotation flag — the anomaly is baked into the content stream itself, confirmed identical on both Kisii's page (index 117) and Mandera's page (index 159)). This is a genuine source-document rendering anomaly, not a `KNOWN_SOURCE_ISSUES.csv`-style arithmetic mismatch — it blocks extraction entirely rather than producing a wrong value, so it doesn't fit that CSV's schema. Recovering it would need a detection heuristic (e.g. a reversed-header signature like `"TNEMTRAPED"`) plus a row-order / column-order / per-line-character-reversal transform. Found 2026-09-19 (Phase 4e scope pass); not fixed — see Phase 4e below.
-- [ ] **2014_15/02's missing-caption-detection-path bug confirmed to recur on 2014_15/03** (identical `"Table N: X County FY 2014/15 Budget and Expenditure by Department"` un-dotted caption style, e.g. "Table 16: Kiambu County...", "Table 50: West Pokot County...") — this is the *only* viable county-attribution signal in this quarter too: unlike 2014_15/02, /03 has zero `Government of X` occurrences anywhere (false-positive or genuine), so `current_county` stays `None`/`Unknown` for the entire 332-page document. First confirmed repeat of a 2014_15/02 bug class, per Phase 4e's explicit "does it recur across multiple PDFs" methodology. Found 2026-09-19 (Phase 4e, second PDF surveyed); not fixed — see Phase 4e below.
-- [ ] **Same bug confirmed a third time on 2014_15/04, plus a new variant: the word "Table" itself is letter-spaced, at a different split point on nearly every caption.** `extract_departments.py --year 2014_15 --quarter 04` produces `Counties: 1`, 622 records — matching Phase 3's original pre-4c note exactly. Direct-text scan of all 47 candidate department-table pages found 46/47 real captions in the identical un-dotted `"Table N: X County FY 2014/15 Budget and Expenditure by Department"` style already seen on /02 and /03 (e.g. "Table 5: Baringo County...", "Table 50: Wajir County..."), so the missing-caption-path fix already scoped for this era should cover /04 too once built. New wrinkle: the literal word "Table" is corrupted by a single inserted space whose position varies per caption and never repeats — confirmed `"Ta ble 5"` (Baringo), `"Tabl e 6"` (Bomet), `"Tabl e 8"` (Busia), `"Tab le 37"` (Narok), and more, no two identical, across 46 captions scanned. A caption regex anchored on the literal substring `"Table"` (as opposed to one already tolerant of arbitrary whitespace mid-word, e.g. `T\s*a\s*b\s*l\s*e`) would fail on nearly this entire PDF. One instance of the already-known 4d caption line-wrap bug also recurred here (Migori, p190: `"...Suplementary Budget and Expenditure by"` / `"Department"` split across two lines) — not new, but confirms that bug class isn't 2015_16-specific. Unlike 2014_15/02, no false-positive `Government of X` capture occurred (3 unrelated "government of" occurrences, none forming a valid county name). Found 2026-09-19 (Phase 4e, third PDF surveyed); not fixed — see Phase 4e below.
+- [x] **2014_15/02's missing-caption-detection-path bug confirmed to recur on 2014_15/03** (identical `"Table N: X County FY 2014/15 Budget and Expenditure by Department"` un-dotted caption style, e.g. "Table 16: Kiambu County...", "Table 50: West Pokot County...") — this is the *only* viable county-attribution signal in this quarter too: unlike 2014_15/02, /03 has zero `Government of X` occurrences anywhere (false-positive or genuine), so `current_county` stays `None`/`Unknown` for the entire 332-page document. First confirmed repeat of a 2014_15/02 bug class, per Phase 4e's explicit "does it recur across multiple PDFs" methodology. Found 2026-09-19 (Phase 4e, second PDF surveyed) — **Partially fixed 2026-09-27 (Phase 4g fix cycle 9, catalog bug #9): same regex widening as /02.** Direct re-extraction confirms the caption fix itself works correctly here (1→3 counties, same 39 records correctly re-attributed across 3 real tables instead of collapsing onto 1 wrong county) — but this PDF's real, much larger limiter is a separate, uncataloged bug: only 3 of this PDF's ~47 department-table pages are being *found* at all by the table-detection pipeline (root cause not yet investigated), so the caption fix can only ever attribute the handful of tables that do get found. Floor bumped 1→3 counties / 39 records to reflect the real (if small) improvement, but the PDF remains far below its ~47-county potential until the table-detection gap is fixed separately.
+- [x] **Same bug confirmed a third time on 2014_15/04, plus a new variant: the word "Table" itself is letter-spaced, at a different split point on nearly every caption.** `extract_departments.py --year 2014_15 --quarter 04` produces `Counties: 1`, 622 records — matching Phase 3's original pre-4c note exactly. Direct-text scan of all 47 candidate department-table pages found 46/47 real captions in the identical un-dotted `"Table N: X County FY 2014/15 Budget and Expenditure by Department"` style already seen on /02 and /03 (e.g. "Table 5: Baringo County...", "Table 50: Wajir County..."), so the missing-caption-path fix already scoped for this era should cover /04 too once built. New wrinkle: the literal word "Table" is corrupted by a single inserted space whose position varies per caption and never repeats — confirmed `"Ta ble 5"` (Baringo), `"Tabl e 6"` (Bomet), `"Tabl e 8"` (Busia), `"Tab le 37"` (Narok), and more, no two identical, across 46 captions scanned. A caption regex anchored on the literal substring `"Table"` (as opposed to one already tolerant of arbitrary whitespace mid-word, e.g. `T\s*a\s*b\s*l\s*e`) would fail on nearly this entire PDF. One instance of the already-known 4d caption line-wrap bug also recurred here (Migori, p190: `"...Suplementary Budget and Expenditure by"` / `"Department"` split across two lines) — not new, but confirms that bug class isn't 2015_16-specific. Unlike 2014_15/02, no false-positive `Government of X` capture occurred (3 unrelated "government of" occurrences, none forming a valid county name). Found 2026-09-19 (Phase 4e, third PDF surveyed) — **Partially fixed 2026-09-27 (Phase 4g fix cycle 9, catalog bug #9): same number-segment widening as /02, plus a targeted `Tabl\s?e` fix for the single most common split position ("Tabl e").** 1→44 counties recovered (floor bumped 1→44, 622→624 records). 3 counties remain unrecovered: Baringo ("Ta ble") and Narok ("Tab le") use split positions this cycle's `Tabl\s?e` fix doesn't cover — only the space immediately before the final "e" is tolerated, not other mid-word positions — and Kilifi's own table page (117) has no caption at all (the nearest caption-like line, on page 116, is an unrelated "Fig ure 59" chart caption), so no regex fix can recover it; it would need a different signal entirely.
 - [x] **2015_16/02 — Vihiga's own department table (page 340) rejected by `has_recurrent_development_structure()`'s `rec_count >= 3` threshold, because 3 of its 5 Rec/Dev column-pairs literally read "Rev" instead of "Rec" in the source PDF.** Confirmed via direct `is_department_table_header()`/`has_recurrent_development_structure()` calls on the extracted table: sub-header row is `['', 'Rec', 'Dev', 'Rev', 'Dev', 'Rec', 'Dev', 'Rev', 'Dev', 'Rev', 'Dev']` (2 "Rec", 3 "Rev", 5 "Dev") — `has_recurrent_development_structure()` only counts literal `'rec'` occurrences (2 < 3), so it returns `False` regardless of the exact-pattern-match score, and the table is dropped before county attribution is ever attempted. Compounds with a second, already-known bug class (2014_15/03's "this era's absorption column is never labeled 'absorption'"): this table's fifth metric pair is headed `"Expenditure to Annual Budget (%)"`, not `"Absorption rate (%)"` — genuinely a different (if related) ratio, not just reworded — so the `'absorption'` exact-pattern also never matches, leaving this table at 5/6 patterns *and* a failed Rec/Dev check, either of which alone would sink it. Unlike the caption-detection bugs above, this isn't a county-attribution problem at all — the table never reaches that code path. Found 2026-09-19 (Phase 4e, fourth PDF surveyed) — Fixed 2026-09-26 (Phase 4g fix cycle 7, catalog bug #11): `has_recurrent_development_structure()` now also counts `'rev'` toward the Rec count (2 "Rec" + 3 "Rev" = 5 ≥ 3), re-verified live against the real table (`pdf.pages[339]` of `2015_16/02/county/2015_16_02_county.pdf`) — the 5/6-pattern absorption-wording gap noted above was never actually blocking (5 ≥ the `>= 5` gate on its own), so only the Rec/Dev fix was needed here.
 - [x] **2014_15/03 — `is_department_table_header()`'s column-count range excludes tables with exactly 13 columns.** — Fixed 2026-09-25 (Phase 4g fix cycle 1: widened `DEPARTMENT_TABLE_COL_RANGE` to `(9, 16)`, catalog bug #8). `expected_col_count_range = (9, 13)` is used as `len(table[0]) not in range(9, 13)`, and Python's `range(9, 13)` is `{9,10,11,12}` — 13 is silently excluded despite the comment ("allow some variation for formatting") implying it should be included. This era's tables sometimes render with 2 extra empty trailing columns (13 total instead of 11) from split/duplicated header cells. Confirmed on two genuine department tables that get rejected purely on column count, before header-pattern checks even run: page 150 (Kwale) and page 162 (Lamu), both 13-column. Likely a latent off-by-one affecting any era, not specific to 2014_15 — just first surfaced here. Found 2026-09-19 (Phase 4e, second PDF surveyed); not fixed — see Phase 4e below.
 - [x] **2014_15/03 — this era's absorption-rate header never contains the word "absorption."** The column reads `"% OF EXPENDITURE TO BUDGET ALLOCATION"` instead — semantically the same ratio, but the `'absorption'` exact-substring pattern in `is_department_table_header()` never matches it in this era, anywhere. Confirmed on the one table that *did* pass detection (page 114, Kiambu — matched only 5/6 patterns, missing exactly this one), so it's survivable alone, but eats one of the two patterns of slack the 5/6 threshold allows — compounds badly with any other single-pattern breakage (see West Pokot below, which fails partly because of this). Found 2026-09-19 (Phase 4e, second PDF surveyed) — Fixed 2026-09-26 (Phase 4g fix cycle 7, catalog bug #12): the absorption pattern now also accepts `'expenditure\s+to\s+budget\s+allocation'` as an alternative, re-verified live against Kiambu's real table (`pdf.pages[113]`, page_number 115 — now 6/6 patterns, still correctly extracted).
@@ -771,6 +771,125 @@ noted). No further items remain from Phase 4f's original ranked list —
 all cataloged bug classes have now been addressed except Uasin Gishu's
 zero-signal instance above and kajiado's spurious-extra-column-blocked
 merge (2023_24/04, tracked separately under bug #1's family).
+
+**Fix cycle 9 — partially complete (2026-09-27): catalog bug #9 (missing
+caption-detection path for 2014_15-era plain `"Table N: X County..."`
+captions, no dotted section number).** With the original 9-item suggested
+fix order exhausted after cycle 8, this cycle picks up the next P1 item
+directly from the Phase 4f bug catalog table. `_detect_county_from_caption()`'s
+section-number segment was hardcoded to `3\.\d+`, assuming every era numbers
+its table captions with a dotted chapter.section scheme. The 2014_15 era
+(all 3 quarters surveyed: /02, /03, /04) never uses that scheme — captions
+are numbered with a single plain integer instead ("Table 4: Baringo County
+FY 2014/15 Budget and Expenditure by Departments..."), confirmed via direct
+page inspection across all 3 PDFs, so the old regex never matched a single
+instance of this era's real captions. Fixed by widening the number segment
+to `\d+(?:\.\d+)?`, accepting either a bare integer ("Table 4") or the
+existing dotted form ("Table 3.9") — the surrounding budget/department
+keyword pre-check and the immediately-following "County" literal already
+narrow this enough that a plain integer doesn't risk matching unrelated
+numbered references elsewhere in the document.
+
+A second, compounding glitch specific to 2014_15/04 was discovered mid-cycle
+while pulling a real fixture for the Kwale caption: this PDF renders the
+word "Table" itself with a stray mid-word space on essentially every one of
+its real per-page captions ("Tabl e 23: Kwale County..."), confirmed via a
+full-PDF scan (absent from 2014_15/02's 44 captions and 2014_15/03's 75
+captions — both 0 glitched). Distinct from the already-cataloged
+letter-spacing bug #12 (`collapse_letter_spacing()`), which only handles
+fully letter-spaced runs of 3+ single-character tokens, not a single 2-token
+word split. Fixed in the same cycle since it's the same root location
+(`_detect_county_from_caption()`, same era) by replacing the literal
+"Table" with `Tabl\s?e`.
+
+Verified via 5 new test cases in `test_caption_based_county_pattern_2014_15`
+(`test_sequential_county.py`), pulled from real corpus text via
+`extract_text_with_font_sizes()` — 2014_15/02's Baringo (page 40, "by"/
+"Departments" line-wrap), 2014_15/02's Migori (page 176, no window needed),
+2014_15/03's Nairobi (page 218, no colon after the table number), 2014_15/04's
+Kwale (page 146, the "Tabl e" glitch), and a table-of-contents dot-leader
+line confirming rejection still holds. Full fast suite passed at 114/114 (up
+from 101/101). Full 46-PDF corpus sweep passed clean (163 passed via
+`pytest department/`, 0 failed).
+
+Re-extraction of all in-scope and incidentally-affected PDFs confirms
+legitimate improvement, and `REGRESSION_BASELINES` was bumped accordingly
+(all re-verified via direct re-extraction against the real corpus PDFs, not
+assumed from the sweep's raw numbers). **None of the three 2014_15 PDFs are
+fully recovered to 47/47 — this cycle closes the core bug #9 gap (the era
+had zero caption-matching path at all) but each PDF still has its own
+additional, only-partially-investigated remainder:**
+- 2014_15/02: 2→**32** counties, 276→**355** records. 15 counties still
+  missing. 5 already had a cataloged cause pre-dating this cycle (Bug
+  Tracker below): Kiambu (its own caption is mislabeled "Figure 58" in the
+  source, not "Table"), Elgeyo Marakwet (caption omits the word "County"),
+  Murang'a (caption omits the word "Budget"), and Kisii/Mandera (both
+  pages render fully character-reversed, a content-stream anomaly, not a
+  caption-format issue). The other 10 — embu, kwale, makueni, migori,
+  nyeri, samburu, taita taveta, tharaka nithi, uasin gishu, wajir — are
+  **new, uninvestigated** as of this cycle; not yet root-caused.
+- 2014_15/03: 1→**3** counties, 39→**39** records (unchanged — see below)
+- 2014_15/04: 1→**44** counties, 622→**624** records. 3 counties still
+  missing, and this cycle's own "Tabl e" fix only handles one specific
+  mid-word-space position. Direct verification found the space actually
+  lands in a *different* position on different counties' own captions —
+  confirmed "**Ta** ble 5: Baringo County..." (space after 2 letters, page
+  43) and "**Tab** le 37: Narok County..." (space after 3 letters, page
+  222), neither caught by `Tabl\s?e`. Kilifi is a third, different gap: its
+  department-table page (117) has no "Table N: ... County" caption text at
+  all — the caption-style line above it (page 116) is a "Fig ure 59:
+  Kilifi County..." figure caption for an unrelated chart, not this table's
+  own. All three need their own follow-up, not attempted this cycle.
+- 17 other already-floored PDFs also gained 1-2 records each from the same
+  widened caption fallback catching a handful of previously-missed pages
+  elsewhere in the corpus (spot-verified clean, e.g. 2022_23/01's +2 records
+  is an orphaned-continuation-fragment recovery on Uasin Gishu, zero
+  `unknown`-county contamination): 2015_16/01, 2016_17/01, 2016_17/04,
+  2017_18/01, 2017_18/04, 2018_19/01, 2018_19/02, 2018_19/04, 2019_20/02,
+  2019_20/04, 2021_22/03, 2022_23/01, 2023_24/02, 2024_25/01.
+
+Bumped but still far below its 47-county potential, a separate open bug:
+- **2014_15/03** was bumped 1→**3** counties (legitimate, per above) but stays
+  much lower than its 2014_15 siblings because of its own, separate,
+  still-open bug: only 3 of its ~47 department tables are found by the
+  table-detection stage at all (`"Step 1: Found 3 raw department tables"` in
+  the extraction log). Bug #9 only fixed the *attribution* of tables that
+  were already being found (all 39 records, unchanged, now correctly split
+  across kiambu/kwale/west pokot instead of collapsing onto one wrong
+  county) — it doesn't create tables where none were detected. The
+  table-detection gap itself is not yet cataloged and needs its own
+  investigation.
+
+Deliberately **not** bumped despite a higher raw sweep count, still open:
+- **2017_18/03** stays at its pre-cycle floor (**1** county, 633 records)
+  despite the sweep showing a higher raw count (3 counties, 635 records)
+  after this fix. Direct re-extraction showed why that's not a real
+  improvement: 416 of the 635 records land in an `"unknown"` county bucket —
+  primary heading detection fails on most of this PDF's pages, and the
+  widened caption fallback only incidentally caught `nandi`/`nyeri` on a
+  handful of pages, leaving the bulk of the document unattributed. This is a
+  distinct, still-open bug (primary-heading-detection failure, not a
+  caption-format issue) that bug #9 doesn't address; bumping the floor to
+  the higher-but-worse number would enshrine a data-quality regression as a
+  baseline. 2019_20/03 (also part of bug #2's original 3-PDF collapse group)
+  stayed completely unchanged at 1 county/687 records — still blocked on its
+  own separate, already-known bug (#14), untouched by this cycle.
+
+Bug Tracker: the three "Open" bullets that ARE bug #9 (the 2014_15/02
+finding and its /03 and /04 recurrences) are marked `[x]` below, each
+annotated with what this cycle closed vs. what's still open per-PDF (the
+15/10, 3-table, and 3-county remainders above). The unrelated 2014_15 Q2
+"department names missing their first letter" bullet and the
+false-positive-heading-match bullet were left untouched — different bugs.
+
+Next up per the bug catalog's remaining priority order: this cycle
+surfaced more open work than it closed. Candidates for the next fix cycle,
+roughly in order of blast radius: the 10 newly-found uninvestigated
+2014_15/02 counties, 2014_15/03's table-detection gap (only 3/~47 tables
+found), 2014_15/04's remaining 3 counties (split-position variance +
+Kilifi's missing caption), 2017_18/03's primary-heading-detection failure
+(416/635 records currently `unknown`), and 2019_20/03's already-cataloged
+bug #14.
 
 ---
 

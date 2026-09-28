@@ -266,6 +266,92 @@ def test_caption_based_county_pattern_gluing_variants(placeholder_pdf_path):
     print("✅ Test 1d passed: Caption gluing variants work correctly\n")
 
 
+def test_caption_based_county_pattern_2014_15(placeholder_pdf_path):
+    """
+    Test 1e: Caption-based fallback, 2014_15-era plain table numbering
+    (Phase 4g fix cycle 9, catalog bug #9).
+
+    Every other era's caption fallback assumes a dotted chapter.section
+    number ("Table 3.9: ..."), hardcoded as `3\\.\\d+`. The 2014_15 era
+    (all 3 quarters surveyed: /02, /03, /04) never uses that scheme at
+    all - captions are numbered with a single plain integer instead
+    ("Table 4: Baringo County ..."), so the old regex never matched a
+    single instance of this era's real captions, collapsing every county
+    onto page 1's first (mis-)detection. Cases below are pulled directly
+    from the real corpus PDFs via extract_text_with_font_sizes() (not
+    invented): 2014_15/02's Baringo caption line-wraps "by" from
+    "Departments" across two lines, 2014_15/03's Nairobi caption omits the
+    colon entirely ("Table 33 Nairobi County"), and 2014_15/04's Kwale
+    caption additionally renders "Table" itself with a stray mid-word
+    space ("Tabl e 23:") - confirmed via a full-PDF scan to be this
+    specific PDF's own widespread quirk, absent from /02 and /03.
+    """
+
+    print("🧪 Test 1e: Caption-Based County Pattern Matching (2014_15 era)")
+
+    extractor = DepartmentExtractor(placeholder_pdf_path, "2014_15", "02")
+
+    test_cases = [
+        # 2014_15/02, page 40 (0-indexed 39): plain "Table 4:", line-wrapped
+        # "by" / "Departments" across two lines.
+        (
+            [
+                (' Table 4: Baringo County FY 2014/15 Budget and Expenditure by   ', 12.0),
+                ('  Departments for First Half of FY 2014/2015', 12.0),
+            ],
+            "baringo",
+        ),
+        # 2014_15/02, page 176 (0-indexed 175): plain "Table 29:", both
+        # keywords already on the first line, no window needed.
+        (
+            [
+                ('Table 29: Migori County FY 2014/15 Budget and Expenditure by Department  ', 12.0),
+                ('  for the First Half of FY 2014/15', 12.0),
+            ],
+            "migori",
+        ),
+        # 2014_15/03, page 218 (0-indexed 217): no colon at all after the
+        # table number ("Table 33  Nairobi County"), plus the usual
+        # "by" / "Department" line-wrap.
+        (
+            [
+                ('Table 33  Nairobi County FY 2014/15 Budget and Expenditure by    ', 12.0),
+                ('  Department for the Third Quarter of FY 2014/15', 12.0),
+            ],
+            "nairobi city",
+        ),
+        # 2014_15/04, page 146 (0-indexed 145): confirmed via a full-PDF
+        # scan to appear on essentially every real per-page caption in this
+        # specific PDF (absent from /02 and /03) - "Table" itself renders
+        # with a stray mid-word space, "Tabl e".
+        (
+            [
+                ('Tabl e 23:  Kwale County FY 2014/15 Budget and Expenditure by Department  ', 12.0),
+                (' for the Fourth Quarter of FY 2014/15', 12.0),
+            ],
+            "kwale",
+        ),
+        # Table-of-contents entry with a dot-leader page number must still
+        # be rejected, exactly like the dotted-number eras.
+        (
+            [('Table 4: Baringo County FY 2014/15 Budget and Expenditure by Departments for First Half of FY 2014/15 ........24', 12.0)],
+            None,
+        ),
+    ]
+
+    for text_lines, expected in test_cases:
+        result = extractor.detect_county_heading(text_lines)
+        label = text_lines[0][0]
+
+        if result == expected:
+            print(f"   ✅ '{label}' → '{result}' ✓")
+        else:
+            print(f"   ❌ '{label}' → expected '{expected}', got '{result}'")
+            assert result == expected, f"2014_15 caption pattern test failed for '{label}'"
+
+    print("✅ Test 1e passed: 2014_15-era plain table numbering works correctly\n")
+
+
 def test_sequential_state_persistence(placeholder_pdf_path):
     """
     Test 2: County state should persist across pages

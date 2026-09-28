@@ -855,6 +855,35 @@ class DepartmentExtractor:
         boundary before it is already implied by the preceding `\\s*`, so
         nothing upstream of "County" needs a boundary check, and nothing
         downstream is ever inspected).
+
+        Phase 4g fix cycle 9 (catalog bug #9, "missing caption-detection
+        path for 2014_15-era plain captions"): the section-number segment
+        was hardcoded to `3\\.\\d+`, assuming every era numbers its table
+        captions with a dotted chapter.section scheme. The 2014_15 era (all
+        3 quarters surveyed: /02, /03, /04) never uses that scheme at all -
+        captions are numbered with a single plain integer instead ("Table
+        4: Baringo County FY 2014/15 Budget and Expenditure by
+        Departments..."), confirmed via direct page inspection across all
+        3 PDFs (not invented) - so the old regex never matched a single
+        instance of this era's real captions, silently collapsing the
+        entire report onto whichever county page 1 happened to
+        fill-forward. Fixed by widening the number segment to
+        `\\d+(?:\\.\\d+)?`, accepting either a bare integer ("Table 4") or
+        the existing dotted form ("Table 3.9") - the surrounding
+        budget/department keyword pre-check and the immediately-following
+        "County" literal already narrow this enough that a plain integer
+        doesn't risk matching unrelated numbered references elsewhere in
+        the document (e.g. "...is summarised in Table 4 below", which has
+        no "County" immediately after "Table 4" and is separately excluded
+        by the budget/department pre-check on its own line).
+
+        2014_15/04 specifically (confirmed via a full-PDF scan, not a
+        single-page sample - present on essentially every one of its real
+        per-page captions, absent from 2014_15/02 and /03) also renders the
+        word "Table" itself with a stray mid-word space: "Tabl e 23: Kwale
+        County ...". Handled by `Tabl\\s?e` in place of the literal
+        "Table" - narrow enough that it can't coincidentally match
+        anything else in this corpus's vocabulary.
         """
         for i, (line_text, _font_size) in enumerate(text_lines):
             # Skip table-of-contents entries: same caption text, but always
@@ -870,7 +899,7 @@ class DepartmentExtractor:
                 continue
 
             match = re.search(
-                r"Table(?:\s+|\.)?3\.\d+\s*:?\s*"
+                r"Tabl\s?e(?:\s+|\.)?\d+(?:\.\d+)?\s*:?\s*"
                 r"([A-Za-zÀ-ÖØ-öø-ÿ][A-Za-zÀ-ÖØ-öø-ÿ\s.’'-]*?)\s*County",
                 windowed_text, re.IGNORECASE
             )
