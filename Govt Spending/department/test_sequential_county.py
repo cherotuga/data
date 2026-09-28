@@ -352,6 +352,60 @@ def test_caption_based_county_pattern_2014_15(placeholder_pdf_path):
     print("✅ Test 1e passed: 2014_15-era plain table numbering works correctly\n")
 
 
+def test_caption_based_county_pattern_u2011_separator(placeholder_pdf_path):
+    """
+    Test 1f: Caption-based fallback, U+2011 non-breaking-hyphen separator
+    (Phase 4g fix cycle 10, catalog bug #14).
+
+    2019_20/03 has no "Government of X" primary heading anywhere in the
+    document (confirmed via a full-text scan), so every county depends
+    entirely on this caption fallback - which used to require a literal
+    ASCII "." between the chapter and section numbers. This era's real
+    captions render that separator as U+2011 instead throughout the whole
+    document (382 confirmed instances across its section/table/figure
+    captions, not just the department tables this extractor targets), so
+    the old regex never matched a single one, collapsing every county onto
+    page 1's first (mis-)detection - 0/47 counties correctly attributed.
+    Case below is pulled directly from the real corpus PDF via
+    extract_text_with_font_sizes() (not invented): 2019_20/03's Baringo
+    caption on page 31.
+    """
+
+    print("🧪 Test 1f: Caption-Based County Pattern Matching (U+2011 separator)")
+
+    extractor = DepartmentExtractor(placeholder_pdf_path, "2019_20", "03")
+
+    test_cases = [
+        # 2019_20/03, page 31 (0-indexed 30): U+2011 non-breaking hyphen in
+        # place of the usual ASCII period between chapter and table number.
+        (
+            [
+                ('Table 3-4 shows a summary of the approved budget allocation and performance by department in the first nine ', 11.0),
+                ('Table 3‑4:  Baringo County, Budget Performance by Department for the First Nine ', 12.0),
+            ],
+            "baringo",
+        ),
+        # Table-of-contents entry with a dot-leader page number must still
+        # be rejected, exactly like the ASCII-period eras.
+        (
+            [('Table 3‑4:  Baringo County, Budget Performance by Department for the First Nine ........31', 12.0)],
+            None,
+        ),
+    ]
+
+    for text_lines, expected in test_cases:
+        result = extractor.detect_county_heading(text_lines)
+        label = text_lines[0][0]
+
+        if result == expected:
+            print(f"   ✅ '{label}' → '{result}' ✓")
+        else:
+            print(f"   ❌ '{label}' → expected '{expected}', got '{result}'")
+            assert result == expected, f"U+2011-separator caption test failed for '{label}'"
+
+    print("✅ Test 1f passed: U+2011 separator caption pattern works correctly\n")
+
+
 def test_sequential_state_persistence(placeholder_pdf_path):
     """
     Test 2: County state should persist across pages

@@ -884,6 +884,28 @@ class DepartmentExtractor:
         County ...". Handled by `Tabl\\s?e` in place of the literal
         "Table" - narrow enough that it can't coincidentally match
         anything else in this corpus's vocabulary.
+
+        Phase 4g fix cycle 10 (catalog bug #14, "U+2011 non-breaking hyphen
+        instead of an ASCII period"): 2019_20/03 has no "Government of X"
+        primary heading anywhere in the document (confirmed via a full-text
+        scan - zero matches), so it depends entirely on this caption
+        fallback, which used to require a literal "." between the chapter
+        and section numbers. This PDF's real captions render that separator
+        as U+2011 instead - "Table 3‑4:  Baringo County, Budget
+        Performance by Department for the First Nine..." (page 31) - a
+        typesetting substitution confirmed throughout the document (382
+        instances across all its section/table/figure captions, e.g.
+        "Table 2‑1:", "Figure 2‑1:", not just the department tables this
+        extractor targets), while the surrounding body prose references the
+        same table with a plain ASCII hyphen ("Table 3-4 shows a summary of
+        the approved budget allocation..."), so the two characters are
+        visually near-identical but distinct code points. Fixed by widening
+        the number segment's separator from `\\.` to `[.‑]`, accepting
+        either. Not widened to a plain ASCII hyphen as well - no real
+        *caption* using one has been found (only body-prose references,
+        which lack an immediately-following "County" literal and so are
+        already excluded on their own) - so adding it now would be
+        speculative rather than evidence-backed.
         """
         for i, (line_text, _font_size) in enumerate(text_lines):
             # Skip table-of-contents entries: same caption text, but always
@@ -899,7 +921,7 @@ class DepartmentExtractor:
                 continue
 
             match = re.search(
-                r"Tabl\s?e(?:\s+|\.)?\d+(?:\.\d+)?\s*:?\s*"
+                r"Tabl\s?e(?:\s+|\.)?\d+(?:[.‑]\d+)?\s*:?\s*"
                 r"([A-Za-zÀ-ÖØ-öø-ÿ][A-Za-zÀ-ÖØ-öø-ÿ\s.’'-]*?)\s*County",
                 windowed_text, re.IGNORECASE
             )
