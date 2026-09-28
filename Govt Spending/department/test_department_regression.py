@@ -266,13 +266,18 @@ REGRESSION_BASELINES = [
     ("2016_17", "03", 47, 624),
     ("2016_17", "04", 47, 620),
     ("2017_18", "01", 44, 580),
-    # 2017_18/03 NOT bumped despite passing higher raw counts (3, 635) after
-    # fix cycle 9: verified directly that 416 of 635 records land in an
-    # "unknown" county bucket (primary heading detection fails on most
-    # pages; the caption fallback only incidentally caught nandi/nyeri) -
-    # a distinct, still-open bug, not a real improvement. Floor stays at
-    # the pre-fix-cycle-9 value until that bug is fixed on its own.
-    ("2017_18", "03", 1, 633),
+    # 2017_18/03 bumped in fix cycle 11 (catalog bug #10, 2026-09-28): a
+    # third detect_county_heading() fallback pattern for the bare
+    # "<N>.<N> <County> County" section-heading style recovers all 47
+    # counties (up from the county-1/"unknown"-bucket state fix cycle 9
+    # left this PDF at). Record count unchanged at 635 - every record was
+    # already being extracted, just misattributed. Known caveat, NOT fixed
+    # by this cycle (see catalog bug #22): 3 of these 635 records (Baringo's
+    # own page-42 continuation table) are misattributed to bomet, since its
+    # heading lands on the same physical page as that continuation - a
+    # separate, position-awareness bug in find_department_tables()'s
+    # per-page loop, not this cycle's heading-pattern fix.
+    ("2017_18", "03", 47, 635),
     ("2017_18", "04", 47, 638),
     ("2018_19", "01", 46, 642),
     ("2018_19", "02", 47, 651),

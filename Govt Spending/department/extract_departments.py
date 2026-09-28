@@ -796,6 +796,45 @@ class DepartmentExtractor:
         if county:
             return county
 
+        # Second fallback (Phase 4g fix cycle 11, catalog bug #10): a third
+        # county-heading style used by 2017_18/03 (and shared, though not
+        # needed there since bug #14's caption fix already recovers it, by
+        # 2019_20/03) - a bare numbered section heading with no "Government
+        # of" phrase and nothing caption-shaped either: "3.9 Isiolo County",
+        # "3.10 Kajiado County", confirmed via direct page inspection (font
+        # size 14.0, same heading-font threshold as every other era) at 46
+        # of 2017_18/03's 47 county sections. Only tried after both patterns
+        # above find nothing, since it's the least specific of the three -
+        # a single-digit "chapter" number keeps it from matching arbitrary
+        # decimal figures in body prose (e.g. "44.4 per cent of the total
+        # annual County Governments Budgets...", confirmed via a full-PDF
+        # scan to be the one real false-positive shape this corpus contains
+        # without that restriction), and the mandatory "County" suffix plus
+        # fuzzy_match_county's gate against the official 47-county list
+        # rejects the two remaining false-positive section titles that
+        # happen to contain the word "County" mid-sentence ("4.5
+        # Establishment and Operationalization of County Budget and
+        # Economic Forums...", "4.7 Weak Budgetary Control by the County
+        # Treasuries...") - both confirmed to yield no fuzzy match. The
+        # trailing `\.?` after the section number handles Kilifi's own
+        # heading in 2017_18/03 (page 115), the one section-heading
+        # instance in this PDF rendered with tab characters instead of
+        # spaces and an extra trailing period: "3.14.\tKilifi\tCounty" -
+        # confirmed via direct extraction, not invented; `\s+` already
+        # matches a tab like any other whitespace, so only the extra
+        # period needed explicit tolerance.
+        bare_heading_pattern = r"^[1-9]\.\d{1,2}\.?\s+([A-Za-z\s'''‘’-]+?)\s+County\b"
+        for line_text, font_size in text_lines:
+            if font_size >= 11:
+                match = re.search(bare_heading_pattern, line_text, re.IGNORECASE)
+                if match:
+                    county_clean = match.group(1).strip()
+                    county = fuzzy_match_county(county_clean, NORMALIZED_COUNTY_MAP)
+                    if county:
+                        if DEBUG_COUNTY:
+                            print(f"🎯 COUNTY BARE-HEADING DETECTED: '{line_text.strip()}' → '{county}' (font: {font_size})")
+                        return county
+
         return None
 
     def _detect_county_from_caption(self, text_lines: List[Tuple[str, float]]) -> Optional[str]:

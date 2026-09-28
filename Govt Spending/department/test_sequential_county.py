@@ -406,6 +406,80 @@ def test_caption_based_county_pattern_u2011_separator(placeholder_pdf_path):
     print("✅ Test 1f passed: U+2011 separator caption pattern works correctly\n")
 
 
+def test_bare_section_heading_pattern(placeholder_pdf_path):
+    """
+    Test 1g: Bare numbered-section county heading, no "Government of"
+    phrase and no usable caption (Phase 4g fix cycle 11, catalog bug #10).
+
+    2017_18/03 uses neither the primary "County Government of X" heading
+    nor a caption-shaped table title on its per-county section pages - the
+    only signal is a bare numbered section heading like "3.9 Isiolo
+    County". Cases below are pulled directly from the real corpus PDF via
+    extract_text_with_font_sizes() (not invented): 2017_18/03 page 85
+    (Isiolo, ordinary spacing) and page 115 (Kilifi, the one instance in
+    this PDF rendered with tab characters and an extra trailing period:
+    "3.14.\tKilifi\tCounty"). The two false-positive rejections are also
+    pulled from the real corpus: a page-title line that contains "County"
+    mid-sentence (page ~2, table of contents) and a body-prose sentence
+    with a decimal figure that could be mistaken for a section number
+    (page 28).
+    """
+
+    print("🧪 Test 1g: Bare Numbered-Section County Heading Pattern")
+
+    extractor = DepartmentExtractor(placeholder_pdf_path, "2017_18", "03")
+
+    test_cases = [
+        # 2017_18/03, page 85: ordinary bare section heading, no caption,
+        # no "Government of" phrase.
+        ([("3.9 Isiolo County", 14.0)], "isiolo"),
+        # 2017_18/03, page 91: same style, two-digit section number.
+        ([("3.10 Kajiado County", 14.0)], "kajiado"),
+        # 2017_18/03, page 115: tab-separated with an extra trailing
+        # period after the section number.
+        (
+            [("3.14.\tKilifi\tCounty", 14.0)],
+            "kilifi",
+        ),
+        # False positive: a section title containing "County" mid-sentence,
+        # not a per-county heading - must be rejected by fuzzy_match_county.
+        (
+            [
+                (
+                    "4.5 Establishment and Operationalization of County Budget and Economic Forums",
+                    14.0,
+                )
+            ],
+            None,
+        ),
+        # False positive: body prose with a decimal figure shaped like a
+        # section number ("44.4 per cent...") - the major-digit restriction
+        # (chapter number must be 1-9, i.e. \d not \d+) keeps this rejected
+        # without needing the fuzzy-match gate.
+        (
+            [
+                (
+                    "44.4 per cent of the total annual County Governments Budgets were spent",
+                    12.0,
+                )
+            ],
+            None,
+        ),
+    ]
+
+    for text_lines, expected in test_cases:
+        result = extractor.detect_county_heading(text_lines)
+        label = text_lines[0][0]
+
+        if result == expected:
+            print(f"   ✅ '{label}' → '{result}' ✓")
+        else:
+            print(f"   ❌ '{label}' → expected '{expected}', got '{result}'")
+            assert result == expected, f"Bare section heading test failed for '{label}'"
+
+    print("✅ Test 1g passed: bare numbered-section heading pattern works correctly\n")
+
+
 def test_sequential_state_persistence(placeholder_pdf_path):
     """
     Test 2: County state should persist across pages
