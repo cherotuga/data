@@ -701,18 +701,30 @@ class DepartmentExtractor:
         # Default: start after first 3 rows (assume 3 header rows)
         return 3
 
-    def extract_text_with_font_sizes(self, page) -> List[Tuple[str, float]]:
+    def extract_text_with_font_sizes(self, page, include_position: bool = False) -> List[Tuple]:
         """
         Extract text lines with font size information from a page
 
+        Args:
+            include_position: when True, each tuple gets a third element -
+                the line's `top` (pdfplumber's page-top-down Y coordinate,
+                same convention as a table's `.bbox`) - so a caller can
+                compare a matched heading's vertical position against a
+                table's bbox (Phase 4g catalog bug #22, "same-page
+                heading/continuation misattribution"). Off by default so
+                existing (text, font_size) 2-tuple callers/tests are
+                unaffected.
+
         Returns:
-            List of (text, font_size) tuples
+            List of (text, font_size) tuples, or (text, font_size, top)
+            tuples when include_position=True.
         """
         text_lines = []
 
         if hasattr(page, 'chars'):
             current_line = []
             font_sizes = []
+            line_top = None
             prev_y = None
 
             for char in page.chars:
@@ -729,12 +741,18 @@ class DepartmentExtractor:
                             line_font_size = mode([fs for fs in font_sizes if fs > 0]) if any(fs > 0 for fs in font_sizes) else max(font_sizes, default=10)
                         except:
                             line_font_size = max(font_sizes, default=10)
-                        text_lines.append((line_text, line_font_size))
+                        if include_position:
+                            text_lines.append((line_text, line_font_size, line_top))
+                        else:
+                            text_lines.append((line_text, line_font_size))
                     current_line = [char['text']]
                     font_sizes = [font_size]
+                    line_top = char.get('top')
                 else:
                     current_line.append(char['text'])
                     font_sizes.append(font_size)
+                    if line_top is None:
+                        line_top = char.get('top')
                 prev_y = y
 
             # Don't forget the last line
@@ -745,20 +763,38 @@ class DepartmentExtractor:
                     line_font_size = mode([fs for fs in font_sizes if fs > 0]) if any(fs > 0 for fs in font_sizes) else max(font_sizes, default=10)
                 except:
                     line_font_size = max(font_sizes, default=10)
-                text_lines.append((line_text, line_font_size))
+                if include_position:
+                    text_lines.append((line_text, line_font_size, line_top))
+                else:
+                    text_lines.append((line_text, line_font_size))
 
         return text_lines
 
-    def detect_county_heading(self, text_lines: List[Tuple[str, float]]) -> Optional[str]:
+    def detect_county_heading(self, text_lines: List[Tuple[str, float]], return_position: bool = False):
         """
         Detect county headings using font size + simple pattern
 
         Args:
-            text_lines: List of (text, font_size) tuples
+            text_lines: List of (text, font_size) tuples, or (text,
+                font_size, top) tuples (see extract_text_with_font_sizes'
+                include_position) when return_position is used.
+            return_position: when True, return (county, top) instead of
+                just county - top is the matched line's position if
+                text_lines carried one, else None. Used by
+                find_department_tables() to tell whether a table on the
+                same page precedes or follows the heading in reading order
+                (Phase 4g catalog bug #22). Off by default so existing
+                callers/tests that pass plain 2-tuples and expect a bare
+                string back are unaffected.
 
         Returns:
-            County name if found, None otherwise
+            County name if found, None otherwise (or (county, top) / (None,
+            None) when return_position=True).
         """
+        def _found(county, top):
+            return (county, top) if return_position else county
+        def _not_found():
+            return (None, None) if return_position else None
         # Simple pattern: "County Government of [County]". "County" is
         # optional: Taita Taveta's own section heading in the 2020_21 Q3
         # PDF reads "3.40 Government of Taita Taveta", genuinely missing the
@@ -768,7 +804,9 @@ class DepartmentExtractor:
         # "Government of X" heading in this PDF omits "County".
         county_pattern = r"(?:County\s+)?Government\s+of\s+([A-Za-z\s'''\u2019-]+)"
 
-        for line_text, font_size in text_lines:
+        for line in text_lines:
+            line_text, font_size, *rest = line
+            top = rest[0] if rest else None
             # Only consider lines with larger font sizes (headings)
             if font_size >= 11:  # Threshold for headings
                 match = re.search(county_pattern, line_text, re.IGNORECASE)
@@ -782,7 +820,7 @@ class DepartmentExtractor:
                     if county:
                         if DEBUG_COUNTY:
                             print(f"🎯 COUNTY HEADING DETECTED: '{line_text.strip()}' → '{county}' (font: {font_size})")
-                        return county
+                        return _found(county, top)
 
         # Fallback: pre-~2020 reports (e.g. 2016_17) don't use a
         # "County Government of X" section heading at all - the only
@@ -792,9 +830,9 @@ class DepartmentExtractor:
         # pattern above finds nothing, since this caption also appears
         # (with dot-leader page numbers) in the report's table of contents,
         # which must not be mistaken for the real per-page heading.
-        county = self._detect_county_from_caption(text_lines)
+        county, top = self._detect_county_from_caption(text_lines, return_position=True)
         if county:
-            return county
+            return _found(county, top)
 
         # Second fallback (Phase 4g fix cycle 11, catalog bug #10): a third
         # county-heading style used by 2017_18/03 (and shared, though not
@@ -824,7 +862,9 @@ class DepartmentExtractor:
         # matches a tab like any other whitespace, so only the extra
         # period needed explicit tolerance.
         bare_heading_pattern = r"^[1-9]\.\d{1,2}\.?\s+([A-Za-z\s'''‘’-]+?)\s+County\b"
-        for line_text, font_size in text_lines:
+        for line in text_lines:
+            line_text, font_size, *rest = line
+            top = rest[0] if rest else None
             if font_size >= 11:
                 match = re.search(bare_heading_pattern, line_text, re.IGNORECASE)
                 if match:
@@ -833,11 +873,11 @@ class DepartmentExtractor:
                     if county:
                         if DEBUG_COUNTY:
                             print(f"🎯 COUNTY BARE-HEADING DETECTED: '{line_text.strip()}' → '{county}' (font: {font_size})")
-                        return county
+                        return _found(county, top)
 
-        return None
+        return _not_found()
 
-    def _detect_county_from_caption(self, text_lines: List[Tuple[str, float]]) -> Optional[str]:
+    def _detect_county_from_caption(self, text_lines: List[Tuple[str, float]], return_position: bool = False):
         """
         Detect a county from a "Table 3.X: <County> County ... Budget
         Performance by Department" caption. Handles source-document
@@ -946,13 +986,17 @@ class DepartmentExtractor:
         already excluded on their own) - so adding it now would be
         speculative rather than evidence-backed.
         """
-        for i, (line_text, _font_size) in enumerate(text_lines):
+        for i, line in enumerate(text_lines):
+            line_text, _font_size, *rest = line
+            top = rest[0] if rest else None
             # Skip table-of-contents entries: same caption text, but always
             # followed by a dot-leader ("....") and a page number.
             if re.search(r'\.{3,}', line_text):
                 continue
 
-            next_line_text = text_lines[i + 1][0] if i + 1 < len(text_lines) else ''
+            next_line = text_lines[i + 1] if i + 1 < len(text_lines) else None
+            next_line_text = next_line[0] if next_line else ''
+            next_top = next_line[2] if next_line and len(next_line) > 2 else None
             windowed_text = f"{line_text} {next_line_text}".strip()
 
             lowered = windowed_text.lower()
@@ -972,9 +1016,28 @@ class DepartmentExtractor:
             if county:
                 if DEBUG_COUNTY:
                     print(f"🎯 COUNTY CAPTION DETECTED: '{windowed_text.strip()}' → '{county}'")
-                return county
+                # Position (Phase 4g catalog bug #22): the 2-line window can
+                # pull in a line that has nothing to do with the real
+                # caption - confirmed on 2014_15/02 pages 107/176/213/278,
+                # where a running page-number footer (e.g. '91', a bare
+                # number at a fixed y-position near the page bottom) is
+                # emitted FIRST in page.chars' content-stream order, ahead
+                # of the actual top-of-page caption, becoming text_lines[0]
+                # despite being nowhere near the top of the page visually.
+                # Trusting that line's own top as "the caption's position"
+                # made bug #22's table-vs-heading check think a normally-
+                # ordered caption+table came AFTER the table, corrupting 4
+                # counties' attribution. The literal word "county" is the
+                # one thing every real caption match is anchored on (a
+                # footer fragment never contains it), so prefer whichever
+                # of the two windowed lines actually contains it over
+                # blindly using the first line's position.
+                match_top = top
+                if 'county' not in line_text.lower() and next_top is not None and 'county' in next_line_text.lower():
+                    match_top = next_top
+                return (county, match_top) if return_position else county
 
-        return None
+        return (None, None) if return_position else None
 
     def extract_county_name(self, text: str) -> Optional[str]:
         """
@@ -1323,19 +1386,28 @@ class DepartmentExtractor:
             for page_num in range(len(pdf.pages)):
                 page = pdf.pages[page_num]
 
-                # Sequential county detection: Look for county headings
-                text_lines = self.extract_text_with_font_sizes(page)
-                new_county = self.detect_county_heading(text_lines)
+                # Sequential county detection: Look for county headings.
+                # include_position/return_position=True (Phase 4g catalog
+                # bug #22) so a table found further down can be checked
+                # against the heading's own vertical position on this page.
+                text_lines = self.extract_text_with_font_sizes(page, include_position=True)
+                prior_county = current_county  # county in force before this page's heading, if any
+                new_county, heading_top = self.detect_county_heading(text_lines, return_position=True)
                 if new_county:
                     current_county = new_county
                     if DEBUG_COUNTY:
                         print(f"📄 Page {page_num + 1}: County changed to '{current_county}'")
 
-                # Department table detection (unchanged logic)
-                tables = page.extract_tables()
+                # Department table detection - find_tables() instead of the
+                # equivalent extract_tables() so each table's own bbox is
+                # available (extract_tables() is exactly
+                # [t.extract() for t in find_tables()] internally, so table
+                # content is unaffected).
+                table_objs = page.find_tables()
+                tables = [t.extract() for t in table_objs]
                 tables_by_page[page_num] = tables
 
-                for table in tables:
+                for table_obj, table in zip(table_objs, tables):
                     # A genuine department table header can be as short as 2
                     # rows (main label row + Rec/Dev subheader row, zero data
                     # rows on this page) when the table's data is split onto
@@ -1348,8 +1420,23 @@ class DepartmentExtractor:
 
                     # Check if this table has department headers (same logic as before)
                     if self.is_department_table_header(table):
-                        logging.info(f"🏛️  Found department table on page {page_num + 1} for county: {current_county or 'Unknown'}")
-                        raw_department_tables.append((page_num, table, current_county))
+                        # Position-aware attribution (Phase 4g catalog bug
+                        # #22): a new heading was detected on THIS page, but
+                        # a trailing continuation of the PREVIOUS county's
+                        # table can still sit above it in reading order (its
+                        # bbox top precedes the heading's own top) when both
+                        # land on the same physical page - confirmed on
+                        # 2017_18/03 page 42, where Baringo's own final 3
+                        # departments + TOTAL row (bbox top ~84) sit above
+                        # the "3.2 Bomet County" heading (top ~694). Without
+                        # this check the whole page's tables get attributed
+                        # to the newly-detected county regardless of order.
+                        if new_county and heading_top is not None and table_obj.bbox[1] < heading_top:
+                            table_county = prior_county
+                        else:
+                            table_county = current_county
+                        logging.info(f"🏛️  Found department table on page {page_num + 1} for county: {table_county or 'Unknown'}")
+                        raw_department_tables.append((page_num, table, table_county))
 
         if DEBUG_TABLE:
             logging.info(f"Step 1: Found {len(raw_department_tables)} raw department tables")

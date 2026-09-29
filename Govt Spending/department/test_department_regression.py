@@ -256,6 +256,18 @@ REGRESSION_BASELINES = [
     # (3 counties) - it has its own, separate, still-open table-detection
     # gap (only 3 of ~47 tables found at all); bug #9 only fixed the
     # attribution of the tables that WERE already being found.
+    #
+    # 2014_15/02 and /04 floors held at these same values through fix cycle
+    # 12 (catalog bug #22, 2026-09-29), but not trivially - cycle 12's first
+    # pass regressed both (32->30 and 44->35 counties) via a latent bug in
+    # _detect_county_from_caption()'s position return that the new
+    # position-aware table/heading check exposed: a page-number footer
+    # emitted first in content-stream order (page-bottom position) was
+    # mistaken for the real caption's own position (page-top). Fixed within
+    # the same cycle by anchoring the returned position on whichever
+    # windowed line actually contains "County" text; both PDFs re-verified
+    # via direct re-extraction to confirm they're back at these exact
+    # pre-cycle counts, not just "no longer failing the floor".
     ("2014_15", "02", 32, 355),
     ("2014_15", "03", 3, 39),
     ("2014_15", "04", 44, 624),
@@ -271,12 +283,13 @@ REGRESSION_BASELINES = [
     # "<N>.<N> <County> County" section-heading style recovers all 47
     # counties (up from the county-1/"unknown"-bucket state fix cycle 9
     # left this PDF at). Record count unchanged at 635 - every record was
-    # already being extracted, just misattributed. Known caveat, NOT fixed
-    # by this cycle (see catalog bug #22): 3 of these 635 records (Baringo's
-    # own page-42 continuation table) are misattributed to bomet, since its
-    # heading lands on the same physical page as that continuation - a
-    # separate, position-awareness bug in find_department_tables()'s
-    # per-page loop, not this cycle's heading-pattern fix.
+    # already being extracted, just misattributed. Floor stays at 47/635
+    # after fix cycle 12 (catalog bug #22, 2026-09-29), which resolved the
+    # caveat this comment used to document: 3 of these 635 records
+    # (Baringo's own page-42 continuation table) were misattributed to
+    # bomet, since its heading lands on the same physical page as that
+    # continuation. Re-verified via direct re-extraction: baringo now has
+    # 10 rows (up from 7) and bomet 15 (down from 18), same 47/635 totals.
     ("2017_18", "03", 47, 635),
     ("2017_18", "04", 47, 638),
     ("2018_19", "01", 46, 642),

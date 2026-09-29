@@ -353,7 +353,8 @@ River 2018_19/01, nandi's reduced 7-column table 2024_25/03) plus the
 8. ~~**#11 + #12 (Rec/Dev and header-pattern fragility)** — lower individual instance counts but the same two functions (`has_recurrent_development_structure()`, `is_department_table_header()`); worth bundling since both are threshold/tolerance tweaks to the same detection stage.~~ Fixed except Uasin Gishu's zero-signal instance of #11 (deliberately deferred), see above.
 9. ~~**#4 (pdfplumber cell-merging glues/drops numeric columns)** — originally listed as "none yet — needs per-page grid-line correction or an `extract_text()`-based fallback re-parse"; a conservative token-redistribution repair plus a companion `find_data_start_row()` widening covers 2 of the 3 catalogued instances.~~ Partially fixed (Kilifi fully, taita taveta 12/13 departments); Uasin Gishu's character-interleaved TOTAL row deliberately deferred, see above.
 10. ~~**#14 (U+2011 non-breaking-hyphen caption separator)** — single PDF (2019_20/03) but total failure (0/47 counties); widening the caption regex's number-segment separator to accept U+2011 alongside the ASCII period fully recovers it in one pass.~~ Fixed, see above.
-11. ~~**#10 (third county-heading style, `"<N>.<N> <County> County"`)** — era-wide, 2017_18/03 total failure (0/47); a third `detect_county_heading()` fallback pattern, tried only after both existing patterns find nothing, recovers it in one pass.~~ Fixed, see above. Surfaced new catalog bug #22 (same-page heading/continuation misattribution) in the process — not yet fixed.
+11. ~~**#10 (third county-heading style, `"<N>.<N> <County> County"`)** — era-wide, 2017_18/03 total failure (0/47); a third `detect_county_heading()` fallback pattern, tried only after both existing patterns find nothing, recovers it in one pass.~~ Fixed, see above. Surfaced new catalog bug #22 (same-page heading/continuation misattribution) in the process.
+12. ~~**#22 (same-page heading/continuation misattribution)** — single confirmed instance (2017_18/03, Baringo→bomet) but a genuine silent data-quality defect; needs `find_department_tables()`'s per-page loop to compare each table's own position against the heading's position on the page rather than reassigning `current_county` for the whole page.~~ Fixed, see above. Surfaced a second, latent caption-position bug in `_detect_county_from_caption()` in the process (2014_15/02, /04 regressions) — fixed in the same cycle, see above.
 
 ## Phase 4g — Fix rollout & regression strategy (planned, not started)
 
@@ -1062,13 +1063,68 @@ involved change than a regex addition to `detect_county_heading()` — same
 reasoning that kept catalog bug #13 (a related attribution-architecture
 issue) un-bundled from its siblings.
 
-Next up per the bug catalog's remaining priority order: catalog bug #22
-above (same-page heading/continuation misattribution) is now the
-best-understood open item and a natural next candidate, though it needs a
-table/heading position-awareness change rather than a quick pattern tweak.
-Lower-risk alternatives remain: 2014_15/03's table-detection gap (only
-3/~47 tables found) and 2014_15/04's remaining 3 counties (split-position
-variance + Kilifi's missing caption).
+**Fix cycle 12 — complete (2026-09-29): catalog bug #22 (same-page
+heading/continuation misattribution).** Rewrote `find_department_tables()`'s
+per-page loop to be position-aware instead of whole-page-scoped: it now
+captures each page's heading position (`extract_text_with_font_sizes(page,
+include_position=True)` + `detect_county_heading(text_lines,
+return_position=True)`, both extended with backward-compatible opt-in
+flags so every existing 2-tuple/plain-string call site is unaffected) and
+each table's own position (`page.find_tables()`'s `.bbox`), then compares
+the two: a table whose bbox top precedes the new heading's own top on the
+same page is attributed to `prior_county` (the county in force before that
+heading), not `current_county` (the county the heading just switched to).
+Re-verified against the original cataloged instance via direct
+re-extraction of 2017_18/03: Baringo's page-42 continuation (3
+departments: Youth Gender & Social Security Services, Water & Irrigation,
+Environment & Natural Resources) now correctly lands in `baringo` (10 rows,
+up from 7) instead of `bomet` (15 rows, down from 18); county/record
+totals unchanged at 47/635 (same records, correct attribution).
+
+The initial full-corpus regression sweep run after this fix surfaced 2
+genuine regressions — 2014_15/02 (32→30 counties) and 2014_15/04
+(44→35 counties) — both root-caused via direct old-vs-new per-page
+log diffing (not assumed) to a second, latent bug this cycle's new
+position check exposed rather than caused: `_detect_county_from_caption()`'s
+2-line sliding-window caption match always returned the window's *first*
+line's own position as "the caption's position," even when the real
+caption text was entirely in the window's *second* line. On 4 confirmed
+pages in 2014_15/02 (107, 176, 213, 278), a running page-number footer
+(e.g. `'91'`) is emitted FIRST in `page.chars` content-stream order at a
+page-bottom y-position (`top≈681.9`) despite the real caption sitting at
+the page top (`top≈39.5`) — quoted directly from page 107: `('91', 10.0,
+681.8861999999999)` followed by `('Table 16: Kilifi County FY 2014/15
+Budget and Expenditure by Department  ', 12.0, 39.49559999999997)`. The
+2-line window happily combines the two to find its match, but the wrong
+(page-bottom) position then fed into the new bug-#22 table/heading
+comparison, making the table look like it came *after* the heading when
+it didn't, misattributing it to the previous county in sequence. Fixed by
+also capturing the window's second line's own position and preferring
+whichever of the two lines actually contains the literal substring
+"county" (case-insensitive) as the true anchor — real captions are always
+anchored on "County" text; the stray out-of-order footer fragments
+observed never contain it. Re-verified via direct re-extraction: all 4
+previously-divergent pages now resolve `heading_top` to `39.49559999999997`
+(not `681.89`); 2014_15/02 restored to 32/355 and 2014_15/04 restored to
+44/624, both exactly matching their pre-cycle floors — confirming this was
+purely the caption-position bug and not a second, distinct regression
+source, and confirming both PDFs share the identical root cause (not
+assumed — 2014_15/04 was independently re-extracted and checked, not
+inferred from 2014_15/02's fix alone). New unit test
+`test_caption_position_anchor` added to `test_sequential_county.py`, using
+the real quoted page-107 footer/caption fixture above plus an
+ordinary-ordering case to confirm the fix doesn't change already-correct
+behavior. Full unit suite re-run clean (117 passed). Full 40-PDF
+integration regression sweep re-run to confirm zero regressions
+corpus-wide from both changes together: **40 passed, 0 failed**
+(1:28:22 runtime) — see `test_department_regression.py`'s Phase 4g fix
+cycle 12 comment for the complete before/after breakdown.
+
+Next up per the bug catalog's remaining priority order: 2014_15/03's
+table-detection gap (only 3/~47 tables found) is now the best-understood
+remaining open item, followed by 2014_15/04's other still-latent issues
+(split-position variance + Kilifi's missing caption) not touched by this
+cycle's fix.
 
 ---
 

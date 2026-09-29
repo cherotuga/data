@@ -480,6 +480,70 @@ def test_bare_section_heading_pattern(placeholder_pdf_path):
     print("✅ Test 1g passed: bare numbered-section heading pattern works correctly\n")
 
 
+def test_caption_position_anchor(placeholder_pdf_path):
+    """
+    Test 1h: `_detect_county_from_caption()`'s returned position anchors on
+    the line that actually contains "County", not unconditionally on the
+    window's first line (Phase 4g fix cycle 12, catalog bug #22's
+    regression).
+
+    Quoted directly from 2014_15/02 page 107 (not invented): this era's
+    pages emit a running page-number footer FIRST in content-stream order,
+    at a page-BOTTOM y-position, despite the real per-page caption
+    (top~39.5) being what a reader sees at the page top. `_detect_county_from_caption()`'s
+    2-line sliding window combines the footer ('91', top=681.9) with the
+    real caption line to find its match, but before this fix, returned the
+    footer's own top as "the caption's position" - corrupting bug #22's
+    table/heading position check downstream in find_department_tables()
+    and causing 2 real regressions (2014_15/02: 32->30 counties;
+    2014_15/04: 44->35 counties) the first time bug #22's position-aware
+    attribution shipped.
+    """
+
+    print("🧪 Test 1h: Caption Position Anchor (footer-before-caption ordering)")
+
+    extractor = DepartmentExtractor(placeholder_pdf_path, "2014_15", "02")
+
+    # (text_lines with position, expected_county, expected_top)
+    test_cases = [
+        # Real 2014_15/02 page 107 fixture: footer emitted first (wrong,
+        # page-bottom position), real caption second (right, page-top
+        # position). Must anchor on the caption line's own top, not the
+        # footer's.
+        (
+            [
+                ("91", 10.0, 681.8861999999999),
+                ("Table 16: Kilifi County FY 2014/15 Budget and Expenditure by Department  ", 12.0, 39.49559999999997),
+            ],
+            "kilifi",
+            39.49559999999997,
+        ),
+        # Ordinary ordering (no stray leading line) must still anchor on
+        # the caption's own top, unaffected by the new logic.
+        (
+            [
+                ("Table 20: Migori County FY 2014/15 Budget and Expenditure by Department  ", 12.0, 39.49559999999997),
+            ],
+            "migori",
+            39.49559999999997,
+        ),
+    ]
+
+    for text_lines, expected_county, expected_top in test_cases:
+        county, top = extractor.detect_county_heading(text_lines, return_position=True)
+        label = text_lines[0][0]
+
+        if county == expected_county and top == expected_top:
+            print(f"   ✅ '{label}' → county='{county}', top={top} ✓")
+        else:
+            print(f"   ❌ '{label}' → expected county='{expected_county}', top={expected_top}, "
+                  f"got county='{county}', top={top}")
+            assert county == expected_county, f"Caption position anchor county mismatch for '{label}'"
+            assert top == expected_top, f"Caption position anchor top mismatch for '{label}'"
+
+    print("✅ Test 1h passed: caption position correctly anchors on the county-bearing line\n")
+
+
 def test_sequential_state_persistence(placeholder_pdf_path):
     """
     Test 2: County state should persist across pages
